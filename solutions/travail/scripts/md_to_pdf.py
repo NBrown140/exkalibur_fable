@@ -1,0 +1,30 @@
+import markdown, os, re, sys, subprocess, pathlib
+src=pathlib.Path(sys.argv[1]).resolve(); out=pathlib.Path(sys.argv[2]).resolve()
+md=src.read_text()
+m=re.search(r'^# (.+)$',md,re.M); title=m.group(1).strip() if m else src.stem
+html=markdown.markdown(md,extensions=['tables','fenced_code'])
+base=src.parent.as_uri()+'/'
+css="""
+@page { size: A4; margin: 16mm 14mm; }
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.38; color:#111; }
+h1 { font-size: 22pt; margin-top:0; } h2 { font-size: 16pt; margin-top: 26pt; border-bottom: 2px solid #b8860b; padding-bottom:3pt; page-break-after: avoid; }
+h3 { font-size: 12.5pt; margin-top: 16pt; page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; font-size: 8.6pt; margin: 8pt 0; page-break-inside: auto; }
+th, td { border: 1px solid #999; padding: 3pt 5pt; vertical-align: top; } th { background: #f1e9d2; }
+tr { page-break-inside: avoid; }
+img { max-width: 100%; max-height: 185mm; display:block; margin: 8pt auto; page-break-inside: avoid; }
+em { color:#444; } blockquote { border-left: 3px solid #b8860b; margin: 8pt 0; padding: 2pt 10pt; color:#333; background:#faf6ea; }
+code { font-family: Menlo, monospace; font-size: 9pt; background:#f3f3f3; padding: 0 2pt; }
+hr { border:0; border-top:1px solid #ccc; margin: 14pt 0; }
+.pb { break-before: page; page-break-before: always; height: 0; }
+img[alt^="Enluminure"] { max-height: 118mm; }
+img[alt="Enluminure 9"] { max-height: 90mm; }
+img[alt^="Clochers"] { max-height: 55mm; }
+img[alt="Enluminure 7"] { max-height: 100mm; }
+h3 + p, h3 + ul { page-break-before: avoid; }
+"""
+doc=f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><base href="{base}"><title>{title}</title><style>{css}</style></head><body>{html}</body></html>'
+htmlpath=out.with_suffix('.html'); htmlpath.write_text(doc)
+chrome='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+r=subprocess.run([chrome,'--headless=new','--disable-gpu','--no-pdf-header-footer','--run-all-compositor-stages-before-draw','--virtual-time-budget=20000',f'--print-to-pdf={out}',htmlpath.as_uri()],capture_output=True,text=True,timeout=180)
+print(r.returncode, r.stderr[-600:]); print(out, out.stat().st_size if out.exists() else 'NO PDF')
