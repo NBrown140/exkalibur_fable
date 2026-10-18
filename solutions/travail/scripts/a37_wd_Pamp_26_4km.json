@@ -1,0 +1,2029 @@
+[
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.4417,
+"lon": -0.7795,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.8913,
+"lon": 1.235,
+"near": [],
+"remparts": [
+[
+1.9,
+"château de Fréteval",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 45.4119,
+"lon": -0.2401,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 45.441,
+"lon": -0.2236,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 46.0571,
+"lon": 0.1299,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.6312,
+"lon": -1.2155,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.242,
+"lon": -0.2661,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.2277,
+"lon": 2.9107,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 45.0874,
+"lon": 0.5902,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 45.1127,
+"lon": 0.6163,
+"near": [],
+"remparts": [
+[
+1.9,
+"château de la Jarthe",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.6473,
+"lon": 1.1752,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.5326,
+"lon": -0.9611,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.9581,
+"lon": 0.1618,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 46.2947,
+"lon": 4.2578,
+"near": [],
+"remparts": [
+[
+3.7,
+"château de la Clayette",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.6275,
+"lon": 1.2758,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.6474,
+"lon": 1.3097,
+"near": [],
+"remparts": [
+[
+3.2,
+"château de Lantis",
+"maison forte"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.0675,
+"lon": 2.0328,
+"near": [],
+"remparts": [
+[
+3.3,
+"tours de Merle",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.3921,
+"lon": -0.7476,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.6077,
+"lon": 0.4791,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 45.1582,
+"lon": 5.201,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.0617,
+"lon": 1.7768,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.0751,
+"lon": 1.8161,
+"near": [],
+"remparts": [
+[
+3.6,
+"Château de Saint-Michel-de-Vax",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 44.356,
+"lon": 2.6529,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.2183,
+"lon": -0.5873,
+"near": [],
+"remparts": [
+[
+3.5,
+"tour de Grède",
+"tour fortifiée"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.212,
+"lon": 0.6687,
+"near": [],
+"remparts": [
+[
+0.5,
+"château de Sarremezan",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 43.8935,
+"lon": 5.7035,
+"near": [],
+"remparts": [
+[
+3.8,
+"porte Saint-Pierre de Reillanne",
+"porte de ville"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 43.4252,
+"lon": 2.0676,
+"near": [],
+"remparts": [
+[
+1.6,
+"castrum du Castlar",
+"camp romain"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 43.4314,
+"lon": 2.1098,
+"near": [],
+"remparts": [
+[
+3.0,
+"castrum du Castlar",
+"camp romain"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 43.5578,
+"lon": 3.0055,
+"near": [],
+"remparts": [
+[
+2.6,
+"donjon de Colombières-sur-Orb",
+"donjon"
+],
+[
+2.9,
+"Q126915880",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.0213,
+"lon": -0.4893,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.7946,
+"lon": 0.7218,
+"near": [],
+"remparts": [
+[
+0.9,
+"Eth Casteret de Bossòst",
+"tour de garde"
+],
+[
+1.5,
+"El Casteret",
+"tour de garde"
+],
+[
+2.0,
+"Castèth de Les",
+"château fort"
+],
+[
+2.5,
+"Castell d'Era Castèra",
+"château fort"
+],
+[
+2.5,
+"castell de Bossòst",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 42.5791,
+"lon": 5.7628,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 42.7567,
+"lon": 2.1374,
+"near": [
+[
+"Rennes-le-Château",
+21.6
+]
+],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 42.7552,
+"lon": 2.1799,
+"near": [
+[
+"Rennes-le-Château",
+20.4
+]
+],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 42.7216,
+"lon": 3.0799,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.8129,
+"lon": -0.4589,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.38,
+"lon": 0.638,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 41.2915,
+"lon": 5.4026,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 42.0951,
+"lon": 1.989,
+"near": [],
+"remparts": [
+[
+3.3,
+"Castell de la Portella",
+"château fort"
+],
+[
+3.7,
+"el Raurell",
+"maison forte"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 42.0863,
+"lon": 2.0295,
+"near": [],
+"remparts": [
+[
+3.7,
+"Castell de Lluçà",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 41.8964,
+"lon": 2.8829,
+"near": [],
+"remparts": [
+[
+1.2,
+"Torre Salvana",
+"tour défensive"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.6052,
+"lon": -0.497,
+"near": [],
+"remparts": [
+[
+3.7,
+"fort Rapitan",
+"batterie d'artillerie"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.992,
+"lon": 0.4247,
+"near": [],
+"remparts": [
+[
+1.6,
+"Castillo de Zurita",
+"château fort"
+],
+[
+1.7,
+"Château de Gabasa",
+"château fort"
+],
+[
+2.6,
+"Castillo de Montmagastre",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 40.1012,
+"lon": 4.6661,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 41.4782,
+"lon": 1.6375,
+"near": [],
+"remparts": [
+[
+0.4,
+"Castell de Mediona",
+"château fort"
+],
+[
+3.1,
+"Castell de Sant Quintí",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 41.4625,
+"lon": 1.6737,
+"near": [],
+"remparts": [
+[
+0.7,
+"Castell de Sant Quintí",
+"château fort"
+],
+[
+3.1,
+"Castell de Mediona",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 41.1286,
+"lon": 2.4354,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.4101,
+"lon": -0.6009,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.6523,
+"lon": 0.096,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 39.0703,
+"lon": 3.6091,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.9399,
+"lon": 1.1076,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.9184,
+"lon": 1.1376,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 40.4601,
+"lon": 1.7699,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.239,
+"lon": -0.764,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.3799,
+"lon": -0.3281,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 38.2503,
+"lon": 2.2961,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.5093,
+"lon": 0.4315,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.4831,
+"lon": 0.454,
+"near": [],
+"remparts": [
+[
+2.1,
+"City walls of Vinaròs",
+"rempart de ville"
+],
+[
+4.0,
+"Torre de los Mártires",
+"tour fortifiée"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.9262,
+"lon": 0.927,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.1014,
+"lon": -0.9766,
+"near": [],
+"remparts": [
+[
+0.5,
+"Castillo palacio de Paúles",
+"château fort"
+],
+[
+2.9,
+"Castle of Santia",
+"château fort"
+],
+[
+2.9,
+"Torre del Señorío",
+"porte de ville"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.1897,
+"lon": -0.8235,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.681,
+"lon": 0.797,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.2092,
+"lon": -0.3528,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.1797,
+"lon": -0.3389,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.5544,
+"lon": -0.0465,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.0051,
+"lon": -1.2265,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.0919,
+"lon": -1.3629,
+"near": [],
+"remparts": [
+[
+3.4,
+"Castillo de Anento",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.3895,
+"lon": -0.8151,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.0551,
+"lon": -1.2035,
+"near": [],
+"remparts": [
+[
+3.6,
+"Sesga Castle",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.024,
+"lon": -1.1988,
+"near": [],
+"remparts": [
+[
+1.2,
+"Sesga Castle",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.3637,
+"lon": -1.0999,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.9556,
+"lon": -1.4996,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.0919,
+"lon": -1.9171,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.3895,
+"lon": -2.4649,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.0551,
+"lon": -2.0765,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.024,
+"lon": -2.0812,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.3637,
+"lon": -2.1801,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.9556,
+"lon": -1.7804,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.1897,
+"lon": -2.4565,
+"near": [],
+"remparts": [
+[
+2.8,
+"Castillo de Medinaceli",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.681,
+"lon": -4.077,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.2092,
+"lon": -2.9272,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.1797,
+"lon": -2.9411,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.5544,
+"lon": -3.2335,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.0051,
+"lon": -2.0535,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.3799,
+"lon": -2.9519,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 38.2503,
+"lon": -5.5761,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.5093,
+"lon": -3.7115,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.4831,
+"lon": -3.734,
+"near": [],
+"remparts": [
+[
+3.2,
+"porte de fer",
+"porte de ville"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.9262,
+"lon": -4.207,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.1014,
+"lon": -2.3034,
+"near": [],
+"remparts": [
+[
+3.1,
+"Castillo de Yanguas",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.6523,
+"lon": -3.376,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 39.0703,
+"lon": -6.8891,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.9399,
+"lon": -4.3876,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.9184,
+"lon": -4.4176,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 40.4601,
+"lon": -5.0499,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.239,
+"lon": -2.516,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.992,
+"lon": -3.7047,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 40.1012,
+"lon": -7.9461,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 41.4782,
+"lon": -4.9175,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 41.4625,
+"lon": -4.9537,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 41.1286,
+"lon": -5.7154,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.4101,
+"lon": -2.6791,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.38,
+"lon": -3.918,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 41.2915,
+"lon": -8.6826,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 42.0951,
+"lon": -5.269,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 42.0863,
+"lon": -5.3095,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 41.8964,
+"lon": -6.1629,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.6052,
+"lon": -2.783,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.7946,
+"lon": -4.0018,
+"near": [],
+"remparts": [
+[
+2.9,
+"ermitage rupestre de Campo de Ebro",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 42.5791,
+"lon": -9.0428,
+"near": [],
+"remparts": [
+[
+3.1,
+"Castro of A Cidá",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 42.7567,
+"lon": -5.4174,
+"near": [],
+"remparts": [
+[
+1.6,
+"San Salvador Castle",
+"château fort"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 42.7552,
+"lon": -5.4599,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 42.7216,
+"lon": -6.3599,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.8129,
+"lon": -2.8211,
+"near": [],
+"remparts": [
+[
+0.6,
+"Q127690915",
+"colline fortifiée"
+],
+[
+2.6,
+"Conchas de la Puebla",
+"colline fortifiée"
+],
+[
+3.7,
+"Q125753652",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.212,
+"lon": -3.9487,
+"near": [],
+"remparts": [
+[
+1.0,
+"Agüero's Family Tower",
+"maison-tour"
+],
+[
+3.0,
+"Torre de Ceballos (Alceda)",
+"tour fortifiée"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 43.8935,
+"lon": -8.9835,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 43.4252,
+"lon": -5.3476,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 43.4314,
+"lon": -5.3898,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 43.5578,
+"lon": -6.2855,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.0213,
+"lon": -2.7907,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.6077,
+"lon": -3.7591,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 45.1582,
+"lon": -8.481,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.0617,
+"lon": -5.0568,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.0751,
+"lon": -5.0961,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 44.356,
+"lon": -5.9329,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.2183,
+"lon": -2.6927,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.9581,
+"lon": -3.4418,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 46.2947,
+"lon": -7.5378,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.6275,
+"lon": -4.5558,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.6474,
+"lon": -4.5897,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.0675,
+"lon": -5.3128,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.3921,
+"lon": -2.5324,
+"near": [],
+"remparts": [
+[
+2.3,
+"watchtower of Lekeitio",
+"tour de garde"
+],
+[
+3.9,
+"Torre Maguregi",
+"maison-tour"
+]
+]
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.242,
+"lon": -3.0139,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.2277,
+"lon": -6.1907,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 45.0874,
+"lon": -3.8702,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 45.1127,
+"lon": -3.8963,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.6473,
+"lon": -4.4552,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.5326,
+"lon": -2.3189,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.4417,
+"lon": -2.5005,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.8913,
+"lon": -4.515,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 45.4119,
+"lon": -3.0399,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 45.441,
+"lon": -3.0564,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 46.0571,
+"lon": -3.4099,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Pampelune (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.6312,
+"lon": -2.0645,
+"near": [],
+"remparts": []
+}
+]

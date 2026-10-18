@@ -1,0 +1,1101 @@
+montsalvage,orient,siege,chevalier,azimut,k,dist_km,lat,lon,pays,ville_proche,pays_ville,d_ville_km,villes_C_survolees
+Winchester_GreatHall,roi_N,0,Roi,0.0,1,193.2,52.79958,-1.31967,United Kingdom,Long Whatton,GB,2.4,Claydon (1.2 km); Coalville (3.5 km); Cold Ash (3.8 km)
+Winchester_GreatHall,roi_N,0,Roi,0.0,1.6,309.2,53.84143,-1.31967,United Kingdom,Aberford,GB,2.3,Claydon (1.3 km); Castle Donington (1.6 km); Castleford (3.0 km); Coalville (3.5 km); Clowne (3.8 km); Cold Ash (3.8 km)
+Winchester_GreatHall,roi_N,0,Roi,0.0,phi,312.7,53.87274,-1.31967,United Kingdom,Bramham,GB,2.5,Claydon (1.2 km); Castle Donington (1.7 km); Castleford (2.9 km); Coalville (3.5 km); Clowne (3.8 km); Cold Ash (3.8 km)
+Winchester_GreatHall,roi_N,0,Roi,0.0,2,386.5,54.5359,-1.31967,United Kingdom,Thornaby-on-Tees,GB,1.3,Claydon (1.2 km); Castle Donington (1.7 km); Castleford (2.9 km); Coalville (3.5 km); Clowne (3.8 km); Cold Ash (3.8 km)
+Winchester_GreatHall,roi_N,0,Roi,0.0,3,579.8,56.27171,-1.31967,MER/hors,,,,
+Winchester_GreatHall,roi_N,0,Roi,0.0,pi,607.1,56.51745,-1.31967,MER/hors,,,,
+Winchester_GreatHall,roi_N,0,Roi,0.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,0,Roi,0.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,0,Roi,0.0,1/16,12.1,51.17132,-1.31967,United Kingdom,Overton,GB,9.0,
+Winchester_GreatHall,roi_N,0,Roi,0.0,1/31,6.2,51.11878,-1.31967,United Kingdom,Kings Worthy,GB,3.7,Compton (4.8 km)
+Winchester_GreatHall,roi_N,0,Roi,0.0,1/pi,61.5,51.61566,-1.31967,United Kingdom,Steventon,GB,1.0,Cold Ash (3.9 km)
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,1,193.2,52.74292,-0.60814,United Kingdom,South Witham,GB,2.8,Chalgrove (0.7 km); Corby (1.7 km); Cholsey (3.0 km)
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,1.6,309.2,53.74862,-0.15444,United Kingdom,Burstwick,GB,2.1,Chalgrove (0.8 km); Corby (1.8 km); Caistor (2.9 km); Cholsey (3.0 km)
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,phi,312.7,53.77882,-0.14047,United Kingdom,Humbleton,GB,0.8,Chalgrove (0.7 km); Corby (1.7 km); Caistor (2.9 km); Cholsey (3.0 km)
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,2,386.5,54.418,0.16023,MER/hors,,,,
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,3,579.8,56.08731,0.99381,MER/hors,,,,
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,pi,607.1,56.32316,1.11767,MER/hors,,,,
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,1/16,12.1,51.1679,-1.27673,United Kingdom,Overton,GB,8.5,
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,1/31,6.2,51.11702,-1.29753,United Kingdom,Kings Worthy,GB,3.2,Compton (4.8 km)
+Winchester_GreatHall,roi_N,1,Galahallt,14.4,1/pi,61.5,51.59808,-1.0989,United Kingdom,Wallingford,GB,1.8,Cholsey (3.0 km)
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,1,193.2,52.57692,0.05356,United Kingdom,March,GB,3.7,Clophill (2.1 km); Calcot (3.9 km); Charvil (4.3 km)
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,1.6,309.2,53.47718,0.92355,MER/hors,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,phi,312.7,53.50414,0.95027,MER/hors,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,2,386.5,54.07364,1.52421,MER/hors,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,3,579.8,55.55069,3.10387,MER/hors,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,pi,607.1,55.75809,3.33709,MER/hors,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,1/16,12.1,51.15786,-1.2365,United Kingdom,Kings Worthy,GB,8.8,
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,1/31,6.2,51.11185,-1.27678,United Kingdom,Kings Worthy,GB,3.0,Compton (4.8 km)
+Winchester_GreatHall,roi_N,2,Launcelot,28.8,1/pi,61.5,51.54649,-0.89248,United Kingdom,Remenham,GB,0.6,Calcot (3.9 km); Charvil (4.3 km)
+Winchester_GreatHall,roi_N,3,Gauen,43.2,1,193.2,52.31315,0.62019,United Kingdom,Mildenhall,GB,8.2,Croxley Green (0.2 km); Cunningham (1.5 km); Chiswell Green (2.6 km); Crowthorne (3.3 km); Chalfont Saint Peter (3.4 km); Carpenders Park (4.0 km); Chorleywood (4.7 km)
+Winchester_GreatHall,roi_N,3,Gauen,43.2,1.6,309.2,53.04731,1.83682,MER/hors,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,phi,312.7,53.06918,1.87403,MER/hors,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,2,386.5,53.5296,2.67096,MER/hors,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,3,579.8,54.70858,4.8408,MER/hors,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,pi,607.1,54.87227,5.15813,MER/hors,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,1/16,12.1,51.14183,-1.20153,United Kingdom,New Alresford,GB,6.6,
+Winchester_GreatHall,roi_N,3,Gauen,43.2,1/31,6.2,51.10358,-1.25874,United Kingdom,Kings Worthy,GB,3.2,Compton (4.8 km)
+Winchester_GreatHall,roi_N,3,Gauen,43.2,1/pi,61.5,51.46425,-0.71374,United Kingdom,Warfield,GB,2.7,Crowthorne (3.3 km)
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,1,193.2,51.96971,1.05486,United Kingdom,East Bergholt,GB,2.7,Canonbury (0.6 km); Chertsey (0.7 km); Chobham (0.8 km); Church Street (1.2 km); Clerkenwell (1.3 km); Chigwell (1.3 km); Chiswick (1.4 km); Camden Town (1.7 km); Chelmsford (1.7 km); Chalk Farm (2.2 km); Cove (2.3 km); Chelsea (2.4 km); Colchester (2.5 km); City of Westminster (2.7 km); City of London (2.8 km); Chipping Ongar (3.3 km); Coggeshall (3.5 km); Collier Row (3.9 km); Camberley (4.4 km); Clapham Junction (4.7 km); Crouch End (4.7 km); Capel Saint Mary (4.9 km)
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,1.6,309.2,52.49014,2.52514,MER/hors,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,phi,312.7,52.5055,2.56986,MER/hors,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,2,386.5,52.82673,3.52447,MER/hors,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,3,579.8,53.63023,6.09004,MER/hors,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,pi,607.1,53.73947,6.46106,MER/hors,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,1/16,12.1,51.12083,-1.17402,United Kingdom,New Alresford,GB,3.9,Compton (4.9 km)
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,1/31,6.2,51.09275,-1.24454,United Kingdom,Kings Worthy,GB,3.8,Compton (4.7 km)
+Winchester_GreatHall,roi_N,4,Percyvale,57.6,1/pi,61.5,51.35665,-0.57406,United Kingdom,Chobham,GB,2.4,Chobham (0.6 km); Cove (2.3 km); Camberley (4.4 km)
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,1,193.2,51.56971,1.33167,MER/hors,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,1.6,309.2,51.84464,2.94968,MER/hors,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,phi,312.7,51.85256,2.99861,MER/hors,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,2,386.5,52.01544,4.03899,MER/hors,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,3,579.8,52.39774,6.79673,Netherlands,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,pi,607.1,52.44662,7.19092,Germany,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,1/16,12.1,51.09618,-1.15569,United Kingdom,New Alresford,GB,1.5,Compton (4.8 km)
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,1/31,6.2,51.08004,-1.23507,United Kingdom,Kings Worthy,GB,4.5,Compton (4.7 km)
+Winchester_GreatHall,roi_N,5,Lyonell,72.0,1/pi,61.5,51.23062,-0.48209,United Kingdom,West Clandon,GB,3.7,Compton (4.4 km)
+Winchester_GreatHall,roi_N,6,Trystram,86.4,1,193.2,51.13937,1.43674,MER/hors,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,1.6,309.2,51.15409,3.09361,Belgium,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,phi,312.7,51.15417,3.14342,Belgium,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,2,386.5,51.15087,4.19841,Belgium,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,3,579.8,51.09719,6.95756,Germany,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,pi,607.1,51.08434,7.34759,Germany,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,6,Trystram,86.4,1/16,12.1,51.06944,-1.14769,United Kingdom,New Alresford,GB,2.4,Compton (4.7 km)
+Winchester_GreatHall,roi_N,6,Trystram,86.4,1/31,6.2,51.06623,-1.23091,United Kingdom,New Alresford,GB,4.8,Compton (4.6 km)
+Winchester_GreatHall,roi_N,6,Trystram,86.4,1/pi,61.5,51.09419,-0.44332,United Kingdom,Rudgwick,GB,1.0,Chiddingfold (3.4 km)
+Winchester_GreatHall,roi_N,7,Garethe,100.8,1,193.2,50.70616,1.36815,MER/hors,,,,
+Winchester_GreatHall,roi_N,7,Garethe,100.8,1.6,309.2,50.4628,2.96012,France,Courrières,FR,1.1,Condette (1.2 km); Courrières (1.5 km); Chocques (2.0 km); Carvin (3.3 km); Cauchy-à-la-Tour (4.4 km)
+Winchester_GreatHall,roi_N,7,Garethe,100.8,phi,312.7,50.45515,3.00771,France,Oignies,FR,1.3,Courrières (0.9 km); Condette (1.0 km); Chocques (1.8 km); Carvin (3.2 km); Cauchy-à-la-Tour (4.3 km)
+Winchester_GreatHall,roi_N,7,Garethe,100.8,2,386.5,50.28856,4.01208,France,Rousies,FR,1.8,Courrières (0.9 km); Condette (1.1 km); Chocques (1.9 km); Carvin (3.2 km); Coutiches (3.5 km); Courcelles-lès-Lens (4.0 km); Cauchy-à-la-Tour (4.3 km)
+Winchester_GreatHall,roi_N,7,Garethe,100.8,3,579.8,49.81188,6.60693,Germany,,,,
+Winchester_GreatHall,roi_N,7,Garethe,100.8,pi,607.1,49.73973,6.97012,Germany,,,,
+Winchester_GreatHall,roi_N,7,Garethe,100.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,7,Garethe,100.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,7,Garethe,100.8,1/16,12.1,51.04228,-1.1505,United Kingdom,New Alresford,GB,5.1,Compton (4.6 km)
+Winchester_GreatHall,roi_N,7,Garethe,100.8,1/31,6.2,51.05222,-1.23234,United Kingdom,New Alresford,GB,5.8,Compton (4.5 km)
+Winchester_GreatHall,roi_N,7,Garethe,100.8,1/pi,61.5,50.95597,-0.4597,United Kingdom,Pulborough,GB,3.7,
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,1,193.2,50.29699,1.13474,MER/hors,,,,
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,1.6,309.2,49.81321,2.56898,France,Villers-Bretonneux,FR,7.2,Camon (0.3 km); Cayeux-sur-Mer (0.6 km); Compton (4.6 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,phi,312.7,49.7984,2.61164,France,Rosières-en-Santerre,FR,6.7,Camon (0.4 km); Cayeux-sur-Mer (0.9 km); Compton (4.6 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,2,386.5,49.48097,3.50912,France,Pinon,FR,4.6,Camon (0.4 km); Cayeux-sur-Mer (0.8 km); Chauny (3.0 km); Compton (4.6 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,3,579.8,48.61772,5.80368,France,Blénod-lès-Toul,FR,3.2,Cayeux-sur-Mer (0.4 km); Camon (0.8 km); Chauny (3.1 km); Compton (4.6 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,pi,607.1,48.49184,6.12217,France,Vézelise,FR,2.5,Cayeux-sur-Mer (0.4 km); Camon (0.6 km); Chauny (3.0 km); Compton (4.6 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,1/16,12.1,51.01642,-1.16393,United Kingdom,Bishops Waltham,GB,7.6,Compton (4.4 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,1/31,6.2,51.03886,-1.23925,United Kingdom,Winchester,GB,6.3,Compton (4.4 km)
+Winchester_GreatHall,roi_N,8,Bedwere,115.2,1/pi,61.5,50.82464,-0.52974,United Kingdom,Littlehampton,GB,1.7,Compton (4.6 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,1,193.2,49.93663,0.7546,MER/hors,,,,
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,1.6,309.2,49.24367,1.95276,France,Chaumont-en-Vexin,FR,5.4,Cowplain (1.0 km); Chaumont-en-Vexin (1.6 km); Compton (4.1 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,phi,312.7,49.22265,1.98825,France,Villeneuve-les-Sablons,FR,6.7,Cowplain (1.0 km); Chaumont-en-Vexin (1.6 km); Compton (4.1 km); Chichester (5.0 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,2,386.5,48.7749,2.73293,France,Pontcarré,FR,3.3,Cowplain (1.0 km); Champs-sur-Marne (1.0 km); Croissy-Beaubourg (1.3 km); Chaumont-en-Vexin (1.7 km); Chelles (1.8 km); Collégien (2.0 km); Clichy-sous-Bois (2.1 km); Compton (4.1 km); Coubron (4.2 km); Chichester (5.0 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,3,579.8,47.58051,4.62081,France,Venarey-les-Laumes,FR,12.8,Champs-sur-Marne (0.5 km); Cowplain (0.9 km); Chaumont-en-Vexin (1.4 km); Croissy-Beaubourg (1.4 km); Chelles (1.9 km); Collégien (2.2 km); Clichy-sous-Bois (2.3 km); Chaumes-en-Brie (3.4 km); Compton (4.1 km); Coubron (4.2 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,pi,607.1,47.40892,4.88112,France,Hauteville-lès-Dijon,FR,9.7,Champs-sur-Marne (0.5 km); Cowplain (1.0 km); Croissy-Beaubourg (1.3 km); Chaumont-en-Vexin (1.5 km); Chelles (1.8 km); Collégien (2.1 km); Clichy-sous-Bois (2.3 km); Chaumes-en-Brie (3.5 km); Compton (4.1 km); Coubron (4.2 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,1/16,12.1,50.99347,-1.18712,United Kingdom,Bishops Waltham,GB,4.6,Compton (4.1 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,1/31,6.2,51.02701,-1.25121,United Kingdom,Colden Common,GB,5.5,Compton (4.1 km)
+Winchester_GreatHall,roi_N,9,Blubrys,129.6,1/pi,61.5,50.70835,-0.64867,MER/hors,,,,
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,1,193.2,49.64642,0.25311,France,Criquetot-l'Esneval,FR,0.9,Cosham (0.5 km); Criquetot-l'Esneval (2.7 km); Compton (3.6 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,1.6,309.2,48.78664,1.15337,France,Nonancourt,FR,3.7,Cosham (0.5 km); Criquetot-l'Esneval (0.8 km); Conches-en-Ouche (2.3 km); Compton (3.6 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,phi,312.7,48.76068,1.17995,France,Nonancourt,FR,1.7,Cosham (0.5 km); Criquetot-l'Esneval (1.0 km); Conches-en-Ouche (2.2 km); Compton (3.6 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,2,386.5,48.20957,1.73657,France,Orgères-en-Beauce,FR,8.1,Cosham (0.5 km); Chartres (0.6 km); Criquetot-l'Esneval (0.9 km); Champhol (1.6 km); Conches-en-Ouche (2.2 km); Compton (3.6 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,3,579.8,46.75427,3.13879,France,Chantenay-Saint-Imbert,FR,4.1,Cosham (0.5 km); Criquetot-l'Esneval (0.7 km); Chartres (0.8 km); Chécy (1.6 km); Champhol (1.8 km); Conches-en-Ouche (2.4 km); Chevilly (2.7 km); Compton (3.6 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,pi,607.1,46.54683,3.3312,France,Moulins,FR,2.0,Cosham (0.5 km); Criquetot-l'Esneval (0.7 km); Chartres (1.1 km); Chécy (1.6 km); Champhol (1.7 km); Conches-en-Ouche (2.4 km); Chevilly (2.6 km); Compton (3.6 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,1/16,12.1,50.97487,-1.21859,United Kingdom,Bishops Waltham,GB,2.1,Compton (3.5 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,1/31,6.2,51.0174,-1.26745,United Kingdom,Colden Common,GB,4.0,Compton (3.5 km); Colden Common (4.0 km)
+Winchester_GreatHall,roi_N,10,LacotemaleTayle,144.0,1/pi,61.5,50.61428,-0.80883,MER/hors,,,,
+Winchester_GreatHall,roi_N,11,Lucane,158.4,1,193.2,49.4432,-0.33881,MER/hors,,,,
+Winchester_GreatHall,roi_N,11,Lucane,158.4,1.6,309.2,48.46745,0.21914,France,Valframbert,FR,8.2,Canon (2.3 km); Colden Common (2.4 km); Compton (2.8 km); Colleville-Montgomery (4.0 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,phi,312.7,48.43807,0.23558,France,Saint-Paterne,FR,9.5,Colden Common (2.4 km); Canon (2.4 km); Compton (2.8 km); Colleville-Montgomery (4.1 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,2,386.5,47.8154,0.57934,France,Ruillé-sur-Loir,FR,7.8,Colden Common (2.4 km); Canon (2.4 km); Compton (2.8 km); Connerré (3.3 km); Colleville-Montgomery (4.1 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,3,579.8,46.18023,1.4417,France,Saint-Maurice-la-Souterraine,FR,3.9,Canon (2.2 km); Colden Common (2.4 km); Compton (2.8 km); Connerré (3.4 km); Colleville-Montgomery (4.0 km); Chanceaux-sur-Choisille (4.3 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,pi,607.1,45.94816,1.55965,France,Sauviat-sur-Vige,FR,5.9,Canon (2.3 km); Colden Common (2.4 km); Compton (2.8 km); Connerré (3.4 km); Colleville-Montgomery (4.0 km); Chanceaux-sur-Choisille (4.3 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,11,Lucane,158.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,11,Lucane,158.4,1/16,12.1,50.96179,-1.25638,United Kingdom,Fair Oak,GB,2.8,Colden Common (2.3 km); Compton (2.7 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,1/31,6.2,51.01065,-1.28697,United Kingdom,Colden Common,GB,2.5,Colden Common (2.6 km); Compton (2.7 km)
+Winchester_GreatHall,roi_N,11,Lucane,158.4,1/pi,61.5,50.54818,-1.00018,MER/hors,,,,
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,1,193.2,49.33862,-0.98644,France,Grandcamp-Maisy,FR,6.0,Colden Common (0.5 km); Compton (1.8 km); Cowes (2.7 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,1.6,309.2,48.30345,-0.7975,France,Saint-Denis-de-Gastines,FR,6.2,Colden Common (0.6 km); Compton (1.8 km); Cowes (2.7 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,phi,312.7,48.27233,-0.79193,France,Montenay,FR,7.7,Colden Common (0.5 km); Compton (1.8 km); Cowes (2.7 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,2,386.5,47.61307,-0.67573,France,Grez-Neuville,FR,1.2,Colden Common (0.5 km); Château-Gontier (0.6 km); Compton (1.8 km); Changé (2.3 km); Cowes (2.7 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,3,579.8,45.88621,-0.38482,France,Matha,FR,5.4,Colden Common (0.6 km); Château-Gontier (1.0 km); Compton (1.8 km); Changé (2.1 km); Courlay (2.6 km); Cowes (2.7 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,pi,607.1,45.6416,-0.34509,France,Châteaubernard,FR,4.2,Colden Common (0.6 km); Château-Gontier (1.0 km); Cherves-Richemont (1.1 km); Compton (1.8 km); Cognac (2.0 km); Changé (2.1 km); Courlay (2.6 km); Cowes (2.7 km); Châteaubernard (2.9 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,1/16,12.1,50.95504,-1.29813,United Kingdom,Fair Oak,GB,1.0,Colden Common (0.4 km); Compton (1.8 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,1/31,6.2,51.00716,-1.30854,United Kingdom,Colden Common,GB,1.4,Colden Common (1.7 km); Compton (1.8 km)
+Winchester_GreatHall,roi_N,12,Plomyde,172.8,1/pi,61.5,50.5141,-1.21097,MER/hors,,,,
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,1,193.2,49.33862,-1.6529,France,Portbail,FR,3.1,Compton (0.8 km); Cherbourg (1.5 km); Colden Common (1.6 km)
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,1.6,309.2,48.30345,-1.84184,France,Tinténiac,FR,2.9,Compton (0.8 km); Cherbourg (1.4 km); Colden Common (1.6 km)
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,phi,312.7,48.27233,-1.84741,France,Hédé-Bazouges,FR,4.7,Compton (0.8 km); Cherbourg (1.5 km); Colden Common (1.6 km)
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,2,386.5,47.61307,-1.96361,France,Avessac,FR,4.9,Compton (0.8 km); Cherbourg (1.5 km); Colden Common (1.6 km)
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,3,579.8,45.88621,-2.25452,MER/hors,,,,
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,pi,607.1,45.6416,-2.29425,MER/hors,,,,
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,1/16,12.1,50.95504,-1.34121,United Kingdom,Eastleigh,GB,1.4,Compton (0.7 km); Colden Common (1.5 km)
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,1/31,6.2,51.00716,-1.3308,United Kingdom,Compton,GB,1.9,Compton (0.7 km); Colden Common (2.1 km)
+Winchester_GreatHall,roi_N,13,Lamorak,187.2,1/pi,61.5,50.5141,-1.42837,MER/hors,,,,
+Winchester_GreatHall,roi_N,14,Bors,201.6,1,193.2,49.4432,-2.30053,MER/hors,,,,
+Winchester_GreatHall,roi_N,14,Bors,201.6,1.6,309.2,48.46745,-2.85848,France,Saint-Donan,FR,2.0,Compton (0.7 km); Colden Common (3.4 km)
+Winchester_GreatHall,roi_N,14,Bors,201.6,phi,312.7,48.43807,-2.87492,France,Plaine-Haute,FR,1.7,Compton (0.7 km); Colden Common (3.4 km)
+Winchester_GreatHall,roi_N,14,Bors,201.6,2,386.5,47.8154,-3.21868,France,Brandérion,FR,3.0,Compton (0.7 km); Cléguérec (1.6 km); Colden Common (3.4 km)
+Winchester_GreatHall,roi_N,14,Bors,201.6,3,579.8,46.18023,-4.08104,MER/hors,,,,
+Winchester_GreatHall,roi_N,14,Bors,201.6,pi,607.1,45.94816,-4.19899,MER/hors,,,,
+Winchester_GreatHall,roi_N,14,Bors,201.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,14,Bors,201.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,14,Bors,201.6,1/16,12.1,50.96179,-1.38296,United Kingdom,Eastleigh,GB,2.4,Compton (0.5 km); Colden Common (3.3 km)
+Winchester_GreatHall,roi_N,14,Bors,201.6,1/31,6.2,51.01065,-1.35237,United Kingdom,Compton,GB,1.8,Compton (0.5 km); Colden Common (3.4 km)
+Winchester_GreatHall,roi_N,14,Bors,201.6,1/pi,61.5,50.54818,-1.63916,MER/hors,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,1,193.2,49.64642,-2.89245,MER/hors,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,1.6,309.2,48.78664,-3.79271,MER/hors,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,phi,312.7,48.76068,-3.81929,MER/hors,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,2,386.5,48.20957,-4.37591,France,Telgruc-sur-Mer,FR,2.8,Carantec (0.4 km); Compton (1.6 km); Colden Common (4.9 km)
+Winchester_GreatHall,roi_N,15,Safer,216.0,3,579.8,46.75427,-5.77813,MER/hors,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,pi,607.1,46.54683,-5.97054,MER/hors,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,15,Safer,216.0,1/16,12.1,50.97487,-1.42075,United Kingdom,Chilworth,GB,1.2,Compton (1.6 km); Colden Common (4.9 km)
+Winchester_GreatHall,roi_N,15,Safer,216.0,1/31,6.2,51.0174,-1.37189,United Kingdom,Compton,GB,2.5,Compton (1.6 km); Colden Common (4.9 km)
+Winchester_GreatHall,roi_N,15,Safer,216.0,1/pi,61.5,50.61428,-1.83051,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,1,193.2,49.93663,-3.39394,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,1.6,309.2,49.24367,-4.5921,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,phi,312.7,49.22265,-4.62759,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,2,386.5,48.7749,-5.37227,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,3,579.8,47.58051,-7.26015,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,pi,607.1,47.40892,-7.52046,MER/hors,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,1/16,12.1,50.99347,-1.45222,United Kingdom,North Baddesley,GB,1.8,Compton (2.6 km)
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,1/31,6.2,51.02701,-1.38813,United Kingdom,Compton,GB,3.6,Compton (2.6 km)
+Winchester_GreatHall,roi_N,16,Pelleus,230.4,1/pi,61.5,50.70835,-1.99067,MER/hors,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,1,193.2,50.29699,-3.77408,United Kingdom,Kingsbridge,GB,1.4,Compton (3.5 km)
+Winchester_GreatHall,roi_N,17,Kay,244.8,1.6,309.2,49.81321,-5.20832,MER/hors,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,phi,312.7,49.7984,-5.25098,MER/hors,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,2,386.5,49.48097,-6.14846,MER/hors,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,3,579.8,48.61772,-8.44302,MER/hors,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,pi,607.1,48.49184,-8.76151,MER/hors,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,17,Kay,244.8,1/16,12.1,51.01642,-1.47541,United Kingdom,Romsey,GB,3.5,Compton (3.4 km)
+Winchester_GreatHall,roi_N,17,Kay,244.8,1/31,6.2,51.03886,-1.40009,United Kingdom,Compton,GB,4.7,Compton (3.4 km)
+Winchester_GreatHall,roi_N,17,Kay,244.8,1/pi,61.5,50.82464,-2.1096,United Kingdom,Charlton Marshall,GB,2.6,Compton (3.5 km)
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,1,193.2,50.70616,-4.00749,United Kingdom,Okehampton,GB,3.6,Crewkerne (0.8 km); Chard (2.2 km); Crediton (2.9 km); Compton (4.0 km)
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,1.6,309.2,50.4628,-5.59946,MER/hors,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,phi,312.7,50.45515,-5.64705,MER/hors,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,2,386.5,50.28856,-6.65142,MER/hors,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,3,579.8,49.81188,-9.24627,MER/hors,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,pi,607.1,49.73973,-9.60946,MER/hors,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,1/16,12.1,51.04228,-1.48884,United Kingdom,Romsey,GB,6.0,Compton (4.0 km)
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,1/31,6.2,51.05222,-1.407,United Kingdom,Compton,GB,5.8,Compton (4.0 km)
+Winchester_GreatHall,roi_N,18,EctordeMarys,259.2,1/pi,61.5,50.95597,-2.17964,United Kingdom,Shaftesbury,GB,5.6,Compton (4.0 km)
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,1,193.2,51.13937,-4.07608,United Kingdom,Barnstaple,GB,6.7,Castle Cary (1.6 km); Compton (4.5 km)
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,1.6,309.2,51.15409,-5.73295,MER/hors,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,phi,312.7,51.15417,-5.78276,MER/hors,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,2,386.5,51.15087,-6.83775,MER/hors,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,3,579.8,51.09719,-9.5969,MER/hors,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,pi,607.1,51.08434,-9.98693,MER/hors,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,1/16,12.1,51.06944,-1.49165,United Kingdom,East Dean,GB,8.9,Compton (4.4 km)
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,1/31,6.2,51.06623,-1.40843,United Kingdom,Winchester,GB,6.3,Compton (4.4 km)
+Winchester_GreatHall,roi_N,19,Dagonet,273.6,1/pi,61.5,51.09419,-2.19602,United Kingdom,Hindon,GB,4.9,Compton (4.5 km)
+Winchester_GreatHall,roi_N,20,Degore,288.0,1,193.2,51.56971,-3.97101,MER/hors,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,1.6,309.2,51.84464,-5.58902,MER/hors,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,phi,312.7,51.85256,-5.63795,MER/hors,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,2,386.5,52.01544,-6.67833,MER/hors,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,3,579.8,52.39774,-9.43607,Ireland,Listowel,IE,6.4,Congresbury (1.6 km); Cowbridge (1.6 km); Clutton (2.6 km); Coity (2.9 km); Chilcompton (3.7 km); Compton (5.0 km)
+Winchester_GreatHall,roi_N,20,Degore,288.0,pi,607.1,52.44662,-9.83026,MER/hors,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,20,Degore,288.0,1/16,12.1,51.09618,-1.48365,United Kingdom,East Dean,GB,10.8,Compton (4.6 km)
+Winchester_GreatHall,roi_N,20,Degore,288.0,1/31,6.2,51.08004,-1.40427,United Kingdom,Winchester,GB,6.2,Compton (4.5 km)
+Winchester_GreatHall,roi_N,20,Degore,288.0,1/pi,61.5,51.23062,-2.15725,United Kingdom,Upton Scudamore,GB,2.5,Compton (5.0 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,1,193.2,51.96971,-3.6942,United Kingdom,Llandovery,GB,7.5,Colerne (0.6 km); Cwmtillery (1.7 km); Corsham (3.0 km); Caldicot (3.4 km); Cwm (3.9 km); Chepstow (4.8 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,1.6,309.2,52.49014,-5.16448,MER/hors,,,,
+Winchester_GreatHall,roi_N,21,Brumear,302.4,phi,312.7,52.5055,-5.2092,MER/hors,,,,
+Winchester_GreatHall,roi_N,21,Brumear,302.4,2,386.5,52.82673,-6.16381,Ireland,Arklow,IE,3.7,Colerne (0.6 km); Cwmtillery (1.7 km); Corsham (3.0 km); Caldicot (3.4 km); Cwm (3.9 km); Chepstow (4.8 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,3,579.8,53.63023,-8.72938,Ireland,Tuam,IE,15.0,Colerne (0.5 km); Cwmtillery (1.8 km); Corsham (3.1 km); Caldicot (3.4 km); Cwm (3.9 km); Chepstow (4.7 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,pi,607.1,53.73947,-9.1004,Ireland,Claremorris,IE,7.1,Colerne (0.5 km); Claremorris (1.1 km); Cwmtillery (1.8 km); Corsham (3.1 km); Caldicot (3.4 km); Cwm (3.9 km); Chepstow (4.7 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,21,Brumear,302.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,21,Brumear,302.4,1/16,12.1,51.12083,-1.46532,United Kingdom,Anna Valley,GB,8.6,Compton (4.7 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,1/31,6.2,51.09275,-1.3948,United Kingdom,Winchester,GB,6.1,Compton (4.6 km)
+Winchester_GreatHall,roi_N,21,Brumear,302.4,1/pi,61.5,51.35665,-2.06528,United Kingdom,Seend,GB,1.7,
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,1,193.2,52.31315,-3.25953,United Kingdom,Penybont,GB,5.9,Cinderford (0.9 km); Credenhill (4.1 km)
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,1.6,309.2,53.04731,-4.47616,MER/hors,,,,
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,phi,312.7,53.06918,-4.51337,MER/hors,,,,
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,2,386.5,53.5296,-5.3103,MER/hors,,,,
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,3,579.8,54.70858,-7.48014,United Kingdom,Newtownstewart,GB,6.6,Cinderford (0.8 km); Credenhill (4.1 km)
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,pi,607.1,54.87227,-7.79747,Ireland,Ballybofey,IE,8.1,Cinderford (0.8 km); Credenhill (4.1 km); Castlederg (5.0 km)
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,1/16,12.1,51.14183,-1.43781,United Kingdom,Anna Valley,GB,7.5,Compton (4.8 km)
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,1/31,6.2,51.10358,-1.3806,United Kingdom,Kings Worthy,GB,6.0,Compton (4.7 km)
+Winchester_GreatHall,roi_N,22,LybyusDysconyus,316.8,1/pi,61.5,51.46425,-1.9256,United Kingdom,Calne,GB,6.2,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,1,193.2,52.57692,-2.6929,United Kingdom,Cardington,GB,4.1,Chiseldon (0.8 km); Charlton Kings (0.8 km); Cheltenham (1.0 km); Cleobury Mortimer (1.5 km); Cricklade (1.7 km); Cirencester (4.2 km)
+Winchester_GreatHall,roi_N,23,Alynore,331.2,1.6,309.2,53.47718,-3.56289,MER/hors,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,phi,312.7,53.50414,-3.58961,MER/hors,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,2,386.5,54.07364,-4.16355,MER/hors,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,3,579.8,55.55069,-5.74321,MER/hors,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,pi,607.1,55.75809,-5.97643,MER/hors,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,23,Alynore,331.2,1/16,12.1,51.15786,-1.40284,United Kingdom,Anna Valley,GB,8.3,Compton (4.9 km)
+Winchester_GreatHall,roi_N,23,Alynore,331.2,1/31,6.2,51.11185,-1.36256,United Kingdom,Kings Worthy,GB,5.2,Compton (4.7 km)
+Winchester_GreatHall,roi_N,23,Alynore,331.2,1/pi,61.5,51.54649,-1.74686,United Kingdom,Swindon,GB,2.7,Chiseldon (0.9 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,1,193.2,52.74292,-2.0312,United Kingdom,Cannock,GB,5.8,Carterton (0.9 km); Cannock (1.5 km); Chipping Campden (3.1 km); Chasetown (4.9 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,1.6,309.2,53.74862,-2.4849,United Kingdom,Blackburn,GB,0.2,Congleton (0.4 km); Carterton (0.9 km); Cannock (1.5 km); Chipping Campden (3.1 km); Colwich (4.5 km); Chasetown (4.9 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,phi,312.7,53.77882,-2.49887,United Kingdom,Blackburn,GB,3.4,Congleton (0.7 km); Carterton (0.9 km); Cannock (1.5 km); Chipping Campden (3.1 km); Colwich (4.5 km); Chasetown (4.9 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,2,386.5,54.418,-2.79957,United Kingdom,Staveley,GB,4.8,Congleton (0.6 km); Carterton (0.9 km); Cannock (1.5 km); Chipping Campden (3.1 km); Colwich (4.5 km); Chasetown (4.9 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,3,579.8,56.08731,-3.63315,United Kingdom,High Valleyfield,GB,3.4,Congleton (0.5 km); Carterton (0.9 km); Cannock (1.5 km); Chipping Campden (3.0 km); Colwich (4.5 km); Chasetown (4.9 km); Chorlton cum Hardy (5.0 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,pi,607.1,56.32316,-3.75701,United Kingdom,Auchterarder,GB,4.3,Congleton (0.4 km); Carterton (0.9 km); Cannock (1.5 km); Chipping Campden (3.1 km); Colwich (4.5 km); Chasetown (4.9 km); Cairneyhill (5.0 km); Chorlton cum Hardy (5.0 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,1/16,12.1,51.1679,-1.36261,United Kingdom,Kings Worthy,GB,9.9,
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,1/31,6.2,51.11702,-1.34181,United Kingdom,Kings Worthy,GB,4.4,Compton (4.8 km)
+Winchester_GreatHall,roi_N,24,Mordrede,345.6,1/pi,61.5,51.59808,-1.54044,United Kingdom,Stanford in the Vale,GB,5.2,
+Winchester_GreatHall,roi_E,0,Roi,90.0,1,193.2,51.03026,1.4357,MER/hors,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,1.6,309.2,50.97963,3.08573,Belgium,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,phi,312.7,50.97775,3.13526,Belgium,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,2,386.5,50.93295,4.1834,Belgium,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,3,579.8,50.77132,6.91588,Germany,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,pi,607.1,50.74328,7.30113,Germany,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,0,Roi,90.0,1/16,12.1,51.06262,-1.14738,United Kingdom,New Alresford,GB,3.1,Compton (4.7 km)
+Winchester_GreatHall,roi_E,0,Roi,90.0,1/31,6.2,51.06272,-1.23075,United Kingdom,New Alresford,GB,5.0,Compton (4.6 km)
+Winchester_GreatHall,roi_E,0,Roi,90.0,1/pi,61.5,51.05946,-0.44224,United Kingdom,Slinfold,GB,2.9,
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,1,193.2,50.6006,1.32468,MER/hors,,,,
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,1.6,309.2,50.29491,2.88541,France,Rœux,FR,1.1,Camiers (2.7 km); Compton (5.0 km)
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,phi,312.7,50.2854,2.932,France,Rœux,FR,2.5,Camiers (2.8 km); Compton (5.0 km)
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,2,386.5,50.07959,3.91453,France,Avesnelles,FR,4.8,Camiers (2.8 km); Compton (5.0 km); Cambrai (5.0 km)
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,3,579.8,49.50203,6.44588,Germany,,,,
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,pi,607.1,49.41583,6.79939,Germany,,,,
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,1/16,12.1,51.03563,-1.15289,United Kingdom,New Alresford,GB,5.8,Compton (4.5 km)
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,1/31,6.2,51.04878,-1.23357,United Kingdom,New Alresford,GB,6.1,Compton (4.5 km)
+Winchester_GreatHall,roi_E,1,Galahallt,104.4,1/pi,61.5,50.92216,-0.47231,United Kingdom,Storrington,GB,1.3,Compton (5.0 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,1,193.2,50.20142,1.05258,MER/hors,,,,
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,1.6,309.2,49.66195,2.43452,France,Montdidier,FR,9.9,Chichester (3.6 km); Compton (4.5 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,phi,312.7,49.64548,2.47558,France,Montdidier,FR,6.8,Chichester (3.6 km); Compton (4.5 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,2,386.5,49.29326,3.33875,France,Courmelles,FR,6.2,Cambronne-lès-Ribécourt (3.1 km); Chichester (3.6 km); Cuise-la-Motte (4.1 km); Choisy-au-Bac (4.4 km); Compton (4.5 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,3,579.8,48.34138,5.5405,France,Liffol-le-Grand,FR,4.0,Cambronne-lès-Ribécourt (3.2 km); Chichester (3.7 km); Cuise-la-Motte (4.2 km); Choisy-au-Bac (4.3 km); Compton (4.5 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,pi,607.1,48.20324,5.84555,France,Bulgnéville,FR,0.9,Cambronne-lès-Ribécourt (3.2 km); Chichester (3.6 km); Cuise-la-Motte (4.3 km); Choisy-au-Bac (4.3 km); Compton (4.5 km); Clairoix (5.0 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,1/16,12.1,51.01035,-1.16886,United Kingdom,Bishops Waltham,GB,6.9,Compton (4.4 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,1/31,6.2,51.03573,-1.24179,United Kingdom,Winchester,GB,6.3,Compton (4.4 km)
+Winchester_GreatHall,roi_E,2,Launcelot,118.8,1/pi,61.5,50.79386,-0.55514,MER/hors,,,,
+Winchester_GreatHall,roi_E,3,Gauen,133.2,1,193.2,49.85676,0.63947,France,Néville,FR,6.1,Cowplain (1.0 km); Compton (4.0 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,1.6,309.2,49.11775,1.76829,France,Magny-en-Vexin,FR,4.4,Cowplain (0.9 km); Compton (4.0 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,phi,312.7,49.09536,1.80169,France,Magny-en-Vexin,FR,6.7,Cowplain (1.0 km); Compton (4.0 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,2,386.5,48.61903,2.50225,France,Saint-Pierre-du-Perray,FR,1.1,Cowplain (1.0 km); Croissy-sur-Seine (1.0 km); Carrières-sous-Poissy (1.2 km); Châtenay-Malabry (1.2 km); Clamart (1.9 km); Chambourcy (2.3 km); Chaville (2.4 km); Chilly-Mazarin (2.6 km); Chatou (2.8 km); Chêne Feuillu (2.8 km); Corbeil-Essonnes (2.9 km); Chanteloup-les-Vignes (2.9 km); Châtillon (3.1 km); Chevilly-Larue (3.2 km); Compton (4.0 km); Champlan (4.9 km); Cachan (5.0 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,3,579.8,47.35234,4.2751,France,Saulieu,FR,8.8,Chartrettes (0.8 km); Cowplain (0.9 km); Croissy-sur-Seine (1.1 km); Champagne-sur-Seine (1.3 km); Carrières-sous-Poissy (1.3 km); Cesson (1.4 km); Châtenay-Malabry (1.5 km); Clamart (1.7 km); Corbeil-Essonnes (2.0 km); Chambourcy (2.1 km); Chaville (2.2 km); Chilly-Mazarin (2.5 km); Chêne Feuillu (2.7 km); Chatou (2.8 km); Chanteloup-les-Vignes (2.8 km); Châtillon (3.2 km); Chevilly-Larue (3.3 km); Compton (4.0 km); Cheny (4.5 km); Cachan (4.9 km); Champlan (4.9 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,pi,607.1,47.1708,4.51922,France,Arnay-le-Duc,FR,5.0,Chartrettes (0.6 km); Cowplain (0.9 km); Croissy-sur-Seine (1.0 km); Champagne-sur-Seine (1.2 km); Châtenay-Malabry (1.4 km); Carrières-sous-Poissy (1.5 km); Cesson (1.6 km); Clamart (1.8 km); Corbeil-Essonnes (1.9 km); Chambourcy (2.2 km); Chaville (2.2 km); Chilly-Mazarin (2.5 km); Chêne Feuillu (2.7 km); Chatou (2.8 km); Chanteloup-les-Vignes (2.9 km); Châtillon (3.1 km); Chevilly-Larue (3.2 km); Compton (4.0 km); Cheny (4.4 km); Cachan (4.9 km); Champlan (4.9 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,3,Gauen,133.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,3,Gauen,133.2,1/16,12.1,50.98836,-1.19428,United Kingdom,Bishops Waltham,GB,3.9,Compton (4.0 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,1/31,6.2,51.02437,-1.2549,United Kingdom,Colden Common,GB,5.1,Compton (4.0 km)
+Winchester_GreatHall,roi_E,3,Gauen,133.2,1/pi,61.5,50.6825,-0.6852,MER/hors,,,,
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,1,193.2,49.58691,0.1123,MER/hors,,,,
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,1.6,309.2,48.6931,0.93046,France,Verneuil-sur-Avre,FR,5.2,Cosham (2.4 km); Compton (3.5 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,phi,312.7,48.66614,0.9546,France,Verneuil-sur-Avre,FR,8.4,Cosham (2.4 km); Compton (3.5 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,2,386.5,48.09401,1.45993,France,Châteaudun,FR,9.4,Cosham (2.4 km); Compton (3.5 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,3,579.8,46.5858,2.73135,France,Cérilly,FR,7.7,Cosham (2.4 km); Compton (3.5 km); Cléry-Saint-André (3.6 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,pi,607.1,46.3711,2.90564,France,Villefranche-d'Allier,FR,4.7,Cosne-d'Allier (1.1 km); Cosham (2.4 km); Compton (3.5 km); Cléry-Saint-André (3.6 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,1/16,12.1,50.97105,-1.22753,United Kingdom,Bishops Waltham,GB,1.9,Compton (3.4 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,1/31,6.2,51.01543,-1.27207,United Kingdom,Colden Common,GB,3.6,Compton (3.3 km); Colden Common (3.6 km)
+Winchester_GreatHall,roi_E,4,Percyvale,147.6,1/pi,61.5,50.59494,-0.85417,MER/hors,,,,
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,1,193.2,49.40747,-0.49691,MER/hors,,,,
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,1.6,309.2,48.4114,-0.0294,France,Saint-Denis-sur-Sarthon,FR,4.8,Courseulles-sur-Mer (0.9 km); Colden Common (1.9 km); Caen (2.3 km); Compton (2.5 km); Cormelles-le-Royal (3.2 km); Carpiquet (3.9 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,phi,312.7,48.38143,-0.01563,France,Saint-Pierre-des-Nids,FR,6.5,Courseulles-sur-Mer (0.9 km); Colden Common (1.9 km); Caen (2.3 km); Compton (2.5 km); Cormelles-le-Royal (3.2 km); Carpiquet (3.9 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,2,386.5,47.74624,0.27223,France,Mayet,FR,1.5,Courseulles-sur-Mer (0.9 km); Colden Common (1.9 km); Caen (2.3 km); Compton (2.5 km); Cormelles-le-Royal (3.2 km); Carpiquet (3.9 km); Coulaines (4.1 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,3,579.8,46.07969,0.99384,France,Bellac,FR,6.4,Courseulles-sur-Mer (0.5 km); Cinq-Mars-la-Pile (1.0 km); Colden Common (1.9 km); Caen (2.2 km); Compton (2.5 km); Cormelles-le-Royal (3.2 km); Carpiquet (3.8 km); Coulaines (4.1 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,pi,607.1,45.84332,1.09249,France,Verneuil-sur-Vienne,FR,2.7,Courseulles-sur-Mer (0.7 km); Cinq-Mars-la-Pile (0.7 km); Colden Common (1.9 km); Caen (2.2 km); Compton (2.5 km); Cormelles-le-Royal (3.2 km); Carpiquet (3.9 km); Coulaines (4.1 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,1/16,12.1,50.95948,-1.26655,United Kingdom,Fair Oak,GB,2.2,Colden Common (1.8 km); Compton (2.5 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,1/31,6.2,51.00945,-1.29222,United Kingdom,Colden Common,GB,2.1,Colden Common (2.3 km); Compton (2.5 km)
+Winchester_GreatHall,roi_E,5,Lyonell,162.0,1/pi,61.5,50.53655,-1.05155,MER/hors,,,,
+Winchester_GreatHall,roi_E,6,Trystram,176.4,1,193.2,49.32871,-1.15276,France,Isigny-sur-Mer,FR,3.8,Colden Common (0.4 km); Cowes (0.7 km); Compton (1.5 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,1.6,309.2,48.28792,-1.05815,France,Luitré,FR,4.5,Colden Common (0.4 km); Cowes (0.7 km); Compton (1.5 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,phi,312.7,48.25664,-1.05536,France,Juvigné,FR,3.3,Colden Common (0.4 km); Cowes (0.7 km); Compton (1.5 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,2,386.5,47.59392,-0.99718,France,Candé,FR,4.8,Colden Common (0.4 km); Cowes (0.7 km); Compton (1.5 km); Combrée (1.8 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,3,579.8,45.85841,-0.85157,France,Pont-l'Abbé-d'Arnoult,FR,3.8,Colden Common (0.4 km); Cowes (0.8 km); Compton (1.5 km); Combrée (1.8 km); Candé (3.2 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,pi,607.1,45.61261,-0.83168,France,Cozes,FR,3.2,Colden Common (0.4 km); Cowes (0.8 km); Compton (1.5 km); Combrée (1.9 km); Candé (3.3 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,6,Trystram,176.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,6,Trystram,176.4,1/16,12.1,50.95439,-1.30888,United Kingdom,Fair Oak,GB,1.3,Colden Common (0.1 km); Compton (1.5 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,1/31,6.2,51.00683,-1.31409,United Kingdom,Colden Common,GB,1.3,Compton (1.5 km); Colden Common (1.6 km)
+Winchester_GreatHall,roi_E,6,Trystram,176.4,1/pi,61.5,50.51087,-1.26522,MER/hors,,,,
+Winchester_GreatHall,roi_E,7,Garethe,190.8,1,193.2,49.35509,-1.81804,MER/hors,,,,
+Winchester_GreatHall,roi_E,7,Garethe,190.8,1.6,309.2,48.32927,-2.10076,France,Caulnes,FR,6.0,Compton (0.6 km); Colden Common (2.1 km)
+Winchester_GreatHall,roi_E,7,Garethe,190.8,phi,312.7,48.29842,-2.10908,France,Caulnes,FR,3.5,Compton (0.6 km); Colden Common (2.1 km); Caulnes (4.8 km)
+Winchester_GreatHall,roi_E,7,Garethe,190.8,2,386.5,47.64491,-2.28302,France,Caden,FR,1.5,Compton (0.6 km); Colden Common (2.1 km); Caulnes (3.2 km)
+Winchester_GreatHall,roi_E,7,Garethe,190.8,3,579.8,45.93246,-2.71858,MER/hors,,,,
+Winchester_GreatHall,roi_E,7,Garethe,190.8,pi,607.1,45.68982,-2.77807,MER/hors,,,,
+Winchester_GreatHall,roi_E,7,Garethe,190.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,7,Garethe,190.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,7,Garethe,190.8,1/16,12.1,50.9561,-1.35188,United Kingdom,Eastleigh,GB,1.2,Compton (0.4 km); Colden Common (2.0 km)
+Winchester_GreatHall,roi_E,7,Garethe,190.8,1/31,6.2,51.00771,-1.33631,United Kingdom,Compton,GB,1.8,Compton (0.4 km); Colden Common (2.4 km)
+Winchester_GreatHall,roi_E,7,Garethe,190.8,1/pi,61.5,50.51947,-1.48219,MER/hors,,,,
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,1,193.2,49.48511,-2.45514,MER/hors,,,,
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,1.6,309.2,48.53323,-3.10187,France,Ploumagoar,FR,2.6,Compton (0.9 km); Colden Common (3.8 km)
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,phi,312.7,48.50456,-3.12093,France,Ploumagoar,FR,4.6,Compton (0.9 km); Colden Common (3.8 km)
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,2,386.5,47.89659,-3.51967,France,Tréméven,FR,0.9,Compton (0.9 km); Colden Common (3.8 km)
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,3,579.8,46.29834,-4.52081,MER/hors,,,,
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,pi,607.1,46.07132,-4.65783,MER/hors,,,,
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,1/16,12.1,50.96449,-1.39287,United Kingdom,Chilworth,GB,1.9,Compton (0.8 km); Colden Common (3.7 km)
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,1/31,6.2,51.01204,-1.35749,United Kingdom,Compton,GB,1.9,Compton (0.7 km); Colden Common (3.8 km)
+Winchester_GreatHall,roi_E,8,Bedwere,205.2,1/pi,61.5,50.56183,-1.6893,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,1,193.2,49.71139,-3.02758,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,1.6,309.2,48.88883,-4.00717,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,phi,312.7,48.86398,-4.03612,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,2,386.5,48.33589,-4.64248,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,3,579.8,46.93857,-6.17212,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,pi,607.1,46.73908,-6.38223,MER/hors,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,1/16,12.1,50.97904,-1.4293,United Kingdom,North Baddesley,GB,1.1,Compton (1.8 km)
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,1/31,6.2,51.01956,-1.3763,United Kingdom,Compton,GB,2.8,Compton (1.8 km)
+Winchester_GreatHall,roi_E,9,Blubrys,219.6,1/pi,61.5,50.63537,-1.8739,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,1,193.2,50.02091,-3.50145,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,1.6,309.2,49.37666,-4.76509,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,phi,312.7,49.35709,-4.80256,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,2,386.5,48.93961,-5.58916,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,3,579.8,47.82193,-7.58714,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,pi,607.1,47.66091,-7.86304,MER/hors,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,1/16,12.1,50.99885,-1.45887,United Kingdom,North Baddesley,GB,2.6,Compton (2.8 km)
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,1/31,6.2,51.02979,-1.39156,United Kingdom,Compton,GB,3.9,Compton (2.8 km)
+Winchester_GreatHall,roi_E,10,LacotemaleTayle,234.0,1/pi,61.5,50.7356,-2.02461,United Kingdom,Broadstone,GB,3.2,Canford Heath (1.0 km); Compton (2.8 km)
+Winchester_GreatHall,roi_E,11,Lucane,248.4,1,193.2,50.39562,-3.84704,United Kingdom,South Brent,GB,3.6,Cockington (1.3 km); Compton (3.7 km)
+Winchester_GreatHall,roi_E,11,Lucane,248.4,1.6,309.2,49.96952,-5.32866,MER/hors,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,phi,312.7,49.95642,-5.37278,MER/hors,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,2,386.5,49.67506,-6.30171,MER/hors,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,3,579.8,48.90392,-8.68244,MER/hors,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,pi,607.1,48.79081,-9.01353,MER/hors,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,11,Lucane,248.4,1/16,12.1,51.02267,-1.47972,United Kingdom,Romsey,GB,4.0,Compton (3.6 km)
+Winchester_GreatHall,roi_E,11,Lucane,248.4,1/31,6.2,51.04209,-1.40231,United Kingdom,Compton,GB,5.0,Compton (3.6 km)
+Winchester_GreatHall,roi_E,11,Lucane,248.4,1/pi,61.5,50.85637,-2.13193,United Kingdom,Blandford Forum,GB,2.2,Compton (3.7 km)
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,1,193.2,50.81323,-4.0406,United Kingdom,Hatherleigh,GB,2.4,Cullompton (2.6 km); Compton (4.1 km)
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,1.6,309.2,50.63331,-5.65801,MER/hors,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,phi,312.7,50.62756,-5.70643,MER/hors,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,2,386.5,50.50097,-6.72911,MER/hors,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,3,579.8,50.12747,-9.37897,MER/hors,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,pi,607.1,50.06973,-9.75072,MER/hors,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,1/16,12.1,51.04902,-1.49055,United Kingdom,Romsey,GB,6.7,Compton (4.1 km)
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,1/31,6.2,51.05569,-1.40788,United Kingdom,Compton,GB,6.1,Compton (4.1 km)
+Winchester_GreatHall,roi_E,12,Plomyde,262.8,1/pi,61.5,50.99021,-2.18889,United Kingdom,Shaftesbury,GB,1.7,Compton (4.1 km)
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,1,193.2,51.2483,-4.06622,MER/hors,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,1.6,309.2,51.32852,-5.72341,MER/hors,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,phi,312.7,51.33057,-5.77331,MER/hors,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,2,386.5,51.36894,-6.83106,MER/hors,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,3,579.8,51.42406,-9.6065,MER/hors,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,pi,607.1,51.42655,-9.99988,MER/hors,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,1/16,12.1,51.07623,-1.49065,United Kingdom,East Dean,GB,9.2,Compton (4.5 km)
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,1/31,6.2,51.06974,-1.40791,United Kingdom,Winchester,GB,6.3,Compton (4.5 km)
+Winchester_GreatHall,roi_E,13,Lamorak,277.2,1/pi,61.5,51.1288,-2.19148,United Kingdom,Chicklade,GB,5.0,Compton (4.6 km)
+Winchester_GreatHall,roi_E,14,Bors,291.6,1,193.2,51.67361,-3.91757,United Kingdom,Morriston,GB,0.9,Clevedon (0.9 km); Clydach (1.9 km); Cwmafan (2.4 km); Cardiff (2.9 km); Clutton (3.2 km)
+Winchester_GreatHall,roi_E,14,Bors,291.6,1.6,309.2,52.01197,-5.5089,MER/hors,,,,
+Winchester_GreatHall,roi_E,14,Bors,291.6,phi,312.7,52.02181,-5.55709,MER/hors,,,,
+Winchester_GreatHall,roi_E,14,Bors,291.6,2,386.5,52.22545,-6.58284,Ireland,Rosslare,IE,14.1,Clevedon (0.9 km); Clydach (1.6 km); Cwmafan (2.4 km); Cardiff (2.9 km); Clutton (3.2 km)
+Winchester_GreatHall,roi_E,14,Bors,291.6,3,579.8,52.7156,-9.3112,Ireland,Kilrush,IE,14.4,Clevedon (1.1 km); Clydach (1.5 km); Cwmafan (2.5 km); Cardiff (2.9 km); Clutton (3.2 km); Carrick-on-Suir (3.7 km)
+Winchester_GreatHall,roi_E,14,Bors,291.6,pi,607.1,52.77987,-9.70232,MER/hors,,,,
+Winchester_GreatHall,roi_E,14,Bors,291.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,14,Bors,291.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,14,Bors,291.6,1/16,12.1,51.10261,-1.48,United Kingdom,Anna Valley,GB,10.3,Compton (4.6 km)
+Winchester_GreatHall,roi_E,14,Bors,291.6,1/31,6.2,51.08335,-1.40239,United Kingdom,Winchester,GB,6.2,Compton (4.5 km)
+Winchester_GreatHall,roi_E,14,Bors,291.6,1/pi,61.5,51.26343,-2.13909,United Kingdom,Bratton,GB,1.3,
+Winchester_GreatHall,roi_E,15,Safer,306.0,1,193.2,52.06185,-3.59952,United Kingdom,Llandovery,GB,15.5,Chipping Sodbury (0.6 km); Crickhowell (1.1 km); Corsham (1.7 km); Chepstow (2.6 km); Chippenham (3.1 km); Colerne (4.4 km)
+Winchester_GreatHall,roi_E,15,Safer,306.0,1.6,309.2,52.63934,-5.01599,MER/hors,,,,
+Winchester_GreatHall,roi_E,15,Safer,306.0,phi,312.7,52.65643,-5.05914,MER/hors,,,,
+Winchester_GreatHall,roi_E,15,Safer,306.0,2,386.5,53.0147,-5.98095,MER/hors,,,,
+Winchester_GreatHall,roi_E,15,Safer,306.0,3,579.8,53.91761,-8.46676,Ireland,Ballaghaderreen,IE,7.3,Chipping Sodbury (0.6 km); Crickhowell (0.7 km); Clane (1.3 km); Corsham (1.8 km); Chepstow (2.5 km); Chippenham (3.2 km); Colerne (4.4 km)
+Winchester_GreatHall,roi_E,15,Safer,306.0,pi,607.1,54.0412,-8.82729,Ireland,Tobercurry,IE,6.2,Chipping Sodbury (0.6 km); Crickhowell (0.8 km); Clane (1.0 km); Corsham (1.8 km); Chepstow (2.5 km); Chippenham (3.1 km); Colerne (4.4 km)
+Winchester_GreatHall,roi_E,15,Safer,306.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,15,Safer,306.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,15,Safer,306.0,1/16,12.1,51.12648,-1.45925,United Kingdom,Anna Valley,GB,8.1,Compton (4.7 km)
+Winchester_GreatHall,roi_E,15,Safer,306.0,1/31,6.2,51.09566,-1.39166,United Kingdom,Winchester,GB,6.1,Compton (4.6 km)
+Winchester_GreatHall,roi_E,15,Safer,306.0,1/pi,61.5,51.38557,-2.03455,United Kingdom,Rowde,GB,2.5,
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,1,193.2,52.38736,-3.12897,United Kingdom,Knighton,GB,7.5,Chalford (2.9 km)
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,1.6,309.2,53.16809,-4.26693,MER/hors,,,,
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,phi,312.7,53.19138,-4.30177,United Kingdom,Gaerwen,GB,3.8,Caernarfon (2.2 km); Chalford (2.9 km)
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,2,386.5,53.6823,-5.04864,MER/hors,,,,
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,3,579.8,54.94426,-7.0882,United Kingdom,Eglinton,GB,10.1,Castlewellan (0.7 km); Caernarfon (2.3 km); Chalford (3.0 km)
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,pi,607.1,55.12007,-7.38725,Ireland,Buncrana,IE,4.3,Castlewellan (0.5 km); Culmore (1.0 km); Caernarfon (2.2 km); Chalford (2.9 km)
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,1/16,12.1,51.14635,-1.42969,United Kingdom,Anna Valley,GB,7.5,Compton (4.8 km)
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,1/31,6.2,51.10591,-1.37641,United Kingdom,Kings Worthy,GB,5.8,Compton (4.7 km)
+Winchester_GreatHall,roi_E,16,Pelleus,320.4,1/pi,61.5,51.48742,-1.88417,United Kingdom,Royal Wootton Bassett,GB,6.2,
+Winchester_GreatHall,roi_E,17,Kay,334.8,1,193.2,52.62816,-2.53474,United Kingdom,Ironbridge,GB,3.4,Chiseldon (4.4 km)
+Winchester_GreatHall,roi_E,17,Kay,334.8,1.6,309.2,53.56089,-3.30606,MER/hors,,,,
+Winchester_GreatHall,roi_E,17,Kay,334.8,phi,312.7,53.58885,-3.32976,MER/hors,,,,
+Winchester_GreatHall,roi_E,17,Kay,334.8,2,386.5,54.17977,-3.83933,MER/hors,,,,
+Winchester_GreatHall,roi_E,17,Kay,334.8,3,579.8,55.71577,-5.24489,MER/hors,,,,
+Winchester_GreatHall,roi_E,17,Kay,334.8,pi,607.1,55.93187,-5.4528,United Kingdom,Tarbert,GB,8.0,Chiseldon (4.4 km)
+Winchester_GreatHall,roi_E,17,Kay,334.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,17,Kay,334.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,17,Kay,334.8,1/16,12.1,51.16096,-1.39318,United Kingdom,Anna Valley,GB,8.7,Compton (4.9 km)
+Winchester_GreatHall,roi_E,17,Kay,334.8,1/31,6.2,51.11345,-1.35757,United Kingdom,Kings Worthy,GB,5.0,Compton (4.7 km)
+Winchester_GreatHall,roi_E,17,Kay,334.8,1/pi,61.5,51.56243,-1.69736,United Kingdom,Wanborough,GB,2.2,Chiseldon (4.4 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,1,193.2,52.76762,-1.85608,United Kingdom,Armitage,GB,3.4,Castle Vale (1.4 km); Chelmsley Wood (1.7 km); Chipping Norton (3.1 km); Carterton (4.1 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,1.6,309.2,53.78908,-2.19846,United Kingdom,Burnley,GB,2.6,Castle Vale (1.5 km); Chelmsley Wood (1.7 km); Chadderton (1.7 km); Chipping Norton (3.2 km); Cheadle (3.8 km); Carterton (4.1 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,phi,312.7,53.81976,-2.209,United Kingdom,Nelson,GB,1.6,Castle Vale (1.4 km); Chelmsley Wood (1.8 km); Chadderton (1.9 km); Chipping Norton (3.1 km); Cheadle (3.8 km); Carterton (4.1 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,2,386.5,54.46939,-2.43608,United Kingdom,Kirkby Stephen,GB,5.7,Castle Vale (1.4 km); Chelmsley Wood (1.7 km); Chadderton (1.8 km); Chipping Norton (3.1 km); Colne (3.5 km); Cheadle (3.8 km); Carterton (4.1 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,3,579.8,56.16764,-3.06625,United Kingdom,East Wemyss,GB,0.8,Castle Vale (1.6 km); Chelmsley Wood (1.6 km); Chadderton (1.6 km); Cockenzie (1.7 km); Chipping Norton (3.2 km); Colne (3.5 km); Cheadle (3.7 km); Carterton (4.1 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,pi,607.1,56.40779,-3.15998,MER/hors,,,,
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,1/16,12.1,51.16939,-1.35203,United Kingdom,Kings Worthy,GB,9.8,
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,1/31,6.2,51.11779,-1.33635,United Kingdom,Kings Worthy,GB,4.2,Compton (4.8 km)
+Winchester_GreatHall,roi_E,18,EctordeMarys,349.2,1/pi,61.5,51.60575,-1.48604,United Kingdom,Stanford in the Vale,GB,4.0,
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,1,193.2,52.79602,-1.13981,United Kingdom,Burton on the Wolds,GB,1.3,Cold Ash (1.4 km); Countesthorpe (1.7 km); Cosby (1.9 km); Cowley (3.3 km)
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,1.6,309.2,53.83559,-1.02488,United Kingdom,Riccall,GB,2.1,Camblesforth (1.1 km); Cold Ash (1.4 km); Countesthorpe (1.6 km); Cosby (1.9 km); Calverton (2.2 km); Cowley (3.3 km)
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,phi,312.7,53.86684,-1.02134,United Kingdom,Deighton,GB,4.1,Camblesforth (1.2 km); Cold Ash (1.4 km); Countesthorpe (1.7 km); Cosby (2.0 km); Calverton (2.2 km); Cowley (3.2 km)
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,2,386.5,54.52848,-0.94505,United Kingdom,Lingdale,GB,1.4,Camblesforth (1.2 km); Cold Ash (1.4 km); Countesthorpe (1.7 km); Cosby (1.9 km); Calverton (2.2 km); Cowley (3.3 km)
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,3,579.8,56.2601,-0.73307,MER/hors,,,,
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,pi,607.1,56.50522,-0.70151,MER/hors,,,,
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,1/16,12.1,51.1711,-1.30883,United Kingdom,Overton,GB,8.7,
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,1/31,6.2,51.11867,-1.31408,United Kingdom,Kings Worthy,GB,3.5,Compton (4.8 km)
+Winchester_GreatHall,roi_E,19,Dagonet,3.6,1/pi,61.5,51.61455,-1.26391,United Kingdom,Didcot,GB,1.6,Cold Ash (1.5 km)
+Winchester_GreatHall,roi_E,20,Degore,18.0,1,193.2,52.71134,-0.43617,United Kingdom,Essendine,GB,1.5,Chalgrove (4.8 km); Calcot (4.8 km); Chinnor (4.9 km)
+Winchester_GreatHall,roi_E,20,Degore,18.0,1.6,309.2,53.69693,0.12649,MER/hors,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,phi,312.7,53.72651,0.14381,MER/hors,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,2,386.5,54.35237,0.5164,MER/hors,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,3,579.8,55.98482,1.54783,MER/hors,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,pi,607.1,56.2152,1.70089,MER/hors,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,20,Degore,18.0,1/16,12.1,51.16599,-1.26631,United Kingdom,Overton,GB,8.7,
+Winchester_GreatHall,roi_E,20,Degore,18.0,1/31,6.2,51.11604,-1.29216,United Kingdom,Kings Worthy,GB,3.1,Compton (4.8 km)
+Winchester_GreatHall,roi_E,20,Degore,18.0,1/pi,61.5,51.58828,-1.0454,United Kingdom,Wallingford,GB,5.6,Calcot (4.8 km)
+Winchester_GreatHall,roi_E,21,Brumear,32.4,1,193.2,52.51953,0.20574,United Kingdom,Manea,GB,4.3,Charvil (1.1 km); Caddington (2.1 km); Chesham Bois (2.6 km); Cambourne (2.6 km); Chesham (4.0 km); Chatteris (4.8 km)
+Winchester_GreatHall,roi_E,21,Brumear,32.4,1.6,309.2,53.38352,1.17001,MER/hors,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,phi,312.7,53.40936,1.19959,MER/hors,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,2,386.5,53.95497,1.83473,MER/hors,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,3,579.8,55.36641,3.5786,MER/hors,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,pi,607.1,55.56415,3.83551,MER/hors,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,1/16,12.1,51.15438,-1.22717,United Kingdom,New Alresford,GB,8.6,
+Winchester_GreatHall,roi_E,21,Brumear,32.4,1/31,6.2,51.11005,-1.27197,United Kingdom,Kings Worthy,GB,3.0,Compton (4.8 km)
+Winchester_GreatHall,roi_E,21,Brumear,32.4,1/pi,61.5,51.52863,-0.84472,United Kingdom,Hurley,GB,3.2,Charvil (1.0 km)
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,1,193.2,52.23393,0.74244,United Kingdom,Bury St Edmunds,GB,2.5,Crowthorne (0.5 km); Carpenders Park (2.1 km); Colnbrook (3.7 km); Cuffley (4.4 km)
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,1.6,309.2,52.91854,2.03189,MER/hors,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,phi,312.7,52.93889,2.07127,MER/hors,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,2,386.5,53.36693,2.91414,MER/hors,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,3,579.8,54.45808,5.20197,MER/hors,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,pi,607.1,54.60897,5.53565,MER/hors,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,1/16,12.1,51.137,-1.19387,United Kingdom,New Alresford,GB,5.9,
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,1/31,6.2,51.10109,-1.25479,United Kingdom,Kings Worthy,GB,3.3,Compton (4.8 km)
+Winchester_GreatHall,roi_E,22,LybyusDysconyus,46.8,1/pi,61.5,51.43948,-0.67477,United Kingdom,Ascot,GB,3.2,Crowthorne (0.7 km)
+Winchester_GreatHall,roi_E,23,Alynore,61.2,1,193.2,51.87403,1.13961,United Kingdom,Thorpe le Soken,GB,2.7,Canning Town (0.5 km); Canary Wharf (0.6 km); Clapham Junction (1.1 km); Chadwell Heath (2.0 km); Cranham (2.9 km); City of Westminster (3.4 km); City of London (3.5 km); Compton (3.5 km); Chelsea (3.5 km); Charlton (3.6 km); Collier Row (3.6 km); Cobham (4.1 km); Chobham (4.2 km); Crofton Park (4.5 km); Chessington (4.5 km); Chertsey (4.8 km)
+Winchester_GreatHall,roi_E,23,Alynore,61.2,1.6,309.2,52.3354,2.65703,MER/hors,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,phi,312.7,52.34897,2.70312,MER/hors,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,2,386.5,52.63196,3.68599,MER/hors,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,3,579.8,53.3332,6.31849,Netherlands,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,pi,607.1,53.42772,6.69808,Netherlands,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,23,Alynore,61.2,1/16,12.1,51.11496,-1.16852,United Kingdom,New Alresford,GB,3.2,Compton (4.9 km)
+Winchester_GreatHall,roi_E,23,Alynore,61.2,1/31,6.2,51.08972,-1.2417,United Kingdom,Kings Worthy,GB,3.9,Compton (4.7 km)
+Winchester_GreatHall,roi_E,23,Alynore,61.2,1/pi,61.5,51.32657,-0.54632,United Kingdom,Woking,GB,1.2,Compton (3.4 km); Chobham (4.2 km)
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,1,193.2,51.4639,1.37431,MER/hors,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,1.6,309.2,51.67449,3.01216,MER/hors,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,phi,312.7,51.68046,3.06162,MER/hors,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,2,386.5,51.8021,4.11216,Netherlands,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,3,579.8,52.07564,6.88731,Germany,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,pi,607.1,52.10906,7.28285,Germany,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,1/16,12.1,51.08963,-1.15269,United Kingdom,New Alresford,GB,1.3,Compton (4.8 km)
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,1/31,6.2,51.07665,-1.23351,United Kingdom,New Alresford,GB,4.6,Compton (4.7 km)
+Winchester_GreatHall,roi_E,24,Mordrede,75.6,1/pi,61.5,51.19716,-0.46728,United Kingdom,Peaslake,GB,1.6,
+Winchester_GreatHall,roi_S,0,Roi,180.0,1,193.2,49.3254,-1.31967,France,Carentan,FR,5.8,Colden Common (0.7 km); Compton (1.3 km); Cowes (1.6 km)
+Winchester_GreatHall,roi_S,0,Roi,180.0,1.6,309.2,48.28274,-1.31967,France,Saint-Jean-sur-Couesnon,FR,3.7,Colden Common (0.7 km); Compton (1.3 km); Cowes (1.6 km)
+Winchester_GreatHall,roi_S,0,Roi,180.0,phi,312.7,48.2514,-1.31967,France,Livré-sur-Changeon,FR,4.0,Colden Common (0.7 km); Compton (1.3 km); Cowes (1.6 km)
+Winchester_GreatHall,roi_S,0,Roi,180.0,2,386.5,47.58753,-1.31967,France,Moisdon-la-Rivière,FR,5.5,Colden Common (0.7 km); Compton (1.3 km); Cowes (1.6 km); Châteaubriant (4.3 km)
+Winchester_GreatHall,roi_S,0,Roi,180.0,3,579.8,45.84913,-1.31967,MER/hors,,,,
+Winchester_GreatHall,roi_S,0,Roi,180.0,pi,607.1,45.60294,-1.31967,MER/hors,,,,
+Winchester_GreatHall,roi_S,0,Roi,180.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,0,Roi,180.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,0,Roi,180.0,1/16,12.1,50.95418,-1.31967,United Kingdom,Bishopstoke,GB,1.5,Colden Common (0.6 km); Compton (1.3 km)
+Winchester_GreatHall,roi_S,0,Roi,180.0,1/31,6.2,51.00671,-1.31967,United Kingdom,Colden Common,GB,1.4,Compton (1.2 km); Colden Common (1.7 km)
+Winchester_GreatHall,roi_S,0,Roi,180.0,1/pi,61.5,50.50979,-1.31967,MER/hors,,,,
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,1,193.2,49.37807,-1.98141,MER/hors,,,,
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,1.6,309.2,48.36529,-2.35708,France,Plénée-Jugon,FR,3.2,Compton (0.5 km); Colden Common (2.6 km)
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,phi,312.7,48.33483,-2.36814,France,Sévignac,FR,2.2,Compton (0.5 km); Colden Common (2.6 km)
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,2,386.5,47.68935,-2.59934,France,Treffléan,FR,1.4,Compton (0.5 km); Colden Common (2.6 km)
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,3,579.8,45.99702,-3.17858,MER/hors,,,,
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,pi,607.1,45.75712,-3.25773,MER/hors,,,,
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,1/16,12.1,50.95758,-1.36242,United Kingdom,Eastleigh,GB,1.3,Compton (0.2 km); Colden Common (2.5 km)
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,1/31,6.2,51.00847,-1.34176,United Kingdom,Compton,GB,1.7,Compton (0.1 km); Colden Common (2.7 km)
+Winchester_GreatHall,roi_S,1,Galahallt,194.4,1/pi,61.5,50.52696,-1.5354,MER/hors,,,,
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,1,193.2,49.53307,-2.6057,MER/hors,,,,
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,1.6,309.2,48.60853,-3.33925,France,Bégard,FR,3.5,Compton (1.1 km); Colden Common (4.2 km)
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,phi,312.7,48.58067,-3.36088,France,Louargat,FR,2.3,Compton (1.1 km); Colden Common (4.2 km)
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,2,386.5,47.98956,-3.81353,France,Rosporden,FR,3.6,Compton (1.1 km); Carhaix-Plouguer (1.6 km); Colden Common (4.2 km); Callac (4.5 km)
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,3,579.8,46.43367,-4.95114,MER/hors,,,,
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,pi,607.1,46.21244,-5.10695,MER/hors,,,,
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,1/16,12.1,50.96758,-1.4025,United Kingdom,Chilworth,GB,1.2,Compton (1.0 km); Colden Common (4.1 km)
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,1/31,6.2,51.01364,-1.36246,United Kingdom,Compton,GB,2.1,Compton (1.0 km); Colden Common (4.2 km)
+Winchester_GreatHall,roi_S,2,Launcelot,208.8,1/pi,61.5,50.57744,-1.73803,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,1,193.2,49.78159,-3.15654,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,1.6,309.2,48.99933,-4.2124,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,phi,312.7,48.97567,-4.24362,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,2,386.5,48.47252,-4.89802,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,3,579.8,47.13814,-6.55133,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,pi,607.1,46.94729,-6.7787,MER/hors,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,3,Gauen,223.2,1/16,12.1,50.98355,-1.43741,United Kingdom,North Baddesley,GB,0.9,Compton (2.1 km)
+Winchester_GreatHall,roi_S,3,Gauen,223.2,1/31,6.2,51.02189,-1.38049,United Kingdom,Compton,GB,3.0,Compton (2.1 km)
+Winchester_GreatHall,roi_S,3,Gauen,223.2,1/pi,61.5,50.65814,-1.91517,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,1,193.2,50.10928,-3.60092,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,1.6,309.2,49.51625,-4.9259,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,phi,312.7,49.4982,-4.96523,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,2,386.5,49.1126,-5.79138,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,3,579.8,48.07583,-7.89413,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,pi,607.1,47.92597,-8.18496,MER/hors,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,1/16,12.1,51.00449,-1.46496,United Kingdom,Romsey,GB,3.0,Compton (3.0 km)
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,1/31,6.2,51.0327,-1.3947,United Kingdom,Compton,GB,4.1,Compton (3.0 km)
+Winchester_GreatHall,roi_S,4,Percyvale,237.6,1/pi,61.5,50.76414,-2.05583,United Kingdom,Lytchett Matravers,GB,1.7,Compton (3.1 km); Canford Heath (4.6 km)
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,1,193.2,50.49695,-3.91045,United Kingdom,Princetown,GB,7.6,Compton (3.8 km); Chudleigh (3.9 km)
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,1.6,309.2,50.13028,-5.43432,United Kingdom,Marazion,GB,3.0,Compton (3.8 km); Chudleigh (3.9 km)
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,phi,312.7,50.11895,-5.47975,United Kingdom,Marazion,GB,0.8,Compton (3.8 km); Chudleigh (3.9 km)
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,2,386.5,49.87484,-6.43708,MER/hors,,,,
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,3,579.8,49.19903,-8.8969,MER/hors,,,,
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,pi,607.1,49.09916,-9.23968,MER/hors,,,,
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,1/16,12.1,51.02909,-1.48341,United Kingdom,Romsey,GB,4.6,Compton (3.7 km)
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,1/31,6.2,51.0454,-1.40421,United Kingdom,Compton,GB,5.3,Compton (3.7 km)
+Winchester_GreatHall,roi_S,5,Lyonell,252.0,1/pi,61.5,50.88892,-2.1511,United Kingdom,Pimperne,GB,1.2,Compton (3.8 km)
+Winchester_GreatHall,roi_S,6,Trystram,266.4,1,193.2,50.92141,-4.06318,United Kingdom,Great Torrington,GB,6.7,Compton (4.3 km)
+Winchester_GreatHall,roi_S,6,Trystram,266.4,1.6,309.2,50.80581,-5.69999,MER/hors,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,phi,312.7,50.80198,-5.74906,MER/hors,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,2,386.5,50.71604,-6.78638,MER/hors,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,3,579.8,50.44768,-9.48228,MER/hors,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,pi,607.1,50.40466,-9.86141,MER/hors,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,6,Trystram,266.4,1/16,12.1,51.05581,-1.4916,United Kingdom,Romsey,GB,7.5,Compton (4.3 km)
+Winchester_GreatHall,roi_S,6,Trystram,266.4,1/31,6.2,51.0592,-1.40841,United Kingdom,Winchester,GB,6.3,Compton (4.2 km)
+Winchester_GreatHall,roi_S,6,Trystram,266.4,1/pi,61.5,51.02475,-2.19472,United Kingdom,Motcombe,GB,1.6,Compton (4.3 km)
+Winchester_GreatHall,roi_S,7,Garethe,280.8,1,193.2,51.35662,-4.0454,MER/hors,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,1.6,309.2,51.50222,-5.69629,MER/hors,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,phi,312.7,51.50623,-5.74607,MER/hors,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,2,386.5,51.58631,-6.80237,MER/hors,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,3,579.8,51.75064,-9.58329,Ireland,Bantry,IE,12.0,Compton (4.8 km)
+Winchester_GreatHall,roi_S,7,Garethe,280.8,pi,607.1,51.76857,-9.97853,MER/hors,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,7,Garethe,280.8,1/16,12.1,51.08297,-1.48898,United Kingdom,East Dean,GB,9.7,Compton (4.5 km)
+Winchester_GreatHall,roi_S,7,Garethe,280.8,1/31,6.2,51.07322,-1.40704,United Kingdom,Winchester,GB,6.2,Compton (4.5 km)
+Winchester_GreatHall,roi_S,7,Garethe,280.8,1/pi,61.5,51.16317,-2.18349,United Kingdom,Bishopstrow,GB,3.9,Compton (4.8 km)
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,1,193.2,51.77519,-3.85349,United Kingdom,Brynamman,GB,2.9,Caerphilly (3.0 km)
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,1.6,309.2,52.17579,-5.41127,MER/hors,,,,
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,phi,312.7,52.18751,-5.45852,MER/hors,,,,
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,2,386.5,52.43125,-6.46511,Ireland,Castlebridge,IE,5.1,Caerphilly (3.0 km); Carmarthen (4.0 km); Cross Hands (4.5 km)
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,3,579.8,53.02787,-9.15181,Ireland,Ennistimon,IE,13.2,Caerphilly (3.0 km); Carmarthen (4.0 km); Cross Hands (4.6 km)
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,pi,607.1,53.10738,-9.53808,MER/hors,,,,
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,1/16,12.1,51.10887,-1.47572,United Kingdom,Anna Valley,GB,9.6,Compton (4.6 km)
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,1/31,6.2,51.08658,-1.40017,United Kingdom,Winchester,GB,6.2,Compton (4.6 km)
+Winchester_GreatHall,roi_S,8,Bedwere,295.2,1/pi,61.5,51.29546,-2.11765,United Kingdom,Edington,GB,2.3,
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,1,193.2,52.15004,-3.49525,United Kingdom,Builth Wells,GB,6.2,Charfield (1.1 km); Chippenham (1.4 km); Calne (2.0 km)
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,1.6,309.2,52.78234,-4.85139,MER/hors,,,,
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,phi,312.7,52.80111,-4.89276,MER/hors,,,,
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,2,386.5,53.19503,-5.77729,MER/hors,,,,
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,3,579.8,54.194,-8.1705,Ireland,Manorhamilton,IE,12.5,Coolock (0.9 km); Charfield (0.9 km); Chippenham (1.5 km); Calne (2.0 km); Cabra (4.7 km)
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,pi,607.1,54.3315,-8.51859,Ireland,Sligo,IE,7.6,Charfield (1.0 km); Coolock (1.1 km); Chippenham (1.4 km); Calne (2.0 km); Cabra (4.7 km)
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,1/16,12.1,51.13188,-1.45262,United Kingdom,Anna Valley,GB,7.8,Compton (4.8 km)
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,1/31,6.2,51.09845,-1.38824,United Kingdom,Winchester,GB,6.1,Compton (4.6 km)
+Winchester_GreatHall,roi_S,9,Blubrys,309.6,1/pi,61.5,51.41322,-2.00094,United Kingdom,Calne,GB,2.9,Calne (4.5 km)
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,1,193.2,52.45626,-2.99064,United Kingdom,Acton,GB,1.9,Coates (2.4 km); Chalford (2.9 km)
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,1.6,309.2,53.28033,-4.04435,MER/hors,,,,
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,phi,312.7,53.30495,-4.07665,United Kingdom,Llangoed,GB,1.4,Coates (2.4 km); Chalford (2.9 km)
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,2,386.5,53.82431,-4.76951,MER/hors,,,,
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,3,579.8,55.16391,-6.6669,United Kingdom,Coleraine,GB,3.4,Carnmoney (1.0 km); Comber (1.7 km); Coleraine (2.3 km); Coates (2.5 km); Chalford (2.9 km); Castlereagh (3.8 km); Cullybackey (4.2 km)
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,pi,607.1,55.3511,-6.94579,MER/hors,,,,
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,1/16,12.1,51.15054,-1.42113,United Kingdom,Anna Valley,GB,7.7,Compton (4.9 km)
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,1/31,6.2,51.10807,-1.37199,United Kingdom,Kings Worthy,GB,5.6,Compton (4.7 km)
+Winchester_GreatHall,roi_S,10,LacotemaleTayle,324.0,1/pi,61.5,51.50891,-1.84046,United Kingdom,Wroughton,GB,3.5,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,1,193.2,52.67303,-2.37126,United Kingdom,Shifnal,GB,0.3,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,1.6,309.2,53.63426,-3.03997,MER/hors,,,,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,phi,312.7,53.66309,-3.06054,MER/hors,,,,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,2,386.5,54.27283,-3.50288,MER/hors,,,,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,3,579.8,55.86074,-4.72534,United Kingdom,Kilmacolm,GB,7.2,Croxteth (1.0 km); Crosshouse (1.4 km); Childwall (1.7 km); Castle Douglas (4.5 km)
+Winchester_GreatHall,roi_S,11,Lucane,338.4,pi,607.1,56.08452,-4.90648,United Kingdom,Garelochhead,GB,4.8,Croxteth (0.7 km); Childwall (1.6 km); Crosshouse (1.6 km); Castle Douglas (4.5 km)
+Winchester_GreatHall,roi_S,11,Lucane,338.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,11,Lucane,338.4,1/16,12.1,51.16368,-1.38323,United Kingdom,Anna Valley,GB,9.3,Compton (5.0 km)
+Winchester_GreatHall,roi_S,11,Lucane,338.4,1/31,6.2,51.11485,-1.35244,United Kingdom,Kings Worthy,GB,4.8,Compton (4.7 km)
+Winchester_GreatHall,roi_S,11,Lucane,338.4,1/pi,61.5,51.57638,-1.64631,United Kingdom,Shrivenham,GB,2.5,
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,1,193.2,52.78535,-1.6786,United Kingdom,Burton upon Trent,GB,3.4,Charlbury (0.8 km); Chipping Norton (3.2 km)
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,1.6,309.2,53.81812,-1.90785,United Kingdom,Cullingworth,GB,1.0,Charlbury (1.0 km); Cullingworth (2.7 km); Chipping Norton (3.2 km)
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,phi,312.7,53.84915,-1.91492,United Kingdom,Keighley,GB,2.2,Charlbury (0.8 km); Cullingworth (1.2 km); Chipping Norton (3.2 km)
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,2,386.5,54.50627,-2.06704,United Kingdom,Bowes,GB,3.5,Charlbury (0.8 km); Cullingworth (1.3 km); Chipping Norton (3.2 km); Cross Hills (3.8 km)
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,3,579.8,56.22535,-2.48956,MER/hors,,,,
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,pi,607.1,56.46859,-2.55244,MER/hors,,,,
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,1/16,12.1,51.17046,-1.34131,United Kingdom,Kings Worthy,GB,9.6,
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,1/31,6.2,51.11834,-1.33083,United Kingdom,Kings Worthy,GB,4.0,Compton (4.8 km)
+Winchester_GreatHall,roi_S,12,Plomyde,352.8,1/pi,61.5,51.61124,-1.43097,United Kingdom,Grove,GB,0.7,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,1,193.2,52.78535,-0.96074,United Kingdom,Grimston,GB,1.8,Cold Ash (1.4 km); Cowley (1.8 km); Cholsey (4.3 km)
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,1.6,309.2,53.81812,-0.73149,United Kingdom,Scalby,GB,5.8,Cold Ash (1.3 km); Cowley (1.8 km); Crowle (3.5 km); Cholsey (4.3 km)
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,phi,312.7,53.84915,-0.72442,United Kingdom,Market Weighton,GB,4.2,Cold Ash (1.4 km); Cowley (1.8 km); Crowle (3.5 km); Cholsey (4.3 km)
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,2,386.5,54.50627,-0.5723,MER/hors,,,,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,3,579.8,56.22535,-0.14978,MER/hors,,,,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,pi,607.1,56.46859,-0.0869,MER/hors,,,,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,1/16,12.1,51.17046,-1.29803,United Kingdom,Overton,GB,8.6,
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,1/31,6.2,51.11834,-1.30851,United Kingdom,Kings Worthy,GB,3.4,Compton (4.8 km)
+Winchester_GreatHall,roi_S,13,Lamorak,7.2,1/pi,61.5,51.61124,-1.20837,United Kingdom,Didcot,GB,2.3,Cold Ash (1.4 km); Cholsey (4.3 km)
+Winchester_GreatHall,roi_S,14,Bors,21.6,1,193.2,52.67303,-0.26808,United Kingdom,Northborough,GB,2.6,Chinnor (0.9 km); Calcot (1.9 km); Cranfield (4.1 km)
+Winchester_GreatHall,roi_S,14,Bors,21.6,1.6,309.2,53.63426,0.40063,MER/hors,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,phi,312.7,53.66309,0.4212,MER/hors,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,2,386.5,54.27283,0.86354,MER/hors,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,3,579.8,55.86074,2.086,MER/hors,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,pi,607.1,56.08452,2.26714,MER/hors,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,14,Bors,21.6,1/16,12.1,51.16368,-1.25611,United Kingdom,Kings Worthy,GB,8.8,
+Winchester_GreatHall,roi_S,14,Bors,21.6,1/31,6.2,51.11485,-1.2869,United Kingdom,Kings Worthy,GB,3.0,Compton (4.8 km)
+Winchester_GreatHall,roi_S,14,Bors,21.6,1/pi,61.5,51.57638,-0.99303,United Kingdom,Rotherfield Peppard,GB,5.2,Calcot (1.9 km)
+Winchester_GreatHall,roi_S,15,Safer,36.0,1,193.2,52.45626,0.3513,United Kingdom,Littleport,GB,3.1,Comberton (0.3 km); Cottenham (1.0 km); Cookham (1.7 km); Chesham (1.8 km); Charvil (2.8 km); Chesham Bois (3.0 km); Cambridge (4.5 km); Chalfont St Giles (4.6 km); Caddington (4.7 km)
+Winchester_GreatHall,roi_S,15,Safer,36.0,1.6,309.2,53.28033,1.40501,MER/hors,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,phi,312.7,53.30495,1.43731,MER/hors,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,2,386.5,53.82431,2.13017,MER/hors,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,3,579.8,55.16391,4.02756,MER/hors,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,pi,607.1,55.3511,4.30645,MER/hors,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,15,Safer,36.0,1/16,12.1,51.15054,-1.21821,United Kingdom,New Alresford,GB,7.9,
+Winchester_GreatHall,roi_S,15,Safer,36.0,1/31,6.2,51.10807,-1.26735,United Kingdom,Kings Worthy,GB,3.0,Compton (4.8 km)
+Winchester_GreatHall,roi_S,15,Safer,36.0,1/pi,61.5,51.50891,-0.79888,United Kingdom,White Waltham,GB,2.6,Charvil (2.7 km)
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,1,193.2,52.15004,0.85591,United Kingdom,Bildeston,GB,6.1,Cockfosters (1.3 km); Colnbrook (1.4 km); Cheshunt (1.8 km); Camberley (2.1 km); Cuffley (2.8 km); Crowthorne (3.1 km); Cove (3.6 km); Cranford (4.3 km)
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,1.6,309.2,52.78234,2.21205,MER/hors,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,phi,312.7,52.80111,2.25342,MER/hors,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,2,386.5,53.19503,3.13795,MER/hors,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,3,579.8,54.194,5.53116,MER/hors,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,pi,607.1,54.3315,5.87925,MER/hors,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,1/16,12.1,51.13188,-1.18672,United Kingdom,New Alresford,GB,5.2,Compton (5.0 km)
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,1/31,6.2,51.09845,-1.2511,United Kingdom,Kings Worthy,GB,3.4,Compton (4.7 km)
+Winchester_GreatHall,roi_S,16,Pelleus,50.4,1/pi,61.5,51.41322,-0.6384,United Kingdom,Sunningdale,GB,1.7,Camberley (2.2 km); Crowthorne (3.1 km); Cove (3.5 km)
+Winchester_GreatHall,roi_S,17,Kay,64.8,1,193.2,51.77519,1.21415,MER/hors,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,1.6,309.2,52.17579,2.77193,MER/hors,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,phi,312.7,52.18751,2.81918,MER/hors,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,2,386.5,52.43125,3.82577,MER/hors,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,3,579.8,53.02787,6.51247,Netherlands,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,pi,607.1,53.10738,6.89874,Netherlands,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,17,Kay,64.8,1/16,12.1,51.10887,-1.16362,United Kingdom,New Alresford,GB,2.6,Compton (4.9 km)
+Winchester_GreatHall,roi_S,17,Kay,64.8,1/31,6.2,51.08658,-1.23917,United Kingdom,Kings Worthy,GB,4.1,Compton (4.7 km)
+Winchester_GreatHall,roi_S,17,Kay,64.8,1/pi,61.5,51.29546,-0.52169,United Kingdom,Send,GB,0.8,Compton (1.0 km)
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,1,193.2,51.35662,1.40606,United Kingdom,Saint Peters,GB,1.3,Cranleigh (2.1 km); Chiddingfold (2.9 km)
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,1.6,309.2,51.50222,3.05695,MER/hors,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,phi,312.7,51.50623,3.10673,MER/hors,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,2,386.5,51.58631,4.16303,Netherlands,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,3,579.8,51.75064,6.94395,Germany,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,pi,607.1,51.76857,7.33919,Germany,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,1/16,12.1,51.08297,-1.15036,United Kingdom,New Alresford,GB,1.4,Compton (4.8 km)
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,1/31,6.2,51.07322,-1.2323,United Kingdom,New Alresford,GB,4.6,Compton (4.6 km)
+Winchester_GreatHall,roi_S,18,EctordeMarys,79.2,1/pi,61.5,51.16317,-0.45585,United Kingdom,Ewhurst,GB,1.3,Cranleigh (2.0 km); Chiddingfold (2.8 km)
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,1,193.2,50.92141,1.42384,MER/hors,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,1.6,309.2,50.80581,3.06065,Belgium,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,phi,312.7,50.80198,3.10972,Belgium,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,2,386.5,50.71604,4.14704,Belgium,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,3,579.8,50.44768,6.84294,Germany,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,pi,607.1,50.40466,7.22207,Germany,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,1/16,12.1,51.05581,-1.14774,United Kingdom,New Alresford,GB,3.7,Compton (4.7 km)
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,1/31,6.2,51.0592,-1.23093,United Kingdom,New Alresford,GB,5.2,Compton (4.6 km)
+Winchester_GreatHall,roi_S,19,Dagonet,93.6,1/pi,61.5,51.02475,-0.44462,United Kingdom,Billingshurst,GB,0.7,
+Winchester_GreatHall,roi_S,20,Degore,108.0,1,193.2,50.49695,1.27111,MER/hors,,,,
+Winchester_GreatHall,roi_S,20,Degore,108.0,1.6,309.2,50.13028,2.79498,France,Achiet-le-Grand,FR,1.0,Compton (4.8 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,phi,312.7,50.11895,2.84041,France,Bapaume,FR,1.8,Compton (4.8 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,2,386.5,49.87484,3.79774,France,Vervins,FR,9.1,Compton (4.8 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,3,579.8,49.19903,6.25756,France,Vigy,FR,3.1,Clouange (1.8 km); Compton (4.8 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,pi,607.1,49.09916,6.60034,France,Longeville-lès-Saint-Avold,FR,3.7,Clouange (2.0 km); Compton (4.8 km); Courcelles-Chaussy (4.9 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,20,Degore,108.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,20,Degore,108.0,1/16,12.1,51.02909,-1.15593,United Kingdom,New Alresford,GB,6.4,Compton (4.5 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,1/31,6.2,51.0454,-1.23513,United Kingdom,Winchester,GB,6.2,Compton (4.5 km)
+Winchester_GreatHall,roi_S,20,Degore,108.0,1/pi,61.5,50.88892,-0.48824,United Kingdom,Storrington,GB,4.0,Compton (4.8 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,1,193.2,50.10928,0.96158,MER/hors,,,,
+Winchester_GreatHall,roi_S,21,Brumear,122.4,1.6,309.2,49.51625,2.28656,France,Wavignies,FR,6.4,Chichester (0.8 km); Crèvecœur-le-Grand (1.0 km); Compton (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,phi,312.7,49.4982,2.32589,France,Wavignies,FR,6.0,Chichester (0.8 km); Crèvecœur-le-Grand (1.3 km); Compton (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,2,386.5,49.1126,3.15204,France,Mareuil-sur-Ourcq,FR,6.1,Crépy-en-Valois (0.5 km); Chichester (0.8 km); Crèvecœur-le-Grand (1.3 km); Compton (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,3,579.8,48.07583,5.25479,France,Biesles,FR,3.1,Crèvecœur-le-Grand (0.8 km); Crépy-en-Valois (0.9 km); Chichester (0.9 km); Chaumont (2.2 km); Compton (4.4 km); Cowplain (4.4 km); Château-Thierry (4.8 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,pi,607.1,47.92597,5.54562,France,Val-de-Meuse,FR,8.9,Crépy-en-Valois (0.6 km); Chichester (0.9 km); Crèvecœur-le-Grand (0.9 km); Chaumont (2.1 km); Compton (4.4 km); Cowplain (4.4 km); Château-Thierry (4.8 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,21,Brumear,122.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,21,Brumear,122.4,1/16,12.1,51.00449,-1.17438,United Kingdom,Bishops Waltham,GB,6.1,Compton (4.3 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,1/31,6.2,51.0327,-1.24464,United Kingdom,Colden Common,GB,6.3,Compton (4.3 km)
+Winchester_GreatHall,roi_S,21,Brumear,122.4,1/pi,61.5,50.76414,-0.58351,MER/hors,,,,
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,1,193.2,49.78159,0.5172,France,Ourville-en-Caux,FR,8.6,Cowplain (2.7 km); Cosham (3.3 km); Compton (3.9 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,1.6,309.2,48.99933,1.57306,France,Bonnières-sur-Seine,FR,4.0,Canteleu (2.3 km); Cowplain (2.7 km); Cosham (3.3 km); Compton (3.9 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,phi,312.7,48.97567,1.60428,France,Rosny-sur-Seine,FR,3.2,Canteleu (2.5 km); Cowplain (2.7 km); Cosham (3.3 km); Compton (3.9 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,2,386.5,48.47252,2.25868,France,Boissy-le-Cutté,FR,1.8,Coignières (1.2 km); Canteleu (2.4 km); Cowplain (2.7 km); Cosham (3.3 km); Compton (3.9 km); Chevreuse (4.3 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,3,579.8,47.13814,3.91199,France,Château-Chinon(Ville),FR,8.1,Clamecy (0.6 km); Château-Renard (1.0 km); Coignières (1.5 km); Château-Landon (1.6 km); Canteleu (2.3 km); Cowplain (2.6 km); Cosham (3.3 km); Cepoy (3.4 km); Compton (3.9 km); Chevreuse (4.3 km); Cerny (4.3 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,pi,607.1,46.94729,4.13936,France,Étang-sur-Arroux,FR,9.9,Clamecy (0.2 km); Château-Renard (0.8 km); Coignières (1.3 km); Château-Landon (1.4 km); Canteleu (2.3 km); Cowplain (2.7 km); Cosham (3.3 km); Cepoy (3.4 km); Château-Chinon(Ville) (3.8 km); Compton (3.9 km); Cerny (4.3 km); Chevreuse (4.3 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,1/16,12.1,50.98355,-1.20193,United Kingdom,Bishops Waltham,GB,3.2,Compton (3.9 km); Colden Common (4.8 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,1/31,6.2,51.02189,-1.25885,United Kingdom,Colden Common,GB,4.8,Compton (3.9 km); Colden Common (4.7 km)
+Winchester_GreatHall,roi_S,22,LybyusDysconyus,136.8,1/pi,61.5,50.65814,-0.72417,MER/hors,,,,
+Winchester_GreatHall,roi_S,23,Alynore,151.2,1,193.2,49.53307,-0.03364,MER/hors,,,,
+Winchester_GreatHall,roi_S,23,Alynore,151.2,1.6,309.2,48.60853,0.69991,France,Tourouvre,FR,4.1,Compton (3.2 km); Colden Common (3.3 km); Cosham (4.2 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,phi,312.7,48.58067,0.72154,France,Tourouvre,FR,5.2,Compton (3.2 km); Colden Common (3.3 km); Cosham (4.2 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,2,386.5,47.98956,1.17419,France,Cloyes-sur-le-Loir,FR,4.8,Compton (3.2 km); Colden Common (3.3 km); Cosham (4.2 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,3,579.8,46.43367,2.3118,France,Boussac,FR,11.8,Châteaumeillant (1.9 km); Compton (3.3 km); Colden Common (3.3 km); Cosham (4.2 km); Cloyes-sur-le-Loir (4.6 km); Chabris (4.7 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,pi,607.1,46.21244,2.46761,France,Chambon-sur-Voueize,FR,4.1,Châteaumeillant (1.8 km); Compton (3.3 km); Colden Common (3.3 km); Cosham (4.2 km); Cloyes-sur-le-Loir (4.6 km); Chabris (4.8 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,23,Alynore,151.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,23,Alynore,151.2,1/16,12.1,50.96758,-1.23684,United Kingdom,Bishops Waltham,GB,2.0,Colden Common (3.1 km); Compton (3.2 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,1/31,6.2,51.01364,-1.27688,United Kingdom,Colden Common,GB,3.2,Compton (3.2 km); Colden Common (3.3 km)
+Winchester_GreatHall,roi_S,23,Alynore,151.2,1/pi,61.5,50.57744,-0.90131,MER/hors,,,,
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,1,193.2,49.37807,-0.65793,MER/hors,,,,
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,1.6,309.2,48.36529,-0.28226,France,Villaines-la-Juhel,FR,2.3,Colden Common (1.4 km); Compton (2.3 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,phi,312.7,48.33483,-0.2712,France,Villaines-la-Juhel,FR,1.3,Colden Common (1.4 km); Compton (2.3 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,2,386.5,47.68935,-0.04,France,La Flèche,FR,2.8,Colden Common (1.4 km); Compton (2.3 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,3,579.8,45.99702,0.53924,France,Loubert,FR,9.9,Chouzé-sur-Loire (0.6 km); Colden Common (1.4 km); Compton (2.3 km); Chasseneuil-du-Poitou (3.9 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,pi,607.1,45.75712,0.61839,France,Saint-Mathieu,FR,12.3,Chouzé-sur-Loire (1.0 km); Colden Common (1.4 km); Compton (2.3 km); Chasseneuil-du-Poitou (4.0 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,1/16,12.1,50.95758,-1.27692,United Kingdom,Fair Oak,GB,1.5,Colden Common (1.3 km); Compton (2.3 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,1/31,6.2,51.00847,-1.29758,United Kingdom,Colden Common,GB,1.8,Colden Common (2.0 km); Compton (2.3 km)
+Winchester_GreatHall,roi_S,24,Mordrede,165.6,1/pi,61.5,50.52696,-1.10394,MER/hors,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,1,193.2,51.03026,-4.07504,United Kingdom,Barnstaple,GB,5.7,Castle Cary (3.7 km); Compton (4.4 km)
+Winchester_GreatHall,roi_W,0,Roi,270.0,1.6,309.2,50.97963,-5.72507,MER/hors,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,phi,312.7,50.97775,-5.7746,MER/hors,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,2,386.5,50.93295,-6.82274,MER/hors,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,3,579.8,50.77132,-9.55522,MER/hors,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,pi,607.1,50.74328,-9.94047,MER/hors,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,0,Roi,270.0,1/16,12.1,51.06262,-1.49196,United Kingdom,Romsey,GB,8.2,Compton (4.3 km)
+Winchester_GreatHall,roi_W,0,Roi,270.0,1/31,6.2,51.06272,-1.40859,United Kingdom,Winchester,GB,6.3,Compton (4.3 km)
+Winchester_GreatHall,roi_W,0,Roi,270.0,1/pi,61.5,51.05946,-2.1971,United Kingdom,Motcombe,GB,3.6,Compton (4.4 km)
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,1,193.2,51.4639,-4.01365,MER/hors,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,1.6,309.2,51.67449,-5.6515,MER/hors,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,phi,312.7,51.68046,-5.70096,MER/hors,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,2,386.5,51.8021,-6.7515,MER/hors,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,3,579.8,52.07564,-9.52665,Ireland,Killarney,IE,2.2,Cheddar (1.5 km); Chilcompton (1.8 km); Compton (4.9 km)
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,pi,607.1,52.10906,-9.92219,MER/hors,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,1/16,12.1,51.08963,-1.48665,United Kingdom,East Dean,GB,10.2,Compton (4.5 km)
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,1/31,6.2,51.07665,-1.40583,United Kingdom,Winchester,GB,6.2,Compton (4.5 km)
+Winchester_GreatHall,roi_W,1,Galahallt,284.4,1/pi,61.5,51.19716,-2.17206,United Kingdom,Boreham,GB,0.5,Compton (4.9 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,1,193.2,51.87403,-3.77895,United Kingdom,Llanddeusant,GB,3.6,Caerleon (0.4 km); Crumlin (0.9 km); Cwmbran (2.1 km); Caldicot (3.9 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,1.6,309.2,52.3354,-5.29637,MER/hors,,,,
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,phi,312.7,52.34897,-5.34246,MER/hors,,,,
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,2,386.5,52.63196,-6.32533,Ireland,Gorey,IE,5.3,Caerleon (0.4 km); Crumlin (0.9 km); Cwmbran (2.1 km); Caldicot (3.9 km); Courtown (4.0 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,3,579.8,53.3332,-8.95783,Ireland,Claregalway,IE,1.0,Crumlin (0.8 km); Caerleon (0.8 km); Cwmbran (2.1 km); Caldicot (3.9 km); Courtown (4.0 km); Carlow (4.3 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,pi,607.1,53.42772,-9.33742,Ireland,Oughterard,IE,1.3,Caerleon (0.7 km); Crumlin (0.8 km); Cwmbran (2.1 km); Caldicot (3.9 km); Courtown (4.0 km); Carlow (4.2 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,1/16,12.1,51.11496,-1.47082,United Kingdom,Anna Valley,GB,9.1,Compton (4.7 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,1/31,6.2,51.08972,-1.39764,United Kingdom,Winchester,GB,6.2,Compton (4.6 km)
+Winchester_GreatHall,roi_W,2,Launcelot,298.8,1/pi,61.5,51.32657,-2.09302,United Kingdom,Bulkington,GB,0.7,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,1,193.2,52.23393,-3.38178,United Kingdom,Llandrindod Wells,GB,0.9,Coleford (1.1 km); Calne (2.0 km)
+Winchester_GreatHall,roi_W,3,Gauen,313.2,1.6,309.2,52.91854,-4.67123,MER/hors,,,,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,phi,312.7,52.93889,-4.71061,MER/hors,,,,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,2,386.5,53.36693,-5.55348,MER/hors,,,,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,3,579.8,54.45808,-7.84131,United Kingdom,Irvinestown,GB,13.5,Coleford (1.2 km); Calne (2.0 km); Carrickmacross (3.4 km)
+Winchester_GreatHall,roi_W,3,Gauen,313.2,pi,607.1,54.60897,-8.17499,MER/hors,,,,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,3,Gauen,313.2,1/16,12.1,51.137,-1.44547,United Kingdom,Anna Valley,GB,7.6,Compton (4.8 km)
+Winchester_GreatHall,roi_W,3,Gauen,313.2,1/31,6.2,51.10109,-1.38455,United Kingdom,Winchester,GB,6.1,Compton (4.6 km)
+Winchester_GreatHall,roi_W,3,Gauen,313.2,1/pi,61.5,51.43948,-1.96457,United Kingdom,Calne,GB,2.9,Calne (4.5 km)
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,1,193.2,52.51953,-2.84508,United Kingdom,Church Stretton,GB,3.6,Churchdown (1.0 km); Cirencester (1.3 km); Chiseldon (2.9 km); Coates (3.1 km); Cricklade (3.2 km); Church Stretton (4.1 km); Craven Arms (4.2 km)
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,1.6,309.2,53.38352,-3.80935,MER/hors,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,phi,312.7,53.40936,-3.83893,MER/hors,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,2,386.5,53.95497,-4.47407,MER/hors,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,3,579.8,55.36641,-6.21794,MER/hors,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,pi,607.1,55.56415,-6.47485,MER/hors,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,1/16,12.1,51.15438,-1.41217,United Kingdom,Anna Valley,GB,7.9,Compton (4.9 km)
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,1/31,6.2,51.11005,-1.36737,United Kingdom,Kings Worthy,GB,5.4,Compton (4.7 km)
+Winchester_GreatHall,roi_W,4,Percyvale,327.6,1/pi,61.5,51.52863,-1.79462,United Kingdom,Wroughton,GB,0.5,Chiseldon (2.9 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,1,193.2,52.71134,-2.20317,United Kingdom,Wheaton Aston,GB,1.2,Cradley Heath (0.7 km); Coven (2.5 km); Codsall (2.9 km); Chipping Campden (4.2 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,1.6,309.2,53.69693,-2.76583,United Kingdom,Croston,GB,3.9,Cradley Heath (0.8 km); Crewe (1.4 km); Croston (1.9 km); Coven (2.4 km); Codsall (2.9 km); Coppull (4.1 km); Chipping Campden (4.2 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,phi,312.7,53.72651,-2.78315,United Kingdom,Tarleton,GB,6.0,Cradley Heath (0.7 km); Crewe (1.3 km); Croston (2.1 km); Coven (2.5 km); Codsall (2.9 km); Coppull (4.1 km); Chipping Campden (4.2 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,2,386.5,54.35237,-3.15574,United Kingdom,Ambleside,GB,15.4,Cradley Heath (0.7 km); Crewe (1.3 km); Croston (2.1 km); Coven (2.5 km); Codsall (2.9 km); Coppull (4.1 km); Chipping Campden (4.2 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,3,579.8,55.98482,-4.18717,United Kingdom,Lennoxtown,GB,1.6,Cradley Heath (0.9 km); Cockermouth (1.1 km); Chryston (1.5 km); Crewe (1.5 km); Croston (1.9 km); Coven (2.4 km); Codsall (2.9 km); Coppull (4.1 km); Chipping Campden (4.1 km); Coatbridge (4.8 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,pi,607.1,56.2152,-4.34023,United Kingdom,Callander,GB,8.3,Cradley Heath (0.8 km); Cockermouth (1.0 km); Crewe (1.4 km); Chryston (1.5 km); Croston (1.9 km); Coven (2.4 km); Codsall (2.9 km); Coppull (4.1 km); Chipping Campden (4.1 km); Coatbridge (4.8 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,1/16,12.1,51.16599,-1.37303,United Kingdom,Andover,GB,9.8,Compton (5.0 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,1/31,6.2,51.11604,-1.34718,United Kingdom,Kings Worthy,GB,4.6,Compton (4.7 km)
+Winchester_GreatHall,roi_W,5,Lyonell,342.0,1/pi,61.5,51.58828,-1.59394,United Kingdom,Shrivenham,GB,4.3,
+Winchester_GreatHall,roi_W,6,Trystram,356.4,1,193.2,52.79602,-1.49953,United Kingdom,Swadlincote,GB,4.6,Coventry (3.7 km)
+Winchester_GreatHall,roi_W,6,Trystram,356.4,1.6,309.2,53.83559,-1.61446,United Kingdom,Horsforth,GB,1.7,Clayton West (1.8 km); Cromford (1.9 km); Coventry (3.7 km)
+Winchester_GreatHall,roi_W,6,Trystram,356.4,phi,312.7,53.86684,-1.618,United Kingdom,Bramhope,GB,2.0,Clayton West (1.6 km); Cromford (2.0 km); Coventry (3.7 km); Chapel Allerton (5.0 km)
+Winchester_GreatHall,roi_W,6,Trystram,356.4,2,386.5,54.52848,-1.69429,United Kingdom,High Coniscliffe,GB,2.9,Clayton West (1.6 km); Cromford (2.0 km); Catterick (2.9 km); Catterick Garrison (3.0 km); Coventry (3.7 km); Chapel Allerton (5.0 km)
+Winchester_GreatHall,roi_W,6,Trystram,356.4,3,579.8,56.2601,-1.90627,MER/hors,,,,
+Winchester_GreatHall,roi_W,6,Trystram,356.4,pi,607.1,56.50522,-1.93783,MER/hors,,,,
+Winchester_GreatHall,roi_W,6,Trystram,356.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,6,Trystram,356.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,6,Trystram,356.4,1/16,12.1,51.1711,-1.33051,United Kingdom,Overton,GB,9.4,
+Winchester_GreatHall,roi_W,6,Trystram,356.4,1/31,6.2,51.11867,-1.32526,United Kingdom,Kings Worthy,GB,3.9,Compton (4.8 km)
+Winchester_GreatHall,roi_W,6,Trystram,356.4,1/pi,61.5,51.61455,-1.37543,United Kingdom,East Hanney,GB,2.6,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,1,193.2,52.76762,-0.78326,United Kingdom,Melton Mowbray,GB,7.0,Cholsey (0.7 km); Cold Ash (3.8 km); Chalgrove (4.0 km)
+Winchester_GreatHall,roi_W,7,Garethe,10.8,1.6,309.2,53.78908,-0.44088,United Kingdom,Skidby,GB,1.3,Cholsey (0.7 km); Cold Ash (3.8 km); Chalgrove (4.1 km)
+Winchester_GreatHall,roi_W,7,Garethe,10.8,phi,312.7,53.81976,-0.43034,United Kingdom,Beverley,GB,2.9,Cholsey (0.7 km); Cold Ash (3.8 km); Chalgrove (4.0 km)
+Winchester_GreatHall,roi_W,7,Garethe,10.8,2,386.5,54.46939,-0.20326,MER/hors,,,,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,3,579.8,56.16764,0.42691,MER/hors,,,,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,pi,607.1,56.40779,0.52064,MER/hors,,,,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,1/16,12.1,51.16939,-1.28731,United Kingdom,Overton,GB,8.5,
+Winchester_GreatHall,roi_W,7,Garethe,10.8,1/31,6.2,51.11779,-1.30299,United Kingdom,Kings Worthy,GB,3.3,Compton (4.8 km)
+Winchester_GreatHall,roi_W,7,Garethe,10.8,1/pi,61.5,51.60575,-1.1533,United Kingdom,Wallingford,GB,2.1,Cholsey (0.8 km); Cold Ash (3.8 km)
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,1,193.2,52.62816,-0.1046,United Kingdom,Thorney,GB,0.8,Calcot (1.0 km); Clapham (1.3 km); Cranfield (3.7 km); Chinnor (4.8 km)
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,1.6,309.2,53.56089,0.66672,MER/hors,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,phi,312.7,53.58885,0.69042,MER/hors,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,2,386.5,54.17977,1.19999,MER/hors,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,3,579.8,55.71577,2.60555,MER/hors,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,pi,607.1,55.93187,2.81346,MER/hors,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,1/16,12.1,51.16096,-1.24616,United Kingdom,Kings Worthy,GB,8.8,
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,1/31,6.2,51.11345,-1.28177,United Kingdom,Kings Worthy,GB,3.0,Compton (4.8 km)
+Winchester_GreatHall,roi_W,8,Bedwere,25.2,1/pi,61.5,51.56243,-0.94198,United Kingdom,Remenham,GB,3.7,Calcot (1.1 km)
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,1,193.2,52.38736,0.48963,United Kingdom,Lakenheath,GB,4.0,Chalfont St Giles (0.7 km); Chorleywood (1.2 km); Codicote (1.3 km); Chalfont Saint Peter (2.1 km); Cookham (2.6 km); Chiswell Green (3.6 km)
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,1.6,309.2,53.16809,1.62759,MER/hors,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,phi,312.7,53.19138,1.66243,MER/hors,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,2,386.5,53.6823,2.4093,MER/hors,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,3,579.8,54.94426,4.44886,MER/hors,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,pi,607.1,55.12007,4.74791,MER/hors,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,1/16,12.1,51.14635,-1.20965,United Kingdom,New Alresford,GB,7.2,
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,1/31,6.2,51.10591,-1.26293,United Kingdom,Kings Worthy,GB,3.1,Compton (4.8 km)
+Winchester_GreatHall,roi_W,9,Blubrys,39.6,1/pi,61.5,51.48742,-0.75517,United Kingdom,White Waltham,GB,1.3,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,1,193.2,52.06185,0.96018,United Kingdom,Hadleigh,GB,1.9,Cranford (0.8 km); Cove (0.9 km); Cricklewood (1.0 km); Camberley (1.4 km); Crouch End (1.7 km); Chingford (2.0 km); Chobham (3.4 km); Chertsey (3.7 km); Chalk Farm (3.9 km); Chiswick (4.2 km); Camden Town (4.4 km); Church Street (4.9 km)
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,1.6,309.2,52.63934,2.37665,MER/hors,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,phi,312.7,52.65643,2.4198,MER/hors,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,2,386.5,53.0147,3.34161,MER/hors,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,3,579.8,53.91761,5.82742,MER/hors,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,pi,607.1,54.0412,6.18795,MER/hors,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,1/16,12.1,51.12648,-1.18009,United Kingdom,New Alresford,GB,4.5,Compton (5.0 km)
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,1/31,6.2,51.09566,-1.24768,United Kingdom,Kings Worthy,GB,3.6,Compton (4.7 km)
+Winchester_GreatHall,roi_W,10,LacotemaleTayle,54.0,1/pi,61.5,51.38557,-0.60479,United Kingdom,Sunningdale,GB,2.3,Cove (0.8 km); Camberley (1.5 km); Chobham (3.3 km)
+Winchester_GreatHall,roi_W,11,Lucane,68.4,1,193.2,51.67361,1.27823,MER/hors,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,1.6,309.2,52.01197,2.86956,MER/hors,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,phi,312.7,52.02181,2.91775,MER/hors,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,2,386.5,52.22545,3.9435,MER/hors,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,3,579.8,52.7156,6.67186,Netherlands,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,pi,607.1,52.77987,7.06298,Netherlands,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,11,Lucane,68.4,1/16,12.1,51.10261,-1.15934,United Kingdom,New Alresford,GB,2.0,Compton (4.9 km)
+Winchester_GreatHall,roi_W,11,Lucane,68.4,1/31,6.2,51.08335,-1.23695,United Kingdom,Kings Worthy,GB,4.3,Compton (4.7 km)
+Winchester_GreatHall,roi_W,11,Lucane,68.4,1/pi,61.5,51.26343,-0.50025,United Kingdom,West Clandon,GB,0.4,Compton (1.9 km)
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,1,193.2,51.2483,1.42688,MER/hors,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,1.6,309.2,51.32852,3.08407,MER/hors,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,phi,312.7,51.33057,3.13397,MER/hors,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,2,386.5,51.36894,4.19172,Netherlands,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,3,579.8,51.42406,6.96716,Germany,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,pi,607.1,51.42655,7.36054,Germany,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,1/16,12.1,51.07623,-1.14869,United Kingdom,New Alresford,GB,1.9,Compton (4.8 km)
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,1/31,6.2,51.06974,-1.23143,United Kingdom,New Alresford,GB,4.7,Compton (4.6 km)
+Winchester_GreatHall,roi_W,12,Plomyde,82.8,1/pi,61.5,51.1288,-0.44786,United Kingdom,Ewhurst,GB,2.9,Chiddingfold (0.5 km); Cranleigh (1.8 km)
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,1,193.2,50.81323,1.40126,MER/hors,,,,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,1.6,309.2,50.63331,3.01867,France,Lambersart,FR,2.1,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,phi,312.7,50.62756,3.06709,France,Lille,FR,1.1,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,2,386.5,50.50097,4.08977,Belgium,,,,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,3,579.8,50.12747,6.73963,Germany,,,,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,pi,607.1,50.06973,7.11138,Germany,,,,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,1/16,12.1,51.04902,-1.14879,United Kingdom,New Alresford,GB,4.4,Compton (4.6 km)
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,1/31,6.2,51.05569,-1.23146,United Kingdom,New Alresford,GB,5.5,Compton (4.6 km)
+Winchester_GreatHall,roi_W,13,Lamorak,97.2,1/pi,61.5,50.99021,-0.45045,United Kingdom,Billingshurst,GB,3.7,
+Winchester_GreatHall,roi_W,14,Bors,111.6,1,193.2,50.39562,1.2077,MER/hors,,,,
+Winchester_GreatHall,roi_W,14,Bors,111.6,1.6,309.2,49.96952,2.68932,France,Méaulte,FR,2.4,Compton (4.7 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,phi,312.7,49.95642,2.73344,France,Bray-sur-Somme,FR,2.0,Compton (4.7 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,2,386.5,49.67506,3.66237,France,Crécy-sur-Serre,FR,3.6,Compton (4.7 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,3,579.8,48.90392,6.0431,France,Maidières,FR,0.5,Compton (4.7 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,pi,607.1,48.79081,6.37419,France,Champenoux,FR,5.7,Compton (4.7 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,14,Bors,111.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,14,Bors,111.6,1/16,12.1,51.02267,-1.15962,United Kingdom,New Alresford,GB,7.1,Compton (4.5 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,1/31,6.2,51.04209,-1.23703,United Kingdom,Winchester,GB,6.3,Compton (4.5 km)
+Winchester_GreatHall,roi_W,14,Bors,111.6,1/pi,61.5,50.85637,-0.50741,United Kingdom,Arundel,GB,3.3,Compton (4.7 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,1,193.2,50.02091,0.86211,MER/hors,,,,
+Winchester_GreatHall,roi_W,15,Safer,126.0,1.6,309.2,49.37666,2.12575,France,Warluis,FR,1.8,Chichester (2.2 km); Cowplain (2.7 km); Compton (4.2 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,phi,312.7,49.35709,2.16322,France,Ponchon,FR,2.7,Chichester (2.1 km); Cowplain (2.7 km); Compton (4.2 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,2,386.5,48.93961,2.94982,France,Fublaines,FR,1.0,Chantilly (0.8 km); Crégy-lès-Meaux (0.9 km); Cires-lès-Mello (1.8 km); Chichester (2.1 km); Cowplain (2.7 km); Compton (4.2 km); Coye-la-Forêt (4.6 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,3,579.8,47.82193,4.9478,France,Châteauvillain,FR,24.0,Crégy-lès-Meaux (0.3 km); Chantilly (0.4 km); Cires-lès-Mello (1.6 km); Chichester (2.2 km); Cowplain (2.7 km); Compton (4.2 km); Coulommiers (4.6 km); Coye-la-Forêt (4.7 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,pi,607.1,47.66091,5.2237,France,Selongey,FR,8.6,Chantilly (0.0 km); Crégy-lès-Meaux (0.4 km); Cires-lès-Mello (1.5 km); Chichester (2.2 km); Cowplain (2.7 km); Compton (4.2 km); Coulommiers (4.5 km); Coye-la-Forêt (4.6 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,15,Safer,126.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,15,Safer,126.0,1/16,12.1,50.99885,-1.18047,United Kingdom,Bishops Waltham,GB,5.3,Compton (4.2 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,1/31,6.2,51.02979,-1.24778,United Kingdom,Colden Common,GB,5.9,Compton (4.2 km)
+Winchester_GreatHall,roi_W,15,Safer,126.0,1/pi,61.5,50.7356,-0.61473,MER/hors,,,,
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,1,193.2,49.71139,0.38824,France,Saint-Léonard,FR,4.1,Cosham (1.4 km); Compton (3.7 km); Colden Common (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,1.6,309.2,48.88883,1.36783,France,La Couture-Boussey,FR,2.8,Cosham (1.4 km); Compton (3.7 km); Colden Common (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,phi,312.7,48.86398,1.39678,France,Saussay,FR,1.3,Cosham (1.4 km); Compton (3.7 km); Colden Common (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,2,386.5,48.33589,2.00314,France,Pussay,FR,1.7,Cosham (1.4 km); Compton (3.7 km); Colden Common (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,3,579.8,46.93857,3.53278,France,La Machine,FR,7.3,Cosham (1.4 km); Compton (3.7 km); Colden Common (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,pi,607.1,46.73908,3.74289,France,Bourbon-Lancy,FR,13.2,Cosham (1.4 km); Cercy-la-Tour (2.1 km); Compton (3.7 km); Colden Common (4.4 km); Cowplain (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,1/16,12.1,50.97904,-1.21004,United Kingdom,Bishops Waltham,GB,2.6,Compton (3.7 km); Colden Common (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,1/31,6.2,51.01956,-1.26304,United Kingdom,Colden Common,GB,4.4,Compton (3.7 km); Colden Common (4.4 km)
+Winchester_GreatHall,roi_W,16,Pelleus,140.4,1/pi,61.5,50.63537,-0.76544,MER/hors,,,,
+Winchester_GreatHall,roi_W,17,Kay,154.8,1,193.2,49.48511,-0.1842,MER/hors,,,,
+Winchester_GreatHall,roi_W,17,Kay,154.8,1.6,309.2,48.53323,0.46253,France,Mortagne-au-Perche,FR,6.4,Colden Common (2.8 km); Compton (3.0 km); Cabourg (4.2 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,phi,312.7,48.50456,0.48159,France,Mortagne-au-Perche,FR,5.2,Colden Common (2.8 km); Compton (3.0 km); Cabourg (4.2 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,2,386.5,47.89659,0.88033,France,Sargé-sur-Braye,FR,3.6,Colden Common (2.8 km); Compton (3.0 km); Cabourg (4.2 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,3,579.8,46.29834,1.88147,France,Bonnat,FR,3.7,Colden Common (2.8 km); Compton (3.0 km); Cabourg (4.3 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,pi,607.1,46.07132,2.01849,France,Ahun,FR,2.6,Colden Common (2.8 km); Compton (3.0 km); Cabourg (4.2 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,17,Kay,154.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,17,Kay,154.8,1/16,12.1,50.96449,-1.24647,United Kingdom,Bishops Waltham,GB,2.4,Colden Common (2.7 km); Compton (2.9 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,1/31,6.2,51.01204,-1.28185,United Kingdom,Colden Common,GB,2.8,Colden Common (2.9 km); Compton (2.9 km)
+Winchester_GreatHall,roi_W,17,Kay,154.8,1/pi,61.5,50.56183,-0.95004,MER/hors,,,,
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,1,193.2,49.35509,-0.8213,France,Port-en-Bessin-Huppain,FR,4.9,Colden Common (1.0 km); Compton (2.0 km); Cowes (4.8 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,1.6,309.2,48.32927,-0.53858,France,Aron,FR,3.8,Colden Common (1.0 km); Compton (2.0 km); Cowes (4.8 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,phi,312.7,48.29842,-0.53026,France,Aron,FR,2.1,Colden Common (1.0 km); Compton (2.0 km); Cowes (4.8 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,2,386.5,47.64491,-0.35632,France,Daumeray,FR,6.2,Colden Common (1.0 km); Compton (2.0 km); Cowes (4.8 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,3,579.8,45.93246,0.07924,France,Aigre,FR,7.1,Colden Common (1.0 km); Compton (2.0 km); Corné (2.9 km); Cowes (4.8 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,pi,607.1,45.68982,0.13873,France,Saint-Yrieix-sur-Charente,FR,1.9,Colden Common (1.0 km); Compton (2.0 km); Corné (2.9 km); Cowes (4.8 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,1/16,12.1,50.9561,-1.28746,United Kingdom,Fair Oak,GB,1.1,Colden Common (0.8 km); Compton (2.0 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,1/31,6.2,51.00771,-1.30303,United Kingdom,Colden Common,GB,1.5,Colden Common (1.8 km); Compton (2.0 km)
+Winchester_GreatHall,roi_W,18,EctordeMarys,169.2,1/pi,61.5,50.51947,-1.15715,MER/hors,,,,
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,1,193.2,49.32871,-1.48658,France,La Haye-du-Puits,FR,6.0,Compton (1.0 km); Colden Common (1.1 km); Cowes (3.7 km)
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,1.6,309.2,48.28792,-1.58119,France,Chasné-sur-Illet,FR,5.5,Compton (1.0 km); Colden Common (1.2 km); Cowes (3.7 km)
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,phi,312.7,48.25664,-1.58398,France,Chasné-sur-Illet,FR,2.4,Compton (1.0 km); Colden Common (1.1 km); Cowes (3.7 km); Coutances (4.9 km)
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,2,386.5,47.59392,-1.64216,France,Marsac-sur-Don,FR,2.9,Compton (1.0 km); Cesson-Sévigné (1.1 km); Colden Common (1.1 km); Chantepie (1.6 km); Corps-Nuds (1.8 km); Cowes (3.7 km); Coutances (5.0 km)
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,3,579.8,45.85841,-1.78777,MER/hors,,,,
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,pi,607.1,45.61261,-1.80766,MER/hors,,,,
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,1/16,12.1,50.95439,-1.33046,United Kingdom,Bishopstoke,GB,1.3,Compton (1.0 km); Colden Common (1.1 km)
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,1/31,6.2,51.00683,-1.32525,United Kingdom,Colden Common,GB,1.6,Compton (1.0 km); Colden Common (1.9 km)
+Winchester_GreatHall,roi_W,19,Dagonet,183.6,1/pi,61.5,50.51087,-1.37412,MER/hors,,,,
+Winchester_GreatHall,roi_W,20,Degore,198.0,1,193.2,49.40747,-2.14243,MER/hors,,,,
+Winchester_GreatHall,roi_W,20,Degore,198.0,1.6,309.2,48.4114,-2.60994,France,Bréhand,FR,2.8,Compton (0.5 km); Colden Common (3.0 km)
+Winchester_GreatHall,roi_W,20,Degore,198.0,phi,312.7,48.38143,-2.62371,France,Bréhand,FR,4.4,Compton (0.5 km); Colden Common (3.0 km)
+Winchester_GreatHall,roi_W,20,Degore,198.0,2,386.5,47.74624,-2.91157,France,Plumergat,FR,0.7,Compton (0.5 km); Colden Common (3.0 km)
+Winchester_GreatHall,roi_W,20,Degore,198.0,3,579.8,46.07969,-3.63318,MER/hors,,,,
+Winchester_GreatHall,roi_W,20,Degore,198.0,pi,607.1,45.84332,-3.73183,MER/hors,,,,
+Winchester_GreatHall,roi_W,20,Degore,198.0,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,20,Degore,198.0,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,20,Degore,198.0,1/16,12.1,50.95948,-1.37279,United Kingdom,Eastleigh,GB,1.8,Compton (0.2 km); Colden Common (2.9 km)
+Winchester_GreatHall,roi_W,20,Degore,198.0,1/31,6.2,51.00945,-1.34712,United Kingdom,Compton,GB,1.7,Compton (0.2 km); Colden Common (3.1 km)
+Winchester_GreatHall,roi_W,20,Degore,198.0,1/pi,61.5,50.53655,-1.58779,MER/hors,,,,
+Winchester_GreatHall,roi_W,21,Brumear,212.4,1,193.2,49.58691,-2.75164,MER/hors,,,,
+Winchester_GreatHall,roi_W,21,Brumear,212.4,1.6,309.2,48.6931,-3.5698,France,Trédrez-Locquémeau,FR,0.8,Compton (1.3 km); Colden Common (4.5 km)
+Winchester_GreatHall,roi_W,21,Brumear,212.4,phi,312.7,48.66614,-3.59394,France,Plestin-les-Grèves,FR,2.9,Compton (1.3 km); Colden Common (4.5 km)
+Winchester_GreatHall,roi_W,21,Brumear,212.4,2,386.5,48.09401,-4.09927,France,Quéménéven,FR,2.7,Compton (1.3 km); Colden Common (4.5 km)
+Winchester_GreatHall,roi_W,21,Brumear,212.4,3,579.8,46.5858,-5.37069,MER/hors,,,,
+Winchester_GreatHall,roi_W,21,Brumear,212.4,pi,607.1,46.3711,-5.54498,MER/hors,,,,
+Winchester_GreatHall,roi_W,21,Brumear,212.4,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,21,Brumear,212.4,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,21,Brumear,212.4,1/16,12.1,50.97105,-1.41181,United Kingdom,Chilworth,GB,0.9,Compton (1.3 km); Colden Common (4.5 km)
+Winchester_GreatHall,roi_W,21,Brumear,212.4,1/31,6.2,51.01543,-1.36727,United Kingdom,Compton,GB,2.3,Compton (1.3 km); Colden Common (4.5 km)
+Winchester_GreatHall,roi_W,21,Brumear,212.4,1/pi,61.5,50.59494,-1.78517,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,1,193.2,49.85676,-3.27881,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,1.6,309.2,49.11775,-4.40763,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,phi,312.7,49.09536,-4.44103,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,2,386.5,48.61903,-5.14159,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,3,579.8,47.35234,-6.91444,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,pi,607.1,47.1708,-7.15856,MER/hors,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,1/16,12.1,50.98836,-1.44506,United Kingdom,North Baddesley,GB,1.2,Compton (2.3 km)
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,1/31,6.2,51.02437,-1.38444,United Kingdom,Compton,GB,3.3,Compton (2.3 km)
+Winchester_GreatHall,roi_W,22,LybyusDysconyus,226.8,1/pi,61.5,50.6825,-1.95414,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,1,193.2,50.20142,-3.69192,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,1.6,309.2,49.66195,-5.07386,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,phi,312.7,49.64548,-5.11492,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,2,386.5,49.29326,-5.97809,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,3,579.8,48.34138,-8.17984,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,pi,607.1,48.20324,-8.48489,MER/hors,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,23,Alynore,241.2,1/16,12.1,51.01035,-1.47048,United Kingdom,Romsey,GB,3.1,Compton (3.2 km)
+Winchester_GreatHall,roi_W,23,Alynore,241.2,1/31,6.2,51.03573,-1.39755,United Kingdom,Compton,GB,4.4,Compton (3.2 km)
+Winchester_GreatHall,roi_W,23,Alynore,241.2,1/pi,61.5,50.79386,-2.0842,United Kingdom,Sturminster Marshall,GB,0.9,Compton (3.3 km)
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,1,193.2,50.6006,-3.96402,United Kingdom,Princetown,GB,6.5,Colyton (2.7 km); Compton (3.9 km)
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,1.6,309.2,50.29491,-5.52475,MER/hors,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,phi,312.7,50.2854,-5.57134,MER/hors,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,2,386.5,50.07959,-6.55387,MER/hors,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,3,579.8,49.50203,-9.08522,MER/hors,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,pi,607.1,49.41583,-9.43873,MER/hors,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,16,3092.0,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,31,5990.8,,,HORS CARTE,,,,
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,1/16,12.1,51.03563,-1.48645,United Kingdom,Romsey,GB,5.3,Compton (3.9 km)
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,1/31,6.2,51.04878,-1.40577,United Kingdom,Compton,GB,5.6,Compton (3.9 km)
+Winchester_GreatHall,roi_W,24,Mordrede,255.6,1/pi,61.5,50.92216,-2.16703,United Kingdom,Pimperne,GB,4.8,Compton (3.9 km)

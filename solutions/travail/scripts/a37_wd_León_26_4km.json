@@ -1,0 +1,1899 @@
+[
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.2221,
+"lon": -4.7098,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.672,
+"lon": -2.7042,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 45.1924,
+"lon": -4.1726,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 45.2215,
+"lon": -4.1562,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.8376,
+"lon": -3.8042,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.4116,
+"lon": -5.1442,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.0224,
+"lon": -4.1983,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.0088,
+"lon": -1.0351,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.8679,
+"lon": -3.3454,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.8933,
+"lon": -3.3194,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.428,
+"lon": -2.7629,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.3129,
+"lon": -4.8907,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.7386,
+"lon": -3.7719,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 46.0763,
+"lon": 0.3073,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.4082,
+"lon": -2.6622,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.4281,
+"lon": -2.6284,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 44.8484,
+"lon": -1.9083,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.1725,
+"lon": -4.6779,
+"near": [],
+"remparts": [
+[
+3.7,
+"Torre de Mogrovejo",
+"tour fortifiée"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.3882,
+"lon": -3.4556,
+"near": [],
+"remparts": [
+[
+1.1,
+"Palacio del Infantado o del Condestable, Colindres",
+"tour fortifiée"
+],
+[
+3.7,
+"Casa y Torre de Palacio",
+"maison forte"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 44.9401,
+"lon": 1.2478,
+"near": [],
+"remparts": [
+[
+3.2,
+"château de Cipières",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 43.8424,
+"lon": -2.1628,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 43.8558,
+"lon": -2.1237,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 44.137,
+"lon": -1.2901,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.9986,
+"lon": -4.5181,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.9925,
+"lon": -3.2666,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 43.6756,
+"lon": 1.7496,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 43.206,
+"lon": -1.8728,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 43.2122,
+"lon": -1.8308,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 43.3389,
+"lon": -0.9384,
+"near": [],
+"remparts": [
+[
+1.1,
+"Gaztelari",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.8017,
+"lon": -4.4205,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.5751,
+"lon": -3.2136,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 42.3612,
+"lon": 1.8099,
+"near": [],
+"remparts": [
+[
+1.1,
+"Torre de Cadell",
+"maison forte"
+],
+[
+2.2,
+"Força de Prats",
+"château fort"
+],
+[
+3.0,
+"Torre de la Presó",
+"tour défensive"
+],
+[
+3.2,
+"Castell de Bellver",
+"château fort"
+],
+[
+3.4,
+"la Presó",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 42.5374,
+"lon": -1.803,
+"near": [],
+"remparts": [
+[
+2.1,
+"Q141659642",
+"colline fortifiée"
+],
+[
+2.6,
+"Las Eretas (poblado fortificado)",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 42.536,
+"lon": -1.7606,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 42.5027,
+"lon": -0.8637,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.5933,
+"lon": -4.3901,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.1605,
+"lon": -3.297,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 41.0734,
+"lon": 1.4521,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 41.8758,
+"lon": -1.9505,
+"near": [],
+"remparts": [
+[
+2.8,
+"Castillo de Añavieja",
+"château fort"
+],
+[
+3.3,
+"Castillo de Devanos",
+"château fort"
+],
+[
+3.7,
+"Arab arch",
+"porte de ville"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 41.867,
+"lon": -1.9102,
+"near": [],
+"remparts": [
+[
+1.4,
+"Arab arch",
+"porte de ville"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 41.6773,
+"lon": -1.0596,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.3855,
+"lon": -4.4281,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.7724,
+"lon": -3.5095,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 39.8827,
+"lon": 0.7189,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 41.2588,
+"lon": -2.3006,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 41.2432,
+"lon": -2.2645,
+"near": [],
+"remparts": [
+[
+3.5,
+"Castillo de Arcos de Jalón",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 40.9094,
+"lon": -1.5052,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.1905,
+"lon": -4.5316,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.4327,
+"lon": -3.8369,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 38.8513,
+"lon": -0.3341,
+"near": [],
+"remparts": [
+[
+0.9,
+"Castell de Perputxent",
+"château fort"
+],
+[
+1.7,
+"Castell de la Barcella",
+"château fort"
+],
+[
+2.5,
+"Castle of Aielo de Rugat",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.7204,
+"lon": -2.8286,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.6989,
+"lon": -2.7986,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 40.2407,
+"lon": -2.1683,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.0193,
+"lon": -4.6941,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.1602,
+"lon": -4.2596,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 38.0309,
+"lon": -1.6428,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.2897,
+"lon": -3.5024,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.2634,
+"lon": -3.4799,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.7066,
+"lon": -3.0083,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.8817,
+"lon": -4.906,
+"near": [],
+"remparts": [
+[
+2.4,
+"Castillo de Montealegre de Campos",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 40.9699,
+"lon": -4.7533,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.4613,
+"lon": -3.1373,
+"near": [],
+"remparts": [
+[
+3.3,
+"Castillo de Muros",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 39.9894,
+"lon": -4.284,
+"near": [],
+"remparts": [
+[
+3.4,
+"Castillo de Caudilla",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 39.9599,
+"lon": -4.2702,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.3347,
+"lon": -3.9786,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.7854,
+"lon": -5.155,
+"near": [],
+"remparts": [
+[
+3.2,
+"Castillo de Villagarcía de Campos",
+"château fort"
+],
+[
+3.6,
+"Castle of Tordehumos",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 40.8722,
+"lon": -5.2909,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.1696,
+"lon": -4.7446,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 39.8353,
+"lon": -5.132,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 39.8042,
+"lon": -5.1273,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.1439,
+"lon": -5.0287,
+"near": [],
+"remparts": [
+[
+1.9,
+"Castle of Herrera del Duque",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.7359,
+"lon": -5.4271,
+"near": [],
+"remparts": [
+[
+2.3,
+"Castillo de Belver de los Montes",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 40.8722,
+"lon": -5.8433,
+"near": [],
+"remparts": [
+[
+4.0,
+"Castillo del Tejado",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.1696,
+"lon": -6.3896,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 39.8353,
+"lon": -6.0022,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 39.8042,
+"lon": -6.0069,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.1439,
+"lon": -6.1055,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.7359,
+"lon": -5.7071,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 40.9699,
+"lon": -6.3809,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 37.4613,
+"lon": -7.9969,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 39.9894,
+"lon": -6.8502,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 39.9599,
+"lon": -6.864,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.3347,
+"lon": -7.1556,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.7854,
+"lon": -5.9792,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.1602,
+"lon": -6.8746,
+"near": [],
+"remparts": [
+[
+2.8,
+"Château de Mós",
+"château fort"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 38.0309,
+"lon": -9.4914,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.2897,
+"lon": -7.6318,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.2634,
+"lon": -7.6543,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 39.7066,
+"lon": -8.1259,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 41.8817,
+"lon": -6.2282,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.4327,
+"lon": -7.2973,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 38.8513,
+"lon": -10.8001,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 40.7204,
+"lon": -8.3056,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 40.6989,
+"lon": -8.3356,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 40.2407,
+"lon": -8.9659,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.0193,
+"lon": -6.4401,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 41.7724,
+"lon": -7.6247,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 39.8827,
+"lon": -11.8531,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 41.2588,
+"lon": -8.8336,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 41.2432,
+"lon": -8.8697,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 40.9094,
+"lon": -9.629,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.1905,
+"lon": -6.6026,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.1605,
+"lon": -7.8372,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 41.0734,
+"lon": -12.5863,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 41.8758,
+"lon": -9.1837,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 41.867,
+"lon": -9.224,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 41.6773,
+"lon": -10.0746,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.3855,
+"lon": -6.7061,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.5751,
+"lon": -7.9206,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 42.3612,
+"lon": -12.9441,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 42.5374,
+"lon": -9.3312,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 42.536,
+"lon": -9.3736,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 42.5027,
+"lon": -10.2705,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.5933,
+"lon": -6.7441,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 42.9925,
+"lon": -7.8676,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 43.6756,
+"lon": -12.8838,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 43.206,
+"lon": -9.2614,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 43.2122,
+"lon": -9.3034,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 43.3389,
+"lon": -10.1958,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.8017,
+"lon": -6.7137,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.3882,
+"lon": -7.6786,
+"near": [],
+"remparts": [
+[
+1.1,
+"Q130136659",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 44.9401,
+"lon": -12.382,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 43.8424,
+"lon": -8.9714,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 43.8558,
+"lon": -9.0105,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 44.137,
+"lon": -9.8441,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 42.9986,
+"lon": -6.6161,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 43.7386,
+"lon": -7.3623,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 46.0763,
+"lon": -11.4415,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.4082,
+"lon": -8.472,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.4281,
+"lon": -8.5058,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 44.8484,
+"lon": -9.2259,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.1725,
+"lon": -6.4563,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.0224,
+"lon": -6.9359,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.0088,
+"lon": -10.0991,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 44.8679,
+"lon": -7.7888,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 44.8933,
+"lon": -7.8148,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.428,
+"lon": -8.3713,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.3129,
+"lon": -6.2435,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "1",
+"dist_km": 193.2,
+"lat": 44.2221,
+"lon": -6.4244,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "pi",
+"dist_km": 607.0,
+"lat": 47.672,
+"lon": -8.43,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 45.1924,
+"lon": -6.9616,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "phi",
+"dist_km": 312.6,
+"lat": 45.2215,
+"lon": -6.978,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "2",
+"dist_km": 386.4,
+"lat": 45.8376,
+"lon": -7.33,
+"near": [],
+"remparts": []
+},
+{
+"mont": "León (cathédrale)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 43.4116,
+"lon": -5.99,
+"near": [],
+"remparts": []
+}
+]

@@ -1,0 +1,786 @@
+[
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 53.6491,
+"lon": 0.3376,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Galahallt",
+"az": 20.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.8736,
+"lon": -0.8223,
+"near": [],
+"remparts": [
+[
+1.4,
+"Bolbec Castle",
+"château fort"
+],
+[
+3.0,
+"Motte castle and associated remains of the medieval village of Cublington, immediately west of Ridings Way",
+"motte castrale"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 53.3206,
+"lon": 1.3153,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Launcelot",
+"az": 34.6,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.7747,
+"lon": -0.5247,
+"near": [],
+"remparts": [
+[
+2.5,
+"First World War Training Trenches and associated earthworks south of Berkhamsted Cricket Club",
+"Tranchée (guerre)"
+],
+[
+2.6,
+"château de Berkhamsted",
+"motte castrale"
+],
+[
+3.4,
+"Bulbourne",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 52.8562,
+"lon": 2.116,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Gauen",
+"az": 48.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.634,
+"lon": -0.2754,
+"near": [
+[
+"Londres (White Tower)",
+19.7
+]
+],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 52.2865,
+"lon": 2.6931,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Percyvale",
+"az": 62.3,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.4599,
+"lon": -0.089,
+"near": [
+[
+"Londres (White Tower)",
+5.4
+]
+],
+"remparts": [
+[
+1.6,
+"Southwark Borough Control",
+"civil defense center"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 51.648,
+"lon": 3.019,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lyonell",
+"az": 76.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.2629,
+"lon": 0.0241,
+"near": [],
+"remparts": [
+[
+3.2,
+"Camp at Squerryes Park",
+"hillslope fort"
+],
+[
+3.6,
+"Woldingham Fort",
+"fort"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 50.9797,
+"lon": 3.0846,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Trystram",
+"az": 90.0,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.0547,
+"lon": 0.0581,
+"near": [],
+"remparts": [
+[
+1.6,
+"Hillfort, Roman villa and iron works on Garden Hill",
+"contour fort"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 50.3208,
+"lon": 2.8968,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Garethe",
+"az": 103.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.8474,
+"lon": 0.0121,
+"near": [],
+"remparts": [
+[
+2.6,
+"Lewes town walls",
+"rempart de ville"
+],
+[
+2.8,
+"Lewes Town Walls",
+"rempart de ville"
+],
+[
+2.8,
+"Ranscombe Camp",
+"partial contour fort"
+],
+[
+2.8,
+"château de Lewes",
+"château fort"
+],
+[
+3.2,
+"camp du mont Caburn",
+"colline fortifiée"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 49.7083,
+"lon": 2.4764,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Bedwere",
+"az": 117.7,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.653,
+"lon": -0.1102,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 49.1755,
+"lon": 1.854,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Blubrys",
+"az": 131.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.4825,
+"lon": -0.3009,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 48.7503,
+"lon": 1.068,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lacotemale Tayle",
+"az": 145.4,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.3456,
+"lon": -0.5488,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 48.4544,
+"lon": 0.1618,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lucane",
+"az": 159.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.2499,
+"lon": -0.8394,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 48.3027,
+"lon": -0.8176,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Plomyde",
+"az": 173.1,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.2006,
+"lon": -1.1566,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 48.3027,
+"lon": -1.8218,
+"near": [],
+"remparts": [
+[
+1.4,
+"château de Hédé",
+"château fort"
+],
+[
+3.1,
+"château de Montmuran",
+"château fort"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lamorak",
+"az": 186.9,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.2006,
+"lon": -1.4828,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 48.4544,
+"lon": -2.8012,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Bors",
+"az": 200.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.2499,
+"lon": -1.8,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 48.7503,
+"lon": -3.7074,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Safer",
+"az": 214.6,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.3456,
+"lon": -2.0906,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 49.1755,
+"lon": -4.4934,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Pelleus",
+"az": 228.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.4825,
+"lon": -2.3385,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 49.7083,
+"lon": -5.1158,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Kay",
+"az": 242.3,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.653,
+"lon": -2.5292,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 50.3208,
+"lon": -5.5362,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Ectorde Marys",
+"az": 256.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 50.8474,
+"lon": -2.6515,
+"near": [
+[
+"Cadbury Castle (Camelot)",
+21.4
+]
+],
+"remparts": [
+[
+0.9,
+"Earthwork on Castle Hill",
+"motte castrale"
+],
+[
+1.2,
+"Earthwork east of Stake Farm",
+"motte castrale"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 50.9797,
+"lon": -5.724,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Dagonet",
+"az": 270.0,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.0547,
+"lon": -2.6975,
+"near": [
+[
+"Glastonbury (Avalon)",
+9.9
+],
+[
+"Cadbury Castle (Camelot)",
+12.2
+]
+],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 51.648,
+"lon": -5.6584,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Degore",
+"az": 283.8,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.2629,
+"lon": -2.6635,
+"near": [
+[
+"Glastonbury (Avalon)",
+13.8
+]
+],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 52.2865,
+"lon": -5.3325,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Brumear",
+"az": 297.7,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.4599,
+"lon": -2.5504,
+"near": [],
+"remparts": [
+[
+2.7,
+"Aldebury",
+"partial contour fort"
+],
+[
+2.7,
+"Bristol Castle",
+"château fort"
+],
+[
+3.0,
+"Second World War heavy anti-aircraft battery 590m north east of Highwood House, Pur Down, Bristol",
+"batterie antiaérienne"
+],
+[
+3.4,
+"Bristol Town Walls",
+"rempart de ville"
+],
+[
+3.6,
+"Oldbury Court",
+"hillslope fort"
+],
+[
+3.7,
+"Bristol War Room",
+"bunker"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 52.8562,
+"lon": -4.7554,
+"near": [],
+"remparts": [
+[
+3.1,
+"Porth Oer",
+"éperon barré"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Lybyus Dysconyus",
+"az": 311.5,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.634,
+"lon": -2.364,
+"near": [],
+"remparts": [
+[
+2.0,
+"Brackenbury camp",
+"partial contour fort"
+],
+[
+3.8,
+"Hillesley Ringwork",
+"ringwork castle"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 53.3206,
+"lon": -3.9547,
+"near": [],
+"remparts": []
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Alynore",
+"az": 325.4,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.7747,
+"lon": -2.1147,
+"near": [],
+"remparts": [
+[
+2.3,
+"Misarden Park motte and bailey castle",
+"motte castrale"
+],
+[
+2.4,
+"Miserden Castle",
+"château fort"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "1,6",
+"dist_km": 309.1,
+"lat": 53.6491,
+"lon": -2.977,
+"near": [],
+"remparts": [
+[
+1.3,
+"Southport Merseyside County Standby Emergency Centre",
+"civil defense center"
+],
+[
+1.5,
+"Southport Dukes House bunker",
+"bunker"
+],
+[
+2.0,
+"Southport Sefton Metropolitan Borough Emergency Centre",
+"civil defense center"
+]
+]
+},
+{
+"mont": "Winchester (Great Hall)",
+"model": 26,
+"knight": "Mordrede",
+"az": 339.2,
+"mult": "0,5",
+"dist_km": 96.6,
+"lat": 51.8736,
+"lon": -1.8171,
+"near": [],
+"remparts": [
+[
+3.9,
+"Norbury camp",
+"éperon barré"
+]
+]
+}
+]

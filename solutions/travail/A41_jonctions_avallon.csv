@@ -1,0 +1,234 @@
+lat,lon,branches,natures,d_TourHorloge_m,az_TourHorloge,z_m,en_foret,d_foret_m,d_batiment_m,d_ruisseau_m,ruisseau,persistance,vis_PetitePorte,marge_PP_m,d_PP_m,az_PP,vis_TourHorloge25m,vis_Terreaux,vis_Capucins,parcelle,foret_publique,site_classe,znieff1,natura2000,plu
+47.48596,3.90607,3,Sentier/Sentier/Sentier,118,220,247.2,False,45,17,224,Ruisseau du Potot,Permanent,True,-2.6,14,33,False,False,False,,,Promenade De La Petite Porte A Avallon,1,1,UT;UT
+47.4875,3.90848,3,Sentier/Escalier/Sentier,133,52,249.4,False,45,1,98,Ruisseau des Minimes,Permanent,True,-0.7,352,5,True,False,False,,,,1,1,UAa;UAa
+47.48805,3.90914,3,Sentier/Sentier/Sentier,210,48,248.5,False,0,2,72,Ruisseau des Minimes,Permanent,True,-2.0,420,11,True,False,False,,,,1,1,UAa;UAa
+47.48469,3.90712,3,Sentier/Sentier/Sentier,230,179,251.9,False,27,2,176,Ruisseau des Minimes,Permanent,True,-2.2,10,258,True,False,False,,,Promenade De La Petite Porte A Avallon,1,1,UT;UT
+47.48824,3.90929,3,Sentier/Sentier/Sentier,233,46,251.9,False,11,4,68,Ruisseau des Minimes,Permanent,True,-3.6,442,12,True,False,False,,,,1,1,UAa;UAa
+47.48797,3.90985,3,Sentier/Sentier/Chemin,247,58,220.1,False,6,6,19,Ruisseau des Minimes,Permanent,True,-1.8,424,18,False,False,False,,,,1,1,UT;UT
+47.48461,3.90802,3,Sentier/Sentier/Route à 1 chaussée,250,164,247.1,False,23,3,114,Ruisseau des Minimes,Permanent,True,-1.9,18,353,True,False,False,,,,0,0,UAa;UAa
+47.48455,3.908,3,Sentier/Sentier/Sentier,256,164,248.2,False,29,5,113,Ruisseau des Minimes,Permanent,True,-2.3,14,100,True,False,True,,,,0,0,UT;UT
+47.48826,3.90986,3,Sentier/Sentier/Sentier,266,52,225.8,False,5,13,30,Ruisseau des Minimes,Permanent,True,-2.1,455,17,False,False,False,,,,1,1,UT;UT
+47.4879,3.91023,4,Route à 1 chaussée/Sentier/Route à 1 chaussée/Chemin,268,62,217.8,False,4,9,11,Ruisseau des Minimes,Permanent,True,-2.0,411,28,True,False,False,,,,1,1,Nt;Nt
+47.48656,3.9035,3,Sentier/Sentier/Sentier,270,265,229.0,False,4,29,82,Ruisseau du Potot,Permanent,True,-1.8,339,306,False,False,False,,,,1,1,UT;UT
+47.48839,3.90424,4,Route à 1 chaussée/Route à 1 chaussée/Escalier/Escalier,279,310,241.6,False,29,12,108,Ruisseau du Potot,Permanent,False,6.8,350,329,False,False,False,,,,1,1,UAa;UAa
+47.48448,3.90874,3,Sentier/Sentier/Route empierrée,283,154,216.1,False,37,24,61,Ruisseau des Minimes,Permanent,True,-1.0,51,72,False,False,False,,,,1,1,UT;UT
+47.48846,3.90411,3,Sentier/Escalier/Sentier,292,310,238.2,False,38,18,95,Ruisseau du Potot,Permanent,False,8.1,363,328,False,False,False,,,,1,1,UT;UT
+47.48397,3.90753,3,Route empierrée/Route empierrée/Sentier,312,174,238.8,False,37,18,104,Ruisseau des Minimes,Permanent,True,-1.3,40,204,False,False,False,,,,1,1,UT;UT
+47.4874,3.91114,4,Route à 1 chaussée/Sentier/Route à 1 chaussée/Sentier,313,77,251.4,True,0,25,93,Ruisseau des Minimes,Permanent,True,-1.9,410,43,True,True,True,,,,1,1,Nt;Nt
+47.4865,3.91132,3,Sentier/Sentier/Sentier,320,95,254.3,True,0,63,125,Ruisseau des Minimes,Permanent,True,-2.1,355,56,True,True,True,,,,1,1,N;N
+47.48689,3.91155,3,Route empierrée/Route empierrée/Sentier,336,88,257.0,True,0,45,142,Ruisseau des Minimes,Permanent,True,-1.9,384,49,True,True,True,89025000AI0325,,,1,1,N;N
+47.48369,3.90694,3,Sentier/Sentier/Sentier,342,182,223.1,False,12,35,133,Ruisseau des Minimes,Permanent,True,-0.3,121,188,False,False,False,,,,1,1,UT;UT
+47.4891,3.91009,3,Route à 1 chaussée/Sentier/Sentier,344,41,245.9,False,80,6,67,Ruisseau des Minimes,Permanent,True,-2.3,550,16,True,False,False,,,,1,1,UT;UT
+47.48918,3.91021,3,Sentier/Sentier/Sentier,356,41,245.6,False,77,3,65,Ruisseau des Minimes,Permanent,True,-2.5,561,17,True,False,False,,,,1,1,UT;UT
+47.48745,3.91191,3,Route empierrée/Route empierrée/Chemin,371,78,258.2,True,0,37,147,Ruisseau des Minimes,Permanent,True,-1.8,447,46,True,True,True,89025000AI0368,,,1,1,N;N
+47.48788,3.91194,3,Route empierrée/Route empierrée/Chemin,386,71,257.4,True,0,62,126,Ruisseau des Minimes,Permanent,True,-1.8,491,44,True,True,True,89025000AI0368,,,1,1,UP;UP
+47.48861,3.91157,3,Sentier/Sentier/Sentier,394,59,247.7,True,0,46,55,Ruisseau des Minimes,Permanent,True,-1.0,540,38,True,False,True,89025000AI0329,,,1,1,Nt;Nt
+47.48743,3.91226,3,Chemin/Chemin/Chemin,396,79,258.9,True,0,25,172,Ruisseau des Minimes,Permanent,True,-1.6,468,49,True,True,True,89025000AI0368,,,0,0,UP;UP
+47.48633,3.91235,4,Route à 1 chaussée/Route empierrée/Route à 1 chaussée/Route empierrée,400,97,257.9,True,0,14,202,Ruisseau des Minimes,Permanent,True,-2.0,399,62,True,True,True,,,,1,1,N;N
+47.48766,3.91228,3,Chemin/Chemin/Chemin,403,76,259.0,False,2,40,162,Ruisseau des Minimes,Permanent,True,-1.7,479,63,True,True,True,89025000AI0368,,,0,0,UP;UP
+47.48821,3.91213,3,Route empierrée/Sentier/Route empierrée,412,67,257.1,True,0,58,115,Ruisseau des Minimes,Permanent,True,-1.5,521,41,True,True,True,,,,0,0,Nt;Nt
+47.48303,3.90663,4,Route à 1 chaussée/Sentier/Route à 1 chaussée/Sentier,417,185,209.0,False,42,13,75,le Cousin,Permanent,True,-1.6,193,194,False,False,False,,,,1,1,UAa;UAa
+47.4829,3.90802,3,Sentier/Sentier/Sentier,435,171,184.2,False,17,10,32,le Cousin,Permanent,False,4.1,148,181,False,False,False,890250000D0280,,,1,1,N;N
+47.48285,3.90763,3,Route empierrée/Route empierrée/Route empierrée,437,175,184.1,False,21,28,36,le Cousin,Permanent,False,3.4,152,190,False,False,False,890250000D0019,,,1,1,N;N
+47.48839,3.91261,3,Route empierrée/Route empierrée/Sentier,453,67,257.7,True,0,55,132,Ruisseau des Minimes,Permanent,True,-1.4,566,44,True,True,True,,,,0,0,UP;UP
+47.4891,3.91263,3,Sentier/Sentier/Sentier,491,58,248.4,True,0,31,53,Ruisseau des Minimes,Permanent,False,1.6,606,46,True,True,True,,,,1,1,Nt;Nt
+47.48438,3.90137,3,Sentier/Sentier/Sentier,505,238,230.4,True,0,94,151,le Cousin,Permanent,True,-3.7,428,258,True,True,False,,,,1,1,N;N
+47.48866,3.91337,4,Route à 1 chaussée/Sentier/Route empierrée/Route à 1 chaussée,517,66,256.5,False,3,40,107,Ruisseau des Minimes,Permanent,True,-0.5,606,57,True,True,True,,,,0,0,Nt;Nt
+47.48908,3.91318,3,Sentier/Sentier/Route empierrée,526,61,252.2,True,0,35,61,Ruisseau des Minimes,Permanent,False,1.3,621,53,True,True,True,89025000AI0080,,,0,0,Nt;Nt
+47.48759,3.90016,3,Sentier/Sentier/Sentier,528,280,258.6,False,49,17,189,Ruisseau du Potot,Permanent,True,-1.6,531,294,True,True,True,,,,0,0,UBa;UBa
+47.48908,3.91325,3,Route empierrée/Sentier/Route empierrée,530,61,252.3,True,0,33,61,Ruisseau des Minimes,Permanent,False,1.6,625,53,True,True,True,,,,0,0,Nt;Nt
+47.48251,3.91039,3,Sentier/Sentier/Sentier,535,152,193.7,False,61,5,93,,Intermittent,True,-2.5,282,135,True,False,False,,,,1,1,UBa;UBa
+47.48957,3.91319,4,Sentier/Route à 1 chaussée/Sentier/Route à 1 chaussée,555,56,230.5,False,6,9,6,Ruisseau des Minimes,Permanent,False,10.5,650,51,False,False,False,,,,0,0,Nt;Nt
+47.48825,3.90001,3,Sentier/Sentier/Sentier,557,287,257.3,False,92,29,208,Ruisseau du Potot,Permanent,True,-1.3,584,301,True,True,True,,,,0,0,UBa;UBa
+47.48865,3.90014,3,Sentier/Sentier/Sentier,562,292,256.3,False,82,21,201,Ruisseau du Potot,Permanent,True,-1.4,640,307,True,True,True,,,,0,0,UBa;UBa
+47.48539,3.89957,3,Sentier/Sentier/Sentier,585,255,261.2,False,16,5,219,Bras le Cousin,Permanent,True,-1.5,594,277,True,True,True,,,,1,1,N;N
+47.48216,3.91114,3,Chemin/Chemin/Chemin,596,149,195.4,False,2,15,34,,Intermittent,True,-2.5,327,135,True,False,False,,,,1,1,UBa;UBa
+47.48233,3.90053,4,Route empierrée/Route à 1 chaussée/Route à 1 chaussée/Sentier,697,225,182.6,False,10,36,76,le Cousin,Permanent,True,-0.7,585,248,False,False,False,,,,1,1,N;N
+47.48895,3.8979,4,Sentier/Route à 1 chaussée/Sentier/Route à 1 chaussée,732,289,256.7,False,148,41,373,Ruisseau du Potot,Permanent,True,-0.9,751,299,True,True,True,,,,0,0,UBa;UBa
+47.48967,3.89819,3,Sentier/Sentier/Sentier,742,296,257.0,False,85,19,354,Ruisseau du Potot,Permanent,True,-1.6,885,308,True,True,True,,,,0,0,UBa;UBa
+47.48152,3.91323,3,Chemin/Chemin/Sentier,743,142,213.7,True,0,97,125,,Intermittent,True,-1.9,541,129,True,False,False,89025000AK0166,,,1,1,N;N
+47.48205,3.91423,3,Sentier/Sentier/Sentier,750,134,224.6,True,0,102,127,,Intermittent,True,-3.0,557,120,True,False,False,890250000C0606,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48428,3.91658,3,Route empierrée/Sentier/Route empierrée,766,111,264.5,False,6,12,247,,Intermittent,True,-2.1,692,94,True,True,True,,,,1,1,N;N
+47.48256,3.89854,3,Sentier/Sentier/Sentier,794,234,181.6,True,0,69,17,le Cousin,Permanent,False,5.6,733,256,False,False,False,890250000E0080,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48072,3.91384,3,Route empierrée/Route empierrée/Route empierrée,842,143,190.1,False,4,34,135,le Cousin,Permanent,False,19.0,773,135,False,False,False,89025000AK0170,,,1,1,Ns1a;Ns1a
+47.4864,3.89579,3,Chemin/Chemin/Chemin,850,267,259.5,True,0,20,241,le Cousin,Permanent,False,0.5,819,276,True,True,True,,,,1,1,UBa;UBa
+47.48601,3.89562,3,Chemin/Sentier/Chemin,866,264,257.3,True,0,65,200,le Cousin,Permanent,False,2.5,829,273,True,False,False,890250000F0160,,,1,1,A;A
+47.48601,3.9186,4,Route à 1 chaussée/Route à 1 chaussée/Sentier/Sentier,871,96,258.2,False,146,9,440,Ruisseau des Minimes,Permanent,True,-1.9,818,78,True,False,False,,,,0,0,UBa;UBa
+47.48189,3.91614,3,Route empierrée/Route empierrée/Sentier,871,128,274.8,False,10,151,260,,Intermittent,True,-2.0,694,115,True,True,True,,,,1,1,A;A
+47.47892,3.90386,3,Route empierrée/Route empierrée/Route empierrée,904,196,258.7,True,0,118,193,,Permanent,True,-1.3,777,196,True,True,True,890250000D0142,,,1,1,N;N
+47.47994,3.91372,4,Route empierrée/Route empierrée/Route empierrée/Route empierrée,907,147,190.6,False,12,13,91,le Cousin,Permanent,False,9.9,711,138,False,False,False,89025000AK0170,,,1,1,Ns1a;Ns1a
+47.48302,3.89634,3,Sentier/Sentier/Sentier,909,243,204.7,True,0,132,92,le Cousin,Permanent,True,-1.3,870,261,False,False,False,890250000E0080,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47949,3.91322,3,Route empierrée/Route empierrée/Route empierrée,930,150,189.6,False,0,24,33,le Cousin,Permanent,False,6.0,725,143,False,False,False,89025000AK0170,,,1,1,Ns1a;Ns1a
+47.48323,3.89588,3,Sentier/Sentier/Sentier,930,245,193.7,True,0,97,84,le Cousin,Permanent,False,6.8,900,262,False,False,False,890250000E0080,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48926,3.89508,3,Route empierrée/Route empierrée/Chemin,944,287,254.9,False,4,45,562,le Cousin,Permanent,False,1.1,956,295,True,True,True,,,,0,0,UBaj;UBaj
+47.48911,3.89429,3,Chemin/Chemin/Route empierrée,997,285,253.9,False,63,103,557,le Cousin,Permanent,False,1.9,1003,292,True,True,False,,,,0,0,UBaj;UBaj
+47.4849,3.8938,3,Chemin/Sentier/Chemin,1020,258,249.4,True,0,190,148,le Cousin,Permanent,False,2.8,1050,274,True,False,False,,,,1,1,N;N
+47.48166,3.89564,3,Chemin/Sentier/Sentier,1030,237,241.5,True,0,177,126,le Cousin,Permanent,True,-0.9,938,242,True,False,False,890250000E0080,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48244,3.89456,4,Sentier/Sentier/Sentier/Sentier,1057,243,179.1,True,0,67,13,le Cousin,Permanent,False,17.3,976,248,False,False,False,890250000E0079,,,1,1,N;N
+47.47776,3.91221,3,Chemin/Sentier/Chemin,1072,159,199.8,True,0,73,101,le Cousin,Permanent,False,3.4,851,155,False,False,False,890250000D0044,,,1,1,A;A
+47.47705,3.90597,3,Route empierrée/Chemin/Chemin,1081,184,271.1,True,0,44,295,le Cousin,Permanent,True,-1.5,904,185,True,True,True,,,,1,1,N;N
+47.47982,3.9174,3,Route empierrée/Route empierrée/Sentier,1094,135,271.7,True,0,178,321,le Cousin,Permanent,True,-0.3,926,126,True,False,False,,,,1,1,A;A
+47.47712,3.90302,3,Route empierrée/Route à 1 chaussée/Route empierrée,1113,196,253.3,False,13,25,108,,Permanent,False,2.3,987,196,True,False,False,,,,1,1,UAa;UAa
+47.47693,3.9042,3,Route empierrée/Route empierrée/Chemin,1113,191,262.0,True,0,45,195,,Permanent,True,-0.1,987,191,True,True,True,,,,1,1,N;N
+47.47889,3.91627,3,Sentier/Sentier/Sentier,1115,142,241.6,True,0,117,199,le Cousin,Permanent,True,-0.9,919,134,True,False,False,890250000C0047,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47658,3.91025,3,Chemin/Sentier/Chemin,1155,168,261.3,True,0,256,231,le Cousin,Permanent,False,0.2,898,169,True,True,True,,,,1,1,A;A
+47.47585,3.90537,3,Chemin/Chemin/Chemin,1218,186,269.3,True,0,91,285,,Permanent,False,1.2,1094,185,True,False,False,890250000D0076,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47868,3.91876,3,Route empierrée/Sentier/Route empierrée,1256,136,275.1,True,0,270,285,le Cousin,Permanent,True,-2.0,1039,129,True,True,False,,Forêt communale d'Avallon,,1,1,N;N
+47.48993,3.92314,3,Route empierrée/Route empierrée/Chemin,1258,74,269.9,False,155,8,251,Ruisseau des Minimes,Permanent,True,-1.5,1329,69,True,True,True,89025000AX0337,,,0,0,UBa;UBa
+47.48794,3.89036,3,Chemin/Route empierrée/Route empierrée,1265,276,245.2,True,0,54,573,le Cousin,Permanent,False,7.9,1249,282,False,False,False,,,,0,0,A;A
+47.48777,3.88954,3,Route empierrée/Chemin/Route empierrée,1324,275,243.8,False,27,116,587,le Cousin,Permanent,False,8.3,1306,280,False,False,False,,,,0,0,A;A
+47.49573,3.9192,3,Route empierrée/Route empierrée/Route empierrée,1348,43,270.8,False,276,37,414,Ruisseau des Minimes,Permanent,True,-1.5,1506,35,True,True,True,,,,0,0,UE2;UE2
+47.47794,3.89464,3,Sentier/Sentier/Sentier,1355,224,243.6,True,0,192,396,le Cousin,Permanent,False,4.7,1245,226,False,False,False,890250000E0078,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47723,3.9185,3,Sentier/Sentier/Sentier,1363,141,238.4,True,0,209,125,le Cousin,Permanent,False,11.1,1173,133,False,False,False,890250000C0050,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49576,3.91947,3,Route empierrée/Route empierrée/Route empierrée,1365,43,270.9,False,274,26,408,Ruisseau des Minimes,Permanent,True,-1.5,1522,36,True,True,True,89025000AY0064,,,0,0,UE2;UE2
+47.48801,3.88872,3,Route empierrée/Route empierrée/Chemin,1388,276,241.4,False,92,170,568,le Cousin,Permanent,False,9.4,1372,281,False,False,False,,,,0,0,A;A
+47.49617,3.91931,3,Route empierrée/Route empierrée/Route empierrée,1390,41,270.9,False,228,13,446,,Intermittent,True,-1.2,1552,35,True,True,True,89025000AY0064,,,0,0,UE2;UE2
+47.4759,3.91653,3,Chemin/Chemin/Chemin,1400,149,195.7,True,0,126,40,la Grenetière,Permanent,True,-2.4,1124,145,True,False,False,,,,1,1,N;N
+47.4965,3.91925,3,Route empierrée/Route empierrée/Route empierrée,1415,40,270.4,False,191,43,409,,Intermittent,True,-0.8,1583,34,True,True,True,89025000AY0064,,,0,0,UE2;UE2
+47.49617,3.91987,3,Route empierrée/Route empierrée/Route empierrée,1418,43,271.3,False,233,3,430,Ruisseau des Minimes,Permanent,True,-1.1,1576,36,True,True,True,89025000AY0064,,,0,0,UE2;UE2
+47.48148,3.92441,3,Route empierrée/Route empierrée/Sentier,1429,114,289.6,True,0,328,497,le Cousin,Permanent,True,-1.6,1369,107,True,True,True,,,,1,0,N;N
+47.4838,3.9257,4,Sentier/Route empierrée/Route empierrée/Route empierrée,1439,103,291.6,True,0,156,759,le Cousin,Permanent,True,-1.6,1450,98,True,True,True,,,,1,1,N;N
+47.49654,3.91998,3,Route empierrée/Route empierrée/Route empierrée,1455,42,270.6,False,195,24,417,,Intermittent,True,-0.3,1618,36,True,True,True,89025000AY0064,,,0,0,UE2;UE2
+47.47709,3.92054,3,Sentier/Sentier/Sentier,1476,137,250.2,True,0,144,169,le Cousin,Permanent,False,22.1,1309,130,False,False,False,890250000C0050,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49728,3.91917,3,Route empierrée/Route empierrée/Route empierrée,1479,38,267.3,False,104,66,323,,Intermittent,False,1.2,1596,36,True,False,False,89025000AY0040,,,0,0,UE2;UE2
+47.47834,3.92288,3,Route empierrée/Sentier/Route empierrée,1512,128,277.7,True,0,310,174,le Cousin,Permanent,False,6.6,1469,124,False,False,False,,,,1,1,N;N
+47.47852,3.92317,3,Route empierrée/Sentier/Route empierrée,1517,127,280.1,True,0,325,183,le Cousin,Permanent,False,5.2,1476,123,False,False,False,,,,1,1,A;A
+47.4837,3.92677,3,Route empierrée/Sentier/Route empierrée,1520,103,293.7,True,0,229,761,le Cousin,Permanent,True,-1.4,1524,98,True,True,True,890250000C0082,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49806,3.91896,4,Route à 1 chaussée/Route empierrée/Route à 1 chaussée/Chemin,1539,35,263.4,False,16,24,235,,Intermittent,False,3.7,1658,34,False,False,False,,,,0,0,A;A
+47.47673,3.89261,3,Sentier/Sentier/Sentier,1557,224,254.1,True,0,376,478,le Cousin,Permanent,True,-1.7,1442,233,True,True,False,890250000E0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.4792,3.92452,3,Sentier/Sentier/Sentier,1557,123,284.2,True,0,310,244,le Cousin,Permanent,False,3.1,1525,118,False,False,False,890250000C0080,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47962,3.92529,3,Sentier/Sentier/Sentier,1583,120,289.4,True,0,328,296,le Cousin,Permanent,True,-0.1,1556,116,True,False,False,890250000C0080,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47902,3.88917,3,Sentier/Sentier/Sentier,1599,237,234.8,True,0,582,221,le Cousin,Permanent,False,3.6,1507,241,False,False,False,890250000E0023,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47389,3.89713,3,Chemin/Route empierrée/Route empierrée,1613,208,271.1,True,0,292,362,,Permanent,True,-1.8,1432,214,True,True,True,890250000E0062,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47569,3.89292,3,Route empierrée/Sentier/Route empierrée,1626,221,254.5,True,0,416,595,le Cousin,Permanent,True,-1.8,1488,228,True,True,False,890250000E0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48093,3.92694,3,Sentier/Sentier/Sentier,1629,113,296.2,True,0,457,470,le Cousin,Permanent,True,-1.5,1528,106,True,True,True,890250000C0081,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47396,3.89648,3,Route empierrée/Route empierrée/Chemin,1629,209,271.3,True,0,331,402,,Permanent,True,-1.7,1448,215,True,True,True,,,,1,1,A;A
+47.47414,3.89575,3,Route empierrée/Route empierrée/Sentier,1640,211,269.4,True,0,373,445,,Permanent,True,-1.6,1464,217,True,True,True,890250000E0069,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47592,3.89208,3,Route empierrée/Route empierrée/Sentier,1650,223,258.3,True,0,453,563,le Cousin,Permanent,True,-1.8,1515,232,True,True,True,890250000E0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48758,3.9293,3,Sentier/Sentier/Sentier,1674,87,289.4,True,0,60,741,,Intermittent,False,0.4,1719,83,True,True,True,890250000C0084,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47369,3.89589,3,Chemin/Sentier/Sentier,1678,210,271.7,True,0,384,455,,Permanent,True,-1.6,1504,217,True,True,True,890250000E0069,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48269,3.92859,3,Route empierrée/Route empierrée/Sentier,1680,106,298.7,True,0,404,671,le Cousin,Permanent,True,-1.4,1678,101,True,True,True,890250000C0082,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48924,3.88499,3,Route empierrée/Route empierrée/Chemin,1684,279,232.0,False,250,461,522,le Cousin,Permanent,False,11.7,1675,284,True,False,False,,,,0,0,A;A
+47.48148,3.92807,3,Sentier/Sentier/Sentier,1684,110,298.7,True,0,463,558,le Cousin,Permanent,True,-1.5,1573,103,True,True,True,890250000C0081,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48722,3.92955,3,Sentier/Sentier/Sentier,1691,88,290.5,True,0,100,709,,Intermittent,False,1.0,1733,84,True,True,True,890250000C0084,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48913,3.88486,3,Chemin/Sentier/Chemin,1692,279,231.5,False,235,468,507,le Cousin,Permanent,False,12.0,1682,283,True,False,False,,,,0,0,A;A
+47.48938,3.88491,3,Route empierrée/Route empierrée/Chemin,1693,280,231.8,False,254,471,535,le Cousin,Permanent,False,11.5,1685,284,True,False,False,,,,0,0,A;A
+47.47653,3.8899,4,Route empierrée/Chemin/Chemin/Sentier,1721,229,261.7,True,0,575,500,le Cousin,Permanent,True,-1.7,1611,238,True,True,True,890250000E0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47843,3.92639,3,Sentier/Sentier/Sentier,1722,123,272.6,True,0,180,201,le Cousin,Permanent,False,14.9,1690,118,False,False,False,890250000C0067,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.4852,3.88427,3,Sentier/Sentier/Sentier,1725,264,221.4,True,0,337,114,le Cousin,Permanent,False,22.6,1682,268,False,False,False,890250000F0222,,,1,1,N;N
+47.47669,3.88947,4,Chemin/Sentier/Sentier/Chemin,1734,230,260.9,True,0,601,480,le Cousin,Permanent,True,-1.9,1631,232,True,True,True,890250000E0023,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.49637,3.88882,3,Route empierrée/Route empierrée/Chemin,1738,308,236.9,False,1,68,320,Ruisseau de Grenouille,Intermittent,False,6.7,1790,312,True,False,False,,,,1,0,N;N
+47.49657,3.88868,3,Chemin/Chemin/Chemin,1760,308,237.1,True,0,67,304,Ruisseau de Grenouille,Intermittent,False,6.4,1812,312,True,False,False,890250000F0246,,,1,0,N;N
+47.47904,3.92767,4,Sentier/Sentier/Sentier/Sentier,1771,119,295.0,True,0,248,312,le Cousin,Permanent,True,-1.1,1746,115,True,True,False,890250000C0079,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48947,3.93032,4,Sentier/Sentier/Route à 1 chaussée/Route à 1 chaussée,1773,80,286.0,False,75,16,643,Ruisseau des Minimes,Permanent,True,-1.0,1831,77,True,True,True,,,,0,0,UBa;UBa
+47.48201,3.92966,3,Route empierrée/Sentier/Sentier,1778,107,299.4,True,0,513,562,le Cousin,Permanent,False,0.5,1779,103,True,False,False,890250000C0082,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.4814,3.88481,3,Sentier/Route empierrée/Sentier,1778,250,171.7,False,12,575,18,le Cousin,Permanent,False,24.7,1770,260,False,False,False,890250000E0016,,,1,1,N;N
+47.47237,3.89609,3,Chemin/Sentier/Sentier,1799,207,276.9,True,0,440,525,,Permanent,True,-1.5,1615,212,True,True,True,890250000E0067,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48334,3.93053,5,Sentier/Sentier/Sentier/Sentier/Sentier,1804,102,296.2,True,0,507,585,,Intermittent,False,2.8,1816,98,False,False,False,890250000C0084,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47639,3.88858,3,Chemin/Chemin/Sentier,1807,230,263.5,True,0,675,512,le Cousin,Permanent,True,-1.8,1703,238,True,True,True,890250000E0024,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48066,3.92944,3,Sentier/Sentier/Sentier,1813,112,296.8,True,0,453,483,le Cousin,Permanent,False,2.4,1804,108,False,False,False,890250000C0079,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49672,3.88777,3,Chemin/Chemin/Chemin,1824,307,236.1,True,0,46,332,Ruisseau de Grenouille,Intermittent,False,6.7,1874,311,True,False,False,890250000F0246,,,1,0,N;N
+47.48749,3.93134,4,Sentier/Sentier/Sentier/Sentier,1827,88,290.7,True,0,56,597,,Intermittent,False,2.5,1870,84,True,False,True,890250000C0086,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.49513,3.92813,3,Route empierrée/Chemin/Route empierrée,1835,60,267.6,False,109,97,300,Ruisseau des Minimes,Permanent,True,-1.6,1928,57,True,True,True,890250000B0010,,,0,0,N;N
+47.47797,3.9279,3,Sentier/Sentier/Sentier,1845,122,275.2,True,0,134,193,le Cousin,Permanent,False,13.7,1814,118,False,False,False,890250000C0068,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49725,3.88799,3,Chemin/Chemin/Chemin,1847,309,236.5,True,0,106,278,Ruisseau de Grenouille,Intermittent,False,6.0,1901,312,True,False,False,890250000F0246,,,1,0,N;N
+47.48463,3.88271,3,Sentier/Sentier/Sentier,1848,263,167.9,True,0,233,14,le Cousin,Permanent,False,61.5,1803,266,False,False,False,890250000E0018,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47177,3.89636,4,Chemin/Chemin/Sentier/Chemin,1849,206,278.9,True,0,439,558,,Permanent,True,-1.5,1687,208,True,True,True,890250000E0065,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48182,3.88355,3,Sentier/Sentier/Sentier,1853,253,170.1,True,0,479,19,le Cousin,Permanent,False,41.8,1841,261,False,False,False,890250000E0017,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48161,3.93052,4,Sentier/Sentier/Sentier/Sentier,1854,108,296.7,True,0,509,483,le Cousin,Permanent,False,4.8,1853,104,False,False,False,890250000C0079,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47027,3.91101,4,Chemin/Route empierrée/Sentier/Sentier,1855,171,266.2,True,0,402,210,Ru des Grosses Mouilles,Permanent,False,6.0,1625,170,True,True,True,890250000D0263,Forêt communale d'Avallon,,1,1,N;N
+47.47183,3.89591,4,Chemin/Chemin/Chemin/Chemin,1859,207,278.1,True,0,469,576,,Permanent,True,-1.5,1698,209,True,True,True,890250000E0066,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47921,3.885,3,Chemin/Chemin/Sentier,1860,243,245.6,True,0,781,183,le Cousin,Permanent,True,-2.6,1778,249,True,False,False,890250000E0023,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48454,3.88252,3,Sentier/Sentier/Sentier,1864,262,170.8,True,0,223,31,le Cousin,Permanent,False,58.8,1818,266,False,False,False,890250000E0018,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.50175,3.91879,4,Route à 1 chaussée/Chemin/Chemin/Route à 1 chaussée,1881,28,254.1,False,124,310,161,Ruisseau du Potot,Intermittent,False,7.3,2004,27,False,False,False,,,,1,0,A;A
+47.48389,3.93184,3,Sentier/Sentier/Sentier,1890,100,293.0,True,0,410,481,,Intermittent,False,5.9,1907,96,False,False,False,890250000C0085,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.50189,3.91876,4,Chemin/Route empierrée/Route empierrée/Chemin,1893,28,253.9,False,112,324,147,Ruisseau du Potot,Intermittent,False,7.2,2017,27,False,False,False,,,,1,0,A;A
+47.49558,3.92876,3,Route à 1 chaussée/Route empierrée/Route empierrée,1901,59,266.2,False,165,69,263,Ruisseau des Minimes,Permanent,True,-0.4,1997,56,True,True,True,890250000B0989,,,0,0,UE5;UE5
+47.48473,3.88197,3,Sentier/Sentier/Sentier,1902,263,169.2,True,0,177,18,le Cousin,Permanent,False,58.4,1857,267,False,False,False,890250000E0018,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.50386,3.91083,3,Chemin/Route empierrée/Route empierrée,1916,8,250.0,False,123,195,65,Ruisseau du Potot,Intermittent,False,2.6,2042,9,True,True,True,,,,1,0,A;A
+47.50364,3.91294,3,Chemin/Route empierrée/Route empierrée,1922,13,248.8,False,131,313,44,Ruisseau du Potot,Intermittent,False,7.2,2097,12,False,False,False,,,,1,0,A;A
+47.47658,3.92776,3,Route empierrée/Route empierrée/Route empierrée,1923,126,197.4,False,23,5,53,le Cousin,Permanent,False,69.2,1776,120,False,False,False,890250000C0158,,,1,1,N;N
+47.4779,3.92907,3,Sentier/Sentier/Sentier,1925,121,275.1,True,0,158,176,le Cousin,Permanent,False,14.8,1896,117,False,False,False,890250000C0068,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.50243,3.89603,4,Chemin/Route à 1 chaussée/Route à 1 chaussée/Chemin,1926,334,234.2,False,340,209,513,Ruisseau de Grenouille,Intermittent,False,5.3,2022,337,True,False,False,,,,1,0,N;N
+47.48321,3.93227,5,Sentier/Sentier/Sentier/Sentier/Sentier,1935,102,291.9,True,0,455,457,,Intermittent,False,8.8,1948,98,False,False,False,890250000C0085,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47216,3.89294,4,Chemin/Chemin/Sentier/Sentier,1938,213,268.5,True,0,661,523,Ruisseau d'Aillon,Permanent,True,-0.5,1818,214,True,True,True,890250000E0071,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.4798,3.88342,3,Sentier/Chemin/Chemin,1941,247,243.4,True,0,667,180,le Cousin,Permanent,True,-2.1,1894,253,True,False,False,890250000E0019,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,0,N;N
+47.49674,3.88587,3,Route empierrée/Route empierrée/Route empierrée,1942,305,233.9,False,3,30,439,Ruisseau de Grenouille,Intermittent,False,8.1,1986,308,True,False,False,890250000F0244,,,1,0,N;N
+47.48082,3.93161,3,Sentier/Sentier/Sentier,1960,110,288.4,True,0,414,366,le Cousin,Permanent,False,13.2,1955,106,False,False,False,890250000C0079,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48464,3.93323,3,Sentier/Sentier/Sentier,1981,97,288.0,True,0,287,380,,Intermittent,False,10.3,2004,93,False,False,False,890250000C0086,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.49618,3.92952,3,Route empierrée/Chemin/Route empierrée,1985,58,268.0,False,144,93,232,Ruisseau des Minimes,Permanent,True,-1.6,2079,56,True,True,True,,,,0,0,N;N
+47.484,3.93334,4,Sentier/Sentier/Sentier/Sentier,1999,99,289.8,True,0,351,368,,Intermittent,False,9.8,2018,95,False,False,False,890250000C0078,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47938,3.93155,4,Sentier/Sentier/Sentier/Sentier,2015,114,264.0,True,0,364,301,le Cousin,Permanent,False,32.5,2000,110,False,False,False,890250000C0071,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48073,3.93236,3,Sentier/Sentier/Sentier,2016,109,288.1,True,0,357,314,le Cousin,Permanent,False,14.3,2012,106,False,False,False,890250000C0079,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.4865,3.93402,3,Sentier/Sentier/Sentier,2027,91,284.1,True,0,79,369,,Intermittent,False,12.6,2063,87,False,False,False,890250000C0086,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48337,3.93359,3,Sentier/Sentier/Sentier,2029,101,287.8,True,0,354,356,,Intermittent,False,12.8,2044,97,False,False,False,890250000C0078,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48297,3.93348,3,Sentier/Sentier/Sentier,2030,102,287.4,True,0,377,371,,Intermittent,False,14.0,2042,98,False,False,False,890250000C0078,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48029,3.9324,3,Sentier/Sentier/Sentier,2036,111,283.4,True,0,354,284,le Cousin,Permanent,False,18.0,1943,105,False,False,False,890250000C0079,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47613,3.88472,3,Chemin/Chemin/Chemin,2055,235,265.5,True,0,962,402,Ruisseau d'Aillon,Permanent,True,-0.3,1959,237,True,True,True,890250000E0027,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48687,3.93452,5,Route à 1 chaussée/Chemin/Route à 1 chaussée/Sentier/Sentier,2064,90,280.1,False,6,23,353,,Intermittent,False,15.2,2102,86,False,False,False,,,,0,0,N;N
+47.47263,3.8892,4,Sentier/Sentier/Sentier/Sentier,2067,221,273.8,True,0,853,357,Ruisseau d'Aillon,Permanent,True,-1.6,1928,227,True,True,True,890250000E0072,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47931,3.9323,4,Sentier/Sentier/Sentier/Sentier,2070,114,266.6,True,0,340,245,le Cousin,Permanent,False,30.5,2056,110,False,False,False,890250000C0071,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47611,3.88446,3,Chemin/Chemin/Sentier,2072,235,265.0,True,0,982,384,Ruisseau d'Aillon,Permanent,False,0.3,1976,238,True,False,False,890250000E0027,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.4783,3.9318,3,Sentier/Sentier/Sentier,2083,117,243.2,True,0,247,224,le Cousin,Permanent,False,49.5,1967,111,False,False,False,890250000C0071,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48674,3.87938,3,Sentier/Sentier/Sentier,2084,270,200.4,True,0,123,137,le Cousin,Permanent,False,27.8,2053,273,False,False,False,,,,1,1,N;N
+47.4704,3.89332,4,Chemin/Chemin/Sentier/Sentier,2090,210,275.2,True,0,691,414,Ruisseau d'Aillon,Permanent,False,1.0,1968,211,True,False,False,,Forêt communale d'Avallon,,0,0,N;N
+47.47629,3.88391,4,Chemin/Chemin/Sentier/Sentier,2095,236,263.5,True,0,952,340,Ruisseau d'Aillon,Permanent,False,1.3,2001,239,True,False,False,890250000E0020,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47759,3.93149,4,Sentier/Sentier/Sentier/Sentier,2100,119,235.3,True,0,194,146,le Cousin,Permanent,False,51.8,1976,114,False,False,False,890250000C0071,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47606,3.88394,3,Sentier/Sentier/Sentier,2108,236,264.1,True,0,959,345,Ruisseau d'Aillon,Permanent,False,1.1,2013,238,True,False,False,890250000E0027,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48572,3.93519,3,Sentier/Sentier/Sentier,2117,93,271.1,True,0,149,253,,Intermittent,False,23.3,2148,90,False,False,False,890250000C0078,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47936,3.93309,3,Sentier/Sentier/Sentier,2122,113,272.8,True,0,327,192,le Cousin,Permanent,False,26.1,2110,109,False,False,False,890250000C0074,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48094,3.93404,4,Sentier/Sentier/Sentier/Sentier,2129,108,289.9,True,0,234,229,le Cousin,Permanent,False,14.9,2128,104,False,False,False,890250000C0074,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48103,3.88005,5,Chemin/Chemin/Chemin/Chemin/Sentier,2131,253,240.2,True,0,471,287,Ruisseau d'Aillon,Permanent,True,-1.8,2116,259,True,False,False,890250000E0031,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.46744,3.91178,4,Route empierrée/Sentier/Sentier/Route empierrée,2173,171,294.3,True,0,85,296,Ru des Grosses Mouilles,Intermittent,True,-1.8,2001,170,True,True,True,,Forêt communale d'Avallon,,1,1,N;N
+47.49934,3.92946,3,Route à 1 chaussée/Route empierrée/Route empierrée,2186,50,263.1,False,116,41,13,Ruisseau des Minimes,Permanent,False,0.9,2321,46,True,False,False,,,,0,0,UE2;UE2
+47.47273,3.92754,4,Chemin/Chemin/Chemin/Chemin,2190,135,229.9,True,0,323,359,le Cousin,Permanent,False,28.3,2024,131,False,False,False,890250000C0189,,,1,1,N;N
+47.48008,3.93448,3,Sentier/Sentier/Sentier,2191,110,279.1,True,0,202,143,le Cousin,Permanent,False,23.0,2185,107,False,False,False,890250000C0074,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48385,3.93606,3,Sentier/Sentier/Sentier,2204,98,272.5,True,0,161,165,,Intermittent,False,25.1,2223,95,False,False,False,890250000C0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47799,3.88056,3,Chemin/Chemin/Chemin,2220,244,245.3,True,0,689,164,Ruisseau d'Aillon,Permanent,False,6.5,2138,246,False,False,False,890250000E0020,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.49848,3.93109,3,Route empierrée/Route empierrée/Sentier,2225,54,268.8,False,10,6,167,Ruisseau des Minimes,Permanent,True,-1.5,2347,49,True,False,False,,,,0,0,UE2;UE2
+47.46785,3.89721,3,Chemin/Chemin/Chemin,2226,199,287.7,True,0,310,441,Ru des Grosses Mouilles,Permanent,False,0.1,2101,200,True,True,True,890250000E0065,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.46997,3.92329,3,Route empierrée/Route à 1 chaussée/Route empierrée,2228,147,276.8,True,0,18,309,la Grenetière,Permanent,True,-1.7,1955,144,True,True,True,890250000C0353,,,1,1,N;N
+47.47313,3.88525,4,Chemin/Chemin/Chemin/Chemin,2233,227,271.0,True,0,1053,208,Ruisseau d'Aillon,Permanent,True,-0.1,2127,229,True,True,True,890250000E0075,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47011,3.92388,3,Route empierrée/Route empierrée/Route empierrée,2239,146,276.5,False,38,5,356,la Grenetière,Permanent,True,-1.8,1968,143,True,True,True,890250000C0353,,,1,1,N;N
+47.47017,3.92432,3,Route empierrée/Chemin/Chemin,2252,145,272.4,False,26,15,390,la Grenetière,Permanent,True,-1.4,2175,142,True,True,False,890250000C0350,,,1,1,N;N
+47.49766,3.9325,4,Route empierrée/Chemin/Route empierrée/Route empierrée,2262,58,274.2,False,133,139,306,Ruisseau des Minimes,Permanent,True,-0.9,2357,56,True,True,True,,,,0,0,A;A
+47.4822,3.93668,4,Sentier/Sentier/Sentier/Sentier,2283,103,274.9,True,0,151,132,,Intermittent,False,26.6,2293,100,False,False,False,890250000C0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49898,3.93186,3,Route empierrée/Route empierrée/Sentier,2304,54,268.3,False,85,68,183,Ruisseau des Minimes,Permanent,False,0.2,2421,49,True,False,False,,,,0,0,A;A
+47.47582,3.88094,3,Chemin/Sentier/Sentier,2312,238,252.7,True,0,745,129,Ruisseau d'Aillon,Permanent,False,8.9,2221,240,False,False,False,890250000E0027,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.4706,3.92662,3,Chemin/Sentier/Chemin,2319,141,241.8,True,0,162,562,le Cousin,Permanent,False,7.9,2249,138,False,False,False,890250000C0184,,,1,1,N;N
+47.4862,3.8762,3,Sentier/Chemin/Sentier,2324,268,165.3,True,0,222,33,le Cousin,Permanent,False,44.6,2289,271,False,False,False,890250000E0034,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48206,3.93723,3,Sentier/Sentier/Sentier,2327,103,273.5,True,0,114,95,,Intermittent,False,28.0,2337,100,False,False,False,890250000C0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.47581,3.88048,3,Sentier/Sentier/Sentier,2341,239,247.5,True,0,712,99,Ruisseau d'Aillon,Permanent,False,12.6,2251,241,False,False,False,890250000E0029,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.48499,3.87606,3,Chemin/Chemin/Chemin,2342,265,212.8,True,0,233,148,Ruisseau d'Aillon,Permanent,False,19.9,2301,268,False,False,False,890250000E0033,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.48191,3.93746,3,Sentier/Sentier/Sentier,2348,103,269.0,True,0,103,85,,Intermittent,False,31.5,2357,100,False,False,False,890250000C0077,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.50757,3.91364,3,Chemin/Sentier/Sentier,2360,12,256.3,True,0,152,392,Ruisseau du Potot,Intermittent,False,1.8,2486,12,True,True,True,891590000C0239,,,0,0,N;N
+47.47654,3.87925,3,Sentier/Sentier/Sentier,2381,242,213.4,True,0,602,8,Ruisseau d'Aillon,Permanent,False,37.2,2295,244,False,False,False,,Forêt communale d'Avallon,,0,0,N;N
+47.50296,3.92804,3,Route empierrée/Route empierrée/Route empierrée,2390,41,266.6,False,295,106,325,Ruisseau des Minimes,Permanent,False,7.6,2504,40,True,False,False,890250000A0188,,,0,0,N;N
+47.4841,3.93885,3,Chemin/Sentier/Chemin,2408,97,251.7,True,0,60,39,,Intermittent,False,40.3,2430,94,False,False,False,890250000B0501,,,0,0,N;N
+47.46834,3.88997,4,Chemin/Chemin/Sentier/Sentier,2416,212,264.9,True,0,708,81,Ruisseau d'Aillon,Permanent,False,11.2,2240,216,False,False,False,890250000E0073,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47043,3.88566,3,Sentier/Sentier/Sentier,2426,222,250.7,True,0,1102,4,Ruisseau d'Aillon,Permanent,False,20.7,2313,223,False,False,False,890250000E0075,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47567,3.87915,3,Sentier/Sentier/Sentier,2436,240,219.5,True,0,622,6,Ruisseau d'Aillon,Permanent,False,33.9,2346,242,False,False,False,892030000C0028,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.4651,3.91241,4,Route empierrée/Sentier/Sentier/Route empierrée,2437,171,302.7,True,0,162,340,Ru des Grosses Mouilles,Intermittent,True,-1.3,2324,169,True,True,True,,Forêt communale d'Avallon,,0,0,N;N
+47.48652,3.87452,3,Sentier/Sentier/Sentier,2449,269,161.9,True,0,353,14,Ruisseau d'Aillon,Intermittent,False,43.0,2417,272,False,False,False,890250000E0033,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.49168,3.87504,3,Chemin/Chemin/Chemin,2471,283,210.4,True,0,116,555,le Cousin,Permanent,False,14.4,2468,286,False,False,False,,,,0,0,A;A
+47.46992,3.8856,3,Sentier/Sentier/Sentier,2471,221,251.2,True,0,1069,33,Ruisseau d'Aillon,Permanent,False,20.5,2358,222,False,False,False,892030000C0039,Forêt communale de Pontaubert;Forêt Communale de Pontaubert,,0,0,N;N
+47.47041,3.88475,3,Sentier/Sentier/Sentier,2473,223,257.2,True,0,1153,54,Ruisseau d'Aillon,Permanent,False,14.4,2361,224,False,False,False,892030000C0039,Forêt communale de Pontaubert;Forêt Communale de Pontaubert,,0,0,N;N
+47.46797,3.88934,4,Chemin/Sentier/Chemin/Sentier,2476,213,258.5,True,0,715,20,Ruisseau d'Aillon,Permanent,False,17.2,2355,214,False,False,False,890250000E0074,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.50281,3.88369,3,Route empierrée/Route empierrée/Chemin,2503,315,216.5,False,230,34,153,Ruisseau de Grenouille,Intermittent,False,11.4,2568,318,True,False,False,,,,1,0,A;A
+47.47203,3.88111,3,Sentier/Sentier/Sentier,2548,230,238.7,True,0,961,11,Ruisseau d'Aillon,Permanent,False,27.2,2445,232,False,False,False,,Forêt communale de Pontaubert;Forêt Communale de Pontaubert,,0,0,N;N
+47.48229,3.94038,3,Sentier/Chemin/Chemin,2554,101,258.8,True,0,85,104,,Intermittent,False,37.9,2567,98,False,False,False,890250000B1007,Forêt communale d'Avallon;Forêt Communale d'Avallon,,1,1,N;N
+47.46661,3.89016,3,Sentier/Sentier/Sentier,2573,210,262.1,True,0,574,24,Ruisseau d'Aillon,Permanent,False,13.8,2451,210,False,False,False,890250000E0189,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.47633,3.93763,3,Chemin/Sentier/Chemin,2574,117,235.0,True,0,284,110,le Cousin,Permanent,False,51.6,2456,112,False,False,False,892350000E0147,Forêt sectionale de Meluzien;Forêt Sectionale de Meluzien,,1,1,N;N
+47.50318,3.88277,3,Chemin/Chemin/Chemin,2580,315,213.2,False,166,55,137,,Permanent,False,12.7,2644,317,True,False,False,893060000A0116,,,1,0,A;A
+47.47063,3.88211,3,Sentier/Sentier/Sentier,2595,226,268.6,True,0,1121,141,Ruisseau d'Aillon,Permanent,False,3.6,2488,228,True,False,False,892030000C0036,Forêt communale de Pontaubert;Forêt Communale de Pontaubert,,0,0,N;N
+47.46722,3.88813,3,Chemin/Chemin/Sentier,2596,213,265.6,True,0,738,97,Ruisseau d'Aillon,Permanent,False,11.0,2476,214,False,False,False,892030000C0041,,,0,0,N;N
+47.4886,3.87267,3,Sentier/Sentier/Sentier,2597,274,186.6,True,0,138,201,Ruisseau d'Aillon,Permanent,False,27.4,2575,277,False,False,False,893060000B0151,,,1,1,N;N
+47.47615,3.87618,3,Chemin/Chemin/Sentier,2606,243,246.7,True,0,396,219,Ruisseau d'Aillon,Permanent,False,5.9,2522,245,True,False,False,,Forêt communale de Pontaubert;Forêt Communale de Pontaubert,,0,0,N;N
+47.5003,3.93546,3,Route empierrée/Chemin/Route empierrée,2610,55,268.6,False,174,146,51,,Intermittent,False,4.6,2729,51,False,False,False,,,,0,0,A;A
+47.46327,3.90536,3,Route empierrée/Chemin/Chemin,2611,183,292.0,True,0,505,212,Ru des Grosses Mouilles,Intermittent,True,-1.0,2488,182,True,True,True,890250000D0235,Forêt communale d'Avallon;Forêt Communale d'Avallon,,0,0,N;N
+47.4804,3.87342,3,Chemin/Sentier/Chemin,2628,254,228.8,True,0,305,192,Ruisseau d'Aillon,Permanent,False,2.8,2565,257,True,False,False,,,,0,0,N;N
+47.47039,3.88144,3,Sentier/Sentier/Sentier,2650,227,269.1,True,0,1105,191,Ruisseau d'Aillon,Permanent,False,3.4,2543,228,True,False,False,892030000C0035,Forêt communale de Pontaubert;Forêt Communale de Pontaubert,,0,0,N;N
+47.50833,3.8916,4,Chemin/Route à 1 chaussée/Route à 1 chaussée/Route empierrée,2660,334,222.9,False,119,619,878,,Permanent,False,6.1,2756,336,True,False,False,,,,1,0,A;A
+47.49045,3.87191,3,Route empierrée/Route empierrée/Chemin,2677,279,205.4,False,63,23,370,le Cousin,Permanent,False,15.5,2665,281,False,False,False,,,,0,0,N;N
+47.47936,3.87312,3,Chemin/Chemin/Chemin,2684,252,231.6,False,3,204,255,Ruisseau d'Aillon,Permanent,False,3.8,2616,254,True,False,False,894330000C0286,,,1,0,N;N
+47.4628,3.91304,4,Sentier/Sentier/Route empierrée/Route empierrée,2697,170,308.4,True,0,422,324,Ru des Grosses Mouilles,Intermittent,True,-1.4,2572,169,True,True,True,,Forêt communale d'Avallon,,0,0,N;N
