@@ -320,17 +320,47 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 ![Enluminure 7](images/enluminures/enluminure_07_r4_gauche_moulin_harold_1066.jpg)
 
-**Pour situer.** « L'enchanteur » est **Merlin**, qui prédit ici les croisades (« le Sépulcre court un grand danger »). Le pape **Urbain II** prêche la première croisade au concile de **Clermont** en 1095 ; l'enluminure le montre avec la date MXCV sur la mitre. Les « 4 C » sont quatre hauts lieux de l'Église de ce temps : **Clermont** (le concile), **Cluny** (grande abbaye bénédictine fondée en 910), **Cîteaux** (fondée en 1098, mère de l'ordre cistercien) et **Clairvaux** (fondée en 1115 par saint Bernard, qui soutint les Templiers). Le « champ de bataille » est **Hastings**, où Guillaume le Conquérant bat le roi Harold en 1066 (MLXVI sur l'enluminure) ; la ville de **Battle** et son abbaye occupent le site. La **Sainte-Chapelle**, sur l'île de la Cité à Paris, fut bâtie par Saint Louis vers 1245 pour abriter la couronne d'épines du Christ.
+**Pour situer.** « L'enchanteur » est **Merlin**, qui prédit ici les croisades (« le Sépulcre court un grand danger »). Le pape **Urbain II** prêche la première croisade au concile de **Clermont** en 1095. Les « 4 C » sont quatre hauts lieux de l'Église de ce temps :
 
-**La clé.** Les trois clochers peints derrière le plateau ont été identifiés un à un à Cluny (la Tour des Fromages, le clocher de Notre-Dame, le clocher de l'Horloge de l'abbatiale), ce qui fixe la série. Clermont → Cluny → Cîteaux → Clairvaux, reliés dans l'ordre : **341 km**.
+- **Clermont** : le concile ;
+- **Cluny** : grande abbaye bénédictine fondée en 910, dont Urbain II avait été prieur ;
+- **Cîteaux** : fondée en 1098, mère de l'ordre cistercien ;
+- **Clairvaux** : fondée en 1115 par saint Bernard, qui donna leur règle aux Templiers, les « pauvres chevaliers » du texte.
+
+Le « champ de bataille » est **Hastings**, où Guillaume le Conquérant bat le roi Harold en 1066 (MLXVI sur l'enluminure) ; la ville de **Battle** et son abbaye occupent le site. La **Sainte-Chapelle**, sur l'île de la Cité à Paris, fut bâtie par Saint Louis vers 1245 pour abriter la couronne d'épines du Christ.
+
+**La clé.** Chaque C est donné par un élément différent de l'énigme.
+
+**Clermont, par le prélat et le discours.** Le prélat porte une mitre marquée **MXCV** (1095) et des **clés** à la ceinture, l'attribut du pape : c'est Urbain II. Le discours de Merlin reprend son appel du concile de Clermont (27 novembre 1095) : « Le Sépulcre court un grand danger », « porter la guerre très loin de vos terres ». Un pape de 1095 qui appelle à la guerre pour le Sépulcre, c'est Clermont.
+
+**Cluny, par les clochers.** Les trois clochers peints derrière le plateau ont été identifiés un à un à Cluny : la Tour des Fromages, le clocher de Notre-Dame et le clocher de l'Horloge de l'abbatiale.
 
 ![Clochers de Cluny](images/clochers_comparaison_cluny.jpg)
 
-**Le résultat.** Depuis la Tour de Londres (la « tour-Krak » de l'énigme 2), en passant par Battle (à 0,4 km de la droite), 341 km mènent à la **Sainte-Chapelle** (341,9 km, écart 0,15 %). Le « e » de « très Sainte » est voulu : il désigne la Sainte-Chapelle.
+**Clairvaux, par le plateau de jeu.** « Commencera le Père, et finiront les cieux » : on écrit le début du Pater en latin, *PATER NOSTER QUI ES IN CAELIS*, qui commence par le Père et finit par les cieux. Ce sont **24 lettres**, une par intersection du plateau, posées dans l'ordre de lecture : ligne par ligne, de gauche à droite et de haut en bas. Le titre (*Libera nos a malo*) et le mot hébreu **אמן** (« Amen ») peint sur le toit sont la fin de la même prière.
+
+- Les sept pions rouges couvrent **A, R, U, C, A, L, I**.
+- On ajoute le jeton rouge « **5** », V en chiffres romains, et le « **10** » du centre, X.
+- On obtient l'anagramme exacte de **CLAIRVAUX**, sans lettre de reste, comme l'annonce l'auteur (« l'anagramme vous permet de correctement identifier le lieu », FAQ04-189).
+- Pour cet ordre de pose, la probabilité d'un tel résultat par hasard est de 1,7 sur 100 000.
+
+![Le plateau de l'enluminure 7](images/e6_plateau_clairvaux.jpg)
+
+*Le plateau relevé intersection par intersection, avec la lettre du Pater posée sur chacune. Les lettres rouges, plus le 5 (V) et le 10 (X), donnent CLAIRVAUX. Les pions bleus (P, T, E, R, T, I, E) et le jeton bleu T ne forment aucun lieu ; leur rôle n'est pas éclairci.*
+
+**Cîteaux, abbaye-mère de Clairvaux.** Rien dans l'enluminure ne le montre directement. Mais l'anagramme identifie « le lieu, et pas que » (FAQ04-189) : Clairvaux, mais aussi saint Bernard, venu de Cîteaux pour fonder Clairvaux, troisième fille de Cîteaux. C'est aussi le seul lieu notable en C qui ferme la chaîne à la bonne longueur. Sur 345 abbayes, cathédrales et villes en C testées, seuls Cîteaux et une banlieue de Dijon conviennent à 1 % près. Les candidats voisins par le thème ratent tous : Champmol −1,3 %, Châtillon-sur-Seine −1,7 %, Charlieu −2,5 %, Grande-Chartreuse +60 %.
+
+L'ordre évident, sans aller-retour, va du sud au nord et suit la chronologie (1095, 1098, 1115) : **Clermont → Cluny → Cîteaux → Clairvaux, 341,4 km**.
+
+![Les 4 C](images/carte_e6_quatre_c.jpg)
+
+*Carte E6 — Les 4 C reliés une à une. Clermont → Cluny : 141,7 km, cap 58,5°. Cluny → Cîteaux : 84,0 km, cap 23,1°. Cîteaux → Clairvaux : 115,7 km, cap 348,7°. Total : 341,43 km, contre 341,95 km de la Tour de Londres à la Sainte-Chapelle (écart −0,15 %). Caps géodésiques au départ de chaque segment, comptés depuis le nord.*
+
+**Le résultat.** Depuis la Tour de Londres (la « tour-Krak » de l'énigme 2), en passant par Battle (à 0,4 km de la droite), 341 km mènent à la **Sainte-Chapelle** (341,95 km, écart 0,15 %). Le « e » de « très Sainte » est voulu : il désigne la Sainte-Chapelle.
 
 **Ce qu'on garde.** Le lieu (point de départ des énigmes 7 et 8) et la **distance de 341 km**, reparcourue en 9. Curiosité : les quatre C sont sur un même cercle à 1 km près (centre près de Sancerre, rayon 176,5 km).
 
-**Confiance : 90 %.**
+**Confiance : 4 C 95 % (pris seuls : Clairvaux 98 %, Cluny 95 %, Clermont 90 %, Cîteaux 85 %) ; Sainte-Chapelle 90 %.**
 
 <div class="pb"></div>
 
@@ -751,7 +781,7 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 
 ## V.1 Solide, fragile, inconnu
 
-- **Solide** : les lieux des énigmes 1 à 6 (85 à 95 %), parce que les décodages produisent des mots exacts (TROIA NOVA, TINTAGEL, STANENGES, CARNAC) et que les distances tombent à moins de 1 %. Le vecteur roche → coffre est fiable à ± 6 m une fois la roche vue.
+- **Solide** : les lieux des énigmes 1 à 6 (85 à 95 %), parce que les décodages produisent des mots exacts (TROIA NOVA, TINTAGEL, STANENGES, CARNAC, CLAIRVAUX) et que les distances tombent à moins de 1 %. Le vecteur roche → coffre est fiable à ± 6 m une fois la roche vue.
 - **Fragile** : les maillons 7 à 11. Le calcul 666 → Payns (40 %), le narrateur (65 %), Montsalvage = Saint-Palais (50 %), et surtout l'angle de l'énigme 11, mesuré et non calculé. Et l'énigme 4, dont les lieux sont sûrs mais dont rien n'est réutilisé de façon nécessaire : la neige, les quillons et l'enluminure n'ont donné que des confirmations (rapports A49, A50).
 - **Inconnu** : la bonne clairière (quatre candidats sur le même versant), la grande roche et la souche, qu'il faut voir sur place.
 

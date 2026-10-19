@@ -2,7 +2,8 @@ import math, sys, io, urllib.request, urllib.parse, time
 from PIL import Image, ImageDraw, ImageFont
 from geographiclib.geodesic import Geodesic
 G=Geodesic.WGS84
-OUT='/Users/nbrown/code/personnal/exkalibur_fable/solutions/images/'
+import os
+OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','images')+'/'
 FONT='/System/Library/Fonts/Supplemental/Arial.ttf'; FONTB='/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 def F(s,b=False): return ImageFont.truetype(FONTB if b else FONT,s)
 def tilexy(lat,lon,z):
@@ -280,5 +281,42 @@ def traversee():
     m.d.rectangle([ox-4,oy-4,ox+W+4,oy+H+4],fill='black'); m.im.paste(inset,(ox,oy))
     m.legend([(C['e11'],"E11  ultime traversée : Saint-Palais → Avalon"),(C['e1'],"E1  lame de l'épée (contrôle de Saint-Palais)")],30,70,22,620)
     m.scale(100); m.save('carte_e11_ultime_traversee.jpg',"E11 — l'ultime traversée")
+
+def quatre_c():
+    # E6 : les 4 C reliés une à une, distances et caps de chaque segment, longueur totale
+    m=Map(carto,9,45.45,48.55,2.45,6.2,256)
+    names=[('clermont','Clermont'),('cluny','Cluny'),('citeaux','Cîteaux'),('clairvaux','Clairvaux')]
+    how={'clermont':'mitre MXCV, appel de 1095','cluny':'les trois clochers','citeaux':'abbaye-mère de Clairvaux','clairvaux':'le plateau : CLAIRVAUX'}
+    off={'clermont':(-60,22),'cluny':(-250,18),'citeaux':(18,-6),'clairvaux':(18,-40)}
+    pts=[P[k] for k,_ in names]
+    m.line(pts,C['e6'],8)
+    rows=[]; tot=0
+    for i,((ka,na),(kb,nb)) in enumerate(zip(names,names[1:])):
+        g=G.Inverse(*P[ka],*P[kb]); km=g['s12']/1000; tot+=km; az=g['azi1']%360
+        rows.append((f'{na} → {nb}',f'{km:.1f} km'.replace('.',','),f'{az:.1f}°'.replace('.',',')))
+        mid=G.Direct(*P[ka],g['azi1'],g['s12']/2); x,y=m.px(mid['lat2'],mid['lon2'])
+        # flèche au milieu du segment
+        a2=math.radians(G.Direct(*P[ka],g['azi1'],g['s12']/2)['azi2'])
+        dx,dy=math.sin(a2),-math.cos(a2)
+        m.d.polygon([(x+dx*18,y+dy*18),(x-dx*10+dy*12,y-dy*10-dx*12),(x-dx*10-dy*12,y-dy*10+dx*12)],fill=C['e6'])
+        lab=f'{rows[-1][1]}  ·  cap {rows[-1][2]}'
+        lx={0:-40,1:26,2:26}[i]; ly={0:26,1:-20,2:-14}[i]
+        m.text(x+lx,y+ly,lab,26,C['e6'],True)
+    for n,(k,nm) in enumerate(names):
+        dx,dy=off[k]
+        m.mark(*P[k],f'{n+1}. {nm}','black',11,30,dx,dy,bold=True)
+        x,y=m.px(*P[k]); m.text(x+dx,y+dy+34,how[k],22,'#333333')
+    # tableau
+    x0,y0=40,90; w=640; h=48
+    m.d.rectangle([x0,y0,x0+w,y0+h*(len(rows)+3)+20],fill='white',outline='black',width=2)
+    m.text(x0+14,y0+10,'Segment',24,'black',True); m.text(x0+370,y0+10,'Distance',24,'black',True); m.text(x0+515,y0+10,'Cap',24,'black',True)
+    for i,(a,b,c) in enumerate(rows):
+        yy=y0+10+h*(i+1); m.text(x0+14,yy,a,24); m.text(x0+370,yy,b,24); m.text(x0+515,yy,c,24)
+    yy=y0+10+h*(len(rows)+1); m.d.line([(x0+10,yy-6),(x0+w-10,yy-6)],fill='black',width=2)
+    m.text(x0+14,yy,'Total',26,C['e6'],True); m.text(x0+370,yy,f'{tot:.2f} km'.replace('.',','),26,C['e6'],True)
+    g=G.Inverse(*P['tourlondres'],*P['stechapelle']); ref=g['s12']/1000
+    m.text(x0+14,yy+h,f'Tour de Londres → Sainte-Chapelle : {ref:.2f} km'.replace('.',','),22,'#333333')
+    m.text(x0+14,yy+h+28,f'écart {100*(tot-ref)/ref:+.2f} %   (caps : depuis le nord, au départ)'.replace('.',','),20,'#333333')
+    m.scale(50); m.save('carte_e6_quatre_c.jpg','E6 — les 4 C, reliés une à une')
 
 for fn in sys.argv[1:]: globals()[fn]()

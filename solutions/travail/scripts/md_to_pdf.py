@@ -21,6 +21,8 @@ img[alt^="Enluminure"] { max-height: 118mm; }
 img[alt="Enluminure 9"] { max-height: 90mm; }
 img[alt^="Clochers"] { max-height: 55mm; }
 img[alt="Enluminure 7"] { max-height: 100mm; }
+img[alt^="Le plateau"] { max-height: 86mm; }
+img[alt="Les 4 C"] { max-height: 136mm; }
 h3 + p, h3 + ul { page-break-before: avoid; }
 """
 doc=f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><base href="{base}"><title>{title}</title><style>{css}</style></head><body>{html}</body></html>'
