@@ -530,7 +530,10 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **Ce qu'on garde.** « La même distance » de l'énigme 11. Et la numérotation officielle des cercles (1 à 5, puis 11), qui sert à lire les chiffres 1, 3, 5 et « ? » de l'enluminure 11 (« ? » = 11).
 
-**Confiance : 65 %.**
+**Confiance : 80 %** (65 % auparavant, relevée le 19 octobre 2026).
+
+- *Ce qui la porte.* SCOTLAND est vérifié sur les inscriptions du vitrail de Chartres (95 %). L'anagramme ROMAMOR + C + IEH = MACHRIE MOOR est exacte et unique : un solveur passé sur 93 554 noms de lieux britanniques et irlandais n'a trouvé aucune autre décomposition de ce type, ce qui valide d'un coup les trois morceaux au lieu de les noter séparément. Le reste du texte colle : Arran est plein sud, les cercles entourent le « siège de Fingal », roi légendaire, au milieu de cairns funéraires. Enfin, l'énigme 11 confirme la distance : 193,1 km × π tombe sur le château Bayard à 0,02 % (environ 4 % de chances par hasard).
+- *Ce qui la limite.* ROMAMOR a été trouvé en partant de la réponse. Le « 10e père » donne C (Châlons) dans le texte français de la Règle du Temple, mais M (Meaux) dans le texte latin, avec lequel rien ne fonctionne (risque d'environ 20 %). Castle Stalker reste un château concurrent (environ 20 %).
 
 <div class="pb"></div>
 
