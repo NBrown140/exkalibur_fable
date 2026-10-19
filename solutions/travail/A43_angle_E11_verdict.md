@@ -28,3 +28,4 @@ Avec Bayard fixé a priori (« le dernier chevalier ») et 62 capitales × 19 mu
 - **A45** (web, forums, dépôts, interviews) : aucune dérivation publique ; seul guuigs traite d'E11 (« angle ouvert ») ; le Discord est fermé.
 - **A46** (enluminure 11 lue comme schéma) : pas de cercle gradué, pas d'échelle ; ~65 mesures au niveau du hasard ; le « cercle » de la FAQ vient de Winchester ou de Machrie Moor, pas du dessin.
 - Piste restante réelle : positions exactes (grille NR) des cercles de Machrie Moor, pour voir si l'angle entre deux cercles vaut 65°.
+- **A47** (Machrie Moor, positions Canmore/HES des 11 monuments, 10 615 essais d'angles aux sommets, caps, alignements solaires/lunaires, Eilean Donan) : rien au-dessus du hasard ; les seules directions signifiantes du site sont 48° et 176,2°/356,4°. Cette piste est close.
