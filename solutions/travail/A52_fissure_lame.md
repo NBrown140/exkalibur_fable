@@ -270,7 +270,7 @@ Un IC d'au moins 95 sur une cible désignée d'avance (le Rebouchet, la ligne d'
 
 ### 9.4 L'horizon du rempart sur 360°
 
-Avec l'accord de l'utilisateur, l'horizon a été recalculé tout autour du chemin de rempart (45,42977 N, 6,03118 E), au pas de 1°, sur le MNT européen 25 m interrogé sur opentopodata.org : 11 161 points (31 distances de 50 m à 50 km par azimut), 112 requêtes, observateur à 2 m, courbure et réfraction corrigées (`a52_horizon360.py`, profil `A52_horizon360.json`). Il redonne exactement le profil d'A50 sur 90-164° (écart nul). L'horizon monte à 15,4° vers 123° (la crête du Rebouchet), retombe vers 0° au sud-sud-ouest (vallée de l'Isère vers Grenoble, 210-215°) et au nord-ouest (330-335°), et remonte à 10,7° vers 270° (Chartreuse).
+Avec l'accord de l'utilisateur, l'horizon a été recalculé tout autour du chemin de rempart (45,42977 N, 6,03118 E), au pas de 1°, sur le MNT européen 25 m interrogé sur opentopodata.org : 11 161 points (31 distances de 50 m à 50 km par azimut), 112 requêtes, observateur à 2 m, courbure et réfraction corrigées (`a52_horizon360.py`, profil `A52_horizon360.json`). Il redonne exactement le profil d'A50 sur 90-164° (écart nul). L'horizon monte à 15,4° vers 123° (la crête du Rebouchet), retombe vers 0° au sud-ouest (vallée du Grésivaudan vers Grenoble, 210-215°) et au nord-nord-ouest (330-335°, vers Chambéry), et remonte à 10,7° vers 270° (Chartreuse).
 
 `a52_horizon_coherence.py` couche la fissure (écart à la corde, déroulé le long de la corde ou le long du tracé, dans les deux sens, à l'endroit ou à l'envers) et la corrèle à toutes les fenêtres d'horizon de 15° à 360° (3 601 fenêtres, départ tous les degrés).
 
