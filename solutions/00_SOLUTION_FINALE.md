@@ -351,11 +351,11 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **La clé.** « Evad.Ecfv » sont les initiales de la légende latine de la scène : *Et venerunt ad Dol, et Conan fuga vertit* (« et ils vinrent à Dol, et Conan prit la fuite ») ; la scène suivante porte le mot **REDNES**, Rennes. L'enluminure 6 reproduit la motte de Rennes telle que la tapisserie la dessine.
 
-**Le résultat.** Depuis « le lieu très saint » (la Sainte-Chapelle), la droite vers Rennes, prolongée, traverse Brocéliande (Paimpont à 1 km) et finit à **Lorient** (« l'Orient »). Elle est parallèle à la première garde et perpendiculaire à la lame : c'est bien la garde de l'épée, déplacée.
+**Le résultat.** Depuis « le lieu très saint » (la Sainte-Chapelle), la droite vers Rennes, prolongée, traverse Brocéliande (Paimpont à 1 km) et finit à **Lorient** (« l'Orient »). Elle est parallèle à la première garde et perpendiculaire à la lame : c'est bien la garde de l'épée, déplacée. Limite : l'auteur dit que c'est l'énigme qui envoie le plus souvent sur de fausses pistes ; le contrôle par l'énigme 9 (Chartres à 0,03 % de la distance) rassure.
 
 **Ce qu'on garde.** « La garde », que l'énigme 9 croise avec « le royaume ».
 
-**Confiance : 78 %.** L'auteur dit que c'est l'énigme qui envoie le plus souvent sur de fausses pistes ; le contrôle par l'énigme 9 (Chartres à 0,04 %) rassure.
+**Confiance : 78 %.**
 
 ![Carte détail](images/carte_02_detail_manche_bretagne_paris.jpg)
 
@@ -431,7 +431,7 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **Ce qu'on garde.** Le nom de la zone finale, obtenu sans l'énigme 11 et sans dépendre de la précision du calcul 666 : Lincoln et le prénom Hugues suffisent. C'est le premier des trois chemins vers Avalon (partie III).
 
-**Confiance : Lincoln 90 %, Hugues d'Avalon 95 % comme fait historique ; calcul 666 → Payns 40 %** (le point tombe à 1,06 % de la droite, juste au-dessus de la tolérance de 1 %, et le même nombre compté en coudées désigne mieux Clairvaux).
+**Confiance : Lincoln 90 %, Hugues d'Avalon 95 % comme fait historique ; calcul 666 → Payns 40 %.**
 
 <div class="pb"></div>
 
@@ -463,10 +463,10 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **La clé.**
 
-- **Le narrateur.** Il a servi le roi (Arthur), « un millénaire a passé » : il écrit vers 1500-1550, avant la chute de la flèche de Lincoln (1548). Chevalier « sans reproche », mort face à une trahison qu'il veut réparer : **Bayard** (rapports A1 et A32, dix-huit candidats testés). Le fait qu'il soit né à côté d'Avalon n'est volontairement **pas** compté parmi les arguments : sinon le « deuxième chemin vers Avalon » ci-dessous tournerait en rond.
+- **Le narrateur.** Il a servi le roi (Arthur), « un millénaire a passé » : il écrit vers 1500-1550, avant la chute de la flèche de Lincoln (1548). Chevalier « sans reproche », mort face à une trahison qu'il veut réparer : **Bayard** (rapports A1 et A32, dix-huit candidats testés). Le fait qu'il soit né à côté d'Avalon n'est volontairement **pas** compté parmi les arguments : sinon le « deuxième chemin vers Avalon » ci-dessous tournerait en rond. Limite : la FAQ 8 laisse entendre que le « dernier chevalier » de l'énigme 11 et le narrateur pourraient être deux personnes.
 - **Le prix de la trahison et sa couleur** : les trente deniers et le **jaune** de Judas (le personnage sans auréole, vêtu de jaune et de bleu, de l'enluminure 8). Après la trahison de Bourbon, le bourreau barbouilla d'ocre jaune les portes de son hôtel parisien.
 - **Le jour de honte** est le Vendredi saint, jour de la trahison, lu à trois niveaux : Judas, Mordred à Camlann, la trahison de Bourbon. **Le jour de gloire** est une date de la vie de Bayard : Mézières (27 septembre 1521) ou sa mort (30 avril 1524).
-- **La géométrie.** La garde (énigme 7) et le royaume (énigme 5) se croisent en forêt de **Camors** (Morbihan). De là, on reparcourt les 341 km des 4 C vers l'est : la cathédrale de **Chartres** (340,3 km), cinquième C, dont le labyrinthe orne la lettrine de l'énigme.
+- **La géométrie.** La garde (énigme 7) et le royaume (énigme 5) se croisent en forêt de **Camors** (Morbihan). De là, on reparcourt les 341 km des 4 C vers l'est : la cathédrale de **Chartres** (340,3 km), cinquième C, dont le labyrinthe orne la lettrine de l'énigme. Chartres est aussi désigné par deux indices indépendants de cette géométrie : la lettrine en labyrinthe, et l'énigme suivante, dont la nappe copie le vitrail du Zodiaque de Chartres. Chambord, à la même distance mais moins précis (0,33 % contre 0,03 %), n'a aucun de ces appuis. Limite : le vitrail de Chartres est le plus célèbre vitrail du zodiaque de France, et le zodiaque est un fil de toute la chasse ; l'auteur a pu le choisir pour ce thème, indépendamment de l'énigme 9.
 
 **Le résultat.** Chartres (48.4478 N, 1.4875 E), et le narrateur Bayard.
 
@@ -481,7 +481,7 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
   C'est le **deuxième chemin vers Avalon** (partie III). Sa solidité dépend entièrement de l'identification du narrateur (65 %), qui doit tenir sans l'argument « né près d'Avalon ».
 
-**Confiance : Bayard 65 %, Chartres 75 % (Chambord, à la même distance, 10 %), Camors 60 %.** Chartres est porté par trois indices distincts : la géométrie (0,03 % de la distance), la lettrine en labyrinthe, et l'énigme suivante, dont la nappe copie le vitrail du Zodiaque de Chartres (identifié en comparant l'image au vitrail, sans passer par la géométrie). Chambord n'a aucun de ces appuis. Réserve : le vitrail de Chartres est le plus célèbre vitrail du zodiaque de France, et le zodiaque est un fil de toute la chasse ; l'auteur a pu le choisir pour ce thème, indépendamment de l'énigme 9. Réserve : la FAQ 8 laisse entendre que le « dernier chevalier » et le narrateur pourraient être deux personnes.
+**Confiance : Bayard 65 %, Chartres 75 % (Chambord 10 %), Camors 60 %.**
 
 <div class="pb"></div>
 
@@ -512,7 +512,7 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 - **La nappe donne SCOTLAND, en quatre temps.**
   1. *Le modèle.* L'énigme 9 vient de mener à Chartres. La nappe bleue de l'enluminure copie justement un vitrail de cette cathédrale : le **vitrail du Zodiaque et des travaux des mois de la cathédrale de Chartres** (baie 28a, XIIIe siècle). Ce vitrail aligne des médaillons ronds en deux colonnes et des quadrilobes au centre : d'un côté les **douze mois** (chacun illustré par le travail des champs du mois), de l'autre les **douze signes** du zodiaque. Sur la nappe, ces colonnes sont couchées à l'horizontale : deux rangées de médaillons ronds et une rangée de quadrilobes entre elles.
   2. *Les intrus.* En comparant la nappe au vitrail, on constate que huit médaillons ne montrent plus leur image d'origine. À la place d'un **mois**, l'auteur a peint un **sablier** (le temps qui passe) ; à la place d'un **signe**, une **étoile**.
-  3. *Ce qui manque.* On note ce que chaque intrus remplace. Les sabliers occupent les cases d'**A**vril, d'**O**ctobre, de **N**ovembre et de **D**écembre ; les étoiles celles du **T**aureau, du **C**ancer, du **L**ion et du **S**agittaire.
+  3. *Ce qui manque.* On note ce que chaque intrus remplace. Les sabliers occupent les cases d'**A**vril, d'**O**ctobre, de **N**ovembre et de **D**écembre ; les étoiles celles du **T**aureau, du **C**ancer, du **L**ion et du **S**agittaire. Ces huit cases ont été vérifiées sur les inscriptions latines du vitrail.
   4. *Les initiales.* A, O, N, D, T, C, L, S : ces huit lettres sont l'anagramme exacte de **SCOTLAND**, l'Écosse (le mot est le même en français, en latin et en anglais, FAQ02-282). L'auteur appelle cela la « réponse intermédiaire » de la nappe (FAQ07-213) : elle donne le pays où chercher le château.
 
 ![La nappe de l'enluminure 5, annotée](images/enluminure_05_nappe_annotee.jpg)
@@ -523,17 +523,14 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 *Le modèle : le vitrail du Zodiaque et des travaux des mois de la cathédrale de Chartres (baie 28a), couché vers la droite pour le comparer à la nappe. Son sommet en ogive correspond au bout arrondi de la nappe ; la rangée du haut porte les mois, celle du bas les signes, et chaque quadrilobe du milieu associe un mois et un signe. Les cercles marquent les médaillons qu'occupent, sur la nappe, les sabliers (rouge) et les étoiles (jaune). Les noms sont lus sur les inscriptions du vitrail : APRILIS, NOVEMBER, DECEMBER, OCTOBER (avec le Scorpion, dans le même quadrilobe ; le sablier remplace le mois), IUNIUS et LEO (le Lion, dans le même quadrilobe ; l'étoile remplace le signe), TAURUS, CANCER, SAGITTARIUS. Photo : Michelet-密是力, Wikimedia Commons, domaine public.*
 
-- La bannière FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan** : le « château de la gardienne de lumière ».
-- On assemble trois morceaux : **ROMAMOR** (Rome et Amour, « nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple, lue en français « à la lettre ») + **IEH** (les trois premières lettres d'*Iehova*). Ces onze lettres forment exactement l'anagramme **MACHRIE MOOR**.
+- La bannière FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan** : le « château de la gardienne de lumière ». Limite : Castle Stalker, autre château écossais sur un îlot, reste un candidat (environ 20 %).
+- On assemble trois morceaux : **ROMAMOR** (Rome et Amour, « nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple, lue en français « à la lettre ») + **IEH** (les trois premières lettres d'*Iehova*). Ces onze lettres forment exactement l'anagramme **MACHRIE MOOR**. La décomposition est unique : un solveur passé sur 93 554 noms de lieux britanniques et irlandais n'en trouve aucune autre de ce type. Limites : ROMAMOR a été trouvé en partant de la réponse ; et le « 10e père » donne C (Châlons) dans le texte français de la Règle du Temple, mais M (Meaux) dans le texte latin, avec lequel rien ne fonctionne (risque d'environ 20 %).
 
-**Le résultat.** Les cercles de Machrie Moor « entourent le roi » sur « l'île au sud ». Eilean Donan → Machrie Moor : **193,1 km**.
+**Le résultat.** Les cercles de Machrie Moor « entourent le roi » sur « l'île au sud ». Eilean Donan → Machrie Moor : **193,1 km**. L'énigme 11 confirme cette distance : 193,1 km × π tombe sur le château Bayard à 0,02 % (environ 4 % de chances par hasard).
 
 **Ce qu'on garde.** « La même distance » de l'énigme 11. Et la numérotation officielle des cercles (1 à 5, puis 11), qui sert à lire les chiffres 1, 3, 5 et « ? » de l'enluminure 11 (« ? » = 11).
 
-**Confiance : 80 %** (65 % auparavant, relevée le 19 octobre 2026).
-
-- *Ce qui la porte.* SCOTLAND est vérifié sur les inscriptions du vitrail de Chartres (95 %). L'anagramme ROMAMOR + C + IEH = MACHRIE MOOR est exacte et unique : un solveur passé sur 93 554 noms de lieux britanniques et irlandais n'a trouvé aucune autre décomposition de ce type, ce qui valide d'un coup les trois morceaux au lieu de les noter séparément. Le reste du texte colle : Arran est plein sud, les cercles entourent le « siège de Fingal », roi légendaire, au milieu de cairns funéraires. Enfin, l'énigme 11 confirme la distance : 193,1 km × π tombe sur le château Bayard à 0,02 % (environ 4 % de chances par hasard).
-- *Ce qui la limite.* ROMAMOR a été trouvé en partant de la réponse. Le « 10e père » donne C (Châlons) dans le texte français de la Règle du Temple, mais M (Meaux) dans le texte latin, avec lequel rien ne fonctionne (risque d'environ 20 %). Castle Stalker reste un château concurrent (environ 20 %).
+**Confiance : 80 %.**
 
 <div class="pb"></div>
 
@@ -561,9 +558,9 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **La clé.**
 
-- **Montsalvage = Saint-Palais** (« le palais »). Trois appuis : l'indice officiel « son écu se dresse à dextre du cheval » (sur la carte, un écu rouge se dresse à côté du cheval noir qui porte une chaîne d'or, et le lion tient une émeraude : les trois éléments des armes de Navarre, à recomposer) ; les 39 maillons d'or dispersés sur toute la planche, qui sont cette même chaîne ; et la lame de l'énigme 1, qui passe à 0,2 km de la ville.
+- **Montsalvage = Saint-Palais** (« le palais »). Trois appuis : l'indice officiel « son écu se dresse à dextre du cheval » (sur la carte, un écu rouge se dresse à côté du cheval noir qui porte une chaîne d'or, et le lion tient une émeraude : les trois éléments des armes de Navarre, à recomposer) ; les 39 maillons d'or dispersés sur toute la planche, qui sont cette même chaîne ; et la lame de l'énigme 1, qui passe à 0,2 km de la ville. Limites : les trois résolutions menées sans connaître l'arrivée ont choisi Winchester (voir plus bas), et Saint-Palais vient du dépôt communautaire guuigs, pas d'une découverte indépendante.
 - **« 1F fois très parfaitement » = × π**, rappel de la table « parfaitement ronde, à la décimale près » de l'énigme 5. 193,1 km × π = **606,7 km**. Les autres lectures du symbole (16, 31, 1,6, φ) sortent de la carte ou ne mènent nulle part.
-- **L'angle du dernier chevalier.** Depuis Saint-Palais, le **château Bayard**, maison natale du narrateur, est à 606,6 km au cap 65°, soit 0,02 % de la distance attendue. La droite, prolongée « très finement » de 1,1 km, atteint la **tour d'Avalon**. L'auteur confirme que le lieu du dernier chevalier sert à « confirmer la méthode de décryptage de l'angle ». Le dernier chevalier lui-même est « un mythe » (FAQ07-222) : la lecture la plus cohérente est Ogier le Danois, emmené à Avalon par Morgane ; Bayard, « le dernier des chevaliers », en est la lecture historique.
+- **L'angle du dernier chevalier.** Depuis Saint-Palais, le **château Bayard**, maison natale du narrateur, est à 606,6 km au cap 65°, soit 0,02 % de la distance attendue. La droite, prolongée « très finement » de 1,1 km, atteint la **tour d'Avalon**. L'auteur confirme que le lieu du dernier chevalier sert à « confirmer la méthode de décryptage de l'angle ». Le dernier chevalier lui-même est « un mythe » (FAQ07-222) : la lecture la plus cohérente est Ogier le Danois, emmené à Avalon par Morgane ; Bayard, « le dernier des chevaliers », en est la lecture historique. Limite : comme l'angle est choisi parce qu'il touche Bayard, l'écart de 0,02 % ne prouve que la distance (193,1 km × π), pas l'angle.
 
 **Le résultat.** La **tour d'Avalon**, « chemin de rempart » de l'énigme 12. Sur la traversée, on passe à 0,4 km du monastère de la **Grande-Chartreuse**, sixième et dernier C (Cluny, Cîteaux, Clairvaux, Chartreuse ; Hugues d'Avalon y fut moine ; 60 %).
 
@@ -576,7 +573,7 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 - *Le symbole « 1F' ».* Il se lit le plus naturellement **ιϚʹ = 16** en numération grecque (Vitruve appelle 16 « le nombre très parfait »). Mais 16 × 193,4 km sort de la carte ; restent une traversée de 12 km (193,4 ÷ 16) ou une rose de 16 secteurs de 22,5° (67,5° = trois secteurs, valeur de l'arrivée sur une carte en projection de Mercator).
 - *Lancelot et Avallon (Yonne).* Lancelot (valet de trèfle, siège 2 de la Table) est le « dernier chevalier » le plus cohérent avec « un mythe », « un jeu de cartes » et l'ermite de l'enluminure 11. Son siège (27,4°-41,0°) vise **Avallon (Yonne)** à 38,1° et 601,7 km (−0,96 %), ville à remparts dont les armes (une tour d'argent sur fond bleu) sont peintes sur la carte du jeu. Monument possible : la Tour de l'Horloge (1456 ; 47,48677 N, 3,90708 E) ; rempart possible : la promenade de la Petite Porte. Mais le terrain d'Avallon ne satisfait pas l'énigme 12 : un seul carrefour candidat, hors de l'anneau des dix stades et à peine visible des remparts ; roches cachées ; vallée en site classé, Natura 2000 et ZNIEFF, ce que la FAQ 8 exclut (rapport A41, 5 %). Le blason d'Avallon est donc, soit la fausse piste d'homonymie annoncée par l'auteur (FAQ03-093), soit un élément non encore lu.
 
-**Confiance : Saint-Palais 50 %, π 70 %, arrivée à Avalon par cette énigme 50 % ; calcul de l'angle < 10 %.** Les trois résolutions aveugles ont choisi Winchester, et Saint-Palais vient du dépôt communautaire guuigs, pas d'une découverte indépendante. Comme l'angle est choisi parce qu'il touche Bayard, l'écart de 0,02 % ne prouve que la distance (193,1 km × π).
+**Confiance : Saint-Palais 50 %, π 70 %, arrivée à Avalon par cette énigme 50 % ; calcul de l'angle < 10 %.**
 
 <div class="pb"></div>
 
