@@ -22,3 +22,9 @@ Avec Bayard fixé a priori (« le dernier chevalier ») et 62 capitales × 19 mu
 
 ## Pistes neuves non tranchées
 - Frontière Perceval/Lyonel sur la Table de Winchester (25 secteurs de 14,4°, roi au nord centré) : 64,8°, soit −0,2° de 65° ; contredit par la FAQ 8 (« aucun lien avec la Table »), donc <5 %.
+
+## Addendum (19 oct., 2e passe : trois enquêtes indépendantes, toutes négatives)
+- **A44** (angles entre 31 points validés, ~15 300 essais) : 184 coïncidences pour ~175 attendues par hasard ; < 2 % que l'angle vienne d'une séparation entre points validés.
+- **A45** (web, forums, dépôts, interviews) : aucune dérivation publique ; seul guuigs traite d'E11 (« angle ouvert ») ; le Discord est fermé.
+- **A46** (enluminure 11 lue comme schéma) : pas de cercle gradué, pas d'échelle ; ~65 mesures au niveau du hasard ; le « cercle » de la FAQ vient de Winchester ou de Machrie Moor, pas du dessin.
+- Piste restante réelle : positions exactes (grille NR) des cercles de Machrie Moor, pour voir si l'angle entre deux cercles vaut 65°.
