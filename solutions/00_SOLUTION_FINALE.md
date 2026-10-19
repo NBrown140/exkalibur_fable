@@ -775,7 +775,7 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 - Le nombre total de maillons d'or (39) et le nombre « compte-les » de l'énigme 10, que l'auteur dit utiles ailleurs.
 - L'étoile et l'arc-en-ciel du ciel de l'enluminure 9, hors de la table des planètes.
 - Le rôle du calice entre les pattes des dragons (« crucial en fin de chasse », selon l'auteur) ; la face cachée de l'épée réelle n'a pas été vue.
-- La fissure de la lame peinte (« la fissure vous donne un élément », FAQ 8). Testée en détail (rapport A52) : ce n'est **ni un tracé ni un cap**. Sa forme, relevée au pixel près sur une photo haute définition, ne ressemble ni à l'itinéraire de l'énigme 12 construit au LiDAR, ni au ruisseau du Rebouchet, ni aux ruisseaux et chemins autour de la tour, ni à l'Isère ou aux 151 autres fleuves et rivières testés (France et pays de la carte), ni aux côtes de la carte, ni à la ligne d'horizon du rempart sur 360° : chaque fois, des fissures fabriquées au hasard avec la même sinuosité font aussi bien. Une recherche plus fine, sur une photo plus nette et une numérisation relue au pixel, limitée aux eaux et côtes voisines des 27 lieux de la chasse, ne trouve aucun accord précis : le meilleur s'écarte de 1,3 % de la longueur, quand une copie redessinée serait retrouvée à 0,5-1 %. L'auteur dit d'ailleurs qu'elle aurait pu être ailleurs sur la lame et tournée de 180°. La lecture la plus cohérente, non prouvée (25 %), est littéraire : une épée fêlée, sur la face où les dragons tiennent la coupe, c'est l'**épée brisée du Graal** de Chrétien de Troyes et de ses continuateurs, ressoudée mais restée marquée. Dans le même épisode, le Roi Pêcheur, qui pêche sur une rivière, envoie Perceval monter par une gorge « qui fend la roche ». Conséquence pratique au mieux : vérifier sur place si la grande roche est fendue.
+- La fissure de la lame peinte (« la fissure vous donne un élément », FAQ 8) : ce n'est ni un tracé ni un cap ; son rôle reste une hypothèse (l'épée brisée du Graal, 25 %). Résumé au § VI.1, détail dans le rapport A52.
 
 ## V.4 Comment lire les pourcentages
 
@@ -815,6 +815,29 @@ L'auteur recommande de dresser un « tableau macro » des éléments qui travers
 | **Les quatre têtes casquées et les cartes** | Les quatre valets du jeu de cartes français : Lancelot (trèfle), Hector (carreau), Ogier (pique), La Hire (cœur). Leurs enseignes sont sur les pierres de l'enluminure 11, dont les lettres (quatre R, un D, un C) sont les figures du tarot (Roi, Dame, Cavalier) | Identifier le « dernier chevalier » (Ogier, emmené à Avalon) |
 | **La carte** | Rose des vents à chiffres romains (I = nord … VIII = nord-ouest) ; quatre vagues de tailles décroissantes dans le golfe de Gascogne, qui ressemblent à la tête de la constellation du Dragon (≈ 20 %) ; blasons de villes | La rose donne les directions (III = est) ; les vagues ne sont pas élucidées |
 | **Le préambule** | Lever du soleil sous les hêtres ; « quand tout t'apparaîtra » ; « croquer la pomme au bord de l'eau » ; « ce qui jadis fut meurtri rayonnera d'un trait glorieux » | Annonce la fin : le rempart au matin, la pommeraie (Avalon) au bord de l'eau, le jour de honte changé en jour de gloire |
+
+## VI.1 La fissure de la lame
+
+Sur la lame de l'épée peinte, le long des enluminures 7 et 8, court une fine fissure noire en zigzag. L'auteur dit qu'elle « donne un élément » (FAQ 8), qu'elle aurait pu être placée ailleurs sur la lame (FAQ03-059) et tournée de 180° (FAQ06-161). Elle ressemble à un ruisseau ou à une côte : nous avons vérifié si elle en copiait un (rapport A52).
+
+**Ce qui a été fait.** La fissure a été relevée au pixel près sur une photo nette de la planche, et la numérisation a été relue et corrigée à trois reprises. Sa forme a ensuite été comparée à tout ce qu'elle pourrait représenter :
+
+| Cible | Ce qui a été comparé | Résultat |
+|---|---|---|
+| L'itinéraire de l'énigme 12 | du carrefour à la roche puis à la souche, construit sur le relief laser pour K1, K2 et K4 | pire que des itinéraires tirés au hasard |
+| Le ruisseau du Rebouchet et les ruisseaux et chemins à 5 km de la tour | toutes les portions de 50 m à 4,8 km | au niveau du hasard |
+| Les fleuves | l'Isère et 151 autres fleuves et rivières de France et des pays de la carte | aucun ne sort du lot (Isère : indice 73 sur 100, 95 = remarquable) |
+| Les côtes de la carte | 13 régions, de l'Écosse à l'Andalousie | au niveau du hasard |
+| L'horizon vu du rempart | sur 360° | moins ressemblant que le hasard |
+| Les eaux et côtes des 27 lieux de la chasse | ruisseaux, rivières, côtes et plans d'eau à moins de 8 km de chaque lieu | aucun accord précis |
+
+**Comment juger.** Chaque fois, 150 à 300 fissures fabriquées au hasard, de même sinuosité, ont subi exactement la même recherche. Pour le dernier test, la méthode a d'abord été vérifiée : une copie de la fissure cachée dans un faux ruisseau est retrouvée avec un écart de 0,5 à 1 % de sa longueur. Le meilleur accord réel (un ruisseau de Clermont) s'écarte de 1,3 %, et 95 % des fissures fabriquées au hasard trouvent mieux. La fissure a l'allure d'un cours d'eau, mais le tracé d'aucun.
+
+**Ce qu'elle donne probablement.** Une lecture littéraire, non prouvée (25 %) : sur la face où les dragons tiennent la coupe, une épée fêlée est l'**épée brisée du Graal**. Chez Chrétien de Troyes, source principale de l'auteur, le Roi Pêcheur, qui pêche sur une rivière, envoie Perceval monter par une gorge « qui fend la roche » jusqu'au château ; il lui donne une épée qui se brisera, et chez les continuateurs Perceval la ressoude sans effacer la fêlure. Conséquence pratique au mieux : sur place, regarder si la grande roche est fendue (§ IV.6).
+
+![La fissure comparée aux eaux et côtes des lieux de la chasse](images/schema_fissure_toile.png)
+
+*Les six meilleurs accords entre la fissure (rouge) et une eau ou une côte voisine d'un lieu de la chasse (bleu) : la fissure ondule autour de la cible sans en suivre le détail. À droite, la précision obtenue par des fissures fabriquées au hasard : elles font mieux que la vraie.*
 
 ---
 
