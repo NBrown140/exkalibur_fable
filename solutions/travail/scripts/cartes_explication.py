@@ -2,6 +2,10 @@ import math, sys, io, urllib.request, urllib.parse, time
 from PIL import Image, ImageDraw, ImageFont
 from geographiclib.geodesic import Geodesic
 G=Geodesic.WGS84
+def sph(a,b,R=6371.0088):
+    # distance à vol d'oiseau sur la sphère (convention Google Maps), en km
+    la1,lo1,la2,lo2=map(math.radians,(*a,*b)); d=math.sin((la2-la1)/2)**2+math.cos(la1)*math.cos(la2)*math.sin((lo2-lo1)/2)**2
+    return 2*R*math.asin(math.sqrt(d))
 import os
 OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','images')+'/'
 FONT='/System/Library/Fonts/Supplemental/Arial.ttf'; FONTB='/System/Library/Fonts/Supplemental/Arial Bold.ttf'
@@ -292,7 +296,7 @@ def quatre_c():
     m.line(pts,C['e6'],8)
     rows=[]; tot=0
     for i,((ka,na),(kb,nb)) in enumerate(zip(names,names[1:])):
-        g=G.Inverse(*P[ka],*P[kb]); km=g['s12']/1000; tot+=km; az=g['azi1']%360
+        g=G.Inverse(*P[ka],*P[kb]); km=sph(P[ka],P[kb]); tot+=km; az=g['azi1']%360
         rows.append((f'{na} → {nb}',f'{km:.1f} km'.replace('.',','),f'{az:.1f}°'.replace('.',',')))
         mid=G.Direct(*P[ka],g['azi1'],g['s12']/2); x,y=m.px(mid['lat2'],mid['lon2'])
         # flèche au milieu du segment
@@ -314,7 +318,7 @@ def quatre_c():
         yy=y0+10+h*(i+1); m.text(x0+14,yy,a,24); m.text(x0+370,yy,b,24); m.text(x0+515,yy,c,24)
     yy=y0+10+h*(len(rows)+1); m.d.line([(x0+10,yy-6),(x0+w-10,yy-6)],fill='black',width=2)
     m.text(x0+14,yy,'Total',26,C['e6'],True); m.text(x0+370,yy,f'{tot:.2f} km'.replace('.',','),26,C['e6'],True)
-    g=G.Inverse(*P['tourlondres'],*P['stechapelle']); ref=g['s12']/1000
+    ref=sph(P['tourlondres'],P['stechapelle'])
     m.text(x0+14,yy+h,f'Tour de Londres → Sainte-Chapelle : {ref:.2f} km'.replace('.',','),22,'#333333')
     m.text(x0+14,yy+h+28,f'écart {100*(tot-ref)/ref:+.2f} %   (caps : depuis le nord, au départ)'.replace('.',','),20,'#333333')
     m.scale(50); m.save('carte_e6_quatre_c.jpg','E6 — les 4 C, reliés une à une')
