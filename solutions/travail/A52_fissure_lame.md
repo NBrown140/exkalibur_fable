@@ -4,7 +4,7 @@
 
 Sources : FAQ 1-7 (`faq_1_a_7_transcription.txt`, recherche par mots-clés « fissure », « rayure », « lame », « ligne », « tracé », « roche », « élément », « vous donne ») ; FAQ 8 (transcription du dépôt public guuigs, `faq8_guuigs.txt`, lue autour des mêmes mots) ; photos `Photos/00_parchemin_enluminures_vue_ensemble.jpg` et la photo HD communautaire `rayure_photo_guilhem.jpg` (960 × 1280) avec son tracé vectoriel `rayure_epee_guilhem.svg` ; MNT LiDAR HD 0,5 m de la campagne A51 ; BD TOPO (ruisseaux, chemins, cours d'eau nommés) ; contours Natural Earth 10 m ; profil d'horizon du rempart calculé pour A50. Rapports lus d'abord : A33 (§ 0.4, § 2, § 4.1-4.2), A31 (§ 1.2), et, dans le dépôt guuigs, les essais `O_rayure_match`, `O_rayure_chemins`, `O_rayure_lidar` et `T14_rayure_profil`. Les dossiers `exkalibur/` et `exkalibur_astra/` n'ont pas été ouverts. Aucun fichier n'a été téléchargé : toutes les données étaient déjà sur le disque. Trois recherches web (lecture seule) ont servi à vérifier deux passages de Chrétien de Troyes et de ses continuateurs (§ 4.8).
 
-Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du tracé, Procrustes, témoins), `a52_releve.py` (recalage, mesures, planche), `a52_angles.py` (axes), `a52_lidar.py` (itinéraire d'E12 sur le réseau d'écoulement LiDAR), `a52_bdtopo.py` (reprise d'A33 § 4.1), `a52_carte.py` (côtes et frontières), `a52_horizon.py` (ligne d'horizon), `a52_figure.py` (figure des essais), `a52_coherence.py` (indices de cohérence, § 9), `a52_horizon360.py` et `a52_horizon_coherence.py` (horizon sur 360°, § 9.4). Images : `A52_fissure_releve.png`, `A52_essais_formes.png`, `A52_coherence.png`, `A52_horizon360.png` ; profil d'horizon `A52_horizon360.json`.
+Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du tracé, Procrustes, témoins), `a52_releve.py` (recalage, mesures, planche), `a52_angles.py` (axes), `a52_lidar.py` (itinéraire d'E12 sur le réseau d'écoulement LiDAR), `a52_bdtopo.py` (reprise d'A33 § 4.1), `a52_carte.py` (côtes et frontières), `a52_horizon.py` (ligne d'horizon), `a52_figure.py` (figure des essais), `a52_coherence.py` (indices de cohérence, § 9), `a52_horizon360.py` et `a52_horizon_coherence.py` (horizon sur 360°, § 9.4), `a52_fleuves_dl.py` et `a52_fleuves.py` (grands fleuves, § 9.5). Images : `A52_fissure_releve.png`, `A52_essais_formes.png`, `A52_coherence.png`, `A52_horizon360.png`, `A52_fleuves.png` ; profil d'horizon `A52_horizon360.json` ; indices par cours d'eau `A52_fleuves_ic.csv`.
 
 ---
 
@@ -20,7 +20,7 @@ Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du
 4. **Pas de direction non plus.** Les axes de la fissure sont à 5-9° de l'axe de la lame et à 11-16° de la verticale de la page. Aucun cap de la chasse (65°, 90°, 0°, 63,5°, 126,8°, levers de 101° à 147°…) n'en tombe à moins de 4,8°, sauf une coïncidence à 0,3° (le complément de l'axe principal, rapporté à la page, tombe sur l'azimut du soleil de la 11e heure, 259°). Mais avec autant de lectures possibles, un axe tiré au hasard trouve un cap à ± 1° dans 82 % des cas : cette coïncidence ne vaut rien.
 5. **La seule lecture qui tienne est symbolique, et elle vient de Chrétien de Troyes, la source principale de l'auteur** (FAQ01-111). Une épée fêlée sur la face où deux dragons tiennent le Graal évoque l'**épée brisée du Graal**. Chez Chrétien, le Roi Pêcheur, qui pêche en barque sur une rivière, envoie Perceval monter par une gorge qui fend la roche (« *that cuts through the rock* », traduction Kline) vers une maison dans un val, « *between the water and the wood* », où une tour lui apparaît. Il lui donne ensuite l'épée qui se brisera. Chez les continuateurs, Perceval ressoude cette épée, mais **une fêlure reste**, signe qu'il n'a pas encore achevé la quête. La fissure « donnerait » ainsi l'identité de l'épée peinte (l'épée du Graal, côté coupe, à l'opposé du côté « Arthurus Pendragon ») et l'épisode du Roi Pêcheur (rivière, poissons, roche fendue). Cette lecture rejoint deux réponses de l'auteur : l'étang aux deux poissons de l'enluminure 9 est « très important pour cette énigme », et la grande roche, au bout du ruisseau, « vous bloquera vraiment le chemin ». **Confiance 25 %.** Elle ne se démontre pas depuis chez soi et ne donne aucune coordonnée.
 6. **Conclusion : échec documenté pour toute lecture géométrique** (tracé, plan, carte, horizon, cap ; confiance 90 % que la fissure n'est rien de cela), **et une hypothèse symbolique non prouvée** (épée du Graal, 25 % ; eau, 10 % ; autres symboles, < 5 % chacun ; « autre chose que je n'ai pas vu », 35 %). Seule conséquence pratique : sur place, regarder si la grande roche candidate est **fendue** (une brèche où passe l'eau). Ce serait un confirmateur, sans rien changer aux calculs.
-7. **Indice de cohérence, cible par cible** (§ 9, ajouté à la demande de l'utilisateur) : sur 17 cibles (le ruisseau du Rebouchet au LiDAR et dans la BD TOPO, les ruisseaux à 5 km, 13 régions de côtes ou de frontières, l'horizon du rempart), la fissure ne ressemble à aucune mieux qu'une ligne tirée au hasard. Indice de 11 à 26 sur 100 pour le Rebouchet, 0 pour l'horizon du lever et 5 pour l'horizon complet sur 360° (§ 9.4), 59 au mieux (côte de la Manche et des Flandres), alors que 50 est le niveau du hasard et 95 le seuil du remarquable. Les ressemblances brutes paraissent fortes (corrélation des lobes 0,82 à 0,90 partout) parce qu'on cherche dans des dizaines de milliers de fenêtres ; une fissure quelconque obtient les mêmes.
+7. **Indice de cohérence, cible par cible** (§ 9, ajouté à la demande de l'utilisateur) : sur 17 cibles (le ruisseau du Rebouchet au LiDAR et dans la BD TOPO, les ruisseaux à 5 km, 13 régions de côtes ou de frontières, l'horizon du rempart), la fissure ne ressemble à aucune mieux qu'une ligne tirée au hasard. Indice de 11 à 26 sur 100 pour le Rebouchet, 0 pour l'horizon du lever et 5 pour l'horizon complet sur 360° (§ 9.4), 73 pour l'Isère parmi 152 fleuves et rivières (§ 9.5, aucun à 95), 59 au mieux pour les côtes (Manche et Flandres), alors que 50 est le niveau du hasard et 95 le seuil du remarquable. Les ressemblances brutes paraissent fortes (corrélation des lobes 0,82 à 0,90 partout) parce qu'on cherche dans des dizaines de milliers de fenêtres ; une fissure quelconque obtient les mêmes.
 
 ---
 
@@ -218,7 +218,7 @@ Pour aller plus loin, il faudrait : (1) les photos HD du revers de la vraie ép�
 - **Données tierces** : le tracé SVG vient du dépôt guuigs. Je ne l'ai pas renumérisé, mais je l'ai recalé sur deux photos indépendantes (98 et 100 % des sommets à ≤ 2 px du trait peint) et contrôlé à l'œil. La photo HD est une prise de vue oblique d'un joueur ; le recalage sur la vue d'ensemble par une simple similitude montre que la déformation est négligeable à l'échelle de la fissure.
 - **Itinéraires LiDAR** : le réseau à 1 ha ne voit pas les filets d'eau de tête ; pour K2, K4 et la roche aval de K1, la roche n'est pas en amont du carrefour sur ce réseau, et l'itinéraire se réduit à un trajet droit. N1 est hors du MNT. Ces cas sont signalés comme tels dans le tableau du § 4.1.
 - **Horizon** : les § 4.6 et 9.2 n'utilisent que le profil d'A50 (38 points, 90-164°). L'horizon complet sur 360°, calculé ensuite avec l'accord de l'utilisateur (§ 9.4), confirme le résultat ; il repose sur un MNT à 25 m, qui ne voit ni les arbres ni les bâtiments proches.
-- **Grands fleuves** (Isère, Rhône, Loire…) : non testés, faute de données locales sans téléchargement. Le test des côtes et les quatre autres essais rendent improbable un accord spécifique.
+- **Grands fleuves** : testés au § 9.5 (BD TOPO pleine résolution pour la France, Natural Earth 10 m ailleurs, téléchargés avec l'accord de l'utilisateur). Les rivières d'importance 3 de la BD TOPO (Durance, Drac, Doubs…) n'y sont pas ; hors de France, Natural Earth ne permet pas de fenêtres de moins de 33 km.
 - **Lecture littéraire** : la traduction anglaise de Kline et les deux résumés savants ont été lus en ligne ; le texte en ancien français (le mot employé pour la « brèche ») n'a pas été vérifié. Les pourcentages du § 4.7 sont des degrés de conviction, pas des probabilités calculées.
 
 ---
@@ -266,7 +266,7 @@ Lecture :
 
 ### 9.3 Ce qui ferait changer d'avis
 
-Un IC d'au moins 95 sur une cible désignée d'avance (le Rebouchet, la ligne d'horizon), ou d'au moins 99 sur l'ensemble des cibles, avec un accord visible à l'œil sur la superposition. On en est loin. L'horizon complet a été ajouté ensuite (§ 9.4) et ne change rien. Seuls les **grands fleuves** (Isère, Rhône, Loire) restent non testés, faute de données locales, avec une attente faible au vu des 18 autres cibles.
+Un IC d'au moins 95 sur une cible désignée d'avance (le Rebouchet, la ligne d'horizon), ou d'au moins 99 sur l'ensemble des cibles, avec un accord visible à l'œil sur la superposition. On en est loin. L'horizon complet (§ 9.4) et les grands fleuves (§ 9.5) ont été ajoutés ensuite et ne changent rien.
 
 ### 9.4 L'horizon du rempart sur 360°
 
@@ -282,4 +282,38 @@ Avec l'accord de l'utilisateur, l'horizon a été recalculé tout autour du chem
 La fissure ressemble *moins* à l'horizon du rempart que 95 % des lignes de même sinuosité tirées au hasard, et sa meilleure place (au nord-nord-est, sur un horizon bas de 2 à 4°) n'a aucun rôle dans l'énigme. Figure `A52_horizon360.png`.
 
 ![Horizon du rempart sur 360°](A52_horizon360.png)
+
+### 9.5 Les grands fleuves
+
+Demande de l'utilisateur : tester les grands fleuves avec des données hydrographiques. Téléchargements (19 octobre 2026, avec son accord) :
+- **France** : BD TOPO de l'IGN par le WFS de la Géoplateforme (data.geopf.fr). La couche `cours_d_eau` ne porte qu'une géométrie partielle (25 km pour l'Isère, 98 km pour la Loire) : elle n'a servi qu'à lister les 68 fleuves et grandes rivières de métropole (importances 1 et 2). Leurs **tronçons hydrographiques en pleine résolution** (couche `troncon_hydrographique`, 39 Mo, sommets tous les 40 m environ) ont ensuite été téléchargés (`a52_fleuves_dl.py`), réduits au bras principal et raboutés : l'Isère fait 287 km d'un seul tenant, le Rhône 545 km, la Seine 780 km, la Loire 1 039 km.
+- **Hors de France**, dans l'emprise de la carte : Natural Earth 10 m (`rivers_lake_centerlines` et `rivers_europe`, 9,8 Mo), soit 91 cours d'eau (Tamise, Severn, Shannon, Tage, Èbre, Douro, Rhin, Escaut…), sans ceux qui sont surtout en France.
+
+`a52_fleuves.py` applique les mêmes mesures qu'au § 9.1 (forme globale et motif des lobes) à **142 550 fenêtres de 3,3 à 560 km** sur **152 cours d'eau** (34 710 km ; 33 km au moins pour Natural Earth, trop grossier en dessous), avec le même témoin de 300 fissures de substitution.
+
+| Cours d'eau | Longueur | Forme globale (IC) | Lobes \|r\| (IC) | Meilleure fenêtre (lobes) |
+|---|---|---|---|---|
+| la Vilaine (le meilleur des 152) | 232 km | 38 | 0,90 (**90**) | 15 km vers 47,67 N 2,01 O |
+| la Marne | 518 km | 2 | 0,92 (88) | 10 km vers 48,37 N 5,15 E |
+| la Garonne | 541 km | 14 | 0,91 (88) | 10 km vers 43,79 N 1,29 E |
+| **l'Isère** | 287 km | 8 | 0,89 (**73**) | 15 km vers 45,20 N 5,74 E (méandres en aval de Grenoble) |
+| la Seine | 780 km | 39 | 0,90 (64) | 3,3 km vers 48,20 N 4,20 E |
+| le Rhône | 545 km | 19 | 0,88 (58) | 22 km vers 44,24 N 4,67 E |
+| la Loire | 1 039 km | 14 | 0,90 (53) | 10 km vers 46,62 N 3,72 E |
+| la Tamise | 267 km | 32 | 0,80 (46) | 33 km |
+| la Severn | 221 km | 13 | 0,76 (36) | 33 km |
+| la Saône | 475 km | 20 | 0,85 (18) | 50 km |
+| le Shannon | 266 km | 26 | 0,68 (13) | 33 km |
+| l'Arc (Maurienne) | 213 km | 7 | 0,83 (8) | 3,3 km |
+
+Le tableau complet est dans `A52_fleuves_ic.csv`.
+
+Lecture :
+- **Aucun des 152 cours d'eau n'atteint 95.** Le meilleur, la Vilaine, est à 90. La médiane vaut 26.
+- **L'Isère**, le fleuve de la zone finale, est à 73 pour les lobes et 8 pour la forme globale. Sa meilleure fenêtre, 15 km de méandres en aval de Grenoble, épouse bien la fissure à l'œil (|r| = 0,89), mais 27 % des fissures de substitution trouvent sur l'Isère un tronçon qui leur ressemble encore mieux.
+- **Correction pour le nombre de cours d'eau** : une fissure de substitution obtient en moyenne 14 cours d'eau à 95 ou plus, et son meilleur indice atteint au moins celui de la vraie fissure (90) dans 99,7 % des cas. La vraie fissure n'en a aucun : elle ressemble *moins* aux fleuves qu'une ligne quelconque de même sinuosité, et rien dans sa forme ne désigne un fleuve particulier.
+
+![Grands fleuves](A52_fleuves.png)
+
+**Bilan des § 9.2 à 9.5** : 170 cibles (le Rebouchet, les ruisseaux voisins, 13 régions de côtes et frontières, l'horizon partiel et complet, 152 fleuves et rivières). Aucun indice n'atteint 95, et le meilleur de chaque famille reste dans ce que donnent des lignes tirées au hasard. La conclusion du § 6 tient : la fissure n'est la forme d'aucun élément géographique testé.
 
