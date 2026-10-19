@@ -4,7 +4,7 @@
 
 Sources : FAQ 1-7 (`faq_1_a_7_transcription.txt`, recherche par mots-clés « fissure », « rayure », « lame », « ligne », « tracé », « roche », « élément », « vous donne ») ; FAQ 8 (transcription du dépôt public guuigs, `faq8_guuigs.txt`, lue autour des mêmes mots) ; photos `Photos/00_parchemin_enluminures_vue_ensemble.jpg` et la photo HD communautaire `rayure_photo_guilhem.jpg` (960 × 1280) avec son tracé vectoriel `rayure_epee_guilhem.svg` ; MNT LiDAR HD 0,5 m de la campagne A51 ; BD TOPO (ruisseaux, chemins, cours d'eau nommés) ; contours Natural Earth 10 m ; profil d'horizon du rempart calculé pour A50. Rapports lus d'abord : A33 (§ 0.4, § 2, § 4.1-4.2), A31 (§ 1.2), et, dans le dépôt guuigs, les essais `O_rayure_match`, `O_rayure_chemins`, `O_rayure_lidar` et `T14_rayure_profil`. Les dossiers `exkalibur/` et `exkalibur_astra/` n'ont pas été ouverts. Aucun fichier n'a été téléchargé : toutes les données étaient déjà sur le disque. Trois recherches web (lecture seule) ont servi à vérifier deux passages de Chrétien de Troyes et de ses continuateurs (§ 4.8).
 
-Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du tracé, Procrustes, témoins), `a52_releve.py` (recalage, mesures, planche), `a52_angles.py` (axes), `a52_lidar.py` (itinéraire d'E12 sur le réseau d'écoulement LiDAR), `a52_bdtopo.py` (reprise d'A33 § 4.1), `a52_carte.py` (côtes et frontières), `a52_horizon.py` (ligne d'horizon), `a52_figure.py` (figure des essais). Images : `A52_fissure_releve.png`, `A52_essais_formes.png`.
+Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du tracé, Procrustes, témoins), `a52_releve.py` (recalage, mesures, planche), `a52_angles.py` (axes), `a52_lidar.py` (itinéraire d'E12 sur le réseau d'écoulement LiDAR), `a52_bdtopo.py` (reprise d'A33 § 4.1), `a52_carte.py` (côtes et frontières), `a52_horizon.py` (ligne d'horizon), `a52_figure.py` (figure des essais), `a52_coherence.py` (indices de cohérence, § 9). Images : `A52_fissure_releve.png`, `A52_essais_formes.png`, `A52_coherence.png`.
 
 ---
 
@@ -20,6 +20,7 @@ Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du
 4. **Pas de direction non plus.** Les axes de la fissure sont à 5-9° de l'axe de la lame et à 11-16° de la verticale de la page. Aucun cap de la chasse (65°, 90°, 0°, 63,5°, 126,8°, levers de 101° à 147°…) n'en tombe à moins de 4,8°, sauf une coïncidence à 0,3° (le complément de l'axe principal, rapporté à la page, tombe sur l'azimut du soleil de la 11e heure, 259°). Mais avec autant de lectures possibles, un axe tiré au hasard trouve un cap à ± 1° dans 82 % des cas : cette coïncidence ne vaut rien.
 5. **La seule lecture qui tienne est symbolique, et elle vient de Chrétien de Troyes, la source principale de l'auteur** (FAQ01-111). Une épée fêlée sur la face où deux dragons tiennent le Graal évoque l'**épée brisée du Graal**. Chez Chrétien, le Roi Pêcheur, qui pêche en barque sur une rivière, envoie Perceval monter par une gorge qui fend la roche (« *that cuts through the rock* », traduction Kline) vers une maison dans un val, « *between the water and the wood* », où une tour lui apparaît. Il lui donne ensuite l'épée qui se brisera. Chez les continuateurs, Perceval ressoude cette épée, mais **une fêlure reste**, signe qu'il n'a pas encore achevé la quête. La fissure « donnerait » ainsi l'identité de l'épée peinte (l'épée du Graal, côté coupe, à l'opposé du côté « Arthurus Pendragon ») et l'épisode du Roi Pêcheur (rivière, poissons, roche fendue). Cette lecture rejoint deux réponses de l'auteur : l'étang aux deux poissons de l'enluminure 9 est « très important pour cette énigme », et la grande roche, au bout du ruisseau, « vous bloquera vraiment le chemin ». **Confiance 25 %.** Elle ne se démontre pas depuis chez soi et ne donne aucune coordonnée.
 6. **Conclusion : échec documenté pour toute lecture géométrique** (tracé, plan, carte, horizon, cap ; confiance 90 % que la fissure n'est rien de cela), **et une hypothèse symbolique non prouvée** (épée du Graal, 25 % ; eau, 10 % ; autres symboles, < 5 % chacun ; « autre chose que je n'ai pas vu », 35 %). Seule conséquence pratique : sur place, regarder si la grande roche candidate est **fendue** (une brèche où passe l'eau). Ce serait un confirmateur, sans rien changer aux calculs.
+7. **Indice de cohérence, cible par cible** (§ 9, ajouté à la demande de l'utilisateur) : sur 17 cibles (le ruisseau du Rebouchet au LiDAR et dans la BD TOPO, les ruisseaux à 5 km, 13 régions de côtes ou de frontières, l'horizon du rempart), la fissure ne ressemble à aucune mieux qu'une ligne tirée au hasard. Indice de 11 à 26 sur 100 pour le Rebouchet, 0 pour l'horizon, 59 au mieux (côte de la Manche et des Flandres), alors que 50 est le niveau du hasard et 95 le seuil du remarquable. Les ressemblances brutes paraissent fortes (corrélation des lobes 0,82 à 0,90 partout) parce qu'on cherche dans des dizaines de milliers de fenêtres ; une fissure quelconque obtient les mêmes.
 
 ---
 
@@ -219,3 +220,51 @@ Pour aller plus loin, il faudrait : (1) les photos HD du revers de la vraie ép�
 - **Horizon** : seulement 38 points entre 90° et 164° (pas de 2°), calculés pour A50. Un horizon complet sur 360° n'a pas été calculé (il aurait fallu interroger de nouveau un service d'altitude).
 - **Grands fleuves** (Isère, Rhône, Loire…) : non testés, faute de données locales sans téléchargement. Le test des côtes et les quatre autres essais rendent improbable un accord spécifique.
 - **Lecture littéraire** : la traduction anglaise de Kline et les deux résumés savants ont été lus en ligne ; le texte en ancien français (le mot employé pour la « brèche ») n'a pas été vérifié. Les pourcentages du § 4.7 sont des degrés de conviction, pas des probabilités calculées.
+
+---
+
+## 9. Indices de cohérence (complément du 19 octobre)
+
+Demande de l'utilisateur : un indice qui dise, pour chaque élément (le ruisseau, les côtes, la ligne d'horizon), à quel point la fissure lui est cohérente. `a52_coherence.py`, figure `A52_coherence.png`.
+
+### 9.1 Définition
+
+Pour chaque cible, la fissure est comparée à toutes les fenêtres glissantes de la cible avec deux ressemblances :
+- **forme globale** : disparité de Procrustes, comme au § 4 (0 = identique) ;
+- **motif des lobes** : corrélation |r| entre l'écart de la fissure à sa corde et celui de la fenêtre, sur 100 points répartis le long du tracé, dans les deux sens et en miroir (1 = mêmes lobes aux mêmes endroits). Cette mesure ignore l'allongement, qui domine la première, et ne regarde que ce qui distingue la fissure : trois lobes, deux d'un côté, un de l'autre.
+
+L'**indice de cohérence (IC)** d'une cible est la part des 300 fissures de substitution (même sinuosité, même allongement, lobes placés au hasard) dont la meilleure ressemblance avec cette cible est *moins bonne* que celle de la vraie fissure. **IC 50 = ce que fait une ligne quelconque ; IC ≥ 95 = remarquable (1 chance sur 20) ; IC ≥ 99 = fort.** La ressemblance brute ne suffit pas : avec des milliers de fenêtres, on trouve toujours un morceau de ruisseau ou de côte qui épouse n'importe quelle ligne sinueuse (corrélations de 0,8 à 0,9 partout ci-dessous).
+
+### 9.2 Résultats
+
+| Cible | Fenêtres | Forme globale (disparité ; IC) | Motif des lobes (\|r\| ; IC) | Meilleure fenêtre pour les lobes |
+|---|---|---|---|---|
+| **Ruisseau de Rebouchet, thalweg LiDAR 2 m** (2,8 km, de la tour à K4) | 50 à 1 400 m | 0,0116 ; **15** | 0,82 ; **11** | 180 m vers 45,4210 N 6,0454 E, entre la cascade de K1 et K4 |
+| **Ruisseau de Rebouchet, BD TOPO** (6,3 km, tracé entier) | 150 m à 4,8 km | 0,0131 ; **10** | 0,83 ; **26** | 360 m vers 45,4225 N 6,0210 E, en aval de K1, 1 km au sud-ouest de la tour |
+| Tous les ruisseaux à 5 km (BD TOPO) | 150 m à 2,7 km | 0,0087 ; 38 | 0,88 ; 42 | 480 m, ouest de La Rochette |
+| Côtes : Manche et Flandres | 40 à 700 km | 0,0141 ; 0 | 0,90 ; **59** | 135 km, vers l'estuaire de l'Escaut |
+| Côtes : Andalousie et Portugal | id. | 0,0124 ; 3 | 0,88 ; 52 | 200 km, Galice et nord du Portugal |
+| Côtes : Bretagne | id. | 0,0172 ; 3 | 0,86 ; 38 | 90 km, côte nord (Trégor) |
+| Côtes : Angleterre (sud et est) | id. | 0,0136 ; 4 | 0,85 ; 24 | 450 km |
+| Côtes : France, frontières de l'est | id. | 0,0136 ; 10 | 0,83 ; 23 | 450 km |
+| Pyrénées (frontière) | id. | 0,0120 ; 20 | 0,82 ; 21 | 60 km |
+| Côtes : Cornouailles et Devon | id. | 0,0152 ; 3 | 0,83 ; 16 | 60 km |
+| Côtes : Irlande (avec l'Irlande du Nord) | id. | 0,0089 ; 55 | 0,85 ; 12 | 60 km, Antrim |
+| Côtes : Méditerranée (France, Espagne) | id. | 0,0139 ; 5 | 0,83 ; 11 | 40 km |
+| Côtes : Écosse | id. | 0,0135 ; 2 | 0,85 ; 10 | 40 km, Skye |
+| Côtes : Galice, Asturies, Cantabrie | id. | 0,0154 ; 2 | 0,81 ; 6 | 60 km |
+| Côtes : Pays de Galles | id. | 0,0132 ; 9 | 0,78 ; 5 | 60 km |
+| Côtes : Aquitaine | id. | 0,0170 ; 9 | 0,76 ; 3 | 60 km |
+| Côtes hors de la carte peinte (Afrique du Nord, Norvège, Italie) | id. | 0,0109 ; 13 | 0,85 ; 10 | — |
+| **Ligne d'horizon du rempart** (90-164°, pas de 2°) | sous-fenêtres ≥ 30° | — | r = 0,56 ; **0** | 112-142° |
+
+Lecture :
+- **Le ruisseau de Rebouchet** est la cible qu'on aurait désignée d'avance. La fissure lui est *moins* cohérente qu'une ligne quelconque : IC de 11 à 26. Sa meilleure fenêtre au LiDAR (180 m entre la cascade de K1 et K4) ressemble à la fissure aussi bien que des fissures fabriquées au hasard ressemblent, elles, à d'autres tronçons du même ruisseau.
+- **Aucune côte** n'atteint 95. La meilleure, la Manche et les Flandres (59), est au niveau du hasard ; l'Irlande n'atteint 55 que pour la forme globale, et 12 pour les lobes.
+- **L'horizon** est la cible la moins cohérente : toutes les fissures de substitution s'y accordent mieux que la vraie.
+- **Correction pour le nombre de cibles** : le meilleur IC des 17 cibles vaut 59 ; un substitut tiré au hasard atteint au moins ce maximum dans **94 %** des cas. L'ensemble est donc exactement ce qu'on attend d'une fissure qui ne représente rien de tout cela.
+
+### 9.3 Ce qui ferait changer d'avis
+
+Un IC d'au moins 95 sur une cible désignée d'avance (le Rebouchet, la ligne d'horizon), ou d'au moins 99 sur l'ensemble des cibles, avec un accord visible à l'œil sur la superposition. On en est loin. Deux cibles n'ont pas pu être testées complètement : l'**horizon sur 360°**, pour lequel il faudrait interroger un service d'altitude (le profil actuel ne couvre que 90-164°), et les **grands fleuves** (Isère, Rhône, Loire), faute de données locales. Elles restent ouvertes, avec une attente faible au vu des 17 autres.
+
