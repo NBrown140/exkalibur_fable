@@ -236,38 +236,73 @@ A3 avait testé 68 ordres sans résultat, mais en lisant le jeton rouge comme un
 
 ## 8. Clermont et Cîteaux : dans E6, ou par déduction ?
 
-Question posée après le premier rendu. Cluny vient des clochers, Clairvaux du plateau. La Sainte-Chapelle se calcule à partir d'E2 et n'a pas à être justifiée dans E6. Restent Clermont et Cîteaux. La FAQ03-092 dit que « les quatre C sont à identifier dans cette énigme », et le texte dit « Tu **as** les 4 C ».
+Question posée après le premier rendu. Cluny vient des clochers, Clairvaux du plateau. La Sainte-Chapelle se calcule avec E2 et n'a pas à être justifiée dans E6. Restent Clermont et Cîteaux. La FAQ03-092 dit que « les quatre C sont à identifier dans cette énigme », et le texte dit « Tu **as** les 4 C ».
 
-**Clermont : oui, E6 le désigne elle-même.** Trois éléments de l'énigme y concourent :
-- **la mitre « MXCV »** (1095) et les **clés** à la ceinture du prélat : un pape en 1095, donc Urbain II ;
-- **le discours de l'enchanteur**, qui résume l'appel d'Urbain II au concile de **Clermont** (27 novembre 1095) : « Le Sépulcre court un grand danger », « porter la guerre très loin de vos terres ». La version de Robert le Moine insiste justement sur le Saint-Sépulcre ;
-- « Commencera le Père » peut aussi se lire « le Saint-Père ouvre la chaîne ». C'est l'ordre retenu, Clermont en tête. Cette lecture est secondaire.
+### 8.1 Clermont : désigné dans E6, mais par une identification historique
 
-C'est une identification historique (1095 + pape + appel à la croisade = Clermont), mais elle ne demande rien hors d'E6. La seule autre lecture de 1095 serait la consécration de Cluny par Urbain II (25 octobre 1095), qui renvoie à un C déjà donné par les clochers.
+Aucun nom n'est écrit. Clermont se déduit de trois éléments d'E6 :
 
-**Cîteaux : je n'ai rien trouvé de direct dans E6. C'est une déduction.** Elle repose sur l'anagramme et sur les FAQ :
-- **le plateau donne Clairvaux, « et pas que »** (FAQ04-189). L'autre chose est presque sûrement **saint Bernard de Clairvaux**. Clairvaux est la troisième fille de **Cîteaux**, et Bernard en sortait quand il la fonda en 1115. Qui a Clairvaux a donc l'ordre cistercien et son abbaye-mère ;
-- **l'ordre « évident » sans aller-retour** (FAQ03-101, 03-279) demande un C entre Cluny et Clairvaux. Cîteaux est sur le trajet, et la chronologie suit : 1095, 1098, 1115.
+1. **Le prélat.** Il porte une **mitre** marquée **MXCV** (1095) et des **clés** à la ceinture, attribut de saint Pierre et donc du pape. Le pape de 1095 est **Urbain II** (pape de 1088 à 1099, ancien prieur de Cluny).
+2. **Le discours de l'enchanteur.** Il met dans la bouche de Merlin l'**appel de Clermont**. Le 27 novembre 1095, à la fin du concile de Clermont (18-28 novembre), Urbain II appelle à la première croisade. La version de Robert le Moine parle explicitement de délivrer le **Saint-Sépulcre** ; toutes les versions, dont celle de Foucher de Chartres, appellent à partir loin vers l'Orient en pèlerins armés. Dans l'énigme : « Le Sépulcre court un grand danger », « Il vous faudra porter la guerre très loin de vos terres ». Un pape de 1095 qui appelle à la guerre pour le Sépulcre, c'est un seul événement : **le concile de Clermont**.
+3. **« Commencera le Père »** peut se lire « le Saint-Père ouvre la chaîne ». C'est l'ordre retenu, Clermont en tête. Cette lecture est secondaire, puisque la phrase sert d'abord de consigne pour le plateau (§ 5).
 
-**La géométrie ne désigne pas Cîteaux, elle le confirme** (`scripts/a53_ellipse.py`, 3 695 communes en C).
-- Clermont, Cluny et Clairvaux fixés, la longueur Tour → Sainte-Chapelle (341,95 km à 1 %) laisse **28 communes** possibles pour la place de Cîteaux. Aucune n'est un lieu notable. La seule proche du sens est Corcelles-lès-Cîteaux, voisine de l'abbaye (qui n'est pas une commune).
-- À l'inverse, Cluny, Cîteaux et Clairvaux fixés, **45 communes** conviennent pour la place de Clermont, dont Clermont-Ferrand (339,2 km depuis le centre communal).
-- Si les deux C manquent, **23 486 paires** conviennent.
+**Réserve.** Urbain II a fait d'autres choses en 1095 :
+- il a consacré l'autel de **Cluny** (25 octobre 1095), mais Cluny est déjà donné par les clochers ;
+- il a séjourné au **Puy** et à **La Chaise-Dieu** en août 1095 ; aucun des deux ne commence par C ;
+- seul **Clermont** est un C, et seul l'appel de Clermont correspond au texte.
 
-La distance ne sert donc qu'à vérifier un choix fait par le sens. C'est cohérent avec le sens de l'énigme : on trouve les 4 C, puis la distance donne la Sainte-Chapelle.
+L'identification demande une culture historique ordinaire (Urbain II, croisade, 1095), mais rien hors d'E6. **Confiance : 90 %.**
 
-**Éléments d'E6 encore inexpliqués qui pourraient porter Cîteaux** (rien de probant) :
-1. **Les pions bleus** (FAQ03-265 : savoir « à quoi ou à qui chacun correspond » serait « très utile »). C'est le candidat le plus sérieux, mais leurs lettres (P T E R T I E, + T) ne contiennent ni C, ni A, ni U, ni X : pas d'anagramme de CÎTEAUX.
-2. **La Vierge entourée des quatre cloches.** Toutes les abbayes cisterciennes sont dédiées à Notre-Dame, et le nom complet de Cîteaux est Notre-Dame de Cîteaux. Sa main sur la poitrine rappelle de loin la *lactation de saint Bernard*. C'est suggestif, mais le geste est aussi celui d'une Mater dolorosa. Elle tient une chaîne (ou un chapelet), et Mercure, à côté, un caducée et un anneau ; rien de cela n'est cistercien.
-3. **Les quatre cloches** sont identiques (aucune ne se distingue), et le paysage du fond reste générique : on ne peut pas y voir avec certitude la chaîne des Puys.
+### 8.2 Cîteaux : aucun indice direct trouvé dans E6
 
-**Proposition pour `00`.** Écrire :
-- Clermont : par la mitre MXCV et le discours de la croisade (E6) ;
-- Cluny : par les clochers (E6) ;
-- Clairvaux : par le plateau (E6) ;
-- Cîteaux : par saint Bernard, abbaye-mère de Clairvaux (« pas que le lieu », FAQ04-189), et par l'ordre sans aller-retour, la longueur de 341 km venant seulement confirmer.
+**Éléments d'E6 réexaminés, sans résultat probant :**
 
-Confiance proposée, avant la géométrie : Clermont 90 %, Cluny 95 %, Clairvaux 98 %, Cîteaux 85 %. La géométrie sert ensuite de contrôle : avec un mauvais C, les 341 km partis de la Tour de Londres par Battle n'arriveraient pas à 1,8 km d'un « lieu très Sainte » plausible. Après ce contrôle, le quartet dans cet ordre est à **95 %**, comme au § 7.
+| Élément | Ce qu'on voit | Lien avec Cîteaux ? |
+|---|---|---|
+| Pions bleus (FAQ03-265 « très utile ») | lettres P T E R T I E ; illustrés : aigle, épée, personnage debout | Aucune anagramme possible (pas de C, A, U, X). Les trois illustrés suivent l'ordre chaldéen des planètes à partir de Jupiter (aigle de Jupiter, épée de Mars, Soleil debout), puis Vénus, Mercure, Lune, Saturne. C'est une piste pour « dieux », mais elle ne mène pas à Cîteaux. |
+| Jeton bleu « T » | lettre T | Rien |
+| La Vierge et les 4 cloches reliées | Vierge en manteau bleu, main sur la poitrine, tenant une chaîne ou un chapelet ; MLXVI | Toutes les abbayes cisterciennes sont dédiées à Notre-Dame (« Notre-Dame de Cîteaux »). Le geste rappelle de loin la lactation de saint Bernard. Suggestif seulement. Les 4 cloches sont identiques. |
+| Arbre de Harold | fruits **gris** (couleur imposée, FAQ03-287), dont un jaunâtre | Les premiers cisterciens étaient les « moines gris » (laine non teinte), Cluny les « moines noirs ». Rapprochement possible mais fragile. La FAQ07-280 (« croquer une pomme… grise ») répond : « Non, mais vous pouvez sûrement boire » à chaque C. |
+| Ange (robe verte, ailes orangées) et livre d'or à croix | il désigne le plateau ; livre d'or utile plus tard (FAQ06-091) | Rien |
+| Mercure (casque ailé, caducée, anneau) | un « dieu » du côté bleu | Rien |
+| Paysage du fond | montagnes bleues arrondies | Générique (pas de Puy de Dôme reconnaissable) |
+| Texte : « pauvres chevaliers », « dépositaires » de la coupe | Templiers ; leur règle (Troyes, 1129) est inspirée de saint Bernard et de la règle cistercienne | Mène à Bernard et à Clairvaux, et indirectement à l'ordre de **Cîteaux** |
+
+**Cîteaux vient donc d'une déduction. Celle-ci est bien encadrée :**
+
+1. **Par le plateau.** Clairvaux, « et pas que le lieu » (FAQ04-189), renvoie à saint Bernard et à l'ordre cistercien. Clairvaux est la troisième fille de Cîteaux, fondée en 1115 par Bernard, sorti de Cîteaux. Qui a Clairvaux a l'abbaye-mère.
+2. **Par la notoriété.** Sur Wikidata, les abbayes françaises en C les plus connues (nombre de Wikipédias) sont, dans l'ordre :
+   - **Cluny** (51) ;
+   - **Cîteaux** (29) ;
+   - **Clairvaux** (29) ;
+   - la Grande Chartreuse (24) ;
+   - Corbie (17).
+
+   Les trois premières sont exactement trois des 4 C.
+3. **Par la géométrie, si la Sainte-Chapelle est connue par ailleurs** : le « e » de « Sainte » (FAQ03-070, 03-288) et le même lieu que dans *Sub rosa* (FAQ03-005). La longueur à atteindre est alors Tour de Londres → Sainte-Chapelle = 341,95 km. Le test (`scripts/a53_alternatives.py`) porte sur **345 lieux notables en C** : 229 abbayes, prieurés, monastères, chartreuses et cathédrales de France présents sur Wikidata avec au moins 2 Wikipédias, et 116 communes en C de plus de 10 000 habitants. Chaque quartet est relié par son plus court chemin, c'est-à-dire sans aller-retour.
+   - **Clermont, Cluny et Clairvaux fixés** : seuls **2 lieux sur 345** bouclent à 1 % : **l'abbaye de Cîteaux** (341,41 km, −0,16 %) et Chevigny-Saint-Sauveur (commune de la banlieue de Dijon, sans rapport). Les candidats thématiques échouent tous :
+     - chartreuse de Champmol : −1,3 % ;
+     - Châtillon-sur-Seine, jeunesse de Bernard : −1,7 % ;
+     - Chalon-sur-Saône : −2,0 % ;
+     - Charlieu : −2,5 % ;
+     - La Chaise-Dieu : +17,6 % ;
+     - Conques : +39 % ;
+     - Grande Chartreuse : +60 % ;
+     - Chartres : +70 %.
+   - **Seuls Cluny et Clairvaux fixés** (Clermont ouvert aussi), à 0,5 % : 9 paires de lieux notables. La plus connue est **Cîteaux + Chambarand** (abbaye mineure de l'Isère). La suivante est **Cîteaux + Chamalières**, commune accolée à Clermont-Ferrand. Le centre communal de Clermont-Ferrand tombe à −0,8 %, la cathédrale à −0,16 %. Même sans l'indice MXCV, la géométrie et la notoriété ramènent donc Cîteaux et la région de Clermont.
+
+**Alternative plausible à Cîteaux ?** Aucune trouvée. Les seuls autres lieux qui ferment la chaîne sont des communes sans lien avec le thème (Chevigny-Saint-Sauveur, Chenôve, Chambarand). Les candidats qui ont un lien avec le thème ratent tous la distance de plus de 1 %.
+
+### 8.3 Proposition pour `00`
+
+| C | Comment E6 le donne | Confiance |
+|---|---|---|
+| **Clermont** | prélat MXCV aux clés (Urbain II, 1095) + discours de Merlin = appel de Clermont à la croisade | 90 % |
+| **Cluny** | les trois clochers (Tour des Fromages, Notre-Dame, clocher de l'Horloge) | 95 % |
+| **Cîteaux** | non montré : abbaye-mère de Clairvaux (saint Bernard, « pas que le lieu »), seul lieu notable qui ferme la chaîne de 341,95 km | 85 % |
+| **Clairvaux** | le plateau (Pater + 5 + 10 = CLAIRVAUX) | 98 % |
+
+Avec le contrôle géométrique, le quartet dans cet ordre est à **95 %**. Avec un mauvais C, les 341 km partis de la Tour de Londres par Battle n'arriveraient pas à 1,8 km de la Sainte-Chapelle.
 
 ---
 
@@ -281,7 +316,10 @@ cd solutions/travail/scripts
 python3 a53_plateau.py communes.json                  # 84 essais x 11 variantes, résultats par ordre
 python3 a53_hasard.py communes.json fr_words.json 300000   # taux de hasard (≈ 10 s)
 python3 a53_annot.py                                  # image A53_plateau_releve.png
-uv run --with geographiclib python a53_ellipse.py communes.json   # § 8 : candidats en C sur la chaîne de 341 km
+uv run --with geographiclib python a53_ellipse.py communes.json   # § 8 : communes en C sur la chaîne de 341 km
+# § 8.2 : lieux notables en C (wd_rel.json = requête SPARQL Wikidata abbayes/prieurés/monastères/chartreuses/cathédrales de France,
+#         communes_pop.json = geo.api.gouv.fr avec population)
+uv run --with geographiclib python a53_alternatives.py wd_rel.json communes_pop.json
 ```
 
 Vérification à la main (ordre de lecture) :
