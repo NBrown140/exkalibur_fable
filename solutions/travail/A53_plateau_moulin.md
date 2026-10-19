@@ -1,10 +1,10 @@
-# A49 — Le plateau de l'enluminure 7 : le Pater en ordre de lecture donne CLAIRVAUX
+# A53 — Le plateau de l'enluminure 7 : le Pater en ordre de lecture donne CLAIRVAUX
 
-Travail du 19 octobre 2026, demandé par la session principale : reconstituer le mécanisme du plateau de jeu de l'enluminure 7 (énigme 6, *Libera nos a malo*), resté non décodé depuis A3 (§ 1.5 et § 6). Le numéro A49 a été imposé par la demande ; il existe déjà un `A49_E4_impasse.md` (autre sujet).
+Travail du 19 octobre 2026, demandé par la session principale : reconstituer le mécanisme du plateau de jeu de l'enluminure 7 (énigme 6, *Libera nos a malo*), resté non décodé depuis A3 (§ 1.5 et § 6). Numéro A53 : A49 à A51 existent déjà et A52 est réservé par la session « fissure de la lame » (premier commit sous le nom A49, renommé pour éviter le doublon avec `A49_E4_impasse.md`).
 
 Sources : photo `Photos/enluminure_07_r4_gauche_moulin_harold_1066.jpg` (2 560 × 1 920, recadrages ×2 à ×5), planche `Photos/00_parchemin_enluminures_vue_ensemble.jpg`, texte de l'énigme (`liste_12_indices_excalibur.md`), `06_libera_nos_a_malo.md`, `A3_les_C.md`, `A31_audit_FAQ_indices.md` (ligne FAQ 03-265 / 04-189 / 03-332 / 03-354 / FAQ 8), `faq_1_a_7_transcription.txt`. Les dossiers `exkalibur/` et `exkalibur_astra/` n'ont pas été ouverts.
 Données externes : liste des 34 969 communes françaises (geo.api.gouv.fr, 19 oct. 2026) ; liste de 336 524 formes de mots français (dépôt public `words/an-array-of-french-words`) ; dictionnaire anglais du système (`/usr/share/dict/words`).
-Scripts : `travail/scripts/a49_plateau.py` (relevé, ordres, solveur), `a49_hasard.py` (taux de hasard), `a49_annot.py` (image). Image : [`A49_plateau_releve.png`](A49_plateau_releve.png).
+Scripts : `travail/scripts/a53_plateau.py` (relevé, ordres, solveur), `a53_hasard.py` (taux de hasard), `a53_annot.py` (image). Image : [`A53_plateau_releve.png`](A53_plateau_releve.png).
 
 ---
 
@@ -88,7 +88,7 @@ Les quatre autres bleus sont nus : ce sont les « pions non illustrés » de la 
 - Le point n° 15 est caché en partie par l'auréole de l'ange : il est vide.
 - L'oiseau (n° 1) et l'épée (n° 3) débordent de la planche, mais occupent les coins du carré extérieur.
 
-![Relevé annoté](A49_plateau_releve.png)
+![Relevé annoté](A53_plateau_releve.png)
 
 ---
 
@@ -223,14 +223,51 @@ A3 avait testé 68 ordres sans résultat, mais en lisant le jeton rouge comme un
 
 ## 7. Ce qu'il faudrait changer dans `00_SOLUTION_FINALE.md` (non modifié ici)
 
-1. **Énigme 6, « La clé »**, après la phrase sur les clochers, ajouter : « Le plateau se lit en posant PATER NOSTER QUI ES IN CAELIS (24 lettres, de “le Père” à “les cieux”) sur les 24 intersections dans l'ordre de lecture. Les pions rouges couvrent A, R, U, C, A, L, I. Avec le jeton “5” (V) et le “10” central (X), ils forment l'anagramme exacte de **CLAIRVAUX** (hasard 1,7·10⁻⁵ pour cet ordre). » Insérer l'image `travail/A49_plateau_releve.png` (ou une version réduite).
+1. **Énigme 6, « La clé »**, après la phrase sur les clochers, ajouter : « Le plateau se lit en posant PATER NOSTER QUI ES IN CAELIS (24 lettres, de “le Père” à “les cieux”) sur les 24 intersections dans l'ordre de lecture. Les pions rouges couvrent A, R, U, C, A, L, I. Avec le jeton “5” (V) et le “10” central (X), ils forment l'anagramme exacte de **CLAIRVAUX** (hasard 1,7·10⁻⁵ pour cet ordre). » Insérer l'image `travail/A53_plateau_releve.png` (ou une version réduite).
 2. **Énigme 6, « Pour situer »** : préciser que Clairvaux est donné par le plateau, Cluny par les clochers, Clermont par la mitre MXCV, et Cîteaux par saint Bernard (« pas que le lieu ») et par la géométrie.
 3. **Confiance de l'énigme 6** : de 90 % à **93 %** environ. La chaîne des 4 C passe de 80 % (A3) à **95 %**, ce qu'A3 prévoyait si l'anagramme était reconstituée. La Sainte-Chapelle reste à 90 % : elle dépend de la géométrie, que le plateau ne touche pas.
 4. **Bilan « Solide »** (vers la ligne 754) : ajouter **CLAIRVAUX** à la liste des mots exacts produits par les décodages (TROIA NOVA, TINTAGEL, STANENGES, CARNAC).
 5. **Hors de `00`** :
-   - dans `06_libera_nos_a_malo.md`, remplacer « lecture exacte de l'anagramme du plateau non reconstituée » par un renvoi à A49 ;
+   - dans `06_libera_nos_a_malo.md`, remplacer « lecture exacte de l'anagramme du plateau non reconstituée » par un renvoi à A53 ;
    - dans `A31_audit_FAQ_indices.md` (ligne 03-265 / 04-189), passer le statut de « non utilisé » à « utilisé (rouges ; T bleu non expliqué) » ;
    - `A3_les_C.md` § 6 est périmé sur ce point.
+
+---
+
+## 8. Clermont et Cîteaux : dans E6, ou par déduction ?
+
+Question posée après le premier rendu. Cluny vient des clochers, Clairvaux du plateau. La Sainte-Chapelle se calcule à partir d'E2 et n'a pas à être justifiée dans E6. Restent Clermont et Cîteaux. La FAQ03-092 dit que « les quatre C sont à identifier dans cette énigme », et le texte dit « Tu **as** les 4 C ».
+
+**Clermont : oui, E6 le désigne elle-même.** Trois éléments de l'énigme y concourent :
+- **la mitre « MXCV »** (1095) et les **clés** à la ceinture du prélat : un pape en 1095, donc Urbain II ;
+- **le discours de l'enchanteur**, qui résume l'appel d'Urbain II au concile de **Clermont** (27 novembre 1095) : « Le Sépulcre court un grand danger », « porter la guerre très loin de vos terres ». La version de Robert le Moine insiste justement sur le Saint-Sépulcre ;
+- « Commencera le Père » peut aussi se lire « le Saint-Père ouvre la chaîne ». C'est l'ordre retenu, Clermont en tête. Cette lecture est secondaire.
+
+C'est une identification historique (1095 + pape + appel à la croisade = Clermont), mais elle ne demande rien hors d'E6. La seule autre lecture de 1095 serait la consécration de Cluny par Urbain II (25 octobre 1095), qui renvoie à un C déjà donné par les clochers.
+
+**Cîteaux : je n'ai rien trouvé de direct dans E6. C'est une déduction.** Elle repose sur l'anagramme et sur les FAQ :
+- **le plateau donne Clairvaux, « et pas que »** (FAQ04-189). L'autre chose est presque sûrement **saint Bernard de Clairvaux**. Clairvaux est la troisième fille de **Cîteaux**, et Bernard en sortait quand il la fonda en 1115. Qui a Clairvaux a donc l'ordre cistercien et son abbaye-mère ;
+- **l'ordre « évident » sans aller-retour** (FAQ03-101, 03-279) demande un C entre Cluny et Clairvaux. Cîteaux est sur le trajet, et la chronologie suit : 1095, 1098, 1115.
+
+**La géométrie ne désigne pas Cîteaux, elle le confirme** (`scripts/a53_ellipse.py`, 3 695 communes en C).
+- Clermont, Cluny et Clairvaux fixés, la longueur Tour → Sainte-Chapelle (341,95 km à 1 %) laisse **28 communes** possibles pour la place de Cîteaux. Aucune n'est un lieu notable. La seule proche du sens est Corcelles-lès-Cîteaux, voisine de l'abbaye (qui n'est pas une commune).
+- À l'inverse, Cluny, Cîteaux et Clairvaux fixés, **45 communes** conviennent pour la place de Clermont, dont Clermont-Ferrand (339,2 km depuis le centre communal).
+- Si les deux C manquent, **23 486 paires** conviennent.
+
+La distance ne sert donc qu'à vérifier un choix fait par le sens. C'est cohérent avec le sens de l'énigme : on trouve les 4 C, puis la distance donne la Sainte-Chapelle.
+
+**Éléments d'E6 encore inexpliqués qui pourraient porter Cîteaux** (rien de probant) :
+1. **Les pions bleus** (FAQ03-265 : savoir « à quoi ou à qui chacun correspond » serait « très utile »). C'est le candidat le plus sérieux, mais leurs lettres (P T E R T I E, + T) ne contiennent ni C, ni A, ni U, ni X : pas d'anagramme de CÎTEAUX.
+2. **La Vierge entourée des quatre cloches.** Toutes les abbayes cisterciennes sont dédiées à Notre-Dame, et le nom complet de Cîteaux est Notre-Dame de Cîteaux. Sa main sur la poitrine rappelle de loin la *lactation de saint Bernard*. C'est suggestif, mais le geste est aussi celui d'une Mater dolorosa. Elle tient une chaîne (ou un chapelet), et Mercure, à côté, un caducée et un anneau ; rien de cela n'est cistercien.
+3. **Les quatre cloches** sont identiques (aucune ne se distingue), et le paysage du fond reste générique : on ne peut pas y voir avec certitude la chaîne des Puys.
+
+**Proposition pour `00`.** Écrire :
+- Clermont : par la mitre MXCV et le discours de la croisade (E6) ;
+- Cluny : par les clochers (E6) ;
+- Clairvaux : par le plateau (E6) ;
+- Cîteaux : par saint Bernard, abbaye-mère de Clairvaux (« pas que le lieu », FAQ04-189), et par l'ordre sans aller-retour, la longueur de 341 km venant seulement confirmer.
+
+Confiance proposée, avant la géométrie : Clermont 90 %, Cluny 95 %, Clairvaux 98 %, Cîteaux 85 %. La géométrie sert ensuite de contrôle : avec un mauvais C, les 341 km partis de la Tour de Londres par Battle n'arriveraient pas à 1,8 km d'un « lieu très Sainte » plausible. Après ce contrôle, le quartet dans cet ordre est à **95 %**, comme au § 7.
 
 ---
 
@@ -241,9 +278,10 @@ A3 avait testé 68 ordres sans résultat, mais en lisant le jeton rouge comme un
 curl -s "https://geo.api.gouv.fr/communes?fields=nom,code,centre&format=json" -o communes.json
 curl -sL "https://raw.githubusercontent.com/words/an-array-of-french-words/master/index.json" -o fr_words.json
 cd solutions/travail/scripts
-python3 a49_plateau.py communes.json                  # 84 essais x 11 variantes, résultats par ordre
-python3 a49_hasard.py communes.json fr_words.json 300000   # taux de hasard (≈ 10 s)
-python3 a49_annot.py                                  # image A49_plateau_releve.png
+python3 a53_plateau.py communes.json                  # 84 essais x 11 variantes, résultats par ordre
+python3 a53_hasard.py communes.json fr_words.json 300000   # taux de hasard (≈ 10 s)
+python3 a53_annot.py                                  # image A53_plateau_releve.png
+uv run --with geographiclib python a53_ellipse.py communes.json   # § 8 : candidats en C sur la chaîne de 341 km
 ```
 
 Vérification à la main (ordre de lecture) :

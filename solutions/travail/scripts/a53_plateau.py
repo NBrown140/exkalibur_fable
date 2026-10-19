@@ -1,6 +1,6 @@
-"""A49 — plateau de l'enluminure 7 : relevé, ordres de pose du Pater, anagrammes, taux de hasard.
+"""A53 — plateau de l'enluminure 7 : relevé, ordres de pose du Pater, anagrammes, taux de hasard.
 
-Usage : python3 a49_plateau.py [communes.json]
+Usage : python3 a53_plateau.py [communes.json]
 communes.json = https://geo.api.gouv.fr/communes?fields=nom,code,centre&format=json (facultatif).
 """
 import json, sys, unicodedata

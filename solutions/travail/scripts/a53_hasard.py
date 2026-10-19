@@ -1,14 +1,14 @@
-"""A49 — taux de hasard du résultat CLAIRVAUX.
+"""A53 — taux de hasard du résultat CLAIRVAUX.
 
 Hypothèse nulle : la disposition des pions est indépendante du Pater ; sous un ordre de pose donné,
 les 7 lettres « rouges » sont alors un tirage de 7 positions parmi 24 (idem bleus, vides).
-Usage : python3 a49_hasard.py communes.json fr_words.json [N]
+Usage : python3 a53_hasard.py communes.json fr_words.json [N]
 """
 import json, random, sys
 from collections import Counter
 from math import comb
 
-from a49_plateau import PATER, VARIANTES, norm
+from a53_plateau import PATER, VARIANTES, norm
 
 random.seed(49)
 

@@ -1,12 +1,12 @@
-"""A49 — image annotée du plateau de l'enluminure 7 : relevé, ordre de lecture, lettres du Pater, CLAIRVAUX."""
+"""A53 — image annotée du plateau de l'enluminure 7 : relevé, ordre de lecture, lettres du Pater, CLAIRVAUX."""
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-from a49_plateau import RELEVE, ORDRES, PATER, ILLUSTRES
+from a53_plateau import RELEVE, ORDRES, PATER, ILLUSTRES
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', '..')
 SRC = os.path.join(ROOT, 'Photos', 'enluminure_07_r4_gauche_moulin_harold_1066.jpg')
-OUT = os.path.join(ROOT, 'solutions', 'travail', 'A49_plateau_releve.png')
+OUT = os.path.join(ROOT, 'solutions', 'travail', 'A53_plateau_releve.png')
 
 # Centre de chaque intersection en pixels de la photo originale (2560 x 1920), relevés au zoom.
 OX, OY = 320, 486
@@ -43,7 +43,7 @@ def main():
     canvas = Image.new('RGB', (W, max(crop.height + 120, 1420)), 'white')
     canvas.paste(crop, (0, 120))
     d = ImageDraw.Draw(canvas)
-    d.text((20, 15), "A49 — plateau de l'enluminure 7 : relevé et lecture du Pater en lignes (gauche à droite, de haut en bas)",
+    d.text((20, 15), "A53 — plateau de l'enluminure 7 : relevé et lecture du Pater en lignes (gauche à droite, de haut en bas)",
            fill='black', font=Fb)
     d.text((20, 70), "Chaque intersection : n° d'ordre de lecture et lettre de PATER NOSTER QUI ES IN CAELIS posée dessus. "
            "Cadre rouge = pion rouge, bleu = pion bleu, gris = vide.", fill=(40, 40, 40), font=Fs)
