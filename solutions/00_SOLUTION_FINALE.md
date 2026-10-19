@@ -515,28 +515,13 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
   3. *Ce qui manque.* On note ce que chaque intrus remplace. Les sabliers occupent les cases d'**A**vril, d'**O**ctobre, de **N**ovembre et de **D**écembre ; les étoiles celles du **T**aureau, du **C**ancer, du **L**ion et du **S**agittaire.
   4. *Les initiales.* A, O, N, D, T, C, L, S : ces huit lettres sont l'anagramme exacte de **SCOTLAND**, l'Écosse (le mot est le même en français, en latin et en anglais, FAQ02-282). L'auteur appelle cela la « réponse intermédiaire » de la nappe (FAQ07-213) : elle donne le pays où chercher le château.
 
-![La nappe de l'enluminure 5](images/enluminure_05_nappe_crop.jpg)
+![La nappe de l'enluminure 5, annotée](images/enluminure_05_nappe_annotee.jpg)
 
-*La nappe de l'enluminure 5 : deux rangées de médaillons ronds et une rangée de quadrilobes entre elles. Les intrus sont les sabliers blancs (en forme de 8) et les étoiles blanches.*
+*La nappe de l'enluminure 5 : deux rangées de médaillons ronds et une rangée de quadrilobes entre elles. Cerclés de rouge, les quatre sabliers ; cerclées de jaune, les quatre étoiles. Chaque intrus porte la lettre qu'il donne.*
 
-![Le vitrail du Zodiaque de Chartres](images/vitrail_chartres_zodiaque_couche.jpg)
+![Le vitrail du Zodiaque de Chartres, annoté](images/vitrail_chartres_zodiaque_annote.jpg)
 
-*Le modèle : le vitrail du Zodiaque et des travaux des mois de la cathédrale de Chartres (baie 28a), couché vers la droite pour le comparer à la nappe. Son sommet en ogive correspond au bout arrondi de la nappe ; la rangée du haut porte les mois, celle du bas les signes, et les quadrilobes du milieu associent un mois et un signe. Photo : Michelet-密是力, Wikimedia Commons, domaine public.*
-
-En superposant les deux images case par case (en comptant les médaillons depuis la gauche) :
-
-| Position sur la nappe | Ce que montre le vitrail à cette place | Intrus sur la nappe | Lettre |
-|---|---|---|---|
-| rangée du haut, 4e médaillon | **A**vril | sablier | A |
-| quadrilobe du milieu, 4e | **O**ctobre (le quadrilobe associe un mois et un signe ; c'est le mois qui est remplacé) | sablier | O |
-| rangée du haut, 8e médaillon | **N**ovembre | sablier | N |
-| rangée du haut, 9e médaillon | **D**écembre | sablier | D |
-| rangée du bas, 4e médaillon | **T**aureau | étoile | T |
-| rangée du bas, 5e médaillon | **C**ancer | étoile | C |
-| quadrilobe du milieu, 3e | **L**ion (le quadrilobe associe un mois et un signe ; c'est le signe qui est remplacé) | étoile | L |
-| rangée du bas, 8e médaillon | **S**agittaire (le centaure archer) | étoile | S |
-
-Les sabliers tombent tous dans la rangée des mois (ou sur la moitié « mois » d'un quadrilobe) et les étoiles dans la rangée des signes, ce qui confirme la règle de lecture. L'identification précise de chaque mois et de chaque signe vient du rapport A15 et du fichier `10_omnia_vincit_amor.md`.
+*Le modèle : le vitrail du Zodiaque et des travaux des mois de la cathédrale de Chartres (baie 28a), couché vers la droite pour le comparer à la nappe. Son sommet en ogive correspond au bout arrondi de la nappe ; la rangée du haut porte les mois, celle du bas les signes, et chaque quadrilobe du milieu associe un mois et un signe. Les cercles marquent les médaillons qu'occupent, sur la nappe, les sabliers (rouge) et les étoiles (jaune). Les noms sont lus sur les inscriptions du vitrail : APRILIS, NOVEMBER, DECEMBER, OCTOBER (avec le Scorpion, dans le même quadrilobe ; le sablier remplace le mois), IUNIUS et LEO (le Lion, dans le même quadrilobe ; l'étoile remplace le signe), TAURUS, CANCER, SAGITTARIUS. Photo : Michelet-密是力, Wikimedia Commons, domaine public.*
 
 - La bannière FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan** : le « château de la gardienne de lumière ».
 - On assemble trois morceaux : **ROMAMOR** (Rome et Amour, « nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple, lue en français « à la lettre ») + **IEH** (les trois premières lettres d'*Iehova*). Ces onze lettres forment exactement l'anagramme **MACHRIE MOOR**.
