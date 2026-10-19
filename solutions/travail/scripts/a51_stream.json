@@ -1,0 +1,11267 @@
+{
+ "bras": {
+  "amont principal (vers K4)": {
+   "longueur": 355,
+   "s_fourche_ligne": 330,
+   "couverture_lit": 0.86,
+   "pts_sol_m2": 3.52,
+   "ressauts": [
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 269,
+     "haut_latlon": [
+      45.41675,
+      6.05082
+     ],
+     "pied_latlon": [
+      45.41675,
+      6.0508
+     ],
+     "x_haut": 938555.3090955754,
+     "y_haut": 6484312.41403197,
+     "x_pied": 938553.4376231068,
+     "y_pied": 6484311.708630809,
+     "z_haut": 738.4,
+     "z_pied": 735.9,
+     "hauteur": 2.56,
+     "exces": 2.08,
+     "longueur": 2,
+     "pente_loc": 24,
+     "pts_sol_haut": 100,
+     "pts_sol_pied": 83,
+     "decal_lat": 0.0,
+     "d_K7": 259,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938562.875,
+       "y": 6484319.125,
+       "latlon": [
+        45.41681,
+        6.05092
+       ],
+       "h": 2.16,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 10,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.7,
+       "dE": 7.6,
+       "ecart_cible": 0.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938561.875,
+       "y": 6484318.625,
+       "latlon": [
+        45.41681,
+        6.05091
+       ],
+       "h": 2.38,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 9,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.2,
+       "dE": 6.6,
+       "ecart_cible": 1.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938564.25,
+       "y": 6484318.25,
+       "latlon": [
+        45.4168,
+        6.05094
+       ],
+       "h": 2.82,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 26,
+       "col_ratio": 4.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 2
+       },
+       "dN": 5.8,
+       "dE": 8.9,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938562.8842592592,
+       "y": 6484317.412037037,
+       "latlon": [
+        45.4168,
+        6.05092
+       ],
+       "h": 2.98,
+       "lx": 2.25,
+       "ly": 1.75,
+       "n_last": 18,
+       "n_tous": 24,
+       "frac_derniers": 0.83,
+       "col_pts": 6,
+       "col_ratio": 0.7,
+       "sol_dessous": 2,
+       "sol_attendu": 2.2,
+       "classes": {
+        "4": 6,
+        "5": 12
+       },
+       "dN": 5.0,
+       "dE": 7.6,
+       "ecart_cible": 2.5,
+       "verdict": "végétation (coupée au plafond de 3 m)"
+      },
+      {
+       "x": 938564.875,
+       "y": 6484321.375,
+       "latlon": [
+        45.41683,
+        6.05095
+       ],
+       "h": 2.49,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 4,
+       "col_ratio": 0.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.0,
+       "dE": 9.6,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938564.25,
+       "y": 6484317.625,
+       "latlon": [
+        45.4168,
+        6.05094
+       ],
+       "h": 2.75,
+       "lx": 0.5,
+       "ly": 0.25,
+       "n_last": 2,
+       "n_tous": 3,
+       "frac_derniers": 1.0,
+       "col_pts": 25,
+       "col_ratio": 3.6,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 2
+       },
+       "dN": 5.2,
+       "dE": 8.9,
+       "ecart_cible": 2.7,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938561.875,
+       "y": 6484318.625,
+       "latlon": [
+        45.41681,
+        6.05091
+       ],
+       "h": 2.38,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 9,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.9,
+       "dE": 8.4,
+       "ecart_cible": 1.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938562.875,
+       "y": 6484319.125,
+       "latlon": [
+        45.41681,
+        6.05092
+       ],
+       "h": 2.16,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 10,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.4,
+       "dE": 9.4,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938562.8842592592,
+       "y": 6484317.412037037,
+       "latlon": [
+        45.4168,
+        6.05092
+       ],
+       "h": 2.98,
+       "lx": 2.25,
+       "ly": 1.75,
+       "n_last": 18,
+       "n_tous": 24,
+       "frac_derniers": 0.83,
+       "col_pts": 6,
+       "col_ratio": 0.7,
+       "sol_dessous": 2,
+       "sol_attendu": 2.2,
+       "classes": {
+        "4": 6,
+        "5": 12
+       },
+       "dN": 5.7,
+       "dE": 9.4,
+       "ecart_cible": 2.6,
+       "verdict": "végétation (coupée au plafond de 3 m)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 241,
+     "haut_latlon": [
+      45.41678,
+      6.05047
+     ],
+     "pied_latlon": [
+      45.41679,
+      6.05042
+     ],
+     "x_haut": 938527.6154595858,
+     "y_haut": 6484314.315617792,
+     "x_pied": 938523.5771262301,
+     "y_pied": 6484315.14740126,
+     "z_haut": 730.0,
+     "z_pied": 719.5,
+     "hauteur": 10.55,
+     "exces": 8.81,
+     "longueur": 4,
+     "pente_loc": 42,
+     "pts_sol_haut": 146,
+     "pts_sol_pied": 50,
+     "decal_lat": 1.0,
+     "d_K7": 240,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938535.625,
+       "y": 6484321.375,
+       "latlon": [
+        45.41684,
+        6.05058
+       ],
+       "h": 0.9,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 3,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 7.1,
+       "dE": 8.0,
+       "ecart_cible": 0.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938535.125,
+       "y": 6484321.125,
+       "latlon": [
+        45.41684,
+        6.05057
+       ],
+       "h": 1.43,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 0.8,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 6.8,
+       "dE": 7.5,
+       "ecart_cible": 0.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938534.825,
+       "y": 6484320.225,
+       "latlon": [
+        45.41683,
+        6.05056
+       ],
+       "h": 2.79,
+       "lx": 0.75,
+       "ly": 1.0,
+       "n_last": 4,
+       "n_tous": 8,
+       "frac_derniers": 0.62,
+       "col_pts": 46,
+       "col_ratio": 1.4,
+       "sol_dessous": 1,
+       "sol_attendu": 0.8,
+       "classes": {
+        "4": 1,
+        "5": 3
+       },
+       "dN": 5.9,
+       "dE": 7.2,
+       "ecart_cible": 1.6,
+       "verdict": "hors dimensions"
+      },
+      {
+       "x": 938534.125,
+       "y": 6484320.125,
+       "latlon": [
+        45.41683,
+        6.05056
+       ],
+       "h": 2.78,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 30,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.8,
+       "dE": 6.5,
+       "ecart_cible": 2.0,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938533.0,
+       "y": 6484319.75,
+       "latlon": [
+        45.41683,
+        6.05054
+       ],
+       "h": 2.75,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 54,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.4,
+       "classes": {
+        "5": 2
+       },
+       "dN": 5.4,
+       "dE": 5.4,
+       "ecart_cible": 3.0,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938531.125,
+       "y": 6484322.125,
+       "latlon": [
+        45.41685,
+        6.05052
+       ],
+       "h": 2.21,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 35,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.0,
+       "dE": 7.5,
+       "ecart_cible": 0.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938529.875,
+       "y": 6484320.375,
+       "latlon": [
+        45.41683,
+        6.0505
+       ],
+       "h": 2.77,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 41,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.2,
+       "dE": 6.3,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938529.125,
+       "y": 6484320.625,
+       "latlon": [
+        45.41684,
+        6.05049
+       ],
+       "h": 2.98,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 34,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.5,
+       "dE": 5.5,
+       "ecart_cible": 2.8,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 236,
+     "haut_latlon": [
+      45.41678,
+      6.05041
+     ],
+     "pied_latlon": [
+      45.41678,
+      6.05037
+     ],
+     "x_haut": 938522.6198369713,
+     "y_haut": 6484314.1064414745,
+     "x_pied": 938519.6433810401,
+     "y_pied": 6484313.481373425,
+     "z_haut": 718.8,
+     "z_pied": 715.3,
+     "hauteur": 3.5,
+     "exces": 1.93,
+     "longueur": 3,
+     "pente_loc": 51,
+     "pts_sol_haut": 25,
+     "pts_sol_pied": 108,
+     "decal_lat": 0.5,
+     "d_K7": 237,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938531.125,
+       "y": 6484322.125,
+       "latlon": [
+        45.41685,
+        6.05052
+       ],
+       "h": 2.21,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 35,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.0,
+       "dE": 8.5,
+       "ecart_cible": 1.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938529.875,
+       "y": 6484320.375,
+       "latlon": [
+        45.41683,
+        6.0505
+       ],
+       "h": 2.77,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 41,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.3,
+       "dE": 7.3,
+       "ecart_cible": 1.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938529.125,
+       "y": 6484320.625,
+       "latlon": [
+        45.41684,
+        6.05049
+       ],
+       "h": 2.98,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 34,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.5,
+       "dE": 6.5,
+       "ecart_cible": 1.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938530.1666666666,
+       "y": 6484319.5,
+       "latlon": [
+        45.41683,
+        6.05051
+       ],
+       "h": 2.8,
+       "lx": 0.75,
+       "ly": 1.0,
+       "n_last": 4,
+       "n_tous": 6,
+       "frac_derniers": 0.83,
+       "col_pts": 38,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 1.0,
+       "classes": {
+        "5": 4
+       },
+       "dN": 5.4,
+       "dE": 7.5,
+       "ecart_cible": 2.1,
+       "verdict": "végétation (coupée au plafond de 3 m)"
+      },
+      {
+       "x": 938530.875,
+       "y": 6484319.375,
+       "latlon": [
+        45.41682,
+        6.05051
+       ],
+       "h": 2.48,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 0.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.3,
+       "dE": 8.3,
+       "ecart_cible": 2.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938528.375,
+       "y": 6484319.875,
+       "latlon": [
+        45.41683,
+        6.05048
+       ],
+       "h": 1.61,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 52,
+       "col_ratio": 2.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.8,
+       "dE": 5.8,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938528.125,
+       "y": 6484319.375,
+       "latlon": [
+        45.41683,
+        6.05048
+       ],
+       "h": 1.92,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 59,
+       "col_ratio": 2.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.3,
+       "dE": 5.5,
+       "ecart_cible": 3.0,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938526.875,
+       "y": 6484322.125,
+       "latlon": [
+        45.41685,
+        6.05046
+       ],
+       "h": 2.32,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 36,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.6,
+       "dE": 7.2,
+       "ecart_cible": 1.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938528.375,
+       "y": 6484319.875,
+       "latlon": [
+        45.41683,
+        6.05048
+       ],
+       "h": 1.61,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 52,
+       "col_ratio": 2.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.4,
+       "dE": 8.7,
+       "ecart_cible": 1.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938528.125,
+       "y": 6484319.375,
+       "latlon": [
+        45.41683,
+        6.05048
+       ],
+       "h": 1.92,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 59,
+       "col_ratio": 2.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.9,
+       "dE": 8.5,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938529.125,
+       "y": 6484320.625,
+       "latlon": [
+        45.41684,
+        6.05049
+       ],
+       "h": 2.98,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 34,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.1,
+       "dE": 9.5,
+       "ecart_cible": 2.0,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938529.875,
+       "y": 6484320.375,
+       "latlon": [
+        45.41683,
+        6.0505
+       ],
+       "h": 2.77,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 41,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.9,
+       "dE": 10.2,
+       "ecart_cible": 2.8,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 223,
+     "haut_latlon": [
+      45.41678,
+      6.05024
+     ],
+     "pied_latlon": [
+      45.41678,
+      6.05021
+     ],
+     "x_haut": 938509.6312181834,
+     "y_haut": 6484313.562583053,
+     "x_pied": 938507.6329691391,
+     "y_pied": 6484313.478912526,
+     "z_haut": 711.8,
+     "z_pied": 709.8,
+     "hauteur": 2.02,
+     "exces": 1.14,
+     "longueur": 2,
+     "pente_loc": 44,
+     "pts_sol_haut": 124,
+     "pts_sol_pied": 68,
+     "decal_lat": 0.0,
+     "d_K7": 230,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938515.875,
+       "y": 6484319.125,
+       "latlon": [
+        45.41683,
+        6.05032
+       ],
+       "h": 2.42,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 17,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.6,
+       "dE": 6.2,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938518.125,
+       "y": 6484318.625,
+       "latlon": [
+        45.41682,
+        6.05035
+       ],
+       "h": 2.93,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 13,
+       "col_ratio": 0.7,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.1,
+       "dE": 8.5,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938519.0,
+       "y": 6484318.75,
+       "latlon": [
+        45.41682,
+        6.05036
+       ],
+       "h": 2.23,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 19,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1,
+        "5": 1
+       },
+       "dN": 5.2,
+       "dE": 9.4,
+       "ecart_cible": 3.0,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938515.875,
+       "y": 6484319.125,
+       "latlon": [
+        45.41683,
+        6.05032
+       ],
+       "h": 2.42,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 17,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.6,
+       "dE": 8.2,
+       "ecart_cible": 2.0,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938513.125,
+       "y": 6484322.375,
+       "latlon": [
+        45.41686,
+        6.05029
+       ],
+       "h": 1.82,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 28,
+       "col_ratio": 1.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.9,
+       "dE": 5.5,
+       "ecart_cible": 2.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938512.625,
+       "y": 6484322.375,
+       "latlon": [
+        45.41686,
+        6.05028
+       ],
+       "h": 1.68,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 35,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.9,
+       "dE": 5.0,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 145,
+     "haut_latlon": [
+      45.41704,
+      6.04959
+     ],
+     "pied_latlon": [
+      45.41706,
+      6.04957
+     ],
+     "x_haut": 938457.8314168002,
+     "y_haut": 6484340.796400554,
+     "x_pied": 938455.8070453341,
+     "y_pied": 6484342.405704651,
+     "z_haut": 692.0,
+     "z_pied": 689.9,
+     "hauteur": 2.07,
+     "exces": 1.58,
+     "longueur": 2,
+     "pente_loc": 24,
+     "pts_sol_haut": 35,
+     "pts_sol_pied": 123,
+     "decal_lat": 1.5,
+     "d_K7": 181,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938464.125,
+       "y": 6484348.625,
+       "latlon": [
+        45.41711,
+        6.04968
+       ],
+       "h": 1.51,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.8,
+       "dE": 6.3,
+       "ecart_cible": 1.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938467.875,
+       "y": 6484349.375,
+       "latlon": [
+        45.41712,
+        6.04972
+       ],
+       "h": 2.31,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.6,
+       "dE": 10.0,
+       "ecart_cible": 2.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938466.125,
+       "y": 6484351.125,
+       "latlon": [
+        45.41713,
+        6.0497
+       ],
+       "h": 2.16,
+       "lx": 0.75,
+       "ly": 0.75,
+       "n_last": 3,
+       "n_tous": 3,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 0.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "4": 1,
+        "5": 2
+       },
+       "dN": 10.3,
+       "dE": 8.3,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938464.125,
+       "y": 6484348.625,
+       "latlon": [
+        45.41711,
+        6.04968
+       ],
+       "h": 1.51,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.2,
+       "dE": 8.3,
+       "ecart_cible": 1.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938461.375,
+       "y": 6484348.375,
+       "latlon": [
+        45.41711,
+        6.04964
+       ],
+       "h": 0.57,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 2,
+       "col_ratio": 0.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "3": 1
+       },
+       "dN": 6.0,
+       "dE": 5.6,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 74,
+     "haut_latlon": [
+      45.41758,
+      6.0491
+     ],
+     "pied_latlon": [
+      45.4176,
+      6.04908
+     ],
+     "x_haut": 938416.7639698462,
+     "y_haut": 6484399.348087576,
+     "x_pied": 938415.5171779603,
+     "y_pied": 6484400.989888413,
+     "z_haut": 674.7,
+     "z_pied": 672.5,
+     "hauteur": 2.25,
+     "exces": 1.92,
+     "longueur": 2,
+     "pente_loc": 17,
+     "pts_sol_haut": 10,
+     "pts_sol_pied": 26,
+     "decal_lat": 0.5,
+     "d_K7": 112,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": []
+    }
+   ],
+   "bosses": [
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 243,
+     "latlon": [
+      45.41672,
+      6.05046
+     ],
+     "x": 938527.0,
+     "y": 6484307.75,
+     "h": 1.04,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 4.6,
+     "d_K7": 245,
+     "souches": [
+      {
+       "x": 938533.9464285715,
+       "y": 6484318.017857143,
+       "latlon": [
+        45.41681,
+        6.05055
+       ],
+       "h": 1.1,
+       "lx": 1.0,
+       "ly": 1.0,
+       "n_last": 5,
+       "n_tous": 6,
+       "frac_derniers": 1.0,
+       "col_pts": 48,
+       "col_ratio": 1.6,
+       "sol_dessous": 1,
+       "sol_attendu": 1.9,
+       "classes": {
+        "3": 1,
+        "4": 4
+       },
+       "dN": 10.3,
+       "dE": 6.9,
+       "ecart_cible": 2.8,
+       "verdict": "objet compact aux dimensions d'une souche"
+      },
+      {
+       "x": 938532.4114583334,
+       "y": 6484314.421875,
+       "latlon": [
+        45.41678,
+        6.05053
+       ],
+       "h": 2.99,
+       "lx": 5.25,
+       "ly": 3.0,
+       "n_last": 92,
+       "n_tous": 273,
+       "frac_derniers": 0.4,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 44,
+       "sol_attendu": 45.2,
+       "classes": {
+        "3": 5,
+        "4": 9,
+        "5": 78
+       },
+       "dN": 6.7,
+       "dE": 5.4,
+       "ecart_cible": 2.2,
+       "verdict": "végétation (coupée au plafond de 3 m)"
+      },
+      {
+       "x": 938536.375,
+       "y": 6484316.375,
+       "latlon": [
+        45.4168,
+        6.05058
+       ],
+       "h": 0.54,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 34,
+       "col_ratio": 1.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "3": 1
+       },
+       "dN": 8.6,
+       "dE": 9.4,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938531.875,
+       "y": 6484314.625,
+       "latlon": [
+        45.41678,
+        6.05052
+       ],
+       "h": 1.65,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 3,
+       "frac_derniers": 0.33,
+       "col_pts": 5,
+       "col_ratio": 0.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.5,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.9,
+       "dE": 4.9,
+       "ecart_cible": 2.7,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 241,
+     "latlon": [
+      45.41677,
+      6.05047
+     ],
+     "x": 938527.5357142857,
+     "y": 6484313.464285715,
+     "h": 1.73,
+     "largeur": 2.0,
+     "cellules_sol": 7,
+     "d_thalweg": 0.9,
+     "d_K7": 241,
+     "souches": [
+      {
+       "x": 938535.125,
+       "y": 6484321.125,
+       "latlon": [
+        45.41684,
+        6.05057
+       ],
+       "h": 1.43,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 0.8,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 7.7,
+       "dE": 7.6,
+       "ecart_cible": 0.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938535.625,
+       "y": 6484321.375,
+       "latlon": [
+        45.41684,
+        6.05058
+       ],
+       "h": 0.9,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 3,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 7.9,
+       "dE": 8.1,
+       "ecart_cible": 0.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938534.825,
+       "y": 6484320.225,
+       "latlon": [
+        45.41683,
+        6.05056
+       ],
+       "h": 2.79,
+       "lx": 0.75,
+       "ly": 1.0,
+       "n_last": 4,
+       "n_tous": 8,
+       "frac_derniers": 0.62,
+       "col_pts": 46,
+       "col_ratio": 1.4,
+       "sol_dessous": 1,
+       "sol_attendu": 0.8,
+       "classes": {
+        "4": 1,
+        "5": 3
+       },
+       "dN": 6.8,
+       "dE": 7.3,
+       "ecart_cible": 0.8,
+       "verdict": "hors dimensions"
+      },
+      {
+       "x": 938534.125,
+       "y": 6484320.125,
+       "latlon": [
+        45.41683,
+        6.05056
+       ],
+       "h": 2.78,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 30,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.7,
+       "dE": 6.6,
+       "ecart_cible": 1.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938533.0,
+       "y": 6484319.75,
+       "latlon": [
+        45.41683,
+        6.05054
+       ],
+       "h": 2.75,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 54,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.4,
+       "classes": {
+        "5": 2
+       },
+       "dN": 6.3,
+       "dE": 5.5,
+       "ecart_cible": 2.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938536.375,
+       "y": 6484318.875,
+       "latlon": [
+        45.41682,
+        6.05058
+       ],
+       "h": 2.68,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 0.5,
+       "col_pts": 48,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.4,
+       "dE": 8.8,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 241,
+     "latlon": [
+      45.41679,
+      6.05048
+     ],
+     "x": 938528.65,
+     "y": 6484315.95,
+     "h": 1.25,
+     "largeur": 2.0,
+     "cellules_sol": 5,
+     "d_thalweg": 1.9,
+     "d_K7": 239,
+     "souches": [
+      {
+       "x": 938535.375,
+       "y": 6484324.875,
+       "latlon": [
+        45.41687,
+        6.05057
+       ],
+       "h": 2.57,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 4,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.9,
+       "dE": 6.7,
+       "ecart_cible": 1.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938535.625,
+       "y": 6484321.375,
+       "latlon": [
+        45.41684,
+        6.05058
+       ],
+       "h": 0.9,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 3,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 5.4,
+       "dE": 7.0,
+       "ecart_cible": 2.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938535.125,
+       "y": 6484321.125,
+       "latlon": [
+        45.41684,
+        6.05057
+       ],
+       "h": 1.43,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 0.8,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 5.2,
+       "dE": 6.5,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 221,
+     "latlon": [
+      45.41681,
+      6.05022
+     ],
+     "x": 938507.75,
+     "y": 6484316.916666667,
+     "h": 1.19,
+     "largeur": 1.5,
+     "cellules_sol": 3,
+     "d_thalweg": 3.4,
+     "d_K7": 226,
+     "souches": [
+      {
+       "x": 938513.125,
+       "y": 6484322.375,
+       "latlon": [
+        45.41686,
+        6.05029
+       ],
+       "h": 1.82,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 28,
+       "col_ratio": 1.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.5,
+       "dE": 5.4,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 28,
+     "latlon": [
+      45.41799,
+      6.04904
+     ],
+     "x": 938410.8409090909,
+     "y": 6484444.113636363,
+     "h": 2.24,
+     "largeur": 3.0,
+     "cellules_sol": 11,
+     "d_thalweg": 4.0,
+     "d_K7": 68,
+     "souches": [
+      {
+       "x": 938419.375,
+       "y": 6484450.625,
+       "latlon": [
+        45.41804,
+        6.04915
+       ],
+       "h": 0.67,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 2,
+       "col_ratio": 0.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 6.5,
+       "dE": 8.5,
+       "ecart_cible": 1.4,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont principal (vers K4)",
+     "s_fourche": 23,
+     "latlon": [
+      45.41805,
+      6.04903
+     ],
+     "x": 938409.45,
+     "y": 6484450.55,
+     "h": 1.4,
+     "largeur": 2.0,
+     "cellules_sol": 5,
+     "d_thalweg": 3.7,
+     "d_K7": 61,
+     "souches": [
+      {
+       "x": 938415.875,
+       "y": 6484459.375,
+       "latlon": [
+        45.41812,
+        6.04911
+       ],
+       "h": 1.98,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 10,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.8,
+       "dE": 6.4,
+       "ecart_cible": 1.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938418.625,
+       "y": 6484457.625,
+       "latlon": [
+        45.41811,
+        6.04915
+       ],
+       "h": 2.96,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 18,
+       "col_ratio": 3.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.1,
+       "dE": 9.2,
+       "ecart_cible": 1.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938419.125,
+       "y": 6484458.125,
+       "latlon": [
+        45.41811,
+        6.04915
+       ],
+       "h": 2.89,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 18,
+       "col_ratio": 3.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.6,
+       "dE": 9.7,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938414.875,
+       "y": 6484459.625,
+       "latlon": [
+        45.41813,
+        6.0491
+       ],
+       "h": 2.96,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 33,
+       "col_ratio": 1.7,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.1,
+       "dE": 5.4,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    }
+   ],
+   "profil": [
+    [
+     330,
+     760.02,
+     8
+    ],
+    [
+     329,
+     759.82,
+     11
+    ],
+    [
+     328,
+     759.59,
+     19
+    ],
+    [
+     327,
+     759.36,
+     35
+    ],
+    [
+     326,
+     759.27,
+     52
+    ],
+    [
+     325,
+     759.18,
+     79
+    ],
+    [
+     324,
+     759.08,
+     90
+    ],
+    [
+     323,
+     758.95,
+     92
+    ],
+    [
+     322,
+     758.85,
+     81
+    ],
+    [
+     321,
+     758.74,
+     79
+    ],
+    [
+     320,
+     758.49,
+     80
+    ],
+    [
+     319,
+     758.24,
+     69
+    ],
+    [
+     318,
+     756.83,
+     58
+    ],
+    [
+     317,
+     756.31,
+     51
+    ],
+    [
+     316,
+     756.14,
+     57
+    ],
+    [
+     315,
+     755.71,
+     61
+    ],
+    [
+     314,
+     755.45,
+     46
+    ],
+    [
+     313,
+     755.02,
+     23
+    ],
+    [
+     312,
+     755.57,
+     7
+    ],
+    [
+     311,
+     754.83,
+     0
+    ],
+    [
+     310,
+     754.09,
+     0
+    ],
+    [
+     309,
+     753.35,
+     0
+    ],
+    [
+     308,
+     752.6,
+     0
+    ],
+    [
+     307,
+     751.86,
+     4
+    ],
+    [
+     306,
+     751.86,
+     4
+    ],
+    [
+     305,
+     751.85,
+     3
+    ],
+    [
+     304,
+     750.6,
+     0
+    ],
+    [
+     303,
+     749.35,
+     0
+    ],
+    [
+     302,
+     748.09,
+     3
+    ],
+    [
+     301,
+     747.76,
+     5
+    ],
+    [
+     300,
+     747.31,
+     6
+    ],
+    [
+     299,
+     746.63,
+     2
+    ],
+    [
+     298,
+     746.41,
+     12
+    ],
+    [
+     297,
+     746.02,
+     15
+    ],
+    [
+     296,
+     745.36,
+     17
+    ],
+    [
+     295,
+     745.25,
+     13
+    ],
+    [
+     294,
+     745.2,
+     9
+    ],
+    [
+     293,
+     745.26,
+     2
+    ],
+    [
+     292,
+     744.11,
+     9
+    ],
+    [
+     291,
+     744.07,
+     14
+    ],
+    [
+     290,
+     744.03,
+     11
+    ],
+    [
+     289,
+     744.03,
+     11
+    ],
+    [
+     288,
+     743.93,
+     7
+    ],
+    [
+     287,
+     743.45,
+     6
+    ],
+    [
+     286,
+     742.93,
+     15
+    ],
+    [
+     285,
+     742.76,
+     21
+    ],
+    [
+     284,
+     742.47,
+     17
+    ],
+    [
+     283,
+     741.8,
+     17
+    ],
+    [
+     282,
+     741.76,
+     14
+    ],
+    [
+     281,
+     741.72,
+     11
+    ],
+    [
+     280,
+     741.96,
+     15
+    ],
+    [
+     279,
+     741.9,
+     10
+    ],
+    [
+     278,
+     741.66,
+     2
+    ],
+    [
+     277,
+     741.06,
+     0
+    ],
+    [
+     276,
+     740.46,
+     0
+    ],
+    [
+     275,
+     739.86,
+     4
+    ],
+    [
+     274,
+     739.79,
+     12
+    ],
+    [
+     273,
+     739.77,
+     18
+    ],
+    [
+     272,
+     739.45,
+     23
+    ],
+    [
+     271,
+     739.2,
+     29
+    ],
+    [
+     270,
+     738.59,
+     36
+    ],
+    [
+     269,
+     738.41,
+     35
+    ],
+    [
+     268,
+     736.61,
+     32
+    ],
+    [
+     267,
+     735.85,
+     26
+    ],
+    [
+     266,
+     735.6,
+     30
+    ],
+    [
+     265,
+     735.49,
+     27
+    ],
+    [
+     264,
+     735.3,
+     17
+    ],
+    [
+     263,
+     735.04,
+     12
+    ],
+    [
+     262,
+     735.01,
+     11
+    ],
+    [
+     261,
+     734.61,
+     14
+    ],
+    [
+     260,
+     734.31,
+     21
+    ],
+    [
+     259,
+     734.2,
+     25
+    ],
+    [
+     258,
+     734.08,
+     27
+    ],
+    [
+     257,
+     733.92,
+     25
+    ],
+    [
+     256,
+     733.59,
+     42
+    ],
+    [
+     255,
+     733.07,
+     57
+    ],
+    [
+     254,
+     732.91,
+     75
+    ],
+    [
+     253,
+     732.64,
+     90
+    ],
+    [
+     252,
+     732.06,
+     76
+    ],
+    [
+     251,
+     731.99,
+     96
+    ],
+    [
+     250,
+     731.75,
+     92
+    ],
+    [
+     249,
+     730.98,
+     87
+    ],
+    [
+     248,
+     730.36,
+     84
+    ],
+    [
+     247,
+     730.01,
+     79
+    ],
+    [
+     246,
+     729.96,
+     79
+    ],
+    [
+     245,
+     729.97,
+     78
+    ],
+    [
+     244,
+     729.87,
+     75
+    ],
+    [
+     243,
+     729.65,
+     70
+    ],
+    [
+     242,
+     729.53,
+     57
+    ],
+    [
+     241,
+     730.04,
+     19
+    ],
+    [
+     240,
+     727.4,
+     0
+    ],
+    [
+     239,
+     724.76,
+     0
+    ],
+    [
+     238,
+     722.12,
+     0
+    ],
+    [
+     237,
+     719.49,
+     6
+    ],
+    [
+     236,
+     718.75,
+     19
+    ],
+    [
+     235,
+     717.83,
+     25
+    ],
+    [
+     234,
+     716.55,
+     19
+    ],
+    [
+     233,
+     715.25,
+     28
+    ],
+    [
+     232,
+     714.49,
+     33
+    ],
+    [
+     231,
+     714.07,
+     47
+    ],
+    [
+     230,
+     713.78,
+     47
+    ],
+    [
+     229,
+     713.75,
+     40
+    ],
+    [
+     228,
+     713.62,
+     44
+    ],
+    [
+     227,
+     713.47,
+     48
+    ],
+    [
+     226,
+     713.36,
+     57
+    ],
+    [
+     225,
+     712.62,
+     49
+    ],
+    [
+     224,
+     712.28,
+     42
+    ],
+    [
+     223,
+     711.79,
+     33
+    ],
+    [
+     222,
+     710.79,
+     23
+    ],
+    [
+     221,
+     709.77,
+     20
+    ],
+    [
+     220,
+     709.48,
+     19
+    ],
+    [
+     219,
+     709.1,
+     29
+    ],
+    [
+     218,
+     708.33,
+     32
+    ],
+    [
+     217,
+     707.67,
+     39
+    ],
+    [
+     216,
+     707.46,
+     47
+    ],
+    [
+     215,
+     707.21,
+     46
+    ],
+    [
+     214,
+     707.09,
+     26
+    ],
+    [
+     213,
+     706.68,
+     10
+    ],
+    [
+     212,
+     705.79,
+     3
+    ],
+    [
+     211,
+     705.59,
+     7
+    ],
+    [
+     210,
+     705.6,
+     9
+    ],
+    [
+     209,
+     705.59,
+     7
+    ],
+    [
+     208,
+     705.16,
+     0
+    ],
+    [
+     207,
+     704.72,
+     0
+    ],
+    [
+     206,
+     704.28,
+     0
+    ],
+    [
+     205,
+     703.84,
+     0
+    ],
+    [
+     204,
+     703.4,
+     0
+    ],
+    [
+     203,
+     702.96,
+     0
+    ],
+    [
+     202,
+     702.52,
+     0
+    ],
+    [
+     201,
+     702.08,
+     0
+    ],
+    [
+     200,
+     701.65,
+     6
+    ],
+    [
+     199,
+     701.65,
+     9
+    ],
+    [
+     198,
+     701.29,
+     15
+    ],
+    [
+     197,
+     701.2,
+     13
+    ],
+    [
+     196,
+     700.81,
+     17
+    ],
+    [
+     195,
+     700.46,
+     20
+    ],
+    [
+     194,
+     699.88,
+     23
+    ],
+    [
+     193,
+     699.38,
+     31
+    ],
+    [
+     192,
+     699.12,
+     37
+    ],
+    [
+     191,
+     698.86,
+     43
+    ],
+    [
+     190,
+     698.53,
+     40
+    ],
+    [
+     189,
+     698.4,
+     41
+    ],
+    [
+     188,
+     698.28,
+     45
+    ],
+    [
+     187,
+     697.91,
+     51
+    ],
+    [
+     186,
+     697.62,
+     54
+    ],
+    [
+     185,
+     697.62,
+     40
+    ],
+    [
+     184,
+     698.29,
+     46
+    ],
+    [
+     183,
+     700.61,
+     2
+    ],
+    [
+     182,
+     700.88,
+     11
+    ],
+    [
+     181,
+     700.61,
+     22
+    ],
+    [
+     180,
+     700.36,
+     23
+    ],
+    [
+     179,
+     700.07,
+     17
+    ],
+    [
+     178,
+     700.01,
+     10
+    ],
+    [
+     177,
+     699.29,
+     6
+    ],
+    [
+     176,
+     699.08,
+     12
+    ],
+    [
+     175,
+     698.56,
+     23
+    ],
+    [
+     174,
+     698.3,
+     24
+    ],
+    [
+     173,
+     698.1,
+     32
+    ],
+    [
+     172,
+     697.64,
+     36
+    ],
+    [
+     171,
+     697.57,
+     44
+    ],
+    [
+     170,
+     697.43,
+     55
+    ],
+    [
+     169,
+     697.25,
+     38
+    ],
+    [
+     168,
+     697.09,
+     47
+    ],
+    [
+     167,
+     696.79,
+     23
+    ],
+    [
+     166,
+     696.74,
+     26
+    ],
+    [
+     165,
+     696.57,
+     26
+    ],
+    [
+     164,
+     696.27,
+     14
+    ],
+    [
+     163,
+     696.21,
+     13
+    ],
+    [
+     162,
+     695.42,
+     15
+    ],
+    [
+     161,
+     695.36,
+     14
+    ],
+    [
+     160,
+     694.99,
+     9
+    ],
+    [
+     159,
+     694.64,
+     5
+    ],
+    [
+     158,
+     694.51,
+     6
+    ],
+    [
+     157,
+     694.46,
+     6
+    ],
+    [
+     156,
+     694.47,
+     9
+    ],
+    [
+     155,
+     694.16,
+     8
+    ],
+    [
+     154,
+     694.07,
+     7
+    ],
+    [
+     153,
+     693.69,
+     6
+    ],
+    [
+     152,
+     693.51,
+     5
+    ],
+    [
+     151,
+     693.13,
+     4
+    ],
+    [
+     150,
+     692.98,
+     6
+    ],
+    [
+     149,
+     692.86,
+     6
+    ],
+    [
+     148,
+     692.84,
+     3
+    ],
+    [
+     147,
+     692.36,
+     2
+    ],
+    [
+     146,
+     692.11,
+     12
+    ],
+    [
+     145,
+     691.97,
+     21
+    ],
+    [
+     144,
+     690.5,
+     24
+    ],
+    [
+     143,
+     689.9,
+     28
+    ],
+    [
+     142,
+     689.37,
+     44
+    ],
+    [
+     141,
+     689.18,
+     51
+    ],
+    [
+     140,
+     688.99,
+     45
+    ],
+    [
+     139,
+     688.58,
+     30
+    ],
+    [
+     138,
+     688.04,
+     20
+    ],
+    [
+     137,
+     687.99,
+     20
+    ],
+    [
+     136,
+     687.29,
+     5
+    ],
+    [
+     135,
+     687.16,
+     5
+    ],
+    [
+     134,
+     686.96,
+     4
+    ],
+    [
+     133,
+     687.01,
+     6
+    ],
+    [
+     132,
+     687.01,
+     6
+    ],
+    [
+     131,
+     686.68,
+     6
+    ],
+    [
+     130,
+     686.66,
+     7
+    ],
+    [
+     129,
+     686.48,
+     8
+    ],
+    [
+     128,
+     686.14,
+     6
+    ],
+    [
+     127,
+     685.91,
+     4
+    ],
+    [
+     126,
+     685.88,
+     3
+    ],
+    [
+     125,
+     685.54,
+     0
+    ],
+    [
+     124,
+     685.2,
+     0
+    ],
+    [
+     123,
+     684.87,
+     0
+    ],
+    [
+     122,
+     684.53,
+     0
+    ],
+    [
+     121,
+     684.19,
+     0
+    ],
+    [
+     120,
+     683.85,
+     0
+    ],
+    [
+     119,
+     683.51,
+     9
+    ],
+    [
+     118,
+     683.15,
+     19
+    ],
+    [
+     117,
+     682.75,
+     32
+    ],
+    [
+     116,
+     682.4,
+     40
+    ],
+    [
+     115,
+     682.17,
+     48
+    ],
+    [
+     114,
+     681.96,
+     60
+    ],
+    [
+     113,
+     681.85,
+     68
+    ],
+    [
+     112,
+     681.82,
+     57
+    ],
+    [
+     111,
+     681.82,
+     62
+    ],
+    [
+     110,
+     681.71,
+     72
+    ],
+    [
+     109,
+     681.49,
+     79
+    ],
+    [
+     108,
+     681.25,
+     84
+    ],
+    [
+     107,
+     680.88,
+     89
+    ],
+    [
+     106,
+     680.66,
+     72
+    ],
+    [
+     105,
+     680.56,
+     50
+    ],
+    [
+     104,
+     680.5,
+     32
+    ],
+    [
+     103,
+     680.49,
+     32
+    ],
+    [
+     102,
+     679.92,
+     27
+    ],
+    [
+     101,
+     679.74,
+     26
+    ],
+    [
+     100,
+     679.69,
+     39
+    ],
+    [
+     99,
+     679.65,
+     44
+    ],
+    [
+     98,
+     679.46,
+     43
+    ],
+    [
+     97,
+     679.18,
+     32
+    ],
+    [
+     96,
+     679.04,
+     57
+    ],
+    [
+     95,
+     678.86,
+     75
+    ],
+    [
+     94,
+     678.76,
+     64
+    ],
+    [
+     93,
+     678.71,
+     50
+    ],
+    [
+     92,
+     678.56,
+     31
+    ],
+    [
+     91,
+     678.21,
+     23
+    ],
+    [
+     90,
+     677.95,
+     13
+    ],
+    [
+     89,
+     677.58,
+     7
+    ],
+    [
+     88,
+     677.27,
+     0
+    ],
+    [
+     87,
+     676.95,
+     0
+    ],
+    [
+     86,
+     676.63,
+     7
+    ],
+    [
+     85,
+     675.71,
+     2
+    ],
+    [
+     84,
+     675.38,
+     0
+    ],
+    [
+     83,
+     675.06,
+     0
+    ],
+    [
+     82,
+     674.73,
+     2
+    ],
+    [
+     81,
+     674.58,
+     4
+    ],
+    [
+     80,
+     674.58,
+     4
+    ],
+    [
+     79,
+     674.68,
+     0
+    ],
+    [
+     78,
+     674.77,
+     0
+    ],
+    [
+     77,
+     674.87,
+     4
+    ],
+    [
+     76,
+     674.68,
+     5
+    ],
+    [
+     75,
+     674.63,
+     3
+    ],
+    [
+     74,
+     674.71,
+     2
+    ],
+    [
+     73,
+     673.59,
+     0
+    ],
+    [
+     72,
+     672.46,
+     6
+    ],
+    [
+     71,
+     672.4,
+     12
+    ],
+    [
+     70,
+     672.36,
+     8
+    ],
+    [
+     69,
+     672.39,
+     3
+    ],
+    [
+     68,
+     672.05,
+     4
+    ],
+    [
+     67,
+     671.95,
+     14
+    ],
+    [
+     66,
+     671.82,
+     17
+    ],
+    [
+     65,
+     671.78,
+     14
+    ],
+    [
+     64,
+     671.66,
+     15
+    ],
+    [
+     63,
+     671.52,
+     6
+    ],
+    [
+     62,
+     671.33,
+     7
+    ],
+    [
+     61,
+     671.11,
+     7
+    ],
+    [
+     60,
+     670.86,
+     12
+    ],
+    [
+     59,
+     670.8,
+     14
+    ],
+    [
+     58,
+     670.22,
+     15
+    ],
+    [
+     57,
+     670.1,
+     16
+    ],
+    [
+     56,
+     670.06,
+     15
+    ],
+    [
+     55,
+     670.05,
+     6
+    ],
+    [
+     54,
+     669.83,
+     0
+    ],
+    [
+     53,
+     669.61,
+     0
+    ],
+    [
+     52,
+     669.4,
+     0
+    ],
+    [
+     51,
+     669.18,
+     0
+    ],
+    [
+     50,
+     668.96,
+     0
+    ],
+    [
+     49,
+     668.75,
+     0
+    ],
+    [
+     48,
+     668.53,
+     0
+    ],
+    [
+     47,
+     668.32,
+     0
+    ],
+    [
+     46,
+     668.1,
+     0
+    ],
+    [
+     45,
+     667.88,
+     0
+    ],
+    [
+     44,
+     667.67,
+     0
+    ],
+    [
+     43,
+     667.45,
+     0
+    ],
+    [
+     42,
+     667.23,
+     0
+    ],
+    [
+     41,
+     667.02,
+     0
+    ],
+    [
+     40,
+     666.8,
+     0
+    ],
+    [
+     39,
+     666.58,
+     6
+    ],
+    [
+     38,
+     666.38,
+     13
+    ],
+    [
+     37,
+     665.97,
+     12
+    ],
+    [
+     36,
+     665.91,
+     12
+    ],
+    [
+     35,
+     665.89,
+     11
+    ],
+    [
+     34,
+     665.37,
+     7
+    ],
+    [
+     33,
+     665.27,
+     10
+    ],
+    [
+     32,
+     665.26,
+     8
+    ],
+    [
+     31,
+     665.25,
+     8
+    ],
+    [
+     30,
+     665.27,
+     10
+    ],
+    [
+     29,
+     665.27,
+     11
+    ],
+    [
+     28,
+     665.27,
+     10
+    ],
+    [
+     27,
+     665.16,
+     8
+    ],
+    [
+     26,
+     664.83,
+     9
+    ],
+    [
+     25,
+     664.48,
+     9
+    ],
+    [
+     24,
+     664.34,
+     14
+    ],
+    [
+     23,
+     664.25,
+     17
+    ],
+    [
+     22,
+     664.06,
+     18
+    ],
+    [
+     21,
+     664.04,
+     10
+    ],
+    [
+     20,
+     664.01,
+     5
+    ],
+    [
+     19,
+     663.66,
+     0
+    ],
+    [
+     18,
+     663.31,
+     0
+    ],
+    [
+     17,
+     662.96,
+     9
+    ],
+    [
+     16,
+     662.95,
+     15
+    ],
+    [
+     15,
+     662.7,
+     13
+    ],
+    [
+     14,
+     662.59,
+     12
+    ],
+    [
+     13,
+     662.4,
+     18
+    ],
+    [
+     12,
+     662.0,
+     14
+    ],
+    [
+     11,
+     661.82,
+     12
+    ],
+    [
+     10,
+     661.77,
+     10
+    ],
+    [
+     9,
+     661.61,
+     11
+    ],
+    [
+     8,
+     661.56,
+     12
+    ],
+    [
+     7,
+     661.55,
+     10
+    ],
+    [
+     6,
+     661.35,
+     8
+    ],
+    [
+     5,
+     660.8,
+     13
+    ],
+    [
+     4,
+     660.59,
+     15
+    ],
+    [
+     3,
+     660.34,
+     16
+    ],
+    [
+     2,
+     660.27,
+     16
+    ],
+    [
+     1,
+     660.22,
+     17
+    ],
+    [
+     0,
+     659.89,
+     27
+    ],
+    [
+     -1,
+     659.67,
+     46
+    ],
+    [
+     -2,
+     659.51,
+     59
+    ],
+    [
+     -3,
+     659.43,
+     46
+    ],
+    [
+     -4,
+     659.4,
+     24
+    ],
+    [
+     -5,
+     659.39,
+     19
+    ],
+    [
+     -6,
+     659.39,
+     18
+    ],
+    [
+     -7,
+     659.1,
+     13
+    ],
+    [
+     -8,
+     658.92,
+     27
+    ],
+    [
+     -9,
+     658.77,
+     39
+    ],
+    [
+     -10,
+     658.57,
+     47
+    ],
+    [
+     -11,
+     658.41,
+     58
+    ],
+    [
+     -12,
+     658.34,
+     66
+    ],
+    [
+     -13,
+     658.08,
+     88
+    ],
+    [
+     -14,
+     657.98,
+     94
+    ],
+    [
+     -15,
+     657.85,
+     95
+    ],
+    [
+     -16,
+     657.84,
+     97
+    ],
+    [
+     -17,
+     657.8,
+     98
+    ],
+    [
+     -18,
+     657.65,
+     103
+    ],
+    [
+     -19,
+     657.46,
+     99
+    ],
+    [
+     -20,
+     657.39,
+     91
+    ],
+    [
+     -21,
+     657.33,
+     66
+    ],
+    [
+     -22,
+     657.29,
+     44
+    ],
+    [
+     -23,
+     657.3,
+     41
+    ],
+    [
+     -24,
+     657.32,
+     66
+    ],
+    [
+     -25,
+     657.36,
+     98
+    ]
+   ]
+  },
+  "amont sud": {
+   "longueur": 355,
+   "s_fourche_ligne": 330,
+   "couverture_lit": 0.86,
+   "pts_sol_m2": 2.72,
+   "ressauts": [
+    {
+     "bras": "amont sud",
+     "s_fourche": 263,
+     "haut_latlon": [
+      45.41603,
+      6.05012
+     ],
+     "pied_latlon": [
+      45.41609,
+      6.0501
+     ],
+     "x_haut": 938503.414501706,
+     "y_haut": 6484229.866592841,
+     "x_pied": 938502.0554298008,
+     "y_pied": 6484236.494265034,
+     "z_haut": 727.2,
+     "z_pied": 721.9,
+     "hauteur": 5.29,
+     "exces": 3.82,
+     "longueur": 5,
+     "pente_loc": 29,
+     "pts_sol_haut": 23,
+     "pts_sol_pied": 19,
+     "decal_lat": 0.0,
+     "d_K7": 301,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": [
+      {
+       "x": 938509.375,
+       "y": 6484246.375,
+       "latlon": [
+        45.41618,
+        6.0502
+       ],
+       "h": 0.57,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 31,
+       "col_ratio": 1.8,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "4": 1
+       },
+       "dN": 9.9,
+       "dE": 7.3,
+       "ecart_cible": 2.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938507.125,
+       "y": 6484242.625,
+       "latlon": [
+        45.41614,
+        6.05017
+       ],
+       "h": 0.57,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 0.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "3": 1
+       },
+       "dN": 6.1,
+       "dE": 5.1,
+       "ecart_cible": 2.8,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 193,
+     "haut_latlon": [
+      45.41666,
+      6.0499
+     ],
+     "pied_latlon": [
+      45.41666,
+      6.04989
+     ],
+     "x_haut": 938483.7089916556,
+     "y_haut": 6484298.730908608,
+     "x_pied": 938482.9400697639,
+     "y_pied": 6484299.542548382,
+     "z_haut": 705.6,
+     "z_pied": 703.6,
+     "hauteur": 2.04,
+     "exces": 1.86,
+     "longueur": 1,
+     "pente_loc": 18,
+     "pts_sol_haut": 9,
+     "pts_sol_pied": 17,
+     "decal_lat": 0.5,
+     "d_K7": 230,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938490.375,
+       "y": 6484306.125,
+       "latlon": [
+        45.41672,
+        6.04999
+       ],
+       "h": 1.67,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 37,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.4,
+       "dE": 6.7,
+       "ecart_cible": 0.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938491.625,
+       "y": 6484307.375,
+       "latlon": [
+        45.41673,
+        6.05001
+       ],
+       "h": 2.84,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 0.5,
+       "col_pts": 10,
+       "col_ratio": 0.6,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.6,
+       "dE": 7.9,
+       "ecart_cible": 1.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938490.375,
+       "y": 6484307.625,
+       "latlon": [
+        45.41673,
+        6.04999
+       ],
+       "h": 2.95,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 18,
+       "col_ratio": 0.8,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.9,
+       "dE": 6.7,
+       "ecart_cible": 1.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938491.125,
+       "y": 6484308.125,
+       "latlon": [
+        45.41674,
+        6.05
+       ],
+       "h": 2.4,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 9,
+       "col_ratio": 0.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.4,
+       "dE": 7.4,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938492.125,
+       "y": 6484307.875,
+       "latlon": [
+        45.41673,
+        6.05001
+       ],
+       "h": 2.59,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 2,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.1,
+       "dE": 8.4,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938489.125,
+       "y": 6484304.875,
+       "latlon": [
+        45.41671,
+        6.04997
+       ],
+       "h": 2.77,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 4,
+       "frac_derniers": 0.25,
+       "col_pts": 27,
+       "col_ratio": 0.8,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.1,
+       "dE": 5.4,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938489.375,
+       "y": 6484307.875,
+       "latlon": [
+        45.41674,
+        6.04998
+       ],
+       "h": 2.62,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 27,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.1,
+       "dE": 5.7,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938490.1513157894,
+       "y": 6484303.611842105,
+       "latlon": [
+        45.4167,
+        6.04999
+       ],
+       "h": 2.99,
+       "lx": 1.5,
+       "ly": 2.75,
+       "n_last": 24,
+       "n_tous": 52,
+       "frac_derniers": 0.62,
+       "col_pts": 41,
+       "col_ratio": 1.9,
+       "sol_dessous": 4,
+       "sol_attendu": 4.2,
+       "classes": {
+        "4": 2,
+        "5": 22
+       },
+       "dN": 4.9,
+       "dE": 6.4,
+       "ecart_cible": 2.8,
+       "verdict": "végétation (coupée au plafond de 3 m)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938490.375,
+       "y": 6484307.625,
+       "latlon": [
+        45.41673,
+        6.04999
+       ],
+       "h": 2.95,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 18,
+       "col_ratio": 0.8,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.1,
+       "dE": 7.4,
+       "ecart_cible": 0.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938490.375,
+       "y": 6484306.125,
+       "latlon": [
+        45.41672,
+        6.04999
+       ],
+       "h": 1.67,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 37,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.6,
+       "dE": 7.4,
+       "ecart_cible": 0.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938491.625,
+       "y": 6484307.375,
+       "latlon": [
+        45.41673,
+        6.05001
+       ],
+       "h": 2.84,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 0.5,
+       "col_pts": 10,
+       "col_ratio": 0.6,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.8,
+       "dE": 8.7,
+       "ecart_cible": 1.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938491.125,
+       "y": 6484308.125,
+       "latlon": [
+        45.41674,
+        6.05
+       ],
+       "h": 2.4,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 9,
+       "col_ratio": 0.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.6,
+       "dE": 8.2,
+       "ecart_cible": 1.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938489.375,
+       "y": 6484307.875,
+       "latlon": [
+        45.41674,
+        6.04998
+       ],
+       "h": 2.62,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 27,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.3,
+       "dE": 6.4,
+       "ecart_cible": 1.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938492.125,
+       "y": 6484307.875,
+       "latlon": [
+        45.41673,
+        6.05001
+       ],
+       "h": 2.59,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 2,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.3,
+       "dE": 9.2,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938489.125,
+       "y": 6484304.875,
+       "latlon": [
+        45.41671,
+        6.04997
+       ],
+       "h": 2.77,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 4,
+       "frac_derniers": 0.25,
+       "col_pts": 27,
+       "col_ratio": 0.8,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.3,
+       "dE": 6.2,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938489.375,
+       "y": 6484309.375,
+       "latlon": [
+        45.41675,
+        6.04998
+       ],
+       "h": 2.3,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 22,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.8,
+       "dE": 6.4,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 145,
+     "haut_latlon": [
+      45.41704,
+      6.04959
+     ],
+     "pied_latlon": [
+      45.41706,
+      6.04957
+     ],
+     "x_haut": 938457.8314168,
+     "y_haut": 6484340.7964005545,
+     "x_pied": 938455.8070453339,
+     "y_pied": 6484342.405704651,
+     "z_haut": 692.0,
+     "z_pied": 689.9,
+     "hauteur": 2.07,
+     "exces": 1.58,
+     "longueur": 2,
+     "pente_loc": 24,
+     "pts_sol_haut": 35,
+     "pts_sol_pied": 123,
+     "decal_lat": 1.5,
+     "d_K7": 181,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938464.125,
+       "y": 6484348.625,
+       "latlon": [
+        45.41711,
+        6.04968
+       ],
+       "h": 1.51,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.8,
+       "dE": 6.3,
+       "ecart_cible": 1.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938467.875,
+       "y": 6484349.375,
+       "latlon": [
+        45.41712,
+        6.04972
+       ],
+       "h": 2.31,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.6,
+       "dE": 10.0,
+       "ecart_cible": 2.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938466.125,
+       "y": 6484351.125,
+       "latlon": [
+        45.41713,
+        6.0497
+       ],
+       "h": 2.16,
+       "lx": 0.75,
+       "ly": 0.75,
+       "n_last": 3,
+       "n_tous": 3,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 0.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "4": 1,
+        "5": 2
+       },
+       "dN": 10.3,
+       "dE": 8.3,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938464.125,
+       "y": 6484348.625,
+       "latlon": [
+        45.41711,
+        6.04968
+       ],
+       "h": 1.51,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.2,
+       "dE": 8.3,
+       "ecart_cible": 1.5,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938461.375,
+       "y": 6484348.375,
+       "latlon": [
+        45.41711,
+        6.04964
+       ],
+       "h": 0.57,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 2,
+       "col_ratio": 0.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "3": 1
+       },
+       "dN": 6.0,
+       "dE": 5.6,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 74,
+     "haut_latlon": [
+      45.41758,
+      6.0491
+     ],
+     "pied_latlon": [
+      45.4176,
+      6.04908
+     ],
+     "x_haut": 938416.7639698469,
+     "y_haut": 6484399.348087575,
+     "x_pied": 938415.5171779601,
+     "y_pied": 6484400.989888413,
+     "z_haut": 674.7,
+     "z_pied": 672.5,
+     "hauteur": 2.25,
+     "exces": 1.92,
+     "longueur": 2,
+     "pente_loc": 17,
+     "pts_sol_haut": 10,
+     "pts_sol_pied": 26,
+     "decal_lat": 0.5,
+     "d_K7": 112,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": []
+    }
+   ],
+   "bosses": [
+    {
+     "bras": "amont sud",
+     "s_fourche": 290,
+     "latlon": [
+      45.41581,
+      6.05026
+     ],
+     "x": 938515.5,
+     "y": 6484206.0,
+     "h": 1.61,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 4.2,
+     "d_K7": 328,
+     "souches": [
+      {
+       "x": 938522.25,
+       "y": 6484213.125,
+       "latlon": [
+        45.41587,
+        6.05035
+       ],
+       "h": 0.87,
+       "lx": 0.5,
+       "ly": 0.25,
+       "n_last": 2,
+       "n_tous": 4,
+       "frac_derniers": 1.0,
+       "col_pts": 13,
+       "col_ratio": 1.3,
+       "sol_dessous": 1,
+       "sol_attendu": 0.5,
+       "classes": {
+        "3": 1,
+        "4": 1
+       },
+       "dN": 7.1,
+       "dE": 6.8,
+       "ecart_cible": 0.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938522.0,
+       "y": 6484213.875,
+       "latlon": [
+        45.41588,
+        6.05035
+       ],
+       "h": 2.96,
+       "lx": 0.5,
+       "ly": 0.25,
+       "n_last": 3,
+       "n_tous": 5,
+       "frac_derniers": 0.8,
+       "col_pts": 15,
+       "col_ratio": 1.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.5,
+       "classes": {
+        "5": 3
+       },
+       "dN": 7.9,
+       "dE": 6.5,
+       "ecart_cible": 1.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938521.0,
+       "y": 6484214.25,
+       "latlon": [
+        45.41588,
+        6.05034
+       ],
+       "h": 2.54,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 3,
+       "n_tous": 3,
+       "frac_derniers": 1.0,
+       "col_pts": 9,
+       "col_ratio": 0.8,
+       "sol_dessous": 0,
+       "sol_attendu": 0.5,
+       "classes": {
+        "5": 3
+       },
+       "dN": 8.2,
+       "dE": 5.5,
+       "ecart_cible": 2.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938521.375,
+       "y": 6484211.875,
+       "latlon": [
+        45.41586,
+        6.05034
+       ],
+       "h": 0.5,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 0.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "3": 1
+       },
+       "dN": 5.9,
+       "dE": 5.9,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938525.25,
+       "y": 6484213.0,
+       "latlon": [
+        45.41587,
+        6.05039
+       ],
+       "h": 2.75,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 9,
+       "frac_derniers": 0.22,
+       "col_pts": 25,
+       "col_ratio": 2.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.5,
+       "classes": {
+        "5": 2
+       },
+       "dN": 7.0,
+       "dE": 9.8,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938523.6666666666,
+       "y": 6484215.958333333,
+       "latlon": [
+        45.4159,
+        6.05037
+       ],
+       "h": 2.31,
+       "lx": 1.0,
+       "ly": 1.0,
+       "n_last": 6,
+       "n_tous": 6,
+       "frac_derniers": 1.0,
+       "col_pts": 28,
+       "col_ratio": 1.5,
+       "sol_dessous": 0,
+       "sol_attendu": 1.1,
+       "classes": {
+        "4": 1,
+        "5": 5
+       },
+       "dN": 10.0,
+       "dE": 8.2,
+       "ecart_cible": 2.5,
+       "verdict": "hors dimensions"
+      },
+      {
+       "x": 938524.9613095238,
+       "y": 6484215.086309524,
+       "latlon": [
+        45.41589,
+        6.05039
+       ],
+       "h": 2.98,
+       "lx": 3.75,
+       "ly": 5.25,
+       "n_last": 56,
+       "n_tous": 143,
+       "frac_derniers": 0.62,
+       "col_pts": 39,
+       "col_ratio": 2.4,
+       "sol_dessous": 13,
+       "sol_attendu": 17.8,
+       "classes": {
+        "3": 2,
+        "4": 15,
+        "5": 39
+       },
+       "dN": 9.1,
+       "dE": 9.5,
+       "ecart_cible": 2.5,
+       "verdict": "végétation (coupée au plafond de 3 m)"
+      },
+      {
+       "x": 938520.375,
+       "y": 6484213.625,
+       "latlon": [
+        45.41588,
+        6.05033
+       ],
+       "h": 1.61,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 1,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.6,
+       "dE": 4.9,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938523.0,
+       "y": 6484210.75,
+       "latlon": [
+        45.41585,
+        6.05036
+       ],
+       "h": 0.9,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 3,
+       "frac_derniers": 0.67,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 1,
+       "sol_attendu": 0.7,
+       "classes": {
+        "3": 1,
+        "4": 1
+       },
+       "dN": 4.8,
+       "dE": 7.5,
+       "ecart_cible": 2.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938520.125,
+       "y": 6484213.125,
+       "latlon": [
+        45.41587,
+        6.05032
+       ],
+       "h": 0.56,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 3,
+       "col_ratio": 0.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "3": 1
+       },
+       "dN": 7.1,
+       "dE": 4.6,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938520.25,
+       "y": 6484214.25,
+       "latlon": [
+        45.41588,
+        6.05033
+       ],
+       "h": 1.55,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 3,
+       "frac_derniers": 0.67,
+       "col_pts": 3,
+       "col_ratio": 0.4,
+       "sol_dessous": 1,
+       "sol_attendu": 0.4,
+       "classes": {
+        "4": 1,
+        "5": 1
+       },
+       "dN": 8.2,
+       "dE": 4.8,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 251,
+     "latlon": [
+      45.41615,
+      6.05018
+     ],
+     "x": 938507.5,
+     "y": 6484243.125,
+     "h": 1.17,
+     "largeur": 1.5,
+     "cellules_sol": 4,
+     "d_thalweg": 4.6,
+     "d_K7": 291,
+     "souches": [
+      {
+       "x": 938515.375,
+       "y": 6484249.125,
+       "latlon": [
+        45.4162,
+        6.05028
+       ],
+       "h": 0.6,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 0.6,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "4": 1
+       },
+       "dN": 6.0,
+       "dE": 7.9,
+       "ecart_cible": 1.5,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 250,
+     "latlon": [
+      45.41617,
+      6.05016
+     ],
+     "x": 938505.9166666666,
+     "y": 6484245.75,
+     "h": 1.86,
+     "largeur": 1.5,
+     "cellules_sol": 3,
+     "d_thalweg": 2.8,
+     "d_K7": 288,
+     "souches": []
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 250,
+     "latlon": [
+      45.41617,
+      6.05018
+     ],
+     "x": 938507.75,
+     "y": 6484245.5,
+     "h": 1.07,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 4.6,
+     "d_K7": 289,
+     "souches": []
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 250,
+     "latlon": [
+      45.41618,
+      6.05017
+     ],
+     "x": 938506.75,
+     "y": 6484246.5,
+     "h": 1.7,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 3.8,
+     "d_K7": 288,
+     "souches": []
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 247,
+     "latlon": [
+      45.41622,
+      6.05017
+     ],
+     "x": 938506.25,
+     "y": 6484251.0,
+     "h": 1.17,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 4.9,
+     "d_K7": 283,
+     "souches": []
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 28,
+     "latlon": [
+      45.41799,
+      6.04904
+     ],
+     "x": 938410.8409090909,
+     "y": 6484444.113636363,
+     "h": 2.24,
+     "largeur": 3.0,
+     "cellules_sol": 11,
+     "d_thalweg": 4.0,
+     "d_K7": 68,
+     "souches": [
+      {
+       "x": 938419.375,
+       "y": 6484450.625,
+       "latlon": [
+        45.41804,
+        6.04915
+       ],
+       "h": 0.67,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 2,
+       "col_ratio": 0.3,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 6.5,
+       "dE": 8.5,
+       "ecart_cible": 1.4,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont sud",
+     "s_fourche": 23,
+     "latlon": [
+      45.41805,
+      6.04903
+     ],
+     "x": 938409.45,
+     "y": 6484450.55,
+     "h": 1.4,
+     "largeur": 2.0,
+     "cellules_sol": 5,
+     "d_thalweg": 3.7,
+     "d_K7": 61,
+     "souches": [
+      {
+       "x": 938415.875,
+       "y": 6484459.375,
+       "latlon": [
+        45.41812,
+        6.04911
+       ],
+       "h": 1.98,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 10,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 8.8,
+       "dE": 6.4,
+       "ecart_cible": 1.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938418.625,
+       "y": 6484457.625,
+       "latlon": [
+        45.41811,
+        6.04915
+       ],
+       "h": 2.96,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 18,
+       "col_ratio": 3.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.1,
+       "dE": 9.2,
+       "ecart_cible": 1.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938419.125,
+       "y": 6484458.125,
+       "latlon": [
+        45.41811,
+        6.04915
+       ],
+       "h": 2.89,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 18,
+       "col_ratio": 3.2,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.6,
+       "dE": 9.7,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938414.875,
+       "y": 6484459.625,
+       "latlon": [
+        45.41813,
+        6.0491
+       ],
+       "h": 2.96,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 33,
+       "col_ratio": 1.7,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.1,
+       "dE": 5.4,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    }
+   ],
+   "profil": [
+    [
+     330,
+     746.89,
+     24
+    ],
+    [
+     329,
+     746.69,
+     24
+    ],
+    [
+     328,
+     746.33,
+     18
+    ],
+    [
+     327,
+     746.33,
+     10
+    ],
+    [
+     326,
+     746.13,
+     3
+    ],
+    [
+     325,
+     745.35,
+     0
+    ],
+    [
+     324,
+     744.56,
+     5
+    ],
+    [
+     323,
+     743.92,
+     9
+    ],
+    [
+     322,
+     743.73,
+     14
+    ],
+    [
+     321,
+     743.48,
+     16
+    ],
+    [
+     320,
+     743.03,
+     12
+    ],
+    [
+     319,
+     742.48,
+     8
+    ],
+    [
+     318,
+     741.27,
+     13
+    ],
+    [
+     317,
+     740.73,
+     18
+    ],
+    [
+     316,
+     740.33,
+     28
+    ],
+    [
+     315,
+     740.08,
+     28
+    ],
+    [
+     314,
+     739.76,
+     41
+    ],
+    [
+     313,
+     738.82,
+     55
+    ],
+    [
+     312,
+     738.75,
+     64
+    ],
+    [
+     311,
+     738.58,
+     60
+    ],
+    [
+     310,
+     738.52,
+     64
+    ],
+    [
+     309,
+     738.34,
+     61
+    ],
+    [
+     308,
+     738.01,
+     54
+    ],
+    [
+     307,
+     737.78,
+     37
+    ],
+    [
+     306,
+     737.63,
+     20
+    ],
+    [
+     305,
+     737.44,
+     11
+    ],
+    [
+     304,
+     737.36,
+     7
+    ],
+    [
+     303,
+     737.28,
+     4
+    ],
+    [
+     302,
+     737.07,
+     0
+    ],
+    [
+     301,
+     736.85,
+     0
+    ],
+    [
+     300,
+     736.63,
+     2
+    ],
+    [
+     299,
+     736.39,
+     0
+    ],
+    [
+     298,
+     736.14,
+     0
+    ],
+    [
+     297,
+     735.9,
+     0
+    ],
+    [
+     296,
+     735.66,
+     0
+    ],
+    [
+     295,
+     735.42,
+     0
+    ],
+    [
+     294,
+     735.17,
+     0
+    ],
+    [
+     293,
+     734.93,
+     0
+    ],
+    [
+     292,
+     734.69,
+     0
+    ],
+    [
+     291,
+     734.44,
+     0
+    ],
+    [
+     290,
+     734.2,
+     0
+    ],
+    [
+     289,
+     733.96,
+     0
+    ],
+    [
+     288,
+     733.72,
+     2
+    ],
+    [
+     287,
+     733.42,
+     2
+    ],
+    [
+     286,
+     731.53,
+     5
+    ],
+    [
+     285,
+     731.42,
+     14
+    ],
+    [
+     284,
+     731.2,
+     18
+    ],
+    [
+     283,
+     731.09,
+     15
+    ],
+    [
+     282,
+     730.95,
+     11
+    ],
+    [
+     281,
+     730.63,
+     20
+    ],
+    [
+     280,
+     730.55,
+     23
+    ],
+    [
+     279,
+     730.14,
+     31
+    ],
+    [
+     278,
+     729.66,
+     43
+    ],
+    [
+     277,
+     729.44,
+     33
+    ],
+    [
+     276,
+     729.44,
+     34
+    ],
+    [
+     275,
+     729.44,
+     33
+    ],
+    [
+     274,
+     729.38,
+     33
+    ],
+    [
+     273,
+     729.17,
+     40
+    ],
+    [
+     272,
+     728.93,
+     40
+    ],
+    [
+     271,
+     728.55,
+     45
+    ],
+    [
+     270,
+     728.34,
+     31
+    ],
+    [
+     269,
+     727.9,
+     26
+    ],
+    [
+     268,
+     727.76,
+     21
+    ],
+    [
+     267,
+     727.64,
+     12
+    ],
+    [
+     266,
+     727.46,
+     6
+    ],
+    [
+     265,
+     727.31,
+     5
+    ],
+    [
+     264,
+     727.18,
+     7
+    ],
+    [
+     263,
+     727.15,
+     11
+    ],
+    [
+     262,
+     726.11,
+     2
+    ],
+    [
+     261,
+     724.76,
+     6
+    ],
+    [
+     260,
+     723.92,
+     5
+    ],
+    [
+     259,
+     722.82,
+     2
+    ],
+    [
+     258,
+     721.86,
+     4
+    ],
+    [
+     257,
+     721.48,
+     7
+    ],
+    [
+     256,
+     720.7,
+     8
+    ],
+    [
+     255,
+     720.66,
+     5
+    ],
+    [
+     254,
+     719.56,
+     5
+    ],
+    [
+     253,
+     719.56,
+     4
+    ],
+    [
+     252,
+     719.31,
+     5
+    ],
+    [
+     251,
+     719.09,
+     15
+    ],
+    [
+     250,
+     718.91,
+     27
+    ],
+    [
+     249,
+     718.78,
+     22
+    ],
+    [
+     248,
+     718.14,
+     22
+    ],
+    [
+     247,
+     717.74,
+     18
+    ],
+    [
+     246,
+     717.52,
+     13
+    ],
+    [
+     245,
+     717.16,
+     15
+    ],
+    [
+     244,
+     717.01,
+     15
+    ],
+    [
+     243,
+     716.63,
+     9
+    ],
+    [
+     242,
+     716.47,
+     5
+    ],
+    [
+     241,
+     716.23,
+     7
+    ],
+    [
+     240,
+     715.85,
+     18
+    ],
+    [
+     239,
+     715.55,
+     29
+    ],
+    [
+     238,
+     715.42,
+     36
+    ],
+    [
+     237,
+     715.28,
+     43
+    ],
+    [
+     236,
+     715.08,
+     45
+    ],
+    [
+     235,
+     714.99,
+     38
+    ],
+    [
+     234,
+     714.27,
+     33
+    ],
+    [
+     233,
+     713.88,
+     29
+    ],
+    [
+     232,
+     713.68,
+     25
+    ],
+    [
+     231,
+     713.42,
+     26
+    ],
+    [
+     230,
+     713.01,
+     19
+    ],
+    [
+     229,
+     712.85,
+     30
+    ],
+    [
+     228,
+     712.78,
+     28
+    ],
+    [
+     227,
+     712.72,
+     22
+    ],
+    [
+     226,
+     712.71,
+     15
+    ],
+    [
+     225,
+     712.55,
+     9
+    ],
+    [
+     224,
+     712.26,
+     9
+    ],
+    [
+     223,
+     712.07,
+     8
+    ],
+    [
+     222,
+     712.06,
+     7
+    ],
+    [
+     221,
+     711.78,
+     10
+    ],
+    [
+     220,
+     711.57,
+     17
+    ],
+    [
+     219,
+     711.45,
+     18
+    ],
+    [
+     218,
+     711.17,
+     13
+    ],
+    [
+     217,
+     710.98,
+     4
+    ],
+    [
+     216,
+     710.9,
+     6
+    ],
+    [
+     215,
+     710.9,
+     4
+    ],
+    [
+     214,
+     710.72,
+     0
+    ],
+    [
+     213,
+     710.54,
+     0
+    ],
+    [
+     212,
+     710.36,
+     2
+    ],
+    [
+     211,
+     709.35,
+     3
+    ],
+    [
+     210,
+     708.43,
+     8
+    ],
+    [
+     209,
+     708.41,
+     6
+    ],
+    [
+     208,
+     708.39,
+     4
+    ],
+    [
+     207,
+     707.58,
+     4
+    ],
+    [
+     206,
+     706.81,
+     2
+    ],
+    [
+     205,
+     706.81,
+     2
+    ],
+    [
+     204,
+     706.78,
+     2
+    ],
+    [
+     203,
+     706.75,
+     2
+    ],
+    [
+     202,
+     706.56,
+     0
+    ],
+    [
+     201,
+     706.38,
+     3
+    ],
+    [
+     200,
+     706.35,
+     4
+    ],
+    [
+     199,
+     706.35,
+     3
+    ],
+    [
+     198,
+     706.04,
+     4
+    ],
+    [
+     197,
+     705.91,
+     14
+    ],
+    [
+     196,
+     705.91,
+     15
+    ],
+    [
+     195,
+     706.02,
+     7
+    ],
+    [
+     194,
+     705.8,
+     0
+    ],
+    [
+     193,
+     705.59,
+     2
+    ],
+    [
+     192,
+     703.55,
+     3
+    ],
+    [
+     191,
+     703.37,
+     8
+    ],
+    [
+     190,
+     703.29,
+     6
+    ],
+    [
+     189,
+     702.21,
+     6
+    ],
+    [
+     188,
+     702.13,
+     13
+    ],
+    [
+     187,
+     702.05,
+     23
+    ],
+    [
+     186,
+     701.71,
+     29
+    ],
+    [
+     185,
+     701.15,
+     24
+    ],
+    [
+     184,
+     701.0,
+     14
+    ],
+    [
+     183,
+     700.89,
+     14
+    ],
+    [
+     182,
+     700.71,
+     20
+    ],
+    [
+     181,
+     700.61,
+     22
+    ],
+    [
+     180,
+     700.36,
+     23
+    ],
+    [
+     179,
+     700.07,
+     17
+    ],
+    [
+     178,
+     700.01,
+     10
+    ],
+    [
+     177,
+     699.29,
+     6
+    ],
+    [
+     176,
+     699.08,
+     12
+    ],
+    [
+     175,
+     698.56,
+     23
+    ],
+    [
+     174,
+     698.3,
+     24
+    ],
+    [
+     173,
+     698.1,
+     32
+    ],
+    [
+     172,
+     697.64,
+     36
+    ],
+    [
+     171,
+     697.57,
+     44
+    ],
+    [
+     170,
+     697.43,
+     55
+    ],
+    [
+     169,
+     697.25,
+     38
+    ],
+    [
+     168,
+     697.09,
+     47
+    ],
+    [
+     167,
+     696.79,
+     23
+    ],
+    [
+     166,
+     696.74,
+     26
+    ],
+    [
+     165,
+     696.57,
+     26
+    ],
+    [
+     164,
+     696.27,
+     14
+    ],
+    [
+     163,
+     696.21,
+     13
+    ],
+    [
+     162,
+     695.42,
+     15
+    ],
+    [
+     161,
+     695.36,
+     14
+    ],
+    [
+     160,
+     694.99,
+     9
+    ],
+    [
+     159,
+     694.64,
+     5
+    ],
+    [
+     158,
+     694.51,
+     6
+    ],
+    [
+     157,
+     694.46,
+     6
+    ],
+    [
+     156,
+     694.47,
+     9
+    ],
+    [
+     155,
+     694.16,
+     8
+    ],
+    [
+     154,
+     694.07,
+     7
+    ],
+    [
+     153,
+     693.69,
+     6
+    ],
+    [
+     152,
+     693.51,
+     5
+    ],
+    [
+     151,
+     693.13,
+     4
+    ],
+    [
+     150,
+     692.98,
+     6
+    ],
+    [
+     149,
+     692.86,
+     6
+    ],
+    [
+     148,
+     692.84,
+     3
+    ],
+    [
+     147,
+     692.36,
+     2
+    ],
+    [
+     146,
+     692.11,
+     12
+    ],
+    [
+     145,
+     691.97,
+     21
+    ],
+    [
+     144,
+     690.5,
+     24
+    ],
+    [
+     143,
+     689.9,
+     28
+    ],
+    [
+     142,
+     689.37,
+     44
+    ],
+    [
+     141,
+     689.18,
+     51
+    ],
+    [
+     140,
+     688.99,
+     45
+    ],
+    [
+     139,
+     688.58,
+     30
+    ],
+    [
+     138,
+     688.04,
+     20
+    ],
+    [
+     137,
+     687.99,
+     20
+    ],
+    [
+     136,
+     687.29,
+     5
+    ],
+    [
+     135,
+     687.16,
+     5
+    ],
+    [
+     134,
+     686.96,
+     4
+    ],
+    [
+     133,
+     687.01,
+     6
+    ],
+    [
+     132,
+     687.01,
+     6
+    ],
+    [
+     131,
+     686.68,
+     6
+    ],
+    [
+     130,
+     686.66,
+     7
+    ],
+    [
+     129,
+     686.48,
+     8
+    ],
+    [
+     128,
+     686.14,
+     6
+    ],
+    [
+     127,
+     685.91,
+     4
+    ],
+    [
+     126,
+     685.88,
+     3
+    ],
+    [
+     125,
+     685.54,
+     0
+    ],
+    [
+     124,
+     685.2,
+     0
+    ],
+    [
+     123,
+     684.87,
+     0
+    ],
+    [
+     122,
+     684.53,
+     0
+    ],
+    [
+     121,
+     684.19,
+     0
+    ],
+    [
+     120,
+     683.85,
+     0
+    ],
+    [
+     119,
+     683.51,
+     9
+    ],
+    [
+     118,
+     683.15,
+     19
+    ],
+    [
+     117,
+     682.75,
+     32
+    ],
+    [
+     116,
+     682.4,
+     40
+    ],
+    [
+     115,
+     682.17,
+     48
+    ],
+    [
+     114,
+     681.96,
+     60
+    ],
+    [
+     113,
+     681.85,
+     68
+    ],
+    [
+     112,
+     681.82,
+     57
+    ],
+    [
+     111,
+     681.82,
+     62
+    ],
+    [
+     110,
+     681.71,
+     72
+    ],
+    [
+     109,
+     681.49,
+     79
+    ],
+    [
+     108,
+     681.25,
+     84
+    ],
+    [
+     107,
+     680.88,
+     89
+    ],
+    [
+     106,
+     680.66,
+     72
+    ],
+    [
+     105,
+     680.56,
+     50
+    ],
+    [
+     104,
+     680.5,
+     32
+    ],
+    [
+     103,
+     680.49,
+     32
+    ],
+    [
+     102,
+     679.92,
+     27
+    ],
+    [
+     101,
+     679.74,
+     26
+    ],
+    [
+     100,
+     679.69,
+     39
+    ],
+    [
+     99,
+     679.65,
+     44
+    ],
+    [
+     98,
+     679.46,
+     43
+    ],
+    [
+     97,
+     679.18,
+     32
+    ],
+    [
+     96,
+     679.04,
+     57
+    ],
+    [
+     95,
+     678.86,
+     75
+    ],
+    [
+     94,
+     678.76,
+     64
+    ],
+    [
+     93,
+     678.71,
+     50
+    ],
+    [
+     92,
+     678.56,
+     31
+    ],
+    [
+     91,
+     678.21,
+     23
+    ],
+    [
+     90,
+     677.95,
+     13
+    ],
+    [
+     89,
+     677.58,
+     7
+    ],
+    [
+     88,
+     677.27,
+     0
+    ],
+    [
+     87,
+     676.95,
+     0
+    ],
+    [
+     86,
+     676.63,
+     7
+    ],
+    [
+     85,
+     675.71,
+     2
+    ],
+    [
+     84,
+     675.38,
+     0
+    ],
+    [
+     83,
+     675.06,
+     0
+    ],
+    [
+     82,
+     674.73,
+     2
+    ],
+    [
+     81,
+     674.58,
+     4
+    ],
+    [
+     80,
+     674.58,
+     4
+    ],
+    [
+     79,
+     674.68,
+     0
+    ],
+    [
+     78,
+     674.77,
+     0
+    ],
+    [
+     77,
+     674.87,
+     4
+    ],
+    [
+     76,
+     674.68,
+     5
+    ],
+    [
+     75,
+     674.63,
+     3
+    ],
+    [
+     74,
+     674.71,
+     2
+    ],
+    [
+     73,
+     673.59,
+     0
+    ],
+    [
+     72,
+     672.46,
+     6
+    ],
+    [
+     71,
+     672.4,
+     12
+    ],
+    [
+     70,
+     672.36,
+     8
+    ],
+    [
+     69,
+     672.39,
+     3
+    ],
+    [
+     68,
+     672.05,
+     4
+    ],
+    [
+     67,
+     671.95,
+     14
+    ],
+    [
+     66,
+     671.82,
+     17
+    ],
+    [
+     65,
+     671.78,
+     14
+    ],
+    [
+     64,
+     671.66,
+     15
+    ],
+    [
+     63,
+     671.52,
+     6
+    ],
+    [
+     62,
+     671.33,
+     7
+    ],
+    [
+     61,
+     671.11,
+     7
+    ],
+    [
+     60,
+     670.86,
+     12
+    ],
+    [
+     59,
+     670.8,
+     14
+    ],
+    [
+     58,
+     670.22,
+     15
+    ],
+    [
+     57,
+     670.1,
+     16
+    ],
+    [
+     56,
+     670.06,
+     15
+    ],
+    [
+     55,
+     670.05,
+     6
+    ],
+    [
+     54,
+     669.83,
+     0
+    ],
+    [
+     53,
+     669.61,
+     0
+    ],
+    [
+     52,
+     669.4,
+     0
+    ],
+    [
+     51,
+     669.18,
+     0
+    ],
+    [
+     50,
+     668.96,
+     0
+    ],
+    [
+     49,
+     668.75,
+     0
+    ],
+    [
+     48,
+     668.53,
+     0
+    ],
+    [
+     47,
+     668.32,
+     0
+    ],
+    [
+     46,
+     668.1,
+     0
+    ],
+    [
+     45,
+     667.88,
+     0
+    ],
+    [
+     44,
+     667.67,
+     0
+    ],
+    [
+     43,
+     667.45,
+     0
+    ],
+    [
+     42,
+     667.23,
+     0
+    ],
+    [
+     41,
+     667.02,
+     0
+    ],
+    [
+     40,
+     666.8,
+     0
+    ],
+    [
+     39,
+     666.58,
+     6
+    ],
+    [
+     38,
+     666.38,
+     13
+    ],
+    [
+     37,
+     665.97,
+     12
+    ],
+    [
+     36,
+     665.91,
+     12
+    ],
+    [
+     35,
+     665.89,
+     11
+    ],
+    [
+     34,
+     665.37,
+     7
+    ],
+    [
+     33,
+     665.27,
+     10
+    ],
+    [
+     32,
+     665.26,
+     8
+    ],
+    [
+     31,
+     665.25,
+     8
+    ],
+    [
+     30,
+     665.27,
+     10
+    ],
+    [
+     29,
+     665.27,
+     11
+    ],
+    [
+     28,
+     665.27,
+     10
+    ],
+    [
+     27,
+     665.16,
+     8
+    ],
+    [
+     26,
+     664.83,
+     9
+    ],
+    [
+     25,
+     664.48,
+     9
+    ],
+    [
+     24,
+     664.34,
+     14
+    ],
+    [
+     23,
+     664.25,
+     17
+    ],
+    [
+     22,
+     664.06,
+     18
+    ],
+    [
+     21,
+     664.04,
+     10
+    ],
+    [
+     20,
+     664.01,
+     5
+    ],
+    [
+     19,
+     663.66,
+     0
+    ],
+    [
+     18,
+     663.31,
+     0
+    ],
+    [
+     17,
+     662.96,
+     9
+    ],
+    [
+     16,
+     662.95,
+     15
+    ],
+    [
+     15,
+     662.7,
+     13
+    ],
+    [
+     14,
+     662.59,
+     12
+    ],
+    [
+     13,
+     662.4,
+     18
+    ],
+    [
+     12,
+     662.0,
+     14
+    ],
+    [
+     11,
+     661.82,
+     12
+    ],
+    [
+     10,
+     661.77,
+     10
+    ],
+    [
+     9,
+     661.61,
+     11
+    ],
+    [
+     8,
+     661.56,
+     12
+    ],
+    [
+     7,
+     661.55,
+     10
+    ],
+    [
+     6,
+     661.35,
+     8
+    ],
+    [
+     5,
+     660.8,
+     13
+    ],
+    [
+     4,
+     660.59,
+     15
+    ],
+    [
+     3,
+     660.34,
+     16
+    ],
+    [
+     2,
+     660.27,
+     16
+    ],
+    [
+     1,
+     660.22,
+     17
+    ],
+    [
+     0,
+     659.89,
+     27
+    ],
+    [
+     -1,
+     659.67,
+     46
+    ],
+    [
+     -2,
+     659.51,
+     59
+    ],
+    [
+     -3,
+     659.43,
+     46
+    ],
+    [
+     -4,
+     659.4,
+     24
+    ],
+    [
+     -5,
+     659.39,
+     19
+    ],
+    [
+     -6,
+     659.39,
+     18
+    ],
+    [
+     -7,
+     659.1,
+     13
+    ],
+    [
+     -8,
+     658.92,
+     27
+    ],
+    [
+     -9,
+     658.77,
+     39
+    ],
+    [
+     -10,
+     658.57,
+     47
+    ],
+    [
+     -11,
+     658.41,
+     58
+    ],
+    [
+     -12,
+     658.34,
+     66
+    ],
+    [
+     -13,
+     658.08,
+     88
+    ],
+    [
+     -14,
+     657.98,
+     94
+    ],
+    [
+     -15,
+     657.85,
+     95
+    ],
+    [
+     -16,
+     657.84,
+     97
+    ],
+    [
+     -17,
+     657.8,
+     98
+    ],
+    [
+     -18,
+     657.65,
+     103
+    ],
+    [
+     -19,
+     657.46,
+     99
+    ],
+    [
+     -20,
+     657.39,
+     91
+    ],
+    [
+     -21,
+     657.32,
+     63
+    ],
+    [
+     -22,
+     657.29,
+     51
+    ],
+    [
+     -23,
+     657.3,
+     51
+    ],
+    [
+     -24,
+     657.31,
+     80
+    ]
+   ]
+  },
+  "amont est": {
+   "longueur": 355,
+   "s_fourche_ligne": 330,
+   "couverture_lit": 0.67,
+   "pts_sol_m2": 1.66,
+   "ressauts": [
+    {
+     "bras": "amont est",
+     "s_fourche": 270,
+     "haut_latlon": [
+      45.41862,
+      6.05236
+     ],
+     "pied_latlon": [
+      45.41861,
+      6.05229
+     ],
+     "x_haut": 938667.2598998689,
+     "y_haut": 6484523.871999633,
+     "x_pied": 938662.2603379433,
+     "y_pied": 6484523.074895401,
+     "z_haut": 774.0,
+     "z_pied": 767.6,
+     "hauteur": 6.39,
+     "exces": 3.95,
+     "longueur": 5,
+     "pente_loc": 49,
+     "pts_sol_haut": 26,
+     "pts_sol_pied": 2,
+     "decal_lat": 0.0,
+     "d_K7": 284,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938676.625,
+       "y": 6484531.375,
+       "latlon": [
+        45.41868,
+        6.05248
+       ],
+       "h": 0.52,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "1": 1
+       },
+       "dN": 7.5,
+       "dE": 9.4,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938673.125,
+       "y": 6484533.375,
+       "latlon": [
+        45.4187,
+        6.05244
+       ],
+       "h": 2.9,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.5,
+       "dE": 5.9,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938670.375,
+       "y": 6484532.625,
+       "latlon": [
+        45.4187,
+        6.0524
+       ],
+       "h": 0.57,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 9.6,
+       "dE": 8.1,
+       "ecart_cible": 2.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938669.875,
+       "y": 6484532.875,
+       "latlon": [
+        45.4187,
+        6.0524
+       ],
+       "h": 0.64,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 9.8,
+       "dE": 7.6,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938669.375,
+       "y": 6484533.125,
+       "latlon": [
+        45.4187,
+        6.05239
+       ],
+       "h": 0.52,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "4": 1
+       },
+       "dN": 10.1,
+       "dE": 7.1,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont est",
+     "s_fourche": 250,
+     "haut_latlon": [
+      45.4186,
+      6.0521
+     ],
+     "pied_latlon": [
+      45.41861,
+      6.05203
+     ],
+     "x_haut": 938647.2335307508,
+     "y_haut": 6484521.208138381,
+     "x_pied": 938641.804374964,
+     "y_pied": 6484522.5401546955,
+     "z_haut": 762.1,
+     "z_pied": 755.4,
+     "hauteur": 6.71,
+     "exces": 4.33,
+     "longueur": 5,
+     "pente_loc": 48,
+     "pts_sol_haut": 12,
+     "pts_sol_pied": 50,
+     "decal_lat": 2.5,
+     "d_K7": 264,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": []
+    },
+    {
+     "bras": "amont est",
+     "s_fourche": 226,
+     "haut_latlon": [
+      45.41861,
+      6.05179
+     ],
+     "pied_latlon": [
+      45.41859,
+      6.05175
+     ],
+     "x_haut": 938622.7220519477,
+     "y_haut": 6484520.775233079,
+     "x_pied": 938619.5352976761,
+     "y_pied": 6484519.530265941,
+     "z_haut": 749.5,
+     "z_pied": 746.0,
+     "hauteur": 3.43,
+     "exces": 2.07,
+     "longueur": 3,
+     "pente_loc": 45,
+     "pts_sol_haut": 12,
+     "pts_sol_pied": 17,
+     "decal_lat": 0.5,
+     "d_K7": 239,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": []
+    },
+    {
+     "bras": "amont est",
+     "s_fourche": 161,
+     "haut_latlon": [
+      45.41844,
+      6.05099
+     ],
+     "pied_latlon": [
+      45.41846,
+      6.05088
+     ],
+     "x_haut": 938561.0462527147,
+     "y_haut": 6484499.62756055,
+     "x_pied": 938552.5061266065,
+     "y_pied": 6484501.448616851,
+     "z_haut": 724.8,
+     "z_pied": 717.9,
+     "hauteur": 6.92,
+     "exces": 5.1,
+     "longueur": 8,
+     "pente_loc": 21,
+     "pts_sol_haut": 14,
+     "pts_sol_pied": 46,
+     "decal_lat": 3.5,
+     "d_K7": 177,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": []
+    },
+    {
+     "bras": "amont est",
+     "s_fourche": 135,
+     "haut_latlon": [
+      45.41843,
+      6.05065
+     ],
+     "pied_latlon": [
+      45.41842,
+      6.05062
+     ],
+     "x_haut": 938534.7728059235,
+     "y_haut": 6484498.321423612,
+     "x_pied": 938531.9344698936,
+     "y_pied": 6484497.228789831,
+     "z_haut": 714.1,
+     "z_pied": 710.5,
+     "hauteur": 3.58,
+     "exces": 2.6,
+     "longueur": 3,
+     "pente_loc": 29,
+     "pts_sol_haut": 182,
+     "pts_sol_pied": 63,
+     "decal_lat": 0.5,
+     "d_K7": 151,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938540.875,
+       "y": 6484504.125,
+       "latlon": [
+        45.41848,
+        6.05073
+       ],
+       "h": 2.76,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 31,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.8,
+       "dE": 6.1,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938540.375,
+       "y": 6484504.625,
+       "latlon": [
+        45.41849,
+        6.05073
+       ],
+       "h": 0.6,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 11,
+       "col_ratio": 0.6,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "4": 1
+       },
+       "dN": 6.3,
+       "dE": 5.6,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938540.125,
+       "y": 6484505.125,
+       "latlon": [
+        45.41849,
+        6.05072
+       ],
+       "h": 2.8,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 26,
+       "col_ratio": 1.1,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.8,
+       "dE": 5.4,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938542.375,
+       "y": 6484503.375,
+       "latlon": [
+        45.41848,
+        6.05075
+       ],
+       "h": 0.51,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 32,
+       "col_ratio": 1.4,
+       "sol_dessous": 1,
+       "sol_attendu": 0.2,
+       "classes": {
+        "3": 1
+       },
+       "dN": 5.1,
+       "dE": 7.6,
+       "ecart_cible": 2.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938543.125,
+       "y": 6484503.625,
+       "latlon": [
+        45.41848,
+        6.05076
+       ],
+       "h": 2.65,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 32,
+       "col_ratio": 1.2,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.3,
+       "dE": 8.4,
+       "ecart_cible": 2.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938540.375,
+       "y": 6484504.125,
+       "latlon": [
+        45.41848,
+        6.05073
+       ],
+       "h": 3.0,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 0.5,
+       "col_pts": 36,
+       "col_ratio": 1.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.8,
+       "dE": 5.6,
+       "ecart_cible": 2.5,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938540.125,
+       "y": 6484505.125,
+       "latlon": [
+        45.41849,
+        6.05072
+       ],
+       "h": 2.8,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 26,
+       "col_ratio": 1.1,
+       "sol_dessous": 1,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.9,
+       "dE": 8.2,
+       "ecart_cible": 0.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938540.375,
+       "y": 6484504.625,
+       "latlon": [
+        45.41849,
+        6.05073
+       ],
+       "h": 0.6,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 11,
+       "col_ratio": 0.6,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "4": 1
+       },
+       "dN": 7.4,
+       "dE": 8.4,
+       "ecart_cible": 0.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938538.625,
+       "y": 6484504.125,
+       "latlon": [
+        45.41848,
+        6.0507
+       ],
+       "h": 2.99,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 0.7,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.9,
+       "dE": 6.7,
+       "ecart_cible": 1.0,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938540.375,
+       "y": 6484504.125,
+       "latlon": [
+        45.41848,
+        6.05073
+       ],
+       "h": 3.0,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 2,
+       "frac_derniers": 0.5,
+       "col_pts": 36,
+       "col_ratio": 1.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.9,
+       "dE": 8.4,
+       "ecart_cible": 1.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938540.875,
+       "y": 6484504.125,
+       "latlon": [
+        45.41848,
+        6.05073
+       ],
+       "h": 2.76,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 31,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.9,
+       "dE": 8.9,
+       "ecart_cible": 1.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938538.125,
+       "y": 6484503.625,
+       "latlon": [
+        45.41848,
+        6.0507
+       ],
+       "h": 2.89,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 15,
+       "col_ratio": 0.7,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.4,
+       "dE": 6.2,
+       "ecart_cible": 1.7,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont est",
+     "s_fourche": 81,
+     "haut_latlon": [
+      45.41841,
+      6.04995
+     ],
+     "pied_latlon": [
+      45.4184,
+      6.04993
+     ],
+     "x_haut": 938480.249789767,
+     "y_haut": 6484493.610399945,
+     "x_pied": 938478.4208683029,
+     "y_pied": 6484492.659060754,
+     "z_haut": 685.5,
+     "z_pied": 683.0,
+     "hauteur": 2.49,
+     "exces": 1.44,
+     "longueur": 2,
+     "pente_loc": 54,
+     "pts_sol_haut": 5,
+     "pts_sol_pied": 30,
+     "decal_lat": 0.5,
+     "d_K7": 97,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938485.875,
+       "y": 6484502.875,
+       "latlon": [
+        45.41849,
+        6.05003
+       ],
+       "h": 0.92,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "4": 1
+       },
+       "dN": 9.3,
+       "dE": 5.6,
+       "ecart_cible": 2.6,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938485.375,
+       "y": 6484502.375,
+       "latlon": [
+        45.41849,
+        6.05002
+       ],
+       "h": 1.0,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "4": 1
+       },
+       "dN": 8.8,
+       "dE": 5.1,
+       "ecart_cible": 2.7,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938489.875,
+       "y": 6484503.125,
+       "latlon": [
+        45.41849,
+        6.05008
+       ],
+       "h": 1.64,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.5,
+       "dE": 9.6,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938485.375,
+       "y": 6484502.375,
+       "latlon": [
+        45.41849,
+        6.05002
+       ],
+       "h": 1.0,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "4": 1
+       },
+       "dN": 9.7,
+       "dE": 7.0,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938485.875,
+       "y": 6484502.875,
+       "latlon": [
+        45.41849,
+        6.05003
+       ],
+       "h": 0.92,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 1,
+       "col_ratio": 1.1,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "4": 1
+       },
+       "dN": 10.2,
+       "dE": 7.5,
+       "ecart_cible": 2.7,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "amont est",
+     "s_fourche": 1,
+     "haut_latlon": [
+      45.41825,
+      6.04899
+     ],
+     "pied_latlon": [
+      45.41826,
+      6.04893
+     ],
+     "x_haut": 938405.4133876793,
+     "y_haut": 6484472.560245116,
+     "x_pied": 938400.8705422428,
+     "y_pied": 6484473.484694864,
+     "z_haut": 662.4,
+     "z_pied": 659.7,
+     "hauteur": 2.71,
+     "exces": 2.36,
+     "longueur": 2,
+     "pente_loc": 17,
+     "pts_sol_haut": 107,
+     "pts_sol_pied": 141,
+     "decal_lat": 3.0,
+     "d_K7": 40,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": [
+      {
+       "x": 938407.84375,
+       "y": 6484480.0625,
+       "latlon": [
+        45.41831,
+        6.04902
+       ],
+       "h": 2.65,
+       "lx": 1.0,
+       "ly": 1.0,
+       "n_last": 7,
+       "n_tous": 7,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 0.9,
+       "sol_dessous": 0,
+       "sol_attendu": 1.2,
+       "classes": {
+        "5": 7
+       },
+       "dN": 6.6,
+       "dE": 7.0,
+       "ecart_cible": 1.1,
+       "verdict": "hors dimensions"
+      },
+      {
+       "x": 938408.75,
+       "y": 6484480.0,
+       "latlon": [
+        45.41831,
+        6.04903
+       ],
+       "h": 2.95,
+       "lx": 0.5,
+       "ly": 0.5,
+       "n_last": 2,
+       "n_tous": 2,
+       "frac_derniers": 1.0,
+       "col_pts": 29,
+       "col_ratio": 1.9,
+       "sol_dessous": 0,
+       "sol_attendu": 0.3,
+       "classes": {
+        "5": 2
+       },
+       "dN": 6.5,
+       "dE": 7.9,
+       "ecart_cible": 1.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938407.875,
+       "y": 6484478.875,
+       "latlon": [
+        45.4183,
+        6.04902
+       ],
+       "h": 2.96,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 3,
+       "frac_derniers": 0.33,
+       "col_pts": 8,
+       "col_ratio": 0.5,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.4,
+       "dE": 7.0,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    }
+   ],
+   "bosses": [],
+   "profil": [
+    [
+     330,
+     805.35,
+     21
+    ],
+    [
+     329,
+     804.94,
+     17
+    ],
+    [
+     328,
+     804.84,
+     8
+    ],
+    [
+     327,
+     804.1,
+     0
+    ],
+    [
+     326,
+     803.35,
+     0
+    ],
+    [
+     325,
+     802.6,
+     0
+    ],
+    [
+     324,
+     801.86,
+     0
+    ],
+    [
+     323,
+     801.11,
+     0
+    ],
+    [
+     322,
+     800.37,
+     0
+    ],
+    [
+     321,
+     799.62,
+     0
+    ],
+    [
+     320,
+     798.88,
+     6
+    ],
+    [
+     319,
+     798.64,
+     12
+    ],
+    [
+     318,
+     798.03,
+     12
+    ],
+    [
+     317,
+     797.85,
+     10
+    ],
+    [
+     316,
+     797.84,
+     8
+    ],
+    [
+     315,
+     796.56,
+     5
+    ],
+    [
+     314,
+     796.52,
+     3
+    ],
+    [
+     313,
+     795.04,
+     6
+    ],
+    [
+     312,
+     794.83,
+     12
+    ],
+    [
+     311,
+     794.51,
+     18
+    ],
+    [
+     310,
+     793.71,
+     15
+    ],
+    [
+     309,
+     793.3,
+     11
+    ],
+    [
+     308,
+     792.57,
+     11
+    ],
+    [
+     307,
+     792.42,
+     12
+    ],
+    [
+     306,
+     792.03,
+     11
+    ],
+    [
+     305,
+     791.98,
+     7
+    ],
+    [
+     304,
+     791.93,
+     3
+    ],
+    [
+     303,
+     791.24,
+     0
+    ],
+    [
+     302,
+     790.56,
+     0
+    ],
+    [
+     301,
+     789.87,
+     0
+    ],
+    [
+     300,
+     789.19,
+     0
+    ],
+    [
+     299,
+     788.51,
+     0
+    ],
+    [
+     298,
+     787.82,
+     0
+    ],
+    [
+     297,
+     787.14,
+     0
+    ],
+    [
+     296,
+     786.45,
+     0
+    ],
+    [
+     295,
+     785.77,
+     4
+    ],
+    [
+     294,
+     785.77,
+     4
+    ],
+    [
+     293,
+     785.75,
+     2
+    ],
+    [
+     292,
+     785.31,
+     0
+    ],
+    [
+     291,
+     784.88,
+     0
+    ],
+    [
+     290,
+     784.44,
+     0
+    ],
+    [
+     289,
+     784.0,
+     0
+    ],
+    [
+     288,
+     783.56,
+     0
+    ],
+    [
+     287,
+     783.13,
+     3
+    ],
+    [
+     286,
+     782.49,
+     6
+    ],
+    [
+     285,
+     782.24,
+     9
+    ],
+    [
+     284,
+     781.23,
+     15
+    ],
+    [
+     283,
+     780.93,
+     13
+    ],
+    [
+     282,
+     780.78,
+     9
+    ],
+    [
+     281,
+     779.61,
+     3
+    ],
+    [
+     280,
+     779.0,
+     3
+    ],
+    [
+     279,
+     779.0,
+     3
+    ],
+    [
+     278,
+     778.31,
+     0
+    ],
+    [
+     277,
+     777.61,
+     0
+    ],
+    [
+     276,
+     776.92,
+     0
+    ],
+    [
+     275,
+     776.23,
+     5
+    ],
+    [
+     274,
+     775.82,
+     8
+    ],
+    [
+     273,
+     774.98,
+     15
+    ],
+    [
+     272,
+     774.94,
+     14
+    ],
+    [
+     271,
+     774.02,
+     9
+    ],
+    [
+     270,
+     773.96,
+     3
+    ],
+    [
+     269,
+     772.68,
+     0
+    ],
+    [
+     268,
+     771.4,
+     0
+    ],
+    [
+     267,
+     770.13,
+     0
+    ],
+    [
+     266,
+     768.85,
+     0
+    ],
+    [
+     265,
+     767.57,
+     2
+    ],
+    [
+     264,
+     767.08,
+     0
+    ],
+    [
+     263,
+     766.58,
+     0
+    ],
+    [
+     262,
+     766.09,
+     6
+    ],
+    [
+     261,
+     765.74,
+     13
+    ],
+    [
+     260,
+     765.68,
+     13
+    ],
+    [
+     259,
+     765.44,
+     8
+    ],
+    [
+     258,
+     765.39,
+     2
+    ],
+    [
+     257,
+     764.91,
+     0
+    ],
+    [
+     256,
+     764.44,
+     0
+    ],
+    [
+     255,
+     763.96,
+     0
+    ],
+    [
+     254,
+     763.49,
+     0
+    ],
+    [
+     253,
+     763.01,
+     5
+    ],
+    [
+     252,
+     763.02,
+     6
+    ],
+    [
+     251,
+     762.2,
+     4
+    ],
+    [
+     250,
+     762.13,
+     2
+    ],
+    [
+     249,
+     760.94,
+     0
+    ],
+    [
+     248,
+     759.75,
+     5
+    ],
+    [
+     247,
+     758.6,
+     9
+    ],
+    [
+     246,
+     757.24,
+     8
+    ],
+    [
+     245,
+     755.43,
+     12
+    ],
+    [
+     244,
+     754.93,
+     17
+    ],
+    [
+     243,
+     754.3,
+     21
+    ],
+    [
+     242,
+     754.19,
+     19
+    ],
+    [
+     241,
+     753.7,
+     17
+    ],
+    [
+     240,
+     753.6,
+     16
+    ],
+    [
+     239,
+     753.51,
+     13
+    ],
+    [
+     238,
+     753.49,
+     7
+    ],
+    [
+     237,
+     752.96,
+     0
+    ],
+    [
+     236,
+     752.43,
+     0
+    ],
+    [
+     235,
+     751.91,
+     0
+    ],
+    [
+     234,
+     751.38,
+     0
+    ],
+    [
+     233,
+     750.85,
+     0
+    ],
+    [
+     232,
+     750.32,
+     0
+    ],
+    [
+     231,
+     749.8,
+     0
+    ],
+    [
+     230,
+     749.27,
+     3
+    ],
+    [
+     229,
+     749.27,
+     3
+    ],
+    [
+     228,
+     749.15,
+     5
+    ],
+    [
+     227,
+     749.25,
+     5
+    ],
+    [
+     226,
+     749.48,
+     2
+    ],
+    [
+     225,
+     748.34,
+     0
+    ],
+    [
+     224,
+     747.19,
+     0
+    ],
+    [
+     223,
+     746.05,
+     2
+    ],
+    [
+     222,
+     745.89,
+     9
+    ],
+    [
+     221,
+     745.38,
+     6
+    ],
+    [
+     220,
+     745.02,
+     7
+    ],
+    [
+     219,
+     744.76,
+     4
+    ],
+    [
+     218,
+     744.28,
+     5
+    ],
+    [
+     217,
+     743.73,
+     4
+    ],
+    [
+     216,
+     743.69,
+     3
+    ],
+    [
+     215,
+     743.13,
+     0
+    ],
+    [
+     214,
+     742.58,
+     0
+    ],
+    [
+     213,
+     742.02,
+     0
+    ],
+    [
+     212,
+     741.47,
+     0
+    ],
+    [
+     211,
+     740.92,
+     3
+    ],
+    [
+     210,
+     740.92,
+     3
+    ],
+    [
+     209,
+     740.48,
+     0
+    ],
+    [
+     208,
+     740.05,
+     0
+    ],
+    [
+     207,
+     739.62,
+     0
+    ],
+    [
+     206,
+     739.19,
+     0
+    ],
+    [
+     205,
+     738.76,
+     0
+    ],
+    [
+     204,
+     738.33,
+     0
+    ],
+    [
+     203,
+     737.89,
+     0
+    ],
+    [
+     202,
+     737.46,
+     4
+    ],
+    [
+     201,
+     737.38,
+     2
+    ],
+    [
+     200,
+     736.81,
+     0
+    ],
+    [
+     199,
+     736.23,
+     2
+    ],
+    [
+     198,
+     735.54,
+     6
+    ],
+    [
+     197,
+     735.01,
+     12
+    ],
+    [
+     196,
+     734.37,
+     18
+    ],
+    [
+     195,
+     734.08,
+     21
+    ],
+    [
+     194,
+     733.97,
+     16
+    ],
+    [
+     193,
+     733.33,
+     13
+    ],
+    [
+     192,
+     733.14,
+     7
+    ],
+    [
+     191,
+     731.77,
+     5
+    ],
+    [
+     190,
+     731.59,
+     7
+    ],
+    [
+     189,
+     731.59,
+     7
+    ],
+    [
+     188,
+     731.71,
+     2
+    ],
+    [
+     187,
+     731.32,
+     0
+    ],
+    [
+     186,
+     730.94,
+     0
+    ],
+    [
+     185,
+     730.56,
+     0
+    ],
+    [
+     184,
+     730.17,
+     0
+    ],
+    [
+     183,
+     729.79,
+     0
+    ],
+    [
+     182,
+     729.4,
+     0
+    ],
+    [
+     181,
+     729.02,
+     0
+    ],
+    [
+     180,
+     728.63,
+     0
+    ],
+    [
+     179,
+     728.25,
+     0
+    ],
+    [
+     178,
+     727.87,
+     0
+    ],
+    [
+     177,
+     727.48,
+     0
+    ],
+    [
+     176,
+     727.1,
+     3
+    ],
+    [
+     175,
+     726.81,
+     14
+    ],
+    [
+     174,
+     726.81,
+     16
+    ],
+    [
+     173,
+     726.81,
+     6
+    ],
+    [
+     172,
+     727.01,
+     3
+    ],
+    [
+     171,
+     726.8,
+     0
+    ],
+    [
+     170,
+     726.59,
+     0
+    ],
+    [
+     169,
+     726.38,
+     0
+    ],
+    [
+     168,
+     726.17,
+     0
+    ],
+    [
+     167,
+     725.97,
+     0
+    ],
+    [
+     166,
+     725.76,
+     3
+    ],
+    [
+     165,
+     725.72,
+     2
+    ],
+    [
+     164,
+     725.41,
+     3
+    ],
+    [
+     163,
+     724.95,
+     3
+    ],
+    [
+     162,
+     724.82,
+     6
+    ],
+    [
+     161,
+     724.82,
+     5
+    ],
+    [
+     160,
+     723.95,
+     0
+    ],
+    [
+     159,
+     723.08,
+     0
+    ],
+    [
+     158,
+     722.21,
+     0
+    ],
+    [
+     157,
+     721.34,
+     0
+    ],
+    [
+     156,
+     720.46,
+     0
+    ],
+    [
+     155,
+     719.59,
+     0
+    ],
+    [
+     154,
+     718.72,
+     2
+    ],
+    [
+     153,
+     717.9,
+     9
+    ],
+    [
+     152,
+     717.68,
+     14
+    ],
+    [
+     151,
+     717.34,
+     23
+    ],
+    [
+     150,
+     717.2,
+     27
+    ],
+    [
+     149,
+     717.06,
+     16
+    ],
+    [
+     148,
+     717.03,
+     11
+    ],
+    [
+     147,
+     716.94,
+     17
+    ],
+    [
+     146,
+     716.68,
+     19
+    ],
+    [
+     145,
+     715.72,
+     20
+    ],
+    [
+     144,
+     715.68,
+     16
+    ],
+    [
+     143,
+     715.4,
+     7
+    ],
+    [
+     142,
+     715.15,
+     18
+    ],
+    [
+     141,
+     715.14,
+     53
+    ],
+    [
+     140,
+     715.11,
+     78
+    ],
+    [
+     139,
+     715.07,
+     89
+    ],
+    [
+     138,
+     714.82,
+     88
+    ],
+    [
+     137,
+     714.6,
+     73
+    ],
+    [
+     136,
+     714.35,
+     63
+    ],
+    [
+     135,
+     714.11,
+     46
+    ],
+    [
+     134,
+     713.45,
+     28
+    ],
+    [
+     133,
+     711.43,
+     21
+    ],
+    [
+     132,
+     710.52,
+     21
+    ],
+    [
+     131,
+     710.34,
+     23
+    ],
+    [
+     130,
+     710.04,
+     19
+    ],
+    [
+     129,
+     709.66,
+     16
+    ],
+    [
+     128,
+     708.9,
+     12
+    ],
+    [
+     127,
+     708.8,
+     6
+    ],
+    [
+     126,
+     708.77,
+     2
+    ],
+    [
+     125,
+     707.81,
+     2
+    ],
+    [
+     124,
+     707.33,
+     3
+    ],
+    [
+     123,
+     705.95,
+     4
+    ],
+    [
+     122,
+     705.64,
+     8
+    ],
+    [
+     121,
+     705.22,
+     11
+    ],
+    [
+     120,
+     704.97,
+     11
+    ],
+    [
+     119,
+     704.65,
+     6
+    ],
+    [
+     118,
+     703.76,
+     4
+    ],
+    [
+     117,
+     703.72,
+     3
+    ],
+    [
+     116,
+     703.2,
+     3
+    ],
+    [
+     115,
+     703.2,
+     3
+    ],
+    [
+     114,
+     702.48,
+     3
+    ],
+    [
+     113,
+     702.41,
+     2
+    ],
+    [
+     112,
+     702.37,
+     2
+    ],
+    [
+     111,
+     701.87,
+     4
+    ],
+    [
+     110,
+     701.81,
+     5
+    ],
+    [
+     109,
+     701.82,
+     7
+    ],
+    [
+     108,
+     701.87,
+     3
+    ],
+    [
+     107,
+     701.99,
+     0
+    ],
+    [
+     106,
+     702.11,
+     2
+    ],
+    [
+     105,
+     700.82,
+     3
+    ],
+    [
+     104,
+     700.61,
+     5
+    ],
+    [
+     103,
+     700.66,
+     8
+    ],
+    [
+     102,
+     699.41,
+     9
+    ],
+    [
+     101,
+     699.09,
+     5
+    ],
+    [
+     100,
+     698.32,
+     0
+    ],
+    [
+     99,
+     697.55,
+     0
+    ],
+    [
+     98,
+     696.78,
+     0
+    ],
+    [
+     97,
+     696.01,
+     0
+    ],
+    [
+     96,
+     695.24,
+     0
+    ],
+    [
+     95,
+     694.47,
+     0
+    ],
+    [
+     94,
+     693.7,
+     0
+    ],
+    [
+     93,
+     692.93,
+     0
+    ],
+    [
+     92,
+     692.16,
+     0
+    ],
+    [
+     91,
+     691.39,
+     0
+    ],
+    [
+     90,
+     690.62,
+     0
+    ],
+    [
+     89,
+     689.85,
+     0
+    ],
+    [
+     88,
+     689.08,
+     9
+    ],
+    [
+     87,
+     688.83,
+     18
+    ],
+    [
+     86,
+     688.52,
+     15
+    ],
+    [
+     85,
+     688.26,
+     3
+    ],
+    [
+     84,
+     687.42,
+     0
+    ],
+    [
+     83,
+     686.59,
+     0
+    ],
+    [
+     82,
+     685.76,
+     2
+    ],
+    [
+     81,
+     685.54,
+     3
+    ],
+    [
+     80,
+     684.29,
+     0
+    ],
+    [
+     79,
+     683.05,
+     2
+    ],
+    [
+     78,
+     682.75,
+     6
+    ],
+    [
+     77,
+     682.54,
+     22
+    ],
+    [
+     76,
+     682.32,
+     38
+    ],
+    [
+     75,
+     682.16,
+     42
+    ],
+    [
+     74,
+     682.03,
+     34
+    ],
+    [
+     73,
+     681.57,
+     23
+    ],
+    [
+     72,
+     681.32,
+     8
+    ],
+    [
+     71,
+     680.48,
+     0
+    ],
+    [
+     70,
+     679.64,
+     6
+    ],
+    [
+     69,
+     679.64,
+     6
+    ],
+    [
+     68,
+     679.36,
+     4
+    ],
+    [
+     67,
+     678.94,
+     0
+    ],
+    [
+     66,
+     678.52,
+     0
+    ],
+    [
+     65,
+     678.1,
+     0
+    ],
+    [
+     64,
+     677.68,
+     0
+    ],
+    [
+     63,
+     677.26,
+     3
+    ],
+    [
+     62,
+     676.93,
+     17
+    ],
+    [
+     61,
+     676.69,
+     33
+    ],
+    [
+     60,
+     676.1,
+     48
+    ],
+    [
+     59,
+     675.75,
+     30
+    ],
+    [
+     58,
+     675.57,
+     16
+    ],
+    [
+     57,
+     675.53,
+     11
+    ],
+    [
+     56,
+     675.42,
+     5
+    ],
+    [
+     55,
+     675.05,
+     0
+    ],
+    [
+     54,
+     674.68,
+     0
+    ],
+    [
+     53,
+     674.31,
+     0
+    ],
+    [
+     52,
+     673.93,
+     0
+    ],
+    [
+     51,
+     673.56,
+     0
+    ],
+    [
+     50,
+     673.19,
+     0
+    ],
+    [
+     49,
+     672.82,
+     0
+    ],
+    [
+     48,
+     672.44,
+     0
+    ],
+    [
+     47,
+     672.07,
+     0
+    ],
+    [
+     46,
+     671.7,
+     0
+    ],
+    [
+     45,
+     671.33,
+     0
+    ],
+    [
+     44,
+     670.95,
+     0
+    ],
+    [
+     43,
+     670.58,
+     0
+    ],
+    [
+     42,
+     670.21,
+     0
+    ],
+    [
+     41,
+     669.84,
+     0
+    ],
+    [
+     40,
+     669.47,
+     5
+    ],
+    [
+     39,
+     669.28,
+     9
+    ],
+    [
+     38,
+     668.94,
+     18
+    ],
+    [
+     37,
+     668.48,
+     26
+    ],
+    [
+     36,
+     668.35,
+     29
+    ],
+    [
+     35,
+     668.2,
+     34
+    ],
+    [
+     34,
+     668.09,
+     25
+    ],
+    [
+     33,
+     667.77,
+     22
+    ],
+    [
+     32,
+     667.6,
+     18
+    ],
+    [
+     31,
+     666.98,
+     14
+    ],
+    [
+     30,
+     666.38,
+     14
+    ],
+    [
+     29,
+     666.18,
+     10
+    ],
+    [
+     28,
+     666.23,
+     13
+    ],
+    [
+     27,
+     666.37,
+     12
+    ],
+    [
+     26,
+     666.18,
+     10
+    ],
+    [
+     25,
+     665.38,
+     10
+    ],
+    [
+     24,
+     665.14,
+     7
+    ],
+    [
+     23,
+     665.09,
+     7
+    ],
+    [
+     22,
+     664.79,
+     8
+    ],
+    [
+     21,
+     664.59,
+     6
+    ],
+    [
+     20,
+     664.59,
+     4
+    ],
+    [
+     19,
+     664.32,
+     2
+    ],
+    [
+     18,
+     664.59,
+     2
+    ],
+    [
+     17,
+     664.59,
+     7
+    ],
+    [
+     16,
+     664.76,
+     7
+    ],
+    [
+     15,
+     664.59,
+     6
+    ],
+    [
+     14,
+     664.59,
+     4
+    ],
+    [
+     13,
+     664.33,
+     2
+    ],
+    [
+     12,
+     664.17,
+     3
+    ],
+    [
+     11,
+     663.97,
+     3
+    ],
+    [
+     10,
+     663.7,
+     0
+    ],
+    [
+     9,
+     663.42,
+     0
+    ],
+    [
+     8,
+     663.15,
+     0
+    ],
+    [
+     7,
+     662.88,
+     0
+    ],
+    [
+     6,
+     662.61,
+     2
+    ],
+    [
+     5,
+     662.2,
+     3
+    ],
+    [
+     4,
+     662.0,
+     17
+    ],
+    [
+     3,
+     661.98,
+     43
+    ],
+    [
+     2,
+     662.12,
+     39
+    ],
+    [
+     1,
+     662.41,
+     25
+    ],
+    [
+     0,
+     661.08,
+     20
+    ],
+    [
+     -1,
+     659.7,
+     41
+    ],
+    [
+     -2,
+     659.51,
+     54
+    ],
+    [
+     -3,
+     659.43,
+     46
+    ],
+    [
+     -4,
+     659.4,
+     24
+    ],
+    [
+     -5,
+     659.39,
+     19
+    ],
+    [
+     -6,
+     659.39,
+     18
+    ],
+    [
+     -7,
+     659.1,
+     13
+    ],
+    [
+     -8,
+     658.92,
+     27
+    ],
+    [
+     -9,
+     658.77,
+     39
+    ],
+    [
+     -10,
+     658.57,
+     47
+    ],
+    [
+     -11,
+     658.41,
+     58
+    ],
+    [
+     -12,
+     658.34,
+     66
+    ],
+    [
+     -13,
+     658.08,
+     88
+    ],
+    [
+     -14,
+     657.98,
+     94
+    ],
+    [
+     -15,
+     657.85,
+     95
+    ],
+    [
+     -16,
+     657.84,
+     97
+    ],
+    [
+     -17,
+     657.8,
+     98
+    ],
+    [
+     -18,
+     657.65,
+     103
+    ],
+    [
+     -19,
+     657.46,
+     99
+    ],
+    [
+     -20,
+     657.39,
+     91
+    ],
+    [
+     -21,
+     657.33,
+     66
+    ],
+    [
+     -22,
+     657.29,
+     44
+    ],
+    [
+     -23,
+     657.3,
+     41
+    ],
+    [
+     -24,
+     657.32,
+     66
+    ],
+    [
+     -25,
+     657.36,
+     98
+    ]
+   ]
+  },
+  "aval": {
+   "longueur": 325,
+   "s_fourche_ligne": 25,
+   "couverture_lit": 0.92,
+   "pts_sol_m2": 3.72,
+   "ressauts": [
+    {
+     "bras": "aval",
+     "s_fourche": 44,
+     "haut_latlon": [
+      45.41858,
+      6.04867
+     ],
+     "pied_latlon": [
+      45.4186,
+      6.04862
+     ],
+     "x_haut": 938379.3710138437,
+     "y_haut": 6484508.518982456,
+     "x_pied": 938375.6223457248,
+     "y_pied": 6484510.56775949,
+     "z_haut": 658.4,
+     "z_pied": 652.5,
+     "hauteur": 5.9,
+     "exces": 5.64,
+     "longueur": 4,
+     "pente_loc": 5,
+     "pts_sol_haut": 286,
+     "pts_sol_pied": 109,
+     "decal_lat": 1.5,
+     "d_K7": 5,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": []
+    },
+    {
+     "bras": "aval",
+     "s_fourche": 184,
+     "haut_latlon": [
+      45.41937,
+      6.04731
+     ],
+     "pied_latlon": [
+      45.41939,
+      6.04729
+     ],
+     "x_haut": 938269.3464098206,
+     "y_haut": 6484591.73497581,
+     "x_pied": 938267.5665325182,
+     "y_pied": 6484594.201154391,
+     "z_haut": 624.0,
+     "z_pied": 621.4,
+     "hauteur": 2.59,
+     "exces": 1.88,
+     "longueur": 3,
+     "pente_loc": 24,
+     "pts_sol_haut": 30,
+     "pts_sol_pied": 53,
+     "decal_lat": 0.5,
+     "d_K7": 143,
+     "cote_lit": null,
+     "souches_haut": [],
+     "souches_pied": [
+      {
+       "x": 938273.125,
+       "y": 6484603.875,
+       "latlon": [
+        45.41947,
+        6.04736
+       ],
+       "h": 2.85,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.7,
+       "dE": 5.6,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "aval",
+     "s_fourche": 188,
+     "haut_latlon": [
+      45.4194,
+      6.04728
+     ],
+     "pied_latlon": [
+      45.41944,
+      6.04726
+     ],
+     "x_haut": 938266.8559680646,
+     "y_haut": 6484594.9047865085,
+     "x_pied": 938265.159726617,
+     "y_pied": 6484599.377270055,
+     "z_haut": 621.0,
+     "z_pied": 617.9,
+     "hauteur": 3.04,
+     "exces": 2.11,
+     "longueur": 4,
+     "pente_loc": 23,
+     "pts_sol_haut": 32,
+     "pts_sol_pied": 172,
+     "decal_lat": 2.0,
+     "d_K7": 147,
+     "cote_lit": null,
+     "souches_haut": [
+      {
+       "x": 938273.125,
+       "y": 6484603.875,
+       "latlon": [
+        45.41947,
+        6.04736
+       ],
+       "h": 2.85,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 9.0,
+       "dE": 6.3,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938273.125,
+       "y": 6484605.125,
+       "latlon": [
+        45.41949,
+        6.04736
+       ],
+       "h": 2.72,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 10.2,
+       "dE": 6.3,
+       "ecart_cible": 3.0,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ],
+     "souches_pied": [
+      {
+       "x": 938271.625,
+       "y": 6484605.875,
+       "latlon": [
+        45.41949,
+        6.04734
+       ],
+       "h": 0.76,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "4": 1
+       },
+       "dN": 6.5,
+       "dE": 6.5,
+       "ecart_cible": 1.4,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938273.125,
+       "y": 6484605.125,
+       "latlon": [
+        45.41949,
+        6.04736
+       ],
+       "h": 2.72,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.7,
+       "dE": 8.0,
+       "ecart_cible": 1.8,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938273.875,
+       "y": 6484605.375,
+       "latlon": [
+        45.41949,
+        6.04737
+       ],
+       "h": 2.2,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 6.0,
+       "dE": 8.7,
+       "ecart_cible": 1.9,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938272.125,
+       "y": 6484604.625,
+       "latlon": [
+        45.41948,
+        6.04735
+       ],
+       "h": 0.84,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 3,
+       "col_ratio": 3.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "4": 1
+       },
+       "dN": 5.2,
+       "dE": 7.0,
+       "ecart_cible": 2.3,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    }
+   ],
+   "bosses": [
+    {
+     "bras": "aval",
+     "s_fourche": 16,
+     "latlon": [
+      45.41838,
+      6.0489
+     ],
+     "x": 938398.0,
+     "y": 6484487.25,
+     "h": 1.07,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 2.4,
+     "d_K7": 24,
+     "souches": [
+      {
+       "x": 938404.125,
+       "y": 6484493.125,
+       "latlon": [
+        45.41843,
+        6.04898
+       ],
+       "h": 2.24,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 0,
+       "col_ratio": 0.0,
+       "sol_dessous": 0,
+       "sol_attendu": 0.2,
+       "classes": {
+        "5": 1
+       },
+       "dN": 5.9,
+       "dE": 6.1,
+       "ecart_cible": 2.1,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938407.625,
+       "y": 6484494.375,
+       "latlon": [
+        45.41844,
+        6.04903
+       ],
+       "h": 2.6,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 17,
+       "col_ratio": 2.4,
+       "sol_dessous": 0,
+       "sol_attendu": 0.0,
+       "classes": {
+        "5": 1
+       },
+       "dN": 7.1,
+       "dE": 9.6,
+       "ecart_cible": 2.2,
+       "verdict": "indice trop faible (< 4 points)"
+      },
+      {
+       "x": 938404.875,
+       "y": 6484497.625,
+       "latlon": [
+        45.41847,
+        6.04899
+       ],
+       "h": 2.12,
+       "lx": 0.25,
+       "ly": 0.25,
+       "n_last": 1,
+       "n_tous": 1,
+       "frac_derniers": 1.0,
+       "col_pts": 16,
+       "col_ratio": 1.8,
+       "sol_dessous": 0,
+       "sol_attendu": 0.1,
+       "classes": {
+        "5": 1
+       },
+       "dN": 10.4,
+       "dE": 6.9,
+       "ecart_cible": 2.9,
+       "verdict": "indice trop faible (< 4 points)"
+      }
+     ]
+    },
+    {
+     "bras": "aval",
+     "s_fourche": 45,
+     "latlon": [
+      45.41858,
+      6.04866
+     ],
+     "x": 938378.25,
+     "y": 6484509.083333333,
+     "h": 1.16,
+     "largeur": 1.5,
+     "cellules_sol": 3,
+     "d_thalweg": 1.0,
+     "d_K7": 6,
+     "souches": []
+    },
+    {
+     "bras": "aval",
+     "s_fourche": 48,
+     "latlon": [
+      45.41863,
+      6.04866
+     ],
+     "x": 938378.0,
+     "y": 6484514.25,
+     "h": 1.26,
+     "largeur": 1.0,
+     "cellules_sol": 2,
+     "d_thalweg": 4.4,
+     "d_K7": 10,
+     "souches": []
+    }
+   ],
+   "profil": [
+    [
+     -25,
+     664.48,
+     9
+    ],
+    [
+     -24,
+     664.34,
+     14
+    ],
+    [
+     -23,
+     664.25,
+     17
+    ],
+    [
+     -22,
+     664.06,
+     18
+    ],
+    [
+     -21,
+     664.04,
+     10
+    ],
+    [
+     -20,
+     664.01,
+     5
+    ],
+    [
+     -19,
+     663.66,
+     0
+    ],
+    [
+     -18,
+     663.31,
+     0
+    ],
+    [
+     -17,
+     662.96,
+     9
+    ],
+    [
+     -16,
+     662.95,
+     15
+    ],
+    [
+     -15,
+     662.7,
+     13
+    ],
+    [
+     -14,
+     662.59,
+     12
+    ],
+    [
+     -13,
+     662.4,
+     18
+    ],
+    [
+     -12,
+     662.0,
+     14
+    ],
+    [
+     -11,
+     661.82,
+     12
+    ],
+    [
+     -10,
+     661.77,
+     10
+    ],
+    [
+     -9,
+     661.61,
+     11
+    ],
+    [
+     -8,
+     661.56,
+     12
+    ],
+    [
+     -7,
+     661.55,
+     10
+    ],
+    [
+     -6,
+     661.35,
+     8
+    ],
+    [
+     -5,
+     660.8,
+     13
+    ],
+    [
+     -4,
+     660.59,
+     15
+    ],
+    [
+     -3,
+     660.34,
+     16
+    ],
+    [
+     -2,
+     660.27,
+     16
+    ],
+    [
+     -1,
+     660.22,
+     17
+    ],
+    [
+     0,
+     659.89,
+     27
+    ],
+    [
+     1,
+     659.67,
+     46
+    ],
+    [
+     2,
+     659.51,
+     59
+    ],
+    [
+     3,
+     659.43,
+     46
+    ],
+    [
+     4,
+     659.4,
+     24
+    ],
+    [
+     5,
+     659.39,
+     19
+    ],
+    [
+     6,
+     659.39,
+     18
+    ],
+    [
+     7,
+     659.1,
+     13
+    ],
+    [
+     8,
+     658.92,
+     27
+    ],
+    [
+     9,
+     658.77,
+     39
+    ],
+    [
+     10,
+     658.57,
+     47
+    ],
+    [
+     11,
+     658.41,
+     58
+    ],
+    [
+     12,
+     658.34,
+     66
+    ],
+    [
+     13,
+     658.08,
+     88
+    ],
+    [
+     14,
+     657.98,
+     94
+    ],
+    [
+     15,
+     657.85,
+     95
+    ],
+    [
+     16,
+     657.84,
+     97
+    ],
+    [
+     17,
+     657.8,
+     98
+    ],
+    [
+     18,
+     657.65,
+     103
+    ],
+    [
+     19,
+     657.46,
+     99
+    ],
+    [
+     20,
+     657.39,
+     91
+    ],
+    [
+     21,
+     657.34,
+     73
+    ],
+    [
+     22,
+     657.31,
+     66
+    ],
+    [
+     23,
+     657.32,
+     69
+    ],
+    [
+     24,
+     657.33,
+     85
+    ],
+    [
+     25,
+     657.37,
+     90
+    ],
+    [
+     26,
+     657.39,
+     93
+    ],
+    [
+     27,
+     657.35,
+     92
+    ],
+    [
+     28,
+     657.35,
+     69
+    ],
+    [
+     29,
+     657.35,
+     69
+    ],
+    [
+     30,
+     657.35,
+     70
+    ],
+    [
+     31,
+     657.37,
+     83
+    ],
+    [
+     32,
+     658.49,
+     94
+    ],
+    [
+     33,
+     658.51,
+     102
+    ],
+    [
+     34,
+     658.51,
+     107
+    ],
+    [
+     35,
+     658.53,
+     107
+    ],
+    [
+     36,
+     658.51,
+     110
+    ],
+    [
+     37,
+     658.49,
+     102
+    ],
+    [
+     38,
+     658.45,
+     104
+    ],
+    [
+     39,
+     658.45,
+     111
+    ],
+    [
+     40,
+     658.43,
+     107
+    ],
+    [
+     41,
+     658.43,
+     108
+    ],
+    [
+     42,
+     658.42,
+     101
+    ],
+    [
+     43,
+     658.38,
+     101
+    ],
+    [
+     44,
+     658.38,
+     84
+    ],
+    [
+     45,
+     656.09,
+     61
+    ],
+    [
+     46,
+     654.23,
+     52
+    ],
+    [
+     47,
+     653.45,
+     60
+    ],
+    [
+     48,
+     652.48,
+     56
+    ],
+    [
+     49,
+     652.12,
+     35
+    ],
+    [
+     50,
+     651.53,
+     18
+    ],
+    [
+     51,
+     651.49,
+     12
+    ],
+    [
+     52,
+     651.39,
+     6
+    ],
+    [
+     53,
+     651.34,
+     2
+    ],
+    [
+     54,
+     651.24,
+     2
+    ],
+    [
+     55,
+     650.9,
+     0
+    ],
+    [
+     56,
+     650.56,
+     2
+    ],
+    [
+     57,
+     649.44,
+     4
+    ],
+    [
+     58,
+     649.38,
+     9
+    ],
+    [
+     59,
+     649.34,
+     9
+    ],
+    [
+     60,
+     649.27,
+     5
+    ],
+    [
+     61,
+     648.92,
+     0
+    ],
+    [
+     62,
+     648.56,
+     0
+    ],
+    [
+     63,
+     648.2,
+     0
+    ],
+    [
+     64,
+     647.85,
+     0
+    ],
+    [
+     65,
+     647.49,
+     5
+    ],
+    [
+     66,
+     647.28,
+     5
+    ],
+    [
+     67,
+     646.59,
+     5
+    ],
+    [
+     68,
+     646.2,
+     12
+    ],
+    [
+     69,
+     645.9,
+     13
+    ],
+    [
+     70,
+     645.9,
+     16
+    ],
+    [
+     71,
+     645.72,
+     18
+    ],
+    [
+     72,
+     645.36,
+     23
+    ],
+    [
+     73,
+     645.01,
+     24
+    ],
+    [
+     74,
+     644.81,
+     14
+    ],
+    [
+     75,
+     644.71,
+     8
+    ],
+    [
+     76,
+     644.69,
+     6
+    ],
+    [
+     77,
+     644.78,
+     2
+    ],
+    [
+     78,
+     644.3,
+     0
+    ],
+    [
+     79,
+     643.81,
+     0
+    ],
+    [
+     80,
+     643.32,
+     4
+    ],
+    [
+     81,
+     643.22,
+     8
+    ],
+    [
+     82,
+     643.01,
+     10
+    ],
+    [
+     83,
+     642.9,
+     6
+    ],
+    [
+     84,
+     642.64,
+     4
+    ],
+    [
+     85,
+     642.3,
+     5
+    ],
+    [
+     86,
+     641.66,
+     8
+    ],
+    [
+     87,
+     641.6,
+     11
+    ],
+    [
+     88,
+     641.08,
+     21
+    ],
+    [
+     89,
+     640.75,
+     25
+    ],
+    [
+     90,
+     640.63,
+     39
+    ],
+    [
+     91,
+     640.54,
+     37
+    ],
+    [
+     92,
+     640.4,
+     44
+    ],
+    [
+     93,
+     640.39,
+     38
+    ],
+    [
+     94,
+     640.27,
+     27
+    ],
+    [
+     95,
+     640.1,
+     18
+    ],
+    [
+     96,
+     640.0,
+     17
+    ],
+    [
+     97,
+     639.84,
+     22
+    ],
+    [
+     98,
+     639.44,
+     34
+    ],
+    [
+     99,
+     639.39,
+     46
+    ],
+    [
+     100,
+     639.28,
+     49
+    ],
+    [
+     101,
+     639.14,
+     39
+    ],
+    [
+     102,
+     639.11,
+     26
+    ],
+    [
+     103,
+     638.72,
+     12
+    ],
+    [
+     104,
+     638.73,
+     16
+    ],
+    [
+     105,
+     638.64,
+     19
+    ],
+    [
+     106,
+     638.56,
+     17
+    ],
+    [
+     107,
+     638.46,
+     17
+    ],
+    [
+     108,
+     638.31,
+     11
+    ],
+    [
+     109,
+     638.28,
+     8
+    ],
+    [
+     110,
+     638.14,
+     9
+    ],
+    [
+     111,
+     637.77,
+     16
+    ],
+    [
+     112,
+     637.6,
+     17
+    ],
+    [
+     113,
+     637.4,
+     17
+    ],
+    [
+     114,
+     636.98,
+     18
+    ],
+    [
+     115,
+     636.64,
+     17
+    ],
+    [
+     116,
+     636.39,
+     16
+    ],
+    [
+     117,
+     636.07,
+     18
+    ],
+    [
+     118,
+     636.05,
+     20
+    ],
+    [
+     119,
+     635.98,
+     21
+    ],
+    [
+     120,
+     635.91,
+     12
+    ],
+    [
+     121,
+     635.89,
+     9
+    ],
+    [
+     122,
+     636.19,
+     7
+    ],
+    [
+     123,
+     635.84,
+     4
+    ],
+    [
+     124,
+     635.7,
+     0
+    ],
+    [
+     125,
+     635.56,
+     0
+    ],
+    [
+     126,
+     635.43,
+     0
+    ],
+    [
+     127,
+     635.29,
+     0
+    ],
+    [
+     128,
+     635.15,
+     0
+    ],
+    [
+     129,
+     635.01,
+     0
+    ],
+    [
+     130,
+     634.88,
+     0
+    ],
+    [
+     131,
+     634.74,
+     0
+    ],
+    [
+     132,
+     634.6,
+     2
+    ],
+    [
+     133,
+     634.08,
+     0
+    ],
+    [
+     134,
+     633.55,
+     0
+    ],
+    [
+     135,
+     633.03,
+     4
+    ],
+    [
+     136,
+     633.02,
+     10
+    ],
+    [
+     137,
+     632.8,
+     15
+    ],
+    [
+     138,
+     632.62,
+     15
+    ],
+    [
+     139,
+     632.53,
+     14
+    ],
+    [
+     140,
+     632.52,
+     8
+    ],
+    [
+     141,
+     632.21,
+     8
+    ],
+    [
+     142,
+     631.84,
+     10
+    ],
+    [
+     143,
+     631.54,
+     13
+    ],
+    [
+     144,
+     631.5,
+     22
+    ],
+    [
+     145,
+     631.27,
+     18
+    ],
+    [
+     146,
+     631.19,
+     12
+    ],
+    [
+     147,
+     631.18,
+     6
+    ],
+    [
+     148,
+     630.61,
+     8
+    ],
+    [
+     149,
+     630.61,
+     20
+    ],
+    [
+     150,
+     630.47,
+     30
+    ],
+    [
+     151,
+     630.28,
+     40
+    ],
+    [
+     152,
+     630.22,
+     38
+    ],
+    [
+     153,
+     629.4,
+     24
+    ],
+    [
+     154,
+     629.36,
+     7
+    ],
+    [
+     155,
+     629.34,
+     8
+    ],
+    [
+     156,
+     629.28,
+     16
+    ],
+    [
+     157,
+     628.87,
+     28
+    ],
+    [
+     158,
+     628.75,
+     29
+    ],
+    [
+     159,
+     628.87,
+     41
+    ],
+    [
+     160,
+     628.84,
+     37
+    ],
+    [
+     161,
+     628.63,
+     32
+    ],
+    [
+     162,
+     628.6,
+     22
+    ],
+    [
+     163,
+     628.5,
+     17
+    ],
+    [
+     164,
+     628.15,
+     15
+    ],
+    [
+     165,
+     627.94,
+     12
+    ],
+    [
+     166,
+     627.92,
+     23
+    ],
+    [
+     167,
+     627.86,
+     24
+    ],
+    [
+     168,
+     627.81,
+     13
+    ],
+    [
+     169,
+     627.12,
+     5
+    ],
+    [
+     170,
+     626.93,
+     5
+    ],
+    [
+     171,
+     626.93,
+     4
+    ],
+    [
+     172,
+     626.93,
+     3
+    ],
+    [
+     173,
+     626.71,
+     4
+    ],
+    [
+     174,
+     625.75,
+     7
+    ],
+    [
+     175,
+     625.61,
+     11
+    ],
+    [
+     176,
+     625.42,
+     6
+    ],
+    [
+     177,
+     625.36,
+     4
+    ],
+    [
+     178,
+     624.95,
+     9
+    ],
+    [
+     179,
+     624.84,
+     19
+    ],
+    [
+     180,
+     624.74,
+     28
+    ],
+    [
+     181,
+     624.61,
+     23
+    ],
+    [
+     182,
+     624.51,
+     16
+    ],
+    [
+     183,
+     624.15,
+     9
+    ],
+    [
+     184,
+     624.02,
+     5
+    ],
+    [
+     185,
+     622.74,
+     5
+    ],
+    [
+     186,
+     622.03,
+     3
+    ],
+    [
+     187,
+     621.44,
+     10
+    ],
+    [
+     188,
+     620.97,
+     19
+    ],
+    [
+     189,
+     620.22,
+     24
+    ],
+    [
+     190,
+     619.3,
+     28
+    ],
+    [
+     191,
+     618.52,
+     36
+    ],
+    [
+     192,
+     617.93,
+     44
+    ],
+    [
+     193,
+     617.75,
+     63
+    ],
+    [
+     194,
+     617.5,
+     65
+    ],
+    [
+     195,
+     617.19,
+     71
+    ],
+    [
+     196,
+     616.89,
+     69
+    ],
+    [
+     197,
+     616.85,
+     58
+    ],
+    [
+     198,
+     616.84,
+     37
+    ],
+    [
+     199,
+     616.8,
+     35
+    ],
+    [
+     200,
+     616.8,
+     49
+    ],
+    [
+     201,
+     616.76,
+     51
+    ],
+    [
+     202,
+     616.75,
+     39
+    ],
+    [
+     203,
+     616.46,
+     28
+    ],
+    [
+     204,
+     616.38,
+     23
+    ],
+    [
+     205,
+     616.17,
+     15
+    ],
+    [
+     206,
+     615.91,
+     12
+    ],
+    [
+     207,
+     615.66,
+     20
+    ],
+    [
+     208,
+     615.63,
+     28
+    ],
+    [
+     209,
+     615.57,
+     21
+    ],
+    [
+     210,
+     615.56,
+     11
+    ],
+    [
+     211,
+     614.78,
+     13
+    ],
+    [
+     212,
+     614.66,
+     16
+    ],
+    [
+     213,
+     614.54,
+     24
+    ],
+    [
+     214,
+     614.44,
+     29
+    ],
+    [
+     215,
+     614.39,
+     33
+    ],
+    [
+     216,
+     614.11,
+     43
+    ],
+    [
+     217,
+     613.96,
+     44
+    ],
+    [
+     218,
+     613.37,
+     40
+    ],
+    [
+     219,
+     613.18,
+     39
+    ],
+    [
+     220,
+     613.15,
+     43
+    ],
+    [
+     221,
+     613.13,
+     39
+    ],
+    [
+     222,
+     612.96,
+     46
+    ],
+    [
+     223,
+     612.79,
+     36
+    ],
+    [
+     224,
+     612.52,
+     24
+    ],
+    [
+     225,
+     612.47,
+     15
+    ],
+    [
+     226,
+     612.45,
+     12
+    ],
+    [
+     227,
+     612.49,
+     7
+    ],
+    [
+     228,
+     612.55,
+     2
+    ],
+    [
+     229,
+     612.34,
+     0
+    ],
+    [
+     230,
+     612.13,
+     2
+    ],
+    [
+     231,
+     611.81,
+     4
+    ],
+    [
+     232,
+     611.43,
+     8
+    ],
+    [
+     233,
+     611.1,
+     0
+    ],
+    [
+     234,
+     610.77,
+     0
+    ],
+    [
+     235,
+     610.43,
+     0
+    ],
+    [
+     236,
+     610.1,
+     3
+    ],
+    [
+     237,
+     609.91,
+     0
+    ],
+    [
+     238,
+     609.72,
+     0
+    ],
+    [
+     239,
+     609.53,
+     0
+    ],
+    [
+     240,
+     609.34,
+     2
+    ],
+    [
+     241,
+     609.34,
+     2
+    ],
+    [
+     242,
+     609.24,
+     5
+    ],
+    [
+     243,
+     609.25,
+     9
+    ],
+    [
+     244,
+     609.21,
+     19
+    ],
+    [
+     245,
+     609.24,
+     5
+    ],
+    [
+     246,
+     609.34,
+     2
+    ],
+    [
+     247,
+     609.23,
+     2
+    ],
+    [
+     248,
+     609.24,
+     6
+    ],
+    [
+     249,
+     609.19,
+     12
+    ],
+    [
+     250,
+     609.0,
+     15
+    ],
+    [
+     251,
+     608.79,
+     19
+    ],
+    [
+     252,
+     608.67,
+     16
+    ],
+    [
+     253,
+     608.45,
+     14
+    ],
+    [
+     254,
+     608.11,
+     19
+    ],
+    [
+     255,
+     608.07,
+     18
+    ],
+    [
+     256,
+     608.11,
+     20
+    ],
+    [
+     257,
+     608.78,
+     13
+    ],
+    [
+     258,
+     609.07,
+     18
+    ],
+    [
+     259,
+     608.79,
+     16
+    ],
+    [
+     260,
+     608.68,
+     13
+    ],
+    [
+     261,
+     608.5,
+     19
+    ],
+    [
+     262,
+     608.34,
+     24
+    ],
+    [
+     263,
+     608.19,
+     33
+    ],
+    [
+     264,
+     608.03,
+     31
+    ],
+    [
+     265,
+     607.82,
+     37
+    ],
+    [
+     266,
+     607.57,
+     38
+    ],
+    [
+     267,
+     607.41,
+     45
+    ],
+    [
+     268,
+     607.29,
+     50
+    ],
+    [
+     269,
+     607.13,
+     62
+    ],
+    [
+     270,
+     606.93,
+     64
+    ],
+    [
+     271,
+     606.53,
+     60
+    ],
+    [
+     272,
+     606.33,
+     52
+    ],
+    [
+     273,
+     606.32,
+     50
+    ],
+    [
+     274,
+     606.16,
+     37
+    ],
+    [
+     275,
+     605.67,
+     26
+    ],
+    [
+     276,
+     605.65,
+     30
+    ],
+    [
+     277,
+     605.58,
+     39
+    ],
+    [
+     278,
+     605.53,
+     42
+    ],
+    [
+     279,
+     605.35,
+     31
+    ],
+    [
+     280,
+     605.18,
+     28
+    ],
+    [
+     281,
+     605.16,
+     21
+    ],
+    [
+     282,
+     604.98,
+     23
+    ],
+    [
+     283,
+     604.89,
+     18
+    ],
+    [
+     284,
+     604.89,
+     26
+    ],
+    [
+     285,
+     604.63,
+     17
+    ],
+    [
+     286,
+     604.44,
+     9
+    ],
+    [
+     287,
+     603.94,
+     8
+    ],
+    [
+     288,
+     603.17,
+     8
+    ],
+    [
+     289,
+     603.07,
+     5
+    ],
+    [
+     290,
+     602.83,
+     7
+    ],
+    [
+     291,
+     601.81,
+     3
+    ],
+    [
+     292,
+     601.17,
+     4
+    ],
+    [
+     293,
+     601.05,
+     5
+    ],
+    [
+     294,
+     601.05,
+     5
+    ],
+    [
+     295,
+     601.0,
+     6
+    ],
+    [
+     296,
+     600.96,
+     9
+    ],
+    [
+     297,
+     600.91,
+     18
+    ],
+    [
+     298,
+     600.81,
+     28
+    ],
+    [
+     299,
+     600.71,
+     34
+    ]
+   ]
+  }
+ },
+ "roches": []
+}

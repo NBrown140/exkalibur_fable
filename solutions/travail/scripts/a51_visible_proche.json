@@ -1,0 +1,20 @@
+{
+ "rue_2_K7": 77.0,
+ "rue_2_fourche": 81.0,
+ "rue_2_fraction": 0.23,
+ "rue_10_K7": 71.0,
+ "rue_10_fourche": 78.0,
+ "rue_10_fraction": 0.239,
+ "motte_2_K7": 90.0,
+ "motte_2_fourche": 100.0,
+ "motte_2_fraction": 0.241,
+ "motte_10_K7": 85.0,
+ "motte_10_fourche": 93.0,
+ "motte_10_fraction": 0.251,
+ "rue_10_mns_K7": null,
+ "rue_10_mns_fourche": null,
+ "rue_10_mns_fraction": 0.0,
+ "motte_10_mns_K7": null,
+ "motte_10_mns_fourche": null,
+ "motte_10_mns_fraction": 0.0
+}
