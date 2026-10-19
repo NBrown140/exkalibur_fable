@@ -220,4 +220,31 @@ def schema():
     d.text((20,16),"De la grande roche au coffre (E12), pas de 0,75 m (doubler si pas romain de 1,48 m)",font=F(22,True),fill='black')
     im.save(OUT+'schema_06_pas_roche_souche_coffre.png'); print('schema ok')
 
+def royaume():
+    # E5 : le royaume Carnac -> Stonehenge, et son usage en E9 (croisée avec la garde d'E7, puis 341 km vers l'est)
+    m=Map(carto,8,46.9,51.8,-5.6,2.9,256)
+    g=G.Inverse(*P['carnac'],*P['stonehenge'])
+    m.line([P['stechapelle'],P['rennes'],P['lorient']],C['e7'],6,dash=(18,10))
+    m.line([P['carnac'],P['stonehenge']],C['e5'],8)
+    m.line([P['camors'],P['chartres']],C['e9'],6)
+    x1,y1=m.px(*P['chartres']); m.d.polygon([(x1+4,y1),(x1-22,y1-11),(x1-22,y1+11)],fill=C['e9'])
+    m.mark(*P['carnac'],'Carnac','black',9,26,-120,4,bold=True)
+    m.mark(*P['stonehenge'],'Stonehenge','black',9,26,14,-38,bold=True)
+    m.mark(*P['winchester'],'Winchester (Table ronde)','#555555',6,20,12,4)
+    m.mark(*P['stechapelle'],'Sainte-Chapelle','black',7,22,-80,-36)
+    m.mark(*P['rennes'],'Rennes','black',6,22,-10,-34)
+    m.mark(*P['lorient'],'Lorient','black',6,22,-100,-30)
+    m.mark(*P['camors'],'croisée (forêt de Camors)','#c0392b',10,24,16,-6,bold=True)
+    m.mark(*P['chartres'],'Chartres, 5e C','black',8,24,-60,-40,bold=True)
+    mid=G.Direct(*P['carnac'],g['azi1'],g['s12']*0.55)
+    x,y=m.px(mid['lat2'],mid['lon2'])
+    m.text(x+30,y-10,f"le royaume ({g['s12']/1000:.0f} km)",26,C['e5'],True)
+    cx,cy=m.px(*P['camors']); hx,hy=m.px(*P['chartres'])
+    m.text((cx+hx)/2-140,(cy+hy)/2+40,'341 km vers l\'est (distance des 4 C)',22,C['e9'],True)
+    for t,(la,lo) in [('ARMORIQUE',(48.35,-4.9)),('BRETAGNE',(51.55,-3.4))]:
+        a_,b_=m.px(la,lo); m.text(a_,b_,t,30,'#444444',True)
+    m.legend([(C['e5'],'E5  le royaume : Carnac → Stonehenge'),(C['e7'],'E7  la nouvelle garde : Sainte-Chapelle → Rennes → Lorient'),
+      (C['e9'],'E9  depuis la croisée, 341 km vers l\'est → Chartres')],m.im.width-850,400,22,780)
+    m.scale(100); m.save('carte_e5_royaume_carnac_stonehenge.jpg','E5 — le royaume, et à quoi il sert (énigme 9)')
+
 for fn in sys.argv[1:]: globals()[fn]()
