@@ -558,7 +558,7 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **La clé.**
 
-- **Montsalvage = Saint-Palais** (« le palais »). Trois appuis : l'indice officiel « son écu se dresse à dextre du cheval » (sur le **frontispice**, le bandeau doré qui coiffe la planche des enluminures, un écu rouge vide se dresse à côté d'un cheval noir qui porte une chaîne d'or au cou, et un lion pose la patte sur une boule verte, l'émeraude : les trois éléments des armes de Navarre, à recomposer) ; les 39 maillons d'or dispersés sur toute la planche des enluminures, qui sont cette même chaîne ; et la lame de l'énigme 1, qui passe à 0,2 km de la ville. Limites : les trois résolutions menées sans connaître l'arrivée ont choisi Winchester (voir plus bas), et Saint-Palais vient du dépôt communautaire guuigs, pas d'une découverte indépendante.
+- **Montsalvage = Saint-Palais** (« le palais »). Trois appuis : l'indice donné par l'auteur dans la FAQ 8, « Montsalvage, l'ancienne capitale : son écu se dresse à dextre du cheval » (sur le **frontispice**, le bandeau doré qui coiffe la planche des enluminures, un écu rouge vide se dresse à côté d'un cheval noir qui porte une chaîne d'or au cou, et un lion pose la patte sur une boule verte, l'émeraude : les trois éléments des armes de Navarre, à recomposer) ; les 39 maillons d'or dispersés sur toute la planche des enluminures, qui sont cette même chaîne ; et la lame de l'énigme 1, qui passe à 0,2 km de la ville. Limites : les trois résolutions menées sans connaître l'arrivée ont choisi Winchester (voir plus bas), et Saint-Palais vient du dépôt communautaire guuigs, pas d'une découverte indépendante.
 
 ![Le frontispice : cheval noir, écu rouge, lion](images/frontispice_navarre.jpg)
 
