@@ -517,7 +517,26 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 ![La nappe de l'enluminure 5](images/enluminure_05_nappe_crop.jpg)
 
-*La nappe de l'enluminure 5. On y voit les sabliers (blancs, en forme de 8) et les étoiles blanches qui remplacent certains médaillons du vitrail de Chartres. L'attribution de chaque intrus à un mois ou à un signe se fait en superposant la nappe à une photo du vitrail (rapport A15 et fichier `10_omnia_vincit_amor.md`).*
+*La nappe de l'enluminure 5 : deux rangées de médaillons ronds et une rangée de quadrilobes entre elles. Les intrus sont les sabliers blancs (en forme de 8) et les étoiles blanches.*
+
+![Le vitrail du Zodiaque de Chartres](images/vitrail_chartres_zodiaque_couche.jpg)
+
+*Le modèle : le vitrail du Zodiaque et des travaux des mois de la cathédrale de Chartres (baie 28a), couché vers la droite pour le comparer à la nappe. Son sommet en ogive correspond au bout arrondi de la nappe ; la rangée du haut porte les mois, celle du bas les signes, et les quadrilobes du milieu associent un mois et un signe. Photo : Michelet-密是力, Wikimedia Commons, domaine public.*
+
+En superposant les deux images case par case (en comptant les médaillons depuis la gauche) :
+
+| Position sur la nappe | Ce que montre le vitrail à cette place | Intrus sur la nappe | Lettre |
+|---|---|---|---|
+| rangée du haut, 4e médaillon | **A**vril | sablier | A |
+| quadrilobe du milieu, 4e | **O**ctobre (le quadrilobe associe un mois et un signe ; c'est le mois qui est remplacé) | sablier | O |
+| rangée du haut, 8e médaillon | **N**ovembre | sablier | N |
+| rangée du haut, 9e médaillon | **D**écembre | sablier | D |
+| rangée du bas, 4e médaillon | **T**aureau | étoile | T |
+| rangée du bas, 5e médaillon | **C**ancer | étoile | C |
+| quadrilobe du milieu, 3e | **L**ion (le quadrilobe associe un mois et un signe ; c'est le signe qui est remplacé) | étoile | L |
+| rangée du bas, 8e médaillon | **S**agittaire (le centaure archer) | étoile | S |
+
+Les sabliers tombent tous dans la rangée des mois (ou sur la moitié « mois » d'un quadrilobe) et les étoiles dans la rangée des signes, ce qui confirme la règle de lecture. L'identification précise de chaque mois et de chaque signe vient du rapport A15 et du fichier `10_omnia_vincit_amor.md`.
 
 - La bannière FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan** : le « château de la gardienne de lumière ».
 - On assemble trois morceaux : **ROMAMOR** (Rome et Amour, « nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple, lue en français « à la lettre ») + **IEH** (les trois premières lettres d'*Iehova*). Ces onze lettres forment exactement l'anagramme **MACHRIE MOOR**.
@@ -868,4 +887,4 @@ L'auteur recommande de dresser un « tableau macro » des éléments qui travers
 
 Les énigmes 1 à 11 ont été résolues à partir des textes, des enluminures, de la carte et des FAQ 1 à 7 (transcrites intégralement, 1 959 réponses) et 8 (transcription du live du 4 juin 2026), avec des agents indépendants pour chaque point difficile, puis vérification croisée. La campagne des 16-18 octobre 2026 (rapports A27 à A35) a porté sur les indices que l'auteur déclare utiles et que la solution n'exploitait pas : audit complet des FAQ (A31, 152 éléments), chaînons (A27), ciel et zodiaque (A28), séries numérotées (A29), angle (A30), narrateur et jour de honte (A32), épée et six C (A33), titres, lettrines, têtes casquées et préambule (A34), heures de la parabole (A35). Les rapports A36 à A48 sont des contre-vérifications de l'énigme 11 (résolutions aveugles, Avallon, dates solaires). L'énigme 12 s'appuie sur les données IGN (BD TOPO, RGE ALTI, LiDAR HD brut, orthophotos), un calcul de visibilité, le cadastre, les fichiers fonciers, les forêts ONF, les PLU et les inventaires naturalistes (A10, A11). Le dépôt communautaire guuigs/exkalibur a été consulté pour la FAQ 8 et les photos haute définition ; ses conclusions ont été re-vérifiées. Le dossier voisin exkalibur_astra n'a pas été lu.
 
-**Sources des images.** Cartes 1, 2 et E5 : fond OpenStreetMap (ODbL), script `travail/scripts/cartes_explication.py`. Cartes 3 à 5 : IGN géoplateforme (plan, LiDAR HD, orthophotos). Enluminures : photos du parchemin dans `../Photos/`, réduites dans `images/enluminures/` ; textes originaux transcrits dans `../liste_12_indices_excalibur.md` (la photo fait foi pour la calligraphie). Schémas : `travail/scripts/schema_chaine.py`, `travail/scripts/schemas_lecture.py`. PDF : `travail/scripts/md_to_pdf.py 00_SOLUTION_FINALE.md 00_SOLUTION_FINALE.pdf`. Versions précédentes archivées dans `travail/archive/`.
+**Sources des images.** Cartes 1, 2 et E5 : fond OpenStreetMap (ODbL), script `travail/scripts/cartes_explication.py`. Vitrail du Zodiaque de Chartres : photo de Michelet-密是力, Wikimedia Commons (« Vitrail Chartres-028-g.jpg »), domaine public. Cartes 3 à 5 : IGN géoplateforme (plan, LiDAR HD, orthophotos). Enluminures : photos du parchemin dans `../Photos/`, réduites dans `images/enluminures/` ; textes originaux transcrits dans `../liste_12_indices_excalibur.md` (la photo fait foi pour la calligraphie). Schémas : `travail/scripts/schema_chaine.py`, `travail/scripts/schemas_lecture.py`. PDF : `travail/scripts/md_to_pdf.py 00_SOLUTION_FINALE.md 00_SOLUTION_FINALE.pdf`. Versions précédentes archivées dans `travail/archive/`.
