@@ -52,11 +52,11 @@ La chasse se joue comme un zoom sur une carte. Chaque étape réduit la zone de 
 - **Temps 1, de l'Europe à un monument (énigmes 1 à 11).** Chaque énigme produit une pièce : un **lieu**, un **tracé** (une droite sur la carte), une **distance** ou un **nombre**. Seule, une pièce ne désigne qu'une région. Mais presque chacune resservira plus loin, et leur assemblage aboutit à un monument précis : la tour d'Avalon.
 - **Temps 2, du monument au trou (énigme 12).** À partir du « chemin de rempart » de ce monument, le texte décrit un itinéraire à pied, à l'échelle du mètre : regarder le paysage au matin, trouver une clairière, suivre un ruisseau jusqu'à une roche, compter ses pas.
 
-Rien ne se perd entre les énigmes, et c'est ce qui permet de vérifier une solution. Si une pièce trouvée ne resservait jamais, ce serait suspect. Le schéma suivant montre ce que chaque énigme transmet aux suivantes :
+Presque rien ne se perd entre les énigmes, et c'est ce qui permet de vérifier une solution : si une pièce trouvée ne resservait jamais, ce serait suspect. Le schéma suivant montre ce que chaque énigme transmet aux suivantes. Une pièce de notre solution fait exception, le chemin royal de l'énigme 4 : il valide la chaîne, mais aucune énigme suivante ne le réutilise (voir § V.3).
 
 ![Chaîne des énigmes](images/schema_00_chaine_enigmes.png)
 
-Exemples de réutilisation : la lame de l'épée (énigme 1) confirme le point de départ de l'énigme 11 ; la garde de l'épée est déplacée en 4 puis retracée en 7 ; le « royaume » de 5 et la garde de 7 se croisent en 9 ; la distance des « 4 C » de 6 est reparcourue en 9 ; la distance de 10 est multipliée par le nombre π de 5 en 11.
+Exemples de réutilisation : la lame de l'épée (énigme 1) confirme le point de départ de l'énigme 11 ; la garde de l'épée (énigme 1) sert de référence à la « nouvelle garde » de l'énigme 7, qui lui est parallèle ; le « royaume » de 5 et la garde de 7 se croisent en 9 ; la distance des « 4 C » de 6 est reparcourue en 9 ; la distance de 10 est multipliée par le nombre π de 5 en 11.
 
 Voici le résultat des onze premières énigmes, tracé sur une vraie carte :
 
@@ -392,15 +392,44 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 - **Hugues de Payns** (vers 1070-1136), seigneur de Payns près de Troyes, fonde vers 1120 les « pauvres chevaliers du Christ », futurs **Templiers**, pour protéger les pèlerins de Jérusalem.
 - **Saint Hugues de Lincoln**, dit **Hugues d'Avalon** (vers 1140-1200), est né au château d'Avalon, à Saint-Maximin (Isère). Moine chartreux à la Grande-Chartreuse, il devient évêque de Lincoln en 1186 et y reconstruit la cathédrale. La tour actuelle d'Avalon a été relevée en 1895 par les Chartreux, en son honneur, sur les ruines du donjon.
 
-**La clé.**
+**La clé.** L'énigme se résout en quatre étapes. Les deux premières identifient deux nombres, la troisième les transforme en une distance, la quatrième fait un pas de côté qui donne le nom d'Avalon.
 
-- La plus haute tour aux deux yeux : **Lincoln** (l'enluminure montre une tour en construction, un œil rouge, un œil vert).
-- Les pétales de la rose de la Sainte-Chapelle : **18** ; « le numéro 1 », mort en l'an **37** : Tibère, empereur nommé en tête de la datation de l'Évangile de Luc (Luc 3,1). 18 × 37 = **666**, au carré « pour les deux monstres ».
-- « En mesure de pèlerin » : le pied romain (le pas du pèlerin vaut cinq pieds). 666² pieds romains = 131,2 km, depuis l'île de la Cité (« l'île sainte »), en direction de Jérusalem.
+*Étape 1 — La tour : « bâtir la plus haute tour jamais construite, et y accoler ses deux yeux ».*
 
-**Le résultat.** **Payns**, patrie d'Hugues de Payns, « l'humble serviteur du Graal ». Puis l'auteur demande de « concaténer » ce qu'on identifie dans le texte et dans l'image (FAQ07-019) : **Hugues + Lincoln = saint Hugues de Lincoln, dit Hugues d'Avalon**, né dans le donjon d'Avalon.
+- « La plus haute tour jamais construite » : la tour centrale de la **cathédrale de Lincoln**. Avec sa flèche (environ 160 m), elle fut le plus haut édifice du monde de 1311 à 1548, date de l'effondrement de la flèche. L'auteur confirme qu'elle « existe encore, mais pas en entier » (FAQ07-016). Cela date aussi le parchemin : avant 1548.
+- « Ses deux yeux » : les deux grandes rosaces de Lincoln portent un nom, le *Dean's Eye* (au nord) et le *Bishop's Eye* (au sud). Une vie de saint Hugues, écrite au XIIIe siècle, associe le nord au diable et le sud au Saint-Esprit : c'est le « du nord au sud, de l'entrée du Styx aux grilles de Saint-Pierre » du texte.
+- L'enluminure 12 confirme : une tour en construction, un œil rouge reptilien (le nord, l'enfer) et un œil vert humain (le sud, le paradis), une cloche accolée.
 
-**Ce qu'on garde.** Le nom de la zone finale, obtenu sans l'énigme 11 et sans le calcul 666 : Lincoln et Hugues suffisent. C'est le premier des trois chemins vers Avalon (partie III).
+*Étape 2 — Deux nombres : « compte les pétales de la fleur de Patmos, et l'an de grâce qui vit mourir le numéro 1 ».*
+
+- **Les pétales : 18.** La « fleur de Patmos » n'est pas une fleur botanique (FAQ03-218) et on l'a déjà rencontrée (FAQ04-009) : c'est la grande **rose de l'Apocalypse de la Sainte-Chapelle**, le « lieu très Sainte » de l'énigme 6, dont le vitrail illustre le livre écrit par saint Jean à Patmos. Un indice vidéo officiel parle de « deux tours de pétales » : la rose a une première couronne de 6 lobes autour du centre, puis une seconde de 12 compartiments, soit 6 + 12 = **18**.
+- **L'année : 37.** Le même indice vidéo dit : « De l'un des deux absents, les chiffres bien classés iront aux eaux du fils te quérir le premier. » Les « deux absents » qui « manquaient à l'appel » sont les deux évangélistes qui ne font pas partie des Douze apôtres, **Marc et Luc**. « Les chiffres bien classés » d'un évangile sont une référence chapitre-verset : **Luc 3,1**. Ce verset date le début de la prédication de Jean-Baptiste par « la quinzième année du règne de Tibère César », puis nomme dans l'ordre Pilate, Hérode et Philippe : Tibère est le « numéro 1 » de cette liste, et le chapitre conduit « aux eaux du fils », le baptême de Jésus (Luc 3,21-22). L'empereur **Tibère** est mort en **l'an 37**, une date sans controverse (FAQ04-067). L'auteur confirme que « numéro un colle tout à fait » à sa description (FAQ06-154).
+
+*Étape 3 — Le calcul : « multiplie-les au carré, car il y a deux monstres dans ton épopée, et depuis l'île sainte, en mesure de pèlerin, marche vers la Jérusalem terrestre ».*
+
+| Ce que dit le texte | Ce qu'on fait | Résultat |
+|---|---|---|
+| « Multiplie-les » | 18 pétales × 37 ans | **666**, le nombre de la Bête de l'Apocalypse (Ap 13,18) |
+| « au carré, car il y a deux monstres » | l'Apocalypse a deux bêtes, celle de la mer et celle de la terre : 666 × 666 | **443 556** |
+| « en mesure de pèlerin » | le pèlerin va à pied ; l'indice vidéo insiste (« pas un, pas deux, pas trois, mais cinq… fais un pas ») : le pas romain vaut **cinq pieds**, l'unité est donc le **pied romain** (0,2957 m), cohérente avec les milles de l'énigme 4 | 443 556 pieds = **131,2 km** |
+| « depuis l'île sainte » | l'île déjà rencontrée qui porte le « lieu très saint » : l'**île de la Cité**, où est la Sainte-Chapelle | point de départ |
+| « marche vers la Jérusalem terrestre » | on part dans la direction de Jérusalem (cap 112°, vers l'est-sud-est) et l'on s'arrête après 131,2 km | point d'arrivée **48.3939 N, 3.9853 E**, à la limite des communes de Villacerf et de **Payns** (Aube), à 1,4 km du musée Hugues-de-Payns |
+
+« Tu trouveras l'humble serviteur du Graal » : le calcul ne donne pas une ville mais un point. Le village le plus proche de ce point est **Payns** (Troyes, à une douzaine de kilomètres au sud-est, ne joue aucun rôle). Payns est le village natal d'**Hugues de Payns**, fondateur des « pauvres chevaliers du Christ », les Templiers (l'indice vidéo dit « Va, pauvre chevalier »). Dans le *Parzival* de Wolfram, ce sont des templiers qui gardent le Graal à Montsalvage : Hugues est bien un « serviteur du Graal ». Contrôle inverse : de l'île de la Cité au centre de Payns, il y a 131,15 km, soit exactement 666,0² pieds romains.
+
+*Étape 4 — La concaténation : Hugues + Lincoln.* L'auteur explique qu'il faut identifier « une chose dans l'énigme et une chose dans l'enluminure, et en les concaténant, on obtient quelque chose de très précieux » (FAQ07-019). Dans le texte, on a trouvé **Hugues** (de Payns) ; dans l'image, **Lincoln**. Accolés : **saint Hugues de Lincoln**, plus connu sous le nom d'**Hugues d'Avalon**, né vers 1140 dans le donjon d'Avalon, à Saint-Maximin (Isère). C'est la première désignation de la zone finale. L'auteur parle d'un raccourci vers le chemin de rempart « sans passer par Montsalvage » (FAQ07-202). Le prénom **Hugues** ne dépend pas de la précision du calcul : « l'humble serviteur du Graal », fondateur des « pauvres chevaliers », désigne Hugues de Payns même si le point d'arrivée tombe un peu à côté ; et l'autre candidat proche, Hugues de Champagne, comte de Troyes devenu simple templier, porte aussi ce prénom. Seul le calcul 666 → Payns est fragile ; le passage à Hugues d'Avalon ne l'est pas.
+
+**Les faiblesses de cette clé.**
+
+- Le compte de **18 pétales** est compatible avec les photos de la rose, mais 12 (6 + 6) ou 36 (12 + 24) se défendent aussi ; 18 est surtout justifié à rebours, parce que 18 × 37 donne le nombre symbolique 666.
+- Tibère n'est que le *deuxième* empereur romain ; sa lecture comme « numéro 1 » repose sur Luc 3,1 et sur l'indice vidéo.
+- Le point d'arrivée tombe dans la commune voisine de Villacerf, à 1,4 km du musée Hugues-de-Payns : l'écart latéral vaut 1,06 % de la distance, juste au-dessus du seuil de 1 % que l'auteur juge « très mauvais signe » (FAQ02-277).
+- Compté en coudées au lieu de pieds, le même 666² tombe à 0,98 km de **Clairvaux** (0,50 %), meilleur ajustement. Clairvaux n'est écarté que parce qu'il est déjà l'un des 4 C de l'énigme 6, alors que l'énigme 8 demande un lieu nouveau (FAQ03-036). Le saint de Clairvaux, Bernard, a lui aussi écrit l'éloge des Templiers.
+- Une grille de 61 750 combinaisons (nombres de pétales, « numéros 1 », unités, îles) donne 11 succès au seuil de 1 %, dont aucun sur Payns (rapport A13).
+
+**Le résultat.** **Payns**, patrie d'Hugues de Payns ; puis, par concaténation avec Lincoln, **saint Hugues d'Avalon**, né au donjon d'Avalon. La tour actuelle d'Avalon a été relevée en 1895 par les Chartreux sur ce donjon.
+
+**Ce qu'on garde.** Le nom de la zone finale, obtenu sans l'énigme 11 et sans dépendre de la précision du calcul 666 : Lincoln et le prénom Hugues suffisent. C'est le premier des trois chemins vers Avalon (partie III).
 
 **Confiance : Lincoln 90 %, Hugues d'Avalon 95 % comme fait historique ; calcul 666 → Payns 40 %** (le point tombe à 1,06 % de la droite, juste au-dessus de la tolérance de 1 %, et le même nombre compté en coudées désigne mieux Clairvaux).
 
@@ -434,16 +463,25 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **La clé.**
 
-- **Le narrateur.** Il a servi le roi (Arthur), « un millénaire a passé » : il écrit vers 1500-1550, avant la chute de la flèche de Lincoln (1548). Chevalier « sans reproche », mort face à une trahison, né à côté d'Avalon : **Bayard** (rapports A1 et A32, dix-huit candidats testés).
+- **Le narrateur.** Il a servi le roi (Arthur), « un millénaire a passé » : il écrit vers 1500-1550, avant la chute de la flèche de Lincoln (1548). Chevalier « sans reproche », mort face à une trahison qu'il veut réparer : **Bayard** (rapports A1 et A32, dix-huit candidats testés). Le fait qu'il soit né à côté d'Avalon n'est volontairement **pas** compté parmi les arguments : sinon le « deuxième chemin vers Avalon » ci-dessous tournerait en rond.
 - **Le prix de la trahison et sa couleur** : les trente deniers et le **jaune** de Judas (le personnage sans auréole, vêtu de jaune et de bleu, de l'enluminure 8). Après la trahison de Bourbon, le bourreau barbouilla d'ocre jaune les portes de son hôtel parisien.
 - **Le jour de honte** est le Vendredi saint, jour de la trahison, lu à trois niveaux : Judas, Mordred à Camlann, la trahison de Bourbon. **Le jour de gloire** est une date de la vie de Bayard : Mézières (27 septembre 1521) ou sa mort (30 avril 1524).
 - **La géométrie.** La garde (énigme 7) et le royaume (énigme 5) se croisent en forêt de **Camors** (Morbihan). De là, on reparcourt les 341 km des 4 C vers l'est : la cathédrale de **Chartres** (340,3 km), cinquième C, dont le labyrinthe orne la lettrine de l'énigme.
 
 **Le résultat.** Chartres (48.4478 N, 1.4875 E), et le narrateur Bayard.
 
-**Ce qu'on garde.** Le narrateur donne le « lieu du dernier chevalier » de l'énigme 11 (le château Bayard). Et l'auteur annonce un **raccourci** (FAQ07-069) : comprendre le jour de honte, c'est comprendre que le roi trahi « rejoint les fées » à Avalon et que le narrateur est né à Pontcharra. Le lieu final est ainsi désigné dès cette énigme : c'est le deuxième chemin vers Avalon.
+**Ce qu'on garde.** Trois choses.
 
-**Confiance : Bayard 65 %, Chartres 60 % (Chambord, à la même distance, 20 %), Camors 60 %.** Réserve : la FAQ 8 laisse entendre que le « dernier chevalier » et le narrateur pourraient être deux personnes.
+- **Chartres, pour lire l'énigme 10.** La nappe de l'enluminure suivante copie le vitrail du Zodiaque de la cathédrale de Chartres : c'est en connaissant Chartres qu'on sait à quel vitrail la comparer.
+- **Le narrateur et sa maison natale.** Bayard est né au château Bayard, à Pontcharra (Isère). C'est le « lieu du dernier chevalier » qu'utilisera l'énigme 11.
+- **Un raccourci vers la fin.** À la question « vaut-il mieux trouver le jour de honte ou le lieu de la dernière bataille du narrateur ? », l'auteur répond que comprendre le jour de honte est « un pas de géant », « un raccourci qui vous évite de passer par d'autres étapes plus longues » (FAQ07-069). Notre lecture de ce raccourci, en trois temps :
+  1. *Le jour de honte, c'est la trahison.* Côté légende, Arthur, trahi par Mordred, est mortellement blessé à Camlann, et les fées l'emmènent à **Avalon**. Cela donne un **nom**, repris par l'énigme 12 (« laissé son épée aux portes d'Avalon ») ; mais c'est l'Avalon du mythe, pas encore un lieu sur la carte.
+  2. *Le jour de gloire désigne le narrateur.* Changer « ce jour de honte en jour de gloire », c'est réparer une trahison : Bayard, mort face au traître Bourbon. Cela donne un **lieu réel** : son château natal, à Pontcharra.
+  3. *Les deux se rencontrent.* À 1,15 km du château Bayard se trouve un lieu réel nommé **Avalon**, avec sa tour. Le nom du mythe et la maison du narrateur tombent au même endroit, sans avoir besoin de l'énigme 11 (Saint-Palais, π, l'angle de 65°).
+
+  C'est le **deuxième chemin vers Avalon** (partie III). Sa solidité dépend entièrement de l'identification du narrateur (65 %), qui doit tenir sans l'argument « né près d'Avalon ».
+
+**Confiance : Bayard 65 %, Chartres 75 % (Chambord, à la même distance, 10 %), Camors 60 %.** Chartres est porté par trois indices distincts : la géométrie (0,03 % de la distance), la lettrine en labyrinthe, et l'énigme suivante, dont la nappe copie le vitrail du Zodiaque de Chartres (identifié en comparant l'image au vitrail, sans passer par la géométrie). Chambord n'a aucun de ces appuis. Réserve : le vitrail de Chartres est le plus célèbre vitrail du zodiaque de France, et le zodiaque est un fil de toute la chasse ; l'auteur a pu le choisir pour ce thème, indépendamment de l'énigme 9. Réserve : la FAQ 8 laisse entendre que le « dernier chevalier » et le narrateur pourraient être deux personnes.
 
 <div class="pb"></div>
 
@@ -471,7 +509,16 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **La clé.**
 
-- La nappe de l'enluminure copie le **vitrail du Zodiaque de Chartres** ; les médaillons remplacés par un sablier ou une étoile donnent **SCOTLAND** : l'Écosse.
+- **La nappe donne SCOTLAND, en quatre temps.**
+  1. *Le modèle.* L'énigme 9 vient de mener à Chartres. La nappe bleue de l'enluminure copie justement un vitrail de cette cathédrale : le **vitrail du Zodiaque et des travaux des mois de la cathédrale de Chartres** (baie 28a, XIIIe siècle). Ce vitrail aligne des médaillons ronds en deux colonnes et des quadrilobes au centre : d'un côté les **douze mois** (chacun illustré par le travail des champs du mois), de l'autre les **douze signes** du zodiaque. Sur la nappe, ces colonnes sont couchées à l'horizontale : deux rangées de médaillons ronds et une rangée de quadrilobes entre elles.
+  2. *Les intrus.* En comparant la nappe au vitrail, on constate que huit médaillons ne montrent plus leur image d'origine. À la place d'un **mois**, l'auteur a peint un **sablier** (le temps qui passe) ; à la place d'un **signe**, une **étoile**.
+  3. *Ce qui manque.* On note ce que chaque intrus remplace. Les sabliers occupent les cases d'**A**vril, d'**O**ctobre, de **N**ovembre et de **D**écembre ; les étoiles celles du **T**aureau, du **C**ancer, du **L**ion et du **S**agittaire.
+  4. *Les initiales.* A, O, N, D, T, C, L, S : ces huit lettres sont l'anagramme exacte de **SCOTLAND**, l'Écosse (le mot est le même en français, en latin et en anglais, FAQ02-282). L'auteur appelle cela la « réponse intermédiaire » de la nappe (FAQ07-213) : elle donne le pays où chercher le château.
+
+![La nappe de l'enluminure 5](images/enluminure_05_nappe_crop.jpg)
+
+*La nappe de l'enluminure 5. On y voit les sabliers (blancs, en forme de 8) et les étoiles blanches qui remplacent certains médaillons du vitrail de Chartres. L'attribution de chaque intrus à un mois ou à un signe se fait en superposant la nappe à une photo du vitrail (rapport A15 et fichier `10_omnia_vincit_amor.md`).*
+
 - La bannière FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan** : le « château de la gardienne de lumière ».
 - On assemble trois morceaux : **ROMAMOR** (Rome et Amour, « nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple, lue en français « à la lettre ») + **IEH** (les trois premières lettres d'*Iehova*). Ces onze lettres forment exactement l'anagramme **MACHRIE MOOR**.
 
@@ -683,6 +730,8 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 
 ## V.3 Ce que la solution n'explique pas encore
 
+- **L'usage du chemin royal (énigme 4).** Il confirme les unités romaines et annonce que la garde peut se déplacer, mais notre nouvelle garde (énigme 7) se construit et se vérifie sans lui. Lu comme la « garde » de l'énigme 9, il croise le royaume à 5 km de Stonehenge ; 341 km vers l'est mènent alors près de Bruges, sans C convaincant (rapport A14). Du coup, Tintagel (énigme 3), qui ne sert qu'au chemin royal, n'a pas non plus de suite.
+- **Le rôle complet des six C.** Chartres ressert en énigme 10 (le vitrail de la nappe), mais l'auteur demande aussi de « relier les six C » (FAQ 8) et de passer « tout proche » du dernier pendant l'ultime traversée. Reliés dans l'ordre, les cinq premiers C dessinent un arc ouvert vers l'ouest, un C à l'envers, et la droite Chartres → Grande-Chartreuse pointe vers Avalon ; mais aucun angle, direction ou distance exploitable n'en sort (rapport A33). C'est peut-être là que se cache la règle de l'angle de 65°.
 - La règle qui calcule l'angle de 65° de l'énigme 11, l'identité exacte du « dernier chevalier » (Ogier, Lancelot, Perceval, Bayard) et la lecture du symbole « 1F' ».
 - La convention exacte des « troisième et onzième » : l'équinoxe et l'heure de 9 h donnent K1 ; d'autres conventions déplacent le point de 100 à 300 m sur le même versant.
 - Le nombre total de maillons d'or (39) et le nombre « compte-les » de l'énigme 10, que l'auteur dit utiles ailleurs.
@@ -693,7 +742,7 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 
 Les pourcentages sont des degrés de conviction, pas des probabilités calculées. Ils ont été recalibrés le 19 octobre 2026 après une relecture critique : les chiffres de la fin de chasse avaient monté d'une campagne à l'autre par réinterprétation, sans fait nouveau décisif.
 
-- **Énigmes 1 à 11 : chaque pourcentage suppose justes les énigmes dont elle dépend.** « Chartres 60 % » veut dire : 60 % *si* la garde (énigme 7) et le royaume (énigme 5) sont justes. On ne peut donc pas multiplier ces chiffres entre eux.
+- **Énigmes 1 à 11 : chaque pourcentage suppose justes les énigmes dont elle dépend.** « Chartres 75 % » veut dire : 75 % *si* la garde (énigme 7) et le royaume (énigme 5) sont justes. On ne peut donc pas multiplier ces chiffres entre eux.
 - **La fin de chasse est donnée en probabilités absolues**, obtenues en enchaînant les étapes. C'est pour cela qu'elles baissent vite :
 
 | Étape | Si l'étape précédente est juste | Absolue |
