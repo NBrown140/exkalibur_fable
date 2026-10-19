@@ -1,0 +1,1529 @@
+{
+ "n_carrefours": 1142,
+ "n_eligibles": 85,
+ "hasard_rayon_eligible": 0.2708333333333333,
+ "hasard_rayon_nommes": 0.024722222222222222,
+ "rayons": [
+  {
+   "essai": "(b) pommeau N",
+   "cap": 0,
+   "touches": []
+  },
+  {
+   "essai": "(b) pommeau NE",
+   "cap": 45,
+   "touches": []
+  },
+  {
+   "essai": "(b) pommeau E",
+   "cap": 90,
+   "touches": [
+    {
+     "c": "45.42907,6.05576",
+     "d": 1952,
+     "ecart": 3
+    }
+   ]
+  },
+  {
+   "essai": "(b) pommeau SE",
+   "cap": 135,
+   "touches": []
+  },
+  {
+   "essai": "(b) pommeau S",
+   "cap": 180,
+   "touches": [
+    {
+     "c": "45.40631,6.03071",
+     "d": 2531,
+     "ecart": 7
+    }
+   ]
+  },
+  {
+   "essai": "(b) pommeau SO",
+   "cap": 225,
+   "touches": []
+  },
+  {
+   "essai": "(b) pommeau O",
+   "cap": 270,
+   "touches": []
+  },
+  {
+   "essai": "(b) pommeau NO",
+   "cap": 315,
+   "touches": []
+  },
+  {
+   "essai": "(b) rose ENE 67,5",
+   "cap": 67.5,
+   "touches": []
+  },
+  {
+   "essai": "(b) rose ESE 112,5",
+   "cap": 112.5,
+   "touches": [
+    {
+     "c": "45.42077,6.06041",
+     "d": 2493,
+     "ecart": -32
+    }
+   ]
+  },
+  {
+   "essai": "(b) rose SSE 157,5",
+   "cap": 157.5,
+   "touches": []
+  },
+  {
+   "essai": "(d) lame E1 (Valence->Urquhart)",
+   "cap": 352.88,
+   "touches": [
+    {
+     "c": "45.44825,6.02694",
+     "d": 2148,
+     "ecart": -35
+    }
+   ]
+  },
+  {
+   "essai": "(d) lame E1 inversée (pointe en bas)",
+   "cap": 172.88,
+   "touches": []
+  },
+  {
+   "essai": "(d) lame E1 Mercator inversée",
+   "cap": 171.5,
+   "touches": []
+  },
+  {
+   "essai": "(d) garde E1 vers l'est",
+   "cap": 84.59,
+   "touches": [
+    {
+     "c": "45.43147,6.06118",
+     "d": 2389,
+     "ecart": -38
+    }
+   ]
+  },
+  {
+   "essai": "(d) garde E1 vers l'ouest",
+   "cap": 264.59,
+   "touches": []
+  },
+  {
+   "essai": "(d) garde E7 / chemin royal (Mercator)",
+   "cap": 74.05,
+   "touches": []
+  },
+  {
+   "essai": "(d) garde E7 inversée",
+   "cap": 254.05,
+   "touches": [
+    {
+     "c": "45.42547,6.01291",
+     "d": 1456,
+     "ecart": -3
+    },
+    {
+     "c": "45.42515,6.00992",
+     "d": 1691,
+     "ecart": 28
+    },
+    {
+     "c": "45.42514,6.00964",
+     "d": 1712,
+     "ecart": 32
+    }
+   ]
+  },
+  {
+   "essai": "(d) ultime traversée prolongée (cap d'arrivée)",
+   "cap": 69.98,
+   "touches": []
+  },
+  {
+   "essai": "(d) ultime traversée, cap de départ 65,04",
+   "cap": 65.04,
+   "touches": []
+  },
+  {
+   "essai": "(d) ultime traversée inversée (vers Saint-Palais)",
+   "cap": 249.98,
+   "touches": []
+  },
+  {
+   "essai": "(d) lame posée sur la 3e garde à 95,2° (côté sud)",
+   "cap": 165.18,
+   "touches": []
+  },
+  {
+   "essai": "(d) idem côté nord",
+   "cap": 334.78,
+   "touches": [
+    {
+     "c": "45.44650,6.01860",
+     "d": 2155,
+     "ecart": -40
+    }
+   ]
+  },
+  {
+   "essai": "(a) axe de l'épée peinte, page nord en haut (pommeau->pointe)",
+   "cap": 174.0,
+   "touches": []
+  },
+  {
+   "essai": "(a) épée peinte, pointe->pommeau",
+   "cap": 354.0,
+   "touches": []
+  },
+  {
+   "essai": "(a) garde peinte (quillon droit)",
+   "cap": 86.0,
+   "touches": []
+  },
+  {
+   "essai": "(a) garde peinte (quillon gauche)",
+   "cap": 266.0,
+   "touches": []
+  },
+  {
+   "essai": "(f) ombre de l'épée-gnomon à la 3e heure (soleil 125,5)",
+   "cap": 305.5,
+   "touches": []
+  },
+  {
+   "essai": "(f) ombre à la 11e heure (soleil 259)",
+   "cap": 79.0,
+   "touches": []
+  },
+  {
+   "essai": "réf. 00 : soleil 3e heure (équinoxe)",
+   "cap": 125.5,
+   "touches": [
+    {
+     "c": "K1",
+     "d": 1061,
+     "ecart": 25
+    },
+    {
+     "c": "45.42155,6.04589",
+     "d": 1447,
+     "ecart": -3
+    },
+    {
+     "c": "N1",
+     "d": 2420,
+     "ecart": 19
+    },
+    {
+     "c": "45.41622,6.05582",
+     "d": 2423,
+     "ecart": 28
+    },
+    {
+     "c": "45.41586,6.05731",
+     "d": 2542,
+     "ecart": -7
+    }
+   ]
+  },
+  {
+   "essai": "réf. 00 : soleil 11e heure",
+   "cap": 259.0,
+   "touches": []
+  }
+ ],
+ "points": [
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 453,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 490,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 490,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 1124,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1417,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1487,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1850,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 670,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 964,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 1034,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1397,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 453,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 453,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 490,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 490,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 1124,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1417,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1487,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1850,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 670,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 964,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 1034,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1397,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 453,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 453,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 490,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 490,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 1124,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1417,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1487,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1850,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 670,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 964,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 1034,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1397,
+   "touches": []
+  },
+  {
+   "L": "épée = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 453,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 600,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 648,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 648,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 1488,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1877,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1969,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 2450,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 888,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 1276,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 1369,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1850,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 600,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 600,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 648,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 648,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 1488,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1877,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1969,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 2450,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 888,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 1276,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 1369,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1850,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 600,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 600,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 648,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 648,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 1488,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1877,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1969,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 2450,
+   "touches": [
+    {
+     "c": "45.40653,6.03026",
+     "m": 70
+    }
+   ]
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 888,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 1276,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 1369,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1850,
+   "touches": []
+  },
+  {
+   "L": "lame = 10 stades",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 600,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 265,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 265,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 607,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 766,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 804,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1000,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 362,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 521,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 559,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 755,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 265,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 265,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 607,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 766,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 804,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1000,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 362,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 521,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 559,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 755,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 265,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 265,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 607,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 766,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 804,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1000,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 362,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 521,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 559,
+   "touches": []
+  },
+  {
+   "L": "épée = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 755,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 350,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 350,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 805,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1015,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1065,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 480,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 690,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 740,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1000,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "axe peint 174°",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 350,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 350,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 805,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1015,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1065,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 480,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 690,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 740,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1000,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "lame E1 inversée 172.9°",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "garde (centre)",
+   "d": 325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon +90",
+   "d": 350,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "quillon -90",
+   "d": 350,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure début",
+   "d": 805,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fourche",
+   "d": 1015,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "fissure fin",
+   "d": 1065,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "pommeau",
+   "point": "pointe",
+   "d": 1325,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure début",
+   "d": 480,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fourche",
+   "d": 690,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "fissure fin",
+   "d": 740,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pointe",
+   "d": 1000,
+   "touches": []
+  },
+  {
+   "L": "lame = 1 000 m",
+   "axe": "plein sud (pommeau N)",
+   "ancre": "garde",
+   "point": "pommeau",
+   "d": 325,
+   "touches": []
+  }
+ ],
+ "a_bilan": {
+  "points": 138,
+  "touches": 1,
+  "attendu": 1.7,
+  "touches_nommes": 0,
+  "attendu_nommes": 0.39
+ },
+ "gnomon": [
+  {
+   "cap": 305.5,
+   "r": 1007,
+   "touches": []
+  },
+  {
+   "cap": 79.0,
+   "r": 1007,
+   "touches": []
+  }
+ ],
+ "croisees_4": [
+  {
+   "c": "45.44627,6.01583",
+   "d": 2237,
+   "az": 328.5,
+   "caps": [
+    69.6,
+    176.5,
+    247.2,
+    298.1
+   ],
+   "axe": [
+    177.6,
+    [
+     106.9,
+     131.49999999999997
+    ]
+   ]
+  },
+  {
+   "c": "K2",
+   "d": 1546,
+   "az": 120.5,
+   "caps": [
+    62.0,
+    138.4,
+    165.3,
+    339.7
+   ],
+   "axe": [
+    174.39999999999998,
+    [
+     103.30000000000001,
+     26.899999999999977
+    ]
+   ]
+  },
+  {
+   "c": "45.41914,6.01260",
+   "d": 1802,
+   "az": 232.1,
+   "caps": [
+    10.1,
+    75.6,
+    137.6,
+    193.5
+   ],
+   "axe": [
+    176.6,
+    [
+     65.5,
+     127.5
+    ]
+   ]
+  },
+  {
+   "c": "45.41159,6.04850",
+   "d": 2387,
+   "az": 144.5,
+   "caps": [
+    4.2,
+    181.5,
+    193.5,
+    226.3
+   ],
+   "axe": [
+    170.7,
+    [
+     177.3,
+     137.89999999999998
+    ]
+   ]
+  },
+  {
+   "c": "45.40631,6.03071",
+   "d": 2531,
+   "az": 180.2,
+   "caps": [
+    104.3,
+    129.7,
+    303.0,
+    330.7
+   ],
+   "axe": [
+    173.3,
+    [
+     25.399999999999977,
+     159.0
+    ]
+   ]
+  },
+  {
+   "c": "45.44758,6.02674",
+   "d": 2076,
+   "az": 351.2,
+   "caps": [
+    40.0,
+    118.0,
+    215.7,
+    305.8
+   ],
+   "axe": [
+    172.2,
+    [
+     78.0,
+     97.69999999999999
+    ]
+   ]
+  },
+  {
+   "c": "45.44561,6.04531",
+   "d": 2156,
+   "az": 31.7,
+   "caps": [
+    36.9,
+    133.9,
+    184.7,
+    335.7
+   ],
+   "axe": null
+  },
+  {
+   "c": "45.44373,6.00581",
+   "d": 2541,
+   "az": 309.8,
+   "caps": [
+    1.3,
+    109.9,
+    182.1,
+    333.8
+   ],
+   "axe": [
+    179.20000000000002,
+    [
+     108.60000000000001,
+     27.5
+    ]
+   ]
+  },
+  {
+   "c": "45.44306,6.00761",
+   "d": 2385,
+   "az": 310.5,
+   "caps": [
+    81.6,
+    167.7,
+    231.2,
+    346.0
+   ],
+   "axe": [
+    178.3,
+    [
+     86.10000000000002,
+     63.5
+    ]
+   ]
+  }
+ ]
+}

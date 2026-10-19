@@ -20,7 +20,7 @@ Confiance globale : **90 %** (tracé de l'épée), lieu précis Urquhart : **90 
 
 - **Garde** : León (cathédrale) → Montségur. Longueur 606,5 km, azimut 84,6°.
 - **Lame** : Valence (cathédrale, pommeau) → Urquhart (pointe). Longueur 2 006,5 km, azimut -7° (quasi plein nord). Elle traverse l'Aragon, la Guyenne, l'Anjou, la Bretagne historique, les Cornouailles, le pays de Galles, le mur d'Hadrien (régions dans leurs tracés historiques, FAQ01-179).
-- **Croisement garde/lame** (naissance de la lame) : **42.828 N, -0.945 E**, dans les Pyrénées béarnaises (vallée d'Aspe / Pic d'Anie) : exactement « le tombeau de Pyrène ». C'est une confirmation interne forte.
+- **Croisement garde/lame** (naissance de la lame) : **42.828 N, -0.945 E**, dans les Pyrénées navarraises (vallée de Roncal, à environ 4 km d'Isaba et 22 km au sud-ouest du pic d'Anie ; correction du rapport A55) : exactement « le tombeau de Pyrène ». C'est une confirmation interne forte.
 - L'enluminure 1 montre la carte rouge de l'Europe avec l'épée en pointillés : pointe en Écosse, garde en travers des Pyrénées, pommeau au sud-est de l'Espagne — même géométrie (FAQ01-093 : tracé approximatif mais proche).
 
 ### Confirmations

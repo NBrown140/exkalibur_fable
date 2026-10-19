@@ -2,7 +2,12 @@ import math, sys, io, urllib.request, urllib.parse, time
 from PIL import Image, ImageDraw, ImageFont
 from geographiclib.geodesic import Geodesic
 G=Geodesic.WGS84
-OUT='/Users/nbrown/code/personnal/exkalibur_fable/solutions/images/'
+def sph(a,b,R=6371.0088):
+    # distance à vol d'oiseau sur la sphère (convention Google Maps), en km
+    la1,lo1,la2,lo2=map(math.radians,(*a,*b)); d=math.sin((la2-la1)/2)**2+math.cos(la1)*math.cos(la2)*math.sin((lo2-lo1)/2)**2
+    return 2*R*math.asin(math.sqrt(d))
+import os
+OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','images')+'/'
 FONT='/System/Library/Fonts/Supplemental/Arial.ttf'; FONTB='/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 def F(s,b=False): return ImageFont.truetype(FONTB if b else FONT,s)
 def tilexy(lat,lon,z):
@@ -142,70 +147,79 @@ def zone():
     az=G.Inverse(*P['stpalais'],*P['avalon'])['azi2']
     l=G.DirectLine(P['avalon'][0],P['avalon'][1],az+180,2500); a=l.Position(2500); l2=G.DirectLine(P['avalon'][0],P['avalon'][1],az,2500); b=l2.Position(2500)
     m.line([(a['lat2'],a['lon2']),(b['lat2'],b['lon2'])],C['e11'],5,dash=(16,10))
-    # 1.5 km circle
+    # anneau du trigone (1 068 m, troisième et onzième à 120°)
     pts=[]; 
     for i in range(0,361,3):
-        g=G.Direct(P['avalon'][0],P['avalon'][1],i,1500); pts.append(m.px(g['lat2'],g['lon2']))
+        g=G.Direct(P['avalon'][0],P['avalon'][1],i,1068); pts.append(m.px(g['lat2'],g['lon2']))
     m.poly(pts,'#b8860b',3,dash=(10,8))
-    # sunrise azimuth 63.5 and view line to K2 (cap 120)
-    g=G.Direct(P['avalon'][0],P['avalon'][1],63.5,1800); m.line([P['avalon'],(g['lat2'],g['lon2'])],'#ff8c00',4,dash=(8,8))
+    # heures de la parabole à l'équinoxe, depuis la tour : tierce 125,5°, onzième heure 259°
+    for az in (125.5,259.0):
+        g=G.Direct(P['avalon'][0],P['avalon'][1],az,1300); m.line([P['avalon'],(g['lat2'],g['lon2'])],'#9467bd',4,dash=(8,8))
+    # lever du soleil de la Chandeleur sur le vrai relief, depuis la Rue du Rempart (132,5°)
+    g=G.Direct(45.42977,6.03118,132.5,2700); m.line([(45.42977,6.03118),(g['lat2'],g['lon2'])],'#ff8c00',4,dash=(8,8))
     K=dict(K1=(45.42337,6.04166),K2=(45.42204,6.04783),K3=(45.43359,6.04490),K4=(45.41707,6.05150),K5=(45.42898,6.03404),K6=(45.41428,6.03015),N1=(45.41630,6.05584))
-    m.line([P['avalon'],K['K1']],'#888888',3,dash=(6,8))
     m.mark(P['bayard'][0],P['bayard'][1],'Château Bayard (maison natale)','black',8,22,-150,14)
     m.mark(P['avalon'][0],P['avalon'][1],"Tour d'Avalon (chemin de rempart)",'#b8860b',10,24,14,-34,star=True,bold=True)
     m.mark(45.42977,6.03118,'Rue du Rempart','black',5,18,-150,14)
-    m.mark(45.42373,6.04419,'FOUILLE n° 1 (K1, 45.42373, 6.04419)','#d62728',9,22,14,-30,bold=True)
-    m.mark(45.41686,6.05140,'FOUILLE n° 2 (K4, 45.41686, 6.05140)','#d62728',9,22,-420,16,bold=True)
-    m.mark(45.41648,6.05636,'FOUILLE n° 3 (N1, 45.41648, 6.05636)','#d62728',9,22,14,14,bold=True)
-    m.mark(45.42189,6.04661,'fouille n° 4 (K2)','#d62728',7,20,-170,10,bold=True)
+    m.mark(45.42371,6.04419,'FOUILLE n° 1 (K1, 45.42371, 6.04419)','#d62728',9,22,14,-30,bold=True)
+    m.mark(45.41685,6.05064,'FOUILLE K4 (cascade, 45.41685, 6.05064)','#d62728',9,22,-470,16,bold=True)
+    m.mark(45.41646,6.05636,'FOUILLE N1 (45.41646, 6.05636)','#d62728',9,22,14,14,bold=True)
+    m.mark(45.42188,6.04661,'fouille K2','#d62728',7,20,-130,10,bold=True)
+    m.mark(45.41856,6.04873,'K7 (écarté : caché du rempart)','#888888',6,20,-320,-34)
     for k,(la,lo) in K.items():
-        m.mark(la,lo,k+{'K1':' croisée de 3 sentiers','K2':' croisée à 4 branches','K3':' Tapon','K4':' forêt communale','K5':' Vivier','K6':' Perrière','N1':' parcelle communale'}[k],'#1f77b4',6,20,(10 if k not in('K5','N1') else 14),(-26 if k!='K5' else 6) if k!='N1' else -30)
-    m.legend([(C['e11'],'E11 cap 65° depuis Saint-Palais (Bayard puis la tour)'),('#b8860b','rayon 1,5 km autour de la tour'),('#ff8c00',"soleil levant du 30 avril 1524 (63,5°)"),('#888888',"vue depuis le rempart vers K1 (cap 127°)"),('#1f77b4','carrefours candidats K1 à K6 et N1'),('#d62728','points de fouille estimés')],20,m.im.height-300,20,640)
+        m.mark(la,lo,k+{'K1':' croisée de 3 sentiers','K2':' croisée de la piste','K3':' Tapon','K4':' forêt communale','K5':' Vivier','K6':' Perrière','N1':' parcelle communale'}[k],'#1f77b4',6,20,(10 if k not in('K5','N1') else 14),(-26 if k!='K5' else 6) if k!='N1' else -30)
+    m.legend([(C['e11'],'E11 cap 65° depuis Saint-Palais (Bayard puis la tour)'),('#b8860b','anneau de 1 068 m (troisième et onzième à 120°)'),('#9467bd',"heures de la parabole à l'équinoxe (125,5° et 259°)"),('#ff8c00',"lever de la Chandeleur sur le relief (132,5°)"),('#1f77b4','carrefours candidats K1 à K6 et N1'),('#d62728','points de fouille estimés (cap plein est)')],20,m.im.height-300,20,680)
     m.scale(1); m.save('carte_03_zone_avalon.jpg',"Zone finale : la tour d'Avalon et les carrefours candidats (plan IGN)")
 
 def lidar():
     m=Map(ign('IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW','image/png'),17,45.4140,45.4285,6.036,6.060)
     m.mark(45.42337,6.04166,'K1 (3 sentiers)','#1f77b4',8,24,-200,-34,bold=True)
-    m.mark(45.42364,6.04402,'cascade 3,6 m (K1 amont)','#ff8c00',7,20,12,-8)
-    m.mark(45.42373,6.04419,'fouille n° 1','#d62728',8,22,12,14,bold=True)
-    m.mark(45.42288,6.04469,'ressaut 2,8 m + objet type souche','#ff8c00',7,20,12,-6)
-    m.mark(45.42297,6.04486,'fouille 1 b','#d62728',7,20,12,14,bold=True)
-    m.mark(45.42496,6.04075,'ressaut 3,8 m (K1 aval)','#ff8c00',7,20,-250,-30)
-    m.mark(45.42505,6.04092,'fouille 1 c','#d62728',7,20,12,-6,bold=True)
-    m.mark(45.42204,6.04783,'K2 (4 branches)','#1f77b4',8,24,12,-30,bold=True)
+    m.mark(45.42364,6.04402,'cascade 3,6 m (K1 amont)','#ff8c00',7,20,40,-40)
+    m.mark(45.42371,6.04419,'fouille n° 1','#d62728',8,22,12,14,bold=True)
+    m.mark(45.42402,6.04375,'carrefour de tête : maison à 10 m','#000000',6,18,-330,-26)
+    m.mark(45.42288,6.04469,'ressaut M4 2,8 m + objet type souche','#ff8c00',7,20,12,16)
+    m.mark(45.42295,6.04486,'fouille M4','#d62728',7,20,12,-30,bold=True)
+    m.mark(45.42496,6.04075,'ressaut M2 3,8 m (aval, « senestre »)','#ff8c00',7,20,-250,-30)
+    m.mark(45.42503,6.04092,'fouille M2','#d62728',7,20,12,-6,bold=True)
+    m.mark(45.42204,6.04783,'K2 (piste)','#1f77b4',8,24,12,-30,bold=True)
     m.mark(45.42181,6.04644,'ressaut 2,8 m (K2)','#ff8c00',7,20,-220,10)
-    m.mark(45.42189,6.04661,'fouille n° 4','#d62728',7,20,12,10,bold=True)
+    m.mark(45.42188,6.04661,'fouille K2','#d62728',7,20,12,10,bold=True)
     m.mark(45.41707,6.05150,'K4 (forêt communale)','#1f77b4',8,24,12,-30,bold=True)
-    m.mark(45.41677,6.05123,'ressaut 4 m (K4)','#ff8c00',7,20,-200,14)
-    m.mark(45.41686,6.05140,'fouille n° 2','#d62728',8,22,12,10,bold=True)
+    m.mark(45.41678,6.05047,'cascade 14,7 m (K4, 87 m en aval)','#ff8c00',7,20,-360,14)
+    m.mark(45.41685,6.05064,'fouille K4','#d62728',8,22,12,-30,bold=True)
     m.mark(45.41630,6.05584,'N1 (parcelle communale)','#1f77b4',8,24,-150,16,bold=True)
     m.mark(45.41639,6.05619,'ressaut 1,8 m (N1)','#ff8c00',7,20,12,-30)
-    m.mark(45.41648,6.05636,'fouille n° 3','#d62728',8,22,12,-6,bold=True)
+    m.mark(45.41646,6.05636,'fouille N1','#d62728',8,22,12,-6,bold=True)
     m.text(40,60,"Ombrage du relief LiDAR HD (IGN) : le ravin de Rebouchet, la piste et les sentiers apparaissent sous la forêt. La tour est au nord-ouest (1 à 2,4 km).",20)
     m.scale(0.2); m.save('carte_04_lidar_K1_K2.jpg','Les carrefours retenus et les marches rocheuses des ruisseaux (relief LiDAR)')
 
 def ortho():
-    m=Map(ign('HR.ORTHOIMAGERY.ORTHOPHOTOS','image/jpeg'),19,45.4222,45.4246,6.0405,6.0458)
+    m=Map(ign('HR.ORTHOIMAGERY.ORTHOPHOTOS','image/jpeg'),19,45.4222,45.4256,6.0400,6.0458)
     m.mark(45.42337,6.04166,'K1 : croisée de 3 sentiers','#1f77b4',9,22,12,10,bold=True)
     m.line([(45.42337,6.04166),(45.42397,6.04181)],'#1f77b4',3,dash=(8,8))
     m.mark(45.42397,6.04181,'ruisseau face au carrefour (64 m)','#ffffff',6,18,12,-26)
     m.mark(45.42364,6.04402,'cascade de 3,6 m en lit rocheux : grande roche ?','#ff8c00',9,22,-300,16)
     s1=G.Direct(45.42364,6.04402,0,7.5); s1=G.Direct(s1['lat2'],s1['lon2'],90,7.5)
     m.line([(45.42364,6.04402),(G.Direct(45.42364,6.04402,0,7.5)['lat2'],6.04402),(s1['lat2'],s1['lon2'])],'#ffffff',4)
-    m.line([(s1['lat2'],s1['lon2']),(45.42373,6.04419)],'#d62728',4)
-    m.mark(45.42373,6.04419,'COFFRE n° 1 (45.42373, 6.04419)','#d62728',9,22,14,-30,bold=True)
-    m.mark(45.42288,6.04469,'ressaut de 2,8 m (variante 1 b)','#ff8c00',8,20,-290,10)
-    m.mark(45.42293,6.04481,'objet 1,4 m : souche ?','#ffffff',6,18,12,-26)
-    m.mark(45.42297,6.04486,'coffre 1 b','#d62728',8,20,14,6,bold=True)
-    m.text(40,60,"Le ruisseau coule du sud-est (en bas à droite) vers le nord-ouest ; la cascade et le ressaut sont en amont du carrefour.",20)
+    c1=G.Direct(s1['lat2'],s1['lon2'],90,6)
+    m.line([(s1['lat2'],s1['lon2']),(c1['lat2'],c1['lon2'])],'#d62728',4)
+    m.mark(45.42371,6.04419,'COFFRE n° 1 (45.42371, 6.04419)','#d62728',9,22,14,-30,bold=True)
+    m.mark(45.42288,6.04469,'ressaut M4 de 2,8 m','#ff8c00',8,20,-230,10)
+    m.mark(45.42293,6.04481,'objet 1,4 m : souche ?','#ffffff',6,18,-230,-26)
+    m.mark(45.42295,6.04486,'coffre M4','#d62728',8,20,14,6,bold=True)
+    m.mark(45.42496,6.04075,'ressaut M2 de 3,8 m (aval)','#ff8c00',8,20,12,10)
+    m.mark(45.42503,6.04092,'coffre M2','#d62728',8,20,14,-28,bold=True)
+    m.mark(45.42402,6.04375,'carrefour de tête : maison à 10 m','#ffffff',7,20,-330,-30)
+    m.text(40,60,"Le ruisseau coule du sud-est (en bas à droite) vers le nord-ouest. Face à l'eau depuis K1, « à senestre » = l'aval (M2) ; la cascade M3 et le ressaut M4 sont en amont.",20)
+    m.text(40,88,"Huit pas plein est depuis la souche. Le point n° 1 est à 40-60 m de la maison du carrefour de tête (FAQ05-107 : loin de tout bâtiment).",20)
     m.scale(0.05); m.save('carte_05_ortho_K2_vecteur.jpg','Candidat n° 1 (K1) : orthophoto, cascade, vecteur roche → souche → coffre')
 
 def schema():
     W,H=900,620; im=Image.new('RGB',(W,H),'white'); d=ImageDraw.Draw(im); s=28  # px per metre
     ox,oy=120,520
     def p(e,n): return (ox+e*s,oy-n*s)
-    R=p(0,0); S=p(7.5,7.5); dx=8*0.75*math.sin(math.radians(63.5)); dy=8*0.75*math.cos(math.radians(63.5)); Cc=p(7.5+dx,7.5+dy)
-    for a,b,c,lab in [(R,p(0,7.5),'#1f77b4','10 pas au nord (7,5 m)'),(p(0,7.5),S,'#1f77b4',"10 pas à l'est (7,5 m)"),(S,Cc,'#d62728','8 pas, cap 63,5° (6 m)')]:
+    R=p(0,0); S=p(7.5,7.5); dx=8*0.75*math.sin(math.radians(90)); dy=8*0.75*math.cos(math.radians(90)); Cc=p(7.5+dx,7.5+dy)
+    for a,b,c,lab in [(R,p(0,7.5),'#1f77b4','10 pas au nord (7,5 m)'),(p(0,7.5),S,'#1f77b4',"10 pas à l'est (7,5 m)"),(S,Cc,'#d62728','8 pas plein est (6 m)')]:
         d.line([a,b],fill=c,width=6)
     d.polygon([(R[0]-30,R[1]+10),(R[0]+30,R[1]+10),(R[0]+38,R[1]-18),(R[0]+5,R[1]-30),(R[0]-28,R[1]-16)],fill='#888888')
     d.ellipse([S[0]-14,S[1]-14,S[0]+14,S[1]+14],fill='#8c564b'); d.ellipse([Cc[0]-12,Cc[1]-12,Cc[0]+12,Cc[1]+12],fill='#d62728')
@@ -213,9 +227,9 @@ def schema():
     d.text((R[0]+45,R[1]-10),'grande roche',font=fb,fill='black'); d.text((R[0]+45,R[1]+16),'(mouillée, barre le ruisseau)',font=f,fill='black')
     d.text((R[0]-110,(R[1]+p(0,7.5)[1])/2-12),'10 pas N',font=f,fill='#1f77b4'); d.text(((p(0,7.5)[0]+S[0])/2-40,p(0,7.5)[1]-34),'10 pas E',font=f,fill='#1f77b4')
     d.text((S[0]+18,S[1]+4),'souche-majesté',font=fb,fill='black')
-    d.text((Cc[0]+18,Cc[1]-40),'COFFRE',font=fb,fill='#d62728'); d.text((Cc[0]+18,Cc[1]-12),'8 pas vers le soleil levant',font=f,fill='black'); d.text((Cc[0]+18,Cc[1]+12),'du 30 avril 1524 (cap 63,5° vrai)',font=f,fill='black'); d.text((Cc[0]+18,Cc[1]+36),'≈ 10 m N et 13 m E de la roche',font=f,fill='black'); d.text((Cc[0]+18,Cc[1]+60),'creuser à 40 cm',font=f,fill='black')
+    d.text((Cc[0]+18,Cc[1]-40),'COFFRE',font=fb,fill='#d62728'); d.text((Cc[0]-170,Cc[1]+30),'8 pas « suivant le jour dernier » :',font=f,fill='black'); d.text((Cc[0]-170,Cc[1]+54),"plein est (équinoxe), 90° vrai",font=f,fill='black'); d.text((Cc[0]-170,Cc[1]+78),'7,5 m N et 13,5 m E de la roche',font=f,fill='black'); d.text((Cc[0]-170,Cc[1]+102),'creuser à 40 cm ; pas de détecteur',font=f,fill='black')
     # north arrow and scale
-    d.line([(W-80,120),(W-80,40)],fill='black',width=4); d.polygon([(W-80,30),(W-92,55),(W-68,55)],fill='black'); d.text((W-90,125),'N',font=fb,fill='black')
+    d.line([(W-80,160),(W-80,80)],fill='black',width=4); d.polygon([(W-80,70),(W-92,95),(W-68,95)],fill='black'); d.text((W-90,165),'N',font=fb,fill='black')
     d.line([(W-220,H-40),(W-220+5*s,H-40)],fill='black',width=4); d.text((W-220,H-70),'5 m',font=f,fill='black')
     d.text((20,16),"De la grande roche au coffre (E12), pas de 0,75 m (doubler si pas romain de 1,48 m)",font=F(22,True),fill='black')
     im.save(OUT+'schema_06_pas_roche_souche_coffre.png'); print('schema ok')
@@ -280,5 +294,71 @@ def traversee():
     m.d.rectangle([ox-4,oy-4,ox+W+4,oy+H+4],fill='black'); m.im.paste(inset,(ox,oy))
     m.legend([(C['e11'],"E11  ultime traversée : Saint-Palais → Avalon"),(C['e1'],"E1  lame de l'épée (contrôle de Saint-Palais)")],30,70,22,620)
     m.scale(100); m.save('carte_e11_ultime_traversee.jpg',"E11 — l'ultime traversée")
+
+def quatre_c():
+    # E6 : les 4 C reliés une à une, distances et caps de chaque segment, longueur totale
+    m=Map(carto,9,45.45,48.55,2.45,6.2,256)
+    names=[('clermont','Clermont'),('cluny','Cluny'),('citeaux','Cîteaux'),('clairvaux','Clairvaux')]
+    how={'clermont':'mitre MXCV, appel de 1095','cluny':'les trois clochers','citeaux':'abbaye-mère de Clairvaux','clairvaux':'le plateau : CLAIRVAUX'}
+    off={'clermont':(-60,22),'cluny':(-250,18),'citeaux':(18,-6),'clairvaux':(18,-40)}
+    pts=[P[k] for k,_ in names]
+    m.line(pts,C['e6'],8)
+    rows=[]; tot=0
+    for i,((ka,na),(kb,nb)) in enumerate(zip(names,names[1:])):
+        g=G.Inverse(*P[ka],*P[kb]); km=sph(P[ka],P[kb]); tot+=km; az=g['azi1']%360
+        rows.append((f'{na} → {nb}',f'{km:.1f} km'.replace('.',','),f'{az:.1f}°'.replace('.',',')))
+        mid=G.Direct(*P[ka],g['azi1'],g['s12']/2); x,y=m.px(mid['lat2'],mid['lon2'])
+        # flèche au milieu du segment
+        a2=math.radians(G.Direct(*P[ka],g['azi1'],g['s12']/2)['azi2'])
+        dx,dy=math.sin(a2),-math.cos(a2)
+        m.d.polygon([(x+dx*18,y+dy*18),(x-dx*10+dy*12,y-dy*10-dx*12),(x-dx*10-dy*12,y-dy*10+dx*12)],fill=C['e6'])
+        lab=f'{rows[-1][1]}  ·  cap {rows[-1][2]}'
+        lx={0:-40,1:26,2:26}[i]; ly={0:26,1:-20,2:-14}[i]
+        m.text(x+lx,y+ly,lab,26,C['e6'],True)
+    for n,(k,nm) in enumerate(names):
+        dx,dy=off[k]
+        m.mark(*P[k],f'{n+1}. {nm}','black',11,30,dx,dy,bold=True)
+        x,y=m.px(*P[k]); m.text(x+dx,y+dy+34,how[k],22,'#333333')
+    # tableau
+    x0,y0=40,90; w=640; h=48
+    m.d.rectangle([x0,y0,x0+w,y0+h*(len(rows)+3)+20],fill='white',outline='black',width=2)
+    m.text(x0+14,y0+10,'Segment',24,'black',True); m.text(x0+370,y0+10,'Distance',24,'black',True); m.text(x0+515,y0+10,'Cap',24,'black',True)
+    for i,(a,b,c) in enumerate(rows):
+        yy=y0+10+h*(i+1); m.text(x0+14,yy,a,24); m.text(x0+370,yy,b,24); m.text(x0+515,yy,c,24)
+    yy=y0+10+h*(len(rows)+1); m.d.line([(x0+10,yy-6),(x0+w-10,yy-6)],fill='black',width=2)
+    m.text(x0+14,yy,'Total',26,C['e6'],True); m.text(x0+370,yy,f'{tot:.2f} km'.replace('.',','),26,C['e6'],True)
+    ref=sph(P['tourlondres'],P['stechapelle'])
+    m.text(x0+14,yy+h,f'Tour de Londres → Sainte-Chapelle : {ref:.2f} km'.replace('.',','),22,'#333333')
+    m.text(x0+14,yy+h+28,f'écart {100*(tot-ref)/ref:+.2f} %   (caps : depuis le nord, au départ)'.replace('.',','),20,'#333333')
+    m.scale(50); m.save('carte_e6_quatre_c.jpg','E6 — les 4 C, reliés une à une')
+
+def noli():
+    # E9 : croisée garde (E7) × royaume (E5) en forêt de Camors, puis 341 km (distance des 4 C) vers l'est → Chartres
+    m=Map(carto,8,46.6,49.6,-4.4,4.3,256)
+    chambord=(47.6161,1.5170)
+    d4c=sph(P['clermont'],P['cluny'])+sph(P['cluny'],P['citeaux'])+sph(P['citeaux'],P['clairvaux'])
+    # arc des points à 341 km de la croisée, côté est
+    arc=[]
+    for az in range(20,161):
+        g=G.Direct(*P['camors'],az,d4c*1000); arc.append(m.px(g['lat2'],g['lon2']))
+    m.poly(arc,'#888888',3,dash=(10,8))
+    m.line([P['stechapelle'],P['rennes'],P['lorient']],C['e7'],6,dash=(18,10))
+    m.line([P['carnac'],P['stonehenge']],C['e5'],7)
+    m.line([P['camors'],P['chartres']],C['e9'],7)
+    x1,y1=m.px(*P['chartres']); m.d.polygon([(x1+4,y1),(x1-22,y1-11),(x1-22,y1+11)],fill=C['e9'])
+    m.mark(*P['carnac'],'Carnac','black',8,24,-90,10,bold=True)
+    m.mark(*P['stechapelle'],'Sainte-Chapelle','black',7,22,12,-30)
+    m.mark(*P['rennes'],'Rennes','black',6,22,-10,-34)
+    m.mark(*P['lorient'],'Lorient','black',6,22,-100,-30)
+    m.mark(*P['camors'],'la croisée : forêt de Camors','#c0392b',11,26,24,14,bold=True)
+    kc=sph(P['camors'],P['chartres']); kb=sph(P['camors'],chambord)
+    m.mark(*P['chartres'],f'Chartres, 5e C : {kc:.1f} km ({100*(kc-d4c)/d4c:+.1f} %)'.replace('.',','),'black',9,24,16,8,bold=True)
+    m.mark(*chambord,f'Chambord : {kb:.1f} km ({100*(kb-d4c)/d4c:+.1f} %)'.replace('.',','),'#555555',7,22,14,-4)
+    cx,cy=m.px(*P['camors']); hx,hy=m.px(*P['chartres'])
+    m.text((cx+hx)/2-150,(cy+hy)/2+30,"vers l'est, même distance que les 4 C",24,C['e9'],True)
+    a_,b_=m.px(48.45,-4.3); m.text(a_,b_,'ARMORIQUE',28,'#444444',True)
+    m.legend([(C['e7'],'la garde (E7) : Sainte-Chapelle → Rennes → Lorient'),(C['e5'],'le royaume (E5) : Carnac → Stonehenge'),
+      (C['e9'],'E9 : de la croisée, 341 km vers l\'est'),('#888888','points à 341 km de la croisée')],30,70,22,640)
+    m.scale(100); m.save('carte_e9_croisee_chartres.jpg','E9 — la croisée des chemins et le cinquième C')
 
 for fn in sys.argv[1:]: globals()[fn]()
