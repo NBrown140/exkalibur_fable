@@ -72,3 +72,23 @@ Environ 9 100 essais au total, sans dérivation naturelle de 65° ; l'angle rest
 - **« 1F' » = 16** (ιϚʹ, kéraia ; Vitruve : 16 = *perfectissimus*) : meilleure lecture du glyphe, incompatible comme multiplicateur (3 091 km) ; restent D/16 = 12 km ou 16 secteurs de 22,5°. π reste la lecture retenue faute de mieux.
 - **Lancelot** comme dernier chevalier (valet de trèfle, siège 2, ermite à la lance de l'enluminure 11) : siège 27,4-41,0° → Avallon (Yonne) à 38,1°, −0,96 % ; armes d'Avallon sur la carte du jeu (Burgondia) ; Crux-la-Ville à 1,1 km de la droite ; mais terrain d'E12 incompatible (A41, 5 %) et aucune orientation de la Table ne mène à l'Isère (A42).
 - La distance d'E10 (193,4 km) est confirmée à 90 % (A39).
+
+## Le dragon blanc à trois têtes, aussi sur l'enluminure 1 (19 octobre 2026)
+
+![Les deux créatures blanches à trois têtes](images/dragons_enl1_enl11.jpg)
+
+**Constat.** Sur l'enluminure 1, au bout de la lame tracée en pointillés, une créature **blanche à trois cous et trois têtes** se dresse sur la pointe de l'Écosse, là où se trouve Urquhart (Loch Ness). Sur l'enluminure 11, le dragon du rivage est lui aussi **blanc, à trois têtes**, et crache le feu. Même couleur, même nombre de têtes : les deux seules créatures de ce type sur la planche.
+
+**Ce n'est pas un hasard de pinceau.** Les deux traits sont imposés :
+- FAQ01-086 : au Loch Ness, « il n'y en a qu'une. C'est un serpent de mer. Elle est représentée de façon différente, que ce soit sur l'enluminure ou sur la carte, mais pour des raisons qui font partie du cahier des charges ». Sur la carte du jeu, c'est une créature dorée à ondulations (rapport A8) ; sur l'enluminure 1, elle a été redessinée blanche et tricéphale, c'est-à-dire à l'image du dragon de l'enluminure 11.
+- FAQ 8 : « Est-il important que le dragon dans l'enluminure onze soit de couleur blanche et ait trois têtes ? — Oui, c'était précisé, en tout cas dans le cahier des charges. »
+
+**L'auteur refuse de relier les deux.** FAQ 8 : « Est-ce que le dragon à trois têtes sur la première enluminure située en Écosse est à mettre en lien avec le dragon à trois têtes de l'enluminure onze ? — Pareil, je ne pourrais pas répondre à cette question. » De même FAQ06-143 (« Le dragon de notre chasse a-t-il nécessairement trois têtes ? — C'est une très très bonne question et je ne pourrais pas y répondre »), FAQ02-287 (la créature de l'enluminure 1 garde-t-elle un lieu infernal ? pas de réponse), FAQ04-192 (le dragon représente-t-il une autre créature ? pas de réponse). Seule indication : c'est « un ennemi de taille » (FAQ05-130). Nuance : pour l'auteur, un dragon n'est pas un serpent (FAQ03-250) ; l'écho est donc graphique, pas une identité des deux bêtes.
+
+**Lectures possibles.**
+1. **Renvoi de l'énigme 11 vers la lame de l'énigme 1 (lecture retenue, ≈ 40 %).** Saint-Palais, départ de l'ultime traversée, est à 0,2 km de la lame Valence → Urquhart (rapport A20), et la lame « n'a jamais cessé d'être » dans son rocher (FAQ06-210, rapport A55). Le dragon marquerait le bout de cette lame sur l'enluminure 1 et le terme du voyage sur l'enluminure 11 : il dit que l'énigme 11 se rattache à l'énigme 1. Compatible avec la chaîne, mais sans calcul nouveau.
+2. **Symbolique (≈ 20 %).** Le dragon blanc est l'envahisseur saxon de la prophétie de Merlin (Geoffroy de Monmouth, les dragons rouge et blanc sous Vortigern) : sur l'enluminure 1, la bête blanche se dresse sur une Bretagne peinte en rouge ; « ennemi de taille » ; Cerbère à trois têtes pour l'ultime traversée (§ 5).
+3. **Retour en Écosse (≈ 15 %).** Le dragon dirait que l'ultime traversée finit au Loch Ness, comme le proposaient les rapports A2 et A7 (Winchester → Urquhart). Ce serait contraire à notre arrivée à Avalon ; cette lecture n'a rien donné pour l'énigme 12 et ne s'accorde ni avec π ni avec le texte « aux portes d'Avalon ».
+4. **Simple signature de l'enlumineuse, sans fonction (≈ 25 %).**
+
+**Ce que cela change.** Rien au calcul : le dragon ne donne ni l'angle de 65° ni une distance. Il reste un point à surveiller, parce que l'auteur l'a rendu volontaire et refuse d'en parler.

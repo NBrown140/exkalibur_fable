@@ -514,12 +514,37 @@ L'ordre évident, sans aller-retour, va du sud au nord et suit la chronologie (1
 - **Judas** livra le Christ pour **trente deniers** ; l'art médiéval l'habille de **jaune**, couleur de la trahison.
 - La **cathédrale de Chartres** est célèbre pour son labyrinthe dessiné au sol de la nef.
 
-**La clé.**
+**La clé, première partie : qui parle ?** Le texte est écrit à la première personne. Il faut identifier ce « je », car son nom servira deux fois : pour le raccourci vers Avalon (plus bas) et pour le « dernier chevalier » de l'énigme 11. On procède par élimination, en trois filtres.
 
-- **Le narrateur.** Il a servi le roi (Arthur), « un millénaire a passé » : il écrit vers 1500-1550, avant la chute de la flèche de Lincoln (1548). Chevalier « sans reproche », mort face à une trahison qu'il veut réparer : **Bayard** (rapports A1 et A32, dix-huit candidats testés). Le fait qu'il soit né à côté d'Avalon n'est volontairement **pas** compté parmi les arguments : sinon le « deuxième chemin vers Avalon » ci-dessous tournerait en rond. Limite : la FAQ 8 laisse entendre que le « dernier chevalier » de l'énigme 11 et le narrateur pourraient être deux personnes.
+*Filtre 1 — l'époque, donnée par le texte.* « Il combattit vaillamment jusqu'à ce que l'adversaire lui porte un coup mortel » : c'est la mort du roi Arthur à Camlann, que la tradition place vers 537-542 (le passage se lit aussi comme la mort du Christ ; l'auteur confirme la double lecture, FAQ06-036). Puis : « Un millénaire a passé ». Le narrateur écrit donc mille ans après Arthur, vers **1500-1550** ; l'auteur insiste sur le chiffre (900 ans, « vous commencez à vous éloigner », FAQ07-060). Deux bornes le confirment : il « aurait pu » imprimer son parchemin, donc il vit après 1450 (FAQ06-241) ; et pour lui la flèche de Lincoln (énigme 8) est encore la plus haute tour du monde, donc il écrit avant sa chute en 1548.
+
+*Filtre 2 — le profil, donné par le texte.* Le narrateur se souvient d'une **trahison** (« le prix de la trahison, et sa couleur ») et veut **réparer une honte** (« je transformerai ce jour de honte en jour de gloire »). C'est un homme d'armes, fidèle à un idéal de chevalerie arthurienne, qui a eu affaire à un traître.
+
+*Filtre 3 — le portrait-robot, donné par l'auteur dans les FAQ.* Interrogé des centaines de fois sur le narrateur, l'auteur a laissé passer une quarantaine de traits (grille complète : rapport A32). Les plus discriminants :
+
+| Ce que dit l'auteur | FAQ |
+|---|---|
+| Un personnage historique réel, « de premier ordre », dont une partie de la vie a été romancée | 04-137, 04-176, 07-077 |
+| Enseigné à l'école ; des rues portent ses prénom et nom ; il a une statue | 06-281, 07-047, 07-265 |
+| Il a eu au moins un enfant | 07-029 |
+| « Pur », par consensus ; quelque chose à se reprocher ? « Non, pas grand-chose » ; mais pas « bienheureux » (ni saint ni béatifié) | 06-116, 04-103, 07-026 |
+| Il a donné sa vie pour sa cause, et subi des actes lâches | 06-128, 07-119 |
+| A-t-il pu être considéré comme « le dernier chevalier » ? « Dans le contexte de la chasse, une excellente question à se poser » | 07-222 |
+| Un grand texte arthurien du Moyen Âge l'a « fortement inspiré » | 04-116 |
+
+*Le candidat qui passe les trois filtres : **Bayard**.* Pierre Terrail de Bayard (vers 1476-1524) vit dans la bonne fenêtre. On l'appelle « le chevalier **sans reproche** » (écho direct de « pas grand-chose à se reprocher ») et « **le dernier chevalier** ». Il est mort le 30 avril 1524, frappé dans le dos par un tir d'arquebuse (un « acte lâche »), face à l'armée où servait le connétable de Bourbon, le grand **traître** de son temps. Sa vie a été romancée dès 1527 par le *Loyal Serviteur*. Il figure dans tous les manuels scolaires (Marignan, 1515), il a des statues (Grenoble, Pontcharra, Mézières), des rues Pierre-Bayard, et une fille, Jeanne. Il n'est pas canonisé.
+
+*Les autres sont éliminés.* Dix-huit candidats ont été passés à la même grille (rapports A14 et A32) ; chacun bute sur au moins un trait. Exemples : Du Guesclin (mort en 1380) et Jacques de Molay (1314) sont trop tôt pour le « millénaire » ; Jeanne d'Arc et Thomas More sont saints, et Jeanne est une femme (le narrateur est un homme, FAQ07-225) ; Rabelais ou Ronsard ne sont pas morts pour une cause ; La Trémoille ou La Palice n'ont ni la notoriété scolaire ni les statues.
+
+*Ce qui reste fragile.* Aucun texte ne relie Bayard à un roman arthurien précis (FAQ04-116 non vérifiée pour lui). Et la FAQ 8 laisse entendre que le « dernier chevalier » de l'énigme 11 et le narrateur pourraient être deux personnes. On n'utilise volontairement **pas** le fait que Bayard soit né à côté d'Avalon pour l'identifier : sinon le « deuxième chemin vers Avalon » ci-dessous tournerait en rond. **Confiance : 65 %.**
+
+**La clé, seconde partie : la trahison et le chemin.**
+
 - **Le prix de la trahison et sa couleur** : les trente deniers et le **jaune** de Judas (le personnage sans auréole, vêtu de jaune et de bleu, de l'enluminure 8). Après la trahison de Bourbon, le bourreau barbouilla d'ocre jaune les portes de son hôtel parisien.
 - **Le jour de honte** est le Vendredi saint, jour de la trahison, lu à trois niveaux : Judas, Mordred à Camlann, la trahison de Bourbon. **Le jour de gloire** est une date de la vie de Bayard : Mézières (27 septembre 1521) ou sa mort (30 avril 1524).
 - **La géométrie.** La garde (énigme 7) et le royaume (énigme 5) se croisent en forêt de **Camors** (Morbihan). De là, on reparcourt les 341 km des 4 C vers l'est : la cathédrale de **Chartres** (340,3 km, écart −0,2 %), cinquième C, dont le labyrinthe orne la lettrine de l'énigme. Chartres est aussi désigné par deux indices indépendants de cette géométrie : la lettrine en labyrinthe, et l'énigme suivante, dont la nappe copie le vitrail du Zodiaque de Chartres. Chambord, à la même distance mais moins précis (−0,6 % contre −0,2 %), n'a aucun de ces appuis. Limite : le vitrail de Chartres est le plus célèbre vitrail du zodiaque de France, et le zodiaque est un fil de toute la chasse ; l'auteur a pu le choisir pour ce thème, indépendamment de l'énigme 9.
+
+![La croisée des chemins et le cinquième C](images/carte_e9_croisee_chartres.jpg)
 
 **Le résultat.** Chartres (48.4478 N, 1.4875 E), et le narrateur Bayard.
 
@@ -889,6 +914,9 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 - « J'entends le chant retentir » : aucune lecture. Et la façon dont les troisième et onzième peuvent se « voir et toucher », se marcher et donner une écharde (§ IV.3) : la lecture par les heures n'y répond que par une explication construite après coup.
 - Le point de départ exact sur le rempart (FAQ07-268 : « un point précis ») : la tour ou la Rue du Rempart, ce qui déplace les calculs de 25 à 100 m.
 - Le rôle de la fissure de la lame et du calice entre les pattes des dragons (« crucial en fin de chasse », selon l'auteur) ; la face cachée de l'épée réelle n'a pas été vue.
+- **Le dragon blanc à trois têtes, présent deux fois.** Sur l'enluminure 1, la bête du Loch Ness, au bout de la lame (Urquhart), est peinte blanche à trois têtes ; sur l'enluminure 11, le dragon du rivage est blanc à trois têtes. C'est voulu : la bête est « représentée de façon différente » sur l'enluminure et sur la carte (dorée, à ondulations) « pour des raisons qui font partie du cahier des charges » (FAQ01-086), et le blanc et les trois têtes du dragon de l'enluminure 11 y sont « précisés » (FAQ 8). Interrogé sur le lien entre les deux, l'auteur refuse de répondre (FAQ 8 ; de même FAQ06-143, « une très très bonne question », FAQ02-287 et FAQ04-192) ; il dit seulement que c'est « un ennemi de taille » (FAQ05-130), et qu'un dragon n'est pas un serpent (FAQ03-250). Lecture retenue (≈ 40 %) : un renvoi de l'énigme 11 vers la lame de l'énigme 1, d'où part l'ultime traversée (Saint-Palais à 0,2 km de la lame). Autres lectures : symbole (dragon blanc saxon de Merlin, Cerbère, 20 %), retour de l'ultime traversée en Écosse (15 %, contraire à notre arrivée), simple ornement (25 %). Rien n'en sort pour l'angle ni pour la distance. Détail au dossier 11.
+
+![Les deux créatures blanches à trois têtes : enluminure 1 (gauche) et enluminure 11 (droite)](images/dragons_enl1_enl11.jpg)
 
 ## V.4 Liens transversaux : résultats des enquêtes (19 octobre 2026)
 
