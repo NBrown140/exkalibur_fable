@@ -6,7 +6,7 @@
 2. **Comment on y arrive.** Onze énigmes tracent sur la carte d'Europe une épée, une garde, un royaume, six C et une « ultime traversée » qui aboutit à la tour ; trois chemins indépendants (le saint Hugues d'Avalon de l'énigme 8, la traversée de l'énigme 11, le « roi parti chez les fées » du jour de honte) désignent le même lieu.
 3. **Le mode d'emploi final.** Depuis le rempart, la clairière est un carrefour de sentiers au-dessus du ravin, à 1 060 m (candidat K1, 45.42337 N, 6.04166 E) ; on suit le ruisseau à gauche jusqu'à une grosse roche mouillée qui barre le passage (cascade à 45.42364 N, 6.04402 E) ; dix pas au nord, dix pas à l'est : la souche ; huit pas **plein est** ; creuser à 40 cm.
 4. **Point de fouille n° 1 : 45.42371 N, 6.04419 E** (7,5 m au nord et 13,5 m à l'est de la roche, pas de 0,75 m). Les variantes de cap (63,5°, nord) tiennent dans un rayon de 6 m autour de ce point.
-5. **Confiance.** Zone de la tour d'Avalon : 80 %. Vallon du Rebouchet : 65 %. Carrefour K1 : 40 % (K4 20 %, N1 15 %, K2 10 %). Point au mètre près : impossible sans avoir vu la roche et la souche ; une fois la roche identifiée sur place, ± 6 m. Ce n'est pas une certitude à 250 000 € : la partie III dit exactement ce qui manque.
+5. **Confiance (probabilités absolues, recalibrées le 19 octobre 2026).** Zone de la tour d'Avalon : 60 %. Vallon du Rebouchet : 45 %. Carrefour K1 : ≈ 14 % (30 % si l'on admet le vallon ; K4 25 %, N1 20 %, K2 10 % au même titre). Point de fouille n° 1 : ≈ 5-10 %. Coffre quelque part sur le parcours du protocole de terrain (quatre carrefours) : ≈ 20 %. Une fois la roche identifiée sur place, ± 6 m. Ce n'est pas une certitude à 250 000 € : la partie III dit exactement ce qui manque, et le § IV.4 explique comment lire et combiner ces chiffres.
 
 Le document est en six parties : I. la logique d'ensemble ; II. les douze énigmes, une page chacune ; III. l'énigme 12 pas à pas et le protocole de terrain ; IV. pourquoi on y croit, et ce qui ferait tout tomber ; V. les éléments transversaux (chaînons, zodiaque, ciel, épée, titres, carte) ; VI. méthode et sources. Les fichiers `01_…` à `12_…` restent la référence détaillée, avec les numéros de FAQ ; les rapports de travail sont dans `travail/` (A1 à A34).
 
@@ -413,7 +413,7 @@ Chaque page suit le même gabarit : le signe du zodiaque qui relie l'énigme à 
 
 **Points ouverts d'E11, consignés le 18 octobre 2026 (rapports A36 à A42).** Trois résolutions menées sans connaître l'arrivée ont toutes lu Montsalvage comme **Winchester** (l'écu de Winchester est peint sur le flanc droit du cheval blanc cabré de l'enluminure 10 ; ancienne capitale ; le Great Hall « renferme » la Table ronde ; l'Itchen, *itch* = démangeaison, « la puce à l'oreille » ; le Wayfarer's Dole de Saint-Cross, « l'aumône ») ; mais depuis Winchester aucun multiplicateur ne mène à un rempart probant. Le glyphe « 1F' » se lit le plus naturellement **ιϚʹ = 16** en numération grecque (le « guillemet » est la kéraia ; Vitruve appelle 16 « le nombre très parfait ») ; 16 × 193,4 km sort pourtant de la carte, et seules restent une traversée de 12 km (193,4 ÷ 16) ou 16 secteurs de 22,5° (67,5° = trois secteurs, valeur Mercator de l'arrivée). Le **dernier chevalier** le plus cohérent avec « un mythe », « un jeu de cartes », « l'enluminure 11 » est **Lancelot** (valet de trèfle, siège 2 de la Table, ermite à la lance et au livre rouge) ; son siège (27,4°-41,0°) vise **Avallon (Yonne)** à 38,1° et 601,7 km (−0,96 %), ville à portes et à remparts dont **les armes, d'azur à la tour d'argent, sont peintes sur la carte du jeu en Burgondia** ; la droite passe à 1,1 km de Crux-la-Ville et se prolonge sur Clairvaux. Le terrain d'Avallon ne satisfait cependant pas l'énigme 12 (aucun carrefour réunissant ruisseau, isolement, visibilité et dix stades ; vallée classée et Natura 2000 : 5 %), et Lancelot ne mène à l'Isère sous aucune orientation de la Table. Le blason d'Avallon sur la carte est donc, soit la fausse piste de l'homonymie que l'auteur annonce (FAQ03-093), soit un élément non encore lu.
 
-**Confiance : Saint-Palais 75 %, π 75 %, arrivée Avalon 70 % ; dérivation de l'angle < 10 %.**
+**Confiance : Saint-Palais 50 %, π 70 %, arrivée à Avalon par cette énigme 50 % ; dérivation de l'angle < 10 %.** (Recalibré le 19 octobre 2026, auparavant 75 / 75 / 70 % : les trois résolutions aveugles ont choisi Winchester ; Saint-Palais vient du dépôt guuigs et non d'une découverte indépendante ; l'angle est choisi parce qu'il touche Bayard, si bien que l'écart de 0,02 % ne prouve que la distance D × π ; et l'échec d'environ 200 000 essais de dérivation suggère qu'un élément de l'énigme est mal lu.)
 
 ![Enluminure 11 annotée](images/enluminure_11_annotee.jpg)
 
@@ -450,15 +450,15 @@ Chaque page suit le même gabarit : le signe du zodiaque qui relie l'énigme à 
 
 | Étape | Repère | Comment on le trouve | État |
 |---|---|---|---|
-| 1 | Le chemin de rempart | La tour d'Avalon et la Rue du Rempart qui longe la motte | solide (80 %) |
-| 2 | La clairière, « à la jonction des chemins » | « Dieu favorable » = la parabole des ouvriers de la vigne : les 3e et 11e sont les heures d'embauche (Mt 20). Vus du rempart le jour dernier (équinoxe), le soleil de tierce est à l'azimut 125,5° ; deux points sur les rayons des 3e et 11e heures, distants de 10 stades (1 850 m), sont à ≈ 1 000-1 070 m : **K1 (cap 126,8°, 1 062 m) est sur ce rayon et sur cet anneau**, seul carrefour à l'être | K1 40 % |
+| 1 | Le chemin de rempart | La tour d'Avalon et la Rue du Rempart qui longe la motte | 60 % |
+| 2 | La clairière, « à la jonction des chemins » | « Dieu favorable » = la parabole des ouvriers de la vigne : les 3e et 11e sont les heures d'embauche (Mt 20). Vus du rempart le jour dernier (équinoxe), le soleil de tierce est à l'azimut 125,5° ; deux points sur les rayons des 3e et 11e heures, distants de 10 stades (1 850 m), sont à ≈ 1 000-1 070 m : **K1 (cap 126,8°, 1 062 m) est sur ce rayon et sur cet anneau**, seul carrefour à l'être | K1 30 % si le vallon est juste (≈ 14 % absolu) |
 | 3 | La grande roche | À gauche en suivant le ruisseau depuis le carrefour ; cascade en lit rocheux ouvert repérée au LiDAR | 1-2 m une fois vue |
 | 4 | La souche-majesté | 10 pas au nord, 10 pas à l'est de la roche | non vue |
 | 5 | Le coffre | 8 pas depuis la souche, **plein est** (le jour dernier = dernier jour des Poissons = premier jour du Bélier = équinoxe, où le soleil se lève à l'est ; ou dimanche, jour du Soleil) | ± 6 m |
 
 **Le résultat.** Point de fouille n° 1 : 45.42371 N, 6.04419 E. Détail, variantes et protocole en partie III.
 
-**Confiance : zone 80 %, vallon 65 %, carrefour 40 %, point < 35 %.**
+**Confiance (absolue) : zone 60 %, vallon 45 %, carrefour K1 ≈ 14 %, point de fouille n° 1 ≈ 5-10 %.**
 
 
 ---
@@ -490,7 +490,7 @@ La tour (45.4291 N, 6.0308 E) a été rebâtie en 1895 par les Chartreux sur le 
 | N1, deux chemins et un sentier | 45.41630 N, 6.05584 E (2 415 m) | parcelle communale ; ruisseau à 4 m | 2,4 km, 945 m d'altitude |
 | K2, croisée à quatre branches de la piste | 45.42204 N, 6.04783 E (1 545 m) | quatre branches comme la croix de l'enluminure 11 | parcelles privées ; roche LiDAR réfutée |
 
-**Confiance : K1 40 %, K4 20 %, N1 15 %, K2 10 %.** Les trois équipes de tête citées par l'auteur sont « à moins de 150 m » du coffre : c'est l'ordre de grandeur d'un mauvais choix de carrefour, pas d'une mauvaise zone.
+**Confiance, si l'on admet le vallon du Rebouchet : K1 30 %, K4 25 %, N1 20 %, K2 10 %, ailleurs 15 %.** K1 est abaissé (40 % auparavant) pour deux raisons : le règlement officiel place le coffre sur un terrain public, et K1 est sur des parcelles privées ; la lecture par les heures de la parabole a été trouvée alors que K1 était déjà favori, et elle garde plusieurs paramètres libres (équinoxe, heure civile ou temporaire, anneau de 1 000 à 1 070 m). K4 et N1, seuls sur terrain communal, remontent d'autant. Les trois équipes de tête citées par l'auteur sont « à moins de 150 m » du coffre : c'est l'ordre de grandeur d'un mauvais choix de carrefour, pas d'une mauvaise zone.
 
 ![LiDAR](images/carte_04_lidar_K1_K2.jpg)
 
@@ -530,13 +530,15 @@ Avec un pas romain de 1,48 m, doubler toutes les distances. Les trois premiers p
 
 # Partie IV — Pourquoi on y croit, et ce qui ferait tout tomber
 
-## IV.1 Trois chemins indépendants vers la tour d'Avalon
+## IV.1 Trois chemins vers la tour d'Avalon
 
 1. **Énigme 8** : Hugues (de Payns) + Lincoln = Hugues d'Avalon, né dans ce donjon. Ne dépend ni du calcul 666 ni de l'énigme 11.
 2. **Énigmes 9 et 12, le raccourci** : le jour de honte est la trahison ; le roi trahi « rejoint les fées » à Avalon et « laisse son épée aux portes d'Avalon » ; le narrateur est né à Pontcharra, à 1,15 km. L'auteur dit que ce raccourci « évite d'autres étapes plus longues ».
 3. **Énigme 11** : Saint-Palais (désigné par l'indice officiel, par les chaînes de Navarre et par la lame de l'énigme 1), × π, 606,7 km, cap 65° : château Bayard à 0,02 %, tour d'Avalon 1,1 km plus loin.
 
 À cela s'ajoutent le toponyme réel (Avalon, « la pommeraie » ; « croquer la pomme au bord de l'eau » du préambule ; l'arbre aux pommes d'or de l'enluminure 9), Ogier emmené à Avalon par Morgane, et le fait externe que plus de vingt joueurs ont trouvé le rempart et que trois équipes sont à moins de 150 m.
+
+Ces trois chemins sont moins indépendants qu'ils n'en ont l'air, et c'est ce qui ramène la zone de 80 % à 60 % : « aux portes d'Avalon » est une formule arthurienne qu'on attendrait dans n'importe quel texte de ce genre, qu'Avalon existe ou non sur le terrain ; le chemin 2 dépend du narrateur Bayard (65 %) ; « Hugues + Lincoln » est une concaténation trouvée après coup ; et l'angle du chemin 3 est mesuré sur l'arrivée. Le rapport A17 estimait la chaîne E8 → E11 à environ 15 % maillon par maillon. Le fait que vingt joueurs aient trouvé « le rempart » ne dit pas que leur rempart est le nôtre.
 
 ## IV.2 Ce qui ferait tomber la solution
 
@@ -555,6 +557,25 @@ Avec un pas romain de 1,48 m, doubler toutes les distances. Les trois premiers p
 - Le rôle exact de la fissure de la lame et du calice entre les pattes des dragons (« crucial en fin de chasse » selon l'auteur) ; la face cachée de l'épée réelle n'a pas été vue.
 
 Pour conclure, il faut soit une visite des marches rocheuses des quatre ruisseaux, soit la validation gratuite à distance proposée par l'auteur (brouillon dans `email_validation_exkalibur.md`).
+
+## IV.4 Comment lire les pourcentages
+
+Les pourcentages de ce document sont des degrés de conviction de l'équipe, pas des probabilités calculées. Ils ont été recalibrés le 19 octobre 2026, après une relecture critique : les chiffres de la fin de chasse avaient monté d'une campagne à l'autre par réinterprétation, sans fait nouveau décisif.
+
+- **Énigmes 1 à 11 : chaque pourcentage est conditionnel aux énigmes dont elle dépend.** « Chartres 60 % » veut dire : 60 % *si* la garde (E7) et le royaume (E5) sont justes. On ne peut donc pas les multiplier tous ensemble pour obtenir une probabilité globale ; c'est le rôle des chiffres absolus ci-dessous.
+- **La fin de chasse est donnée en probabilités absolues**, obtenues en enchaînant les étapes :
+
+| Étape | Si l'étape précédente est juste | Absolue |
+|---|---|---|
+| Zone de la tour d'Avalon | — | 60 % |
+| Vallon du Rebouchet | 75 % | 45 % |
+| Carrefour K1 | 30 % | ≈ 14 % |
+| Bonne grande roche identifiée sur place | ≈ 60 % | ≈ 8 % |
+| Bon cap des huit pas (rayon de 6 m) | ≈ 85 % | ≈ 7 % |
+| **Point de fouille n° 1** | | **≈ 5-10 %** |
+| Coffre sur le parcours du protocole (K1, K2, K4, N1) | 85 % des carrefours, roche ≈ 60 %, cap ≈ 85 % | **≈ 20 %** |
+
+Ce qui ferait le plus monter ces chiffres : une dérivation de l'angle de l'énigme 11 qui tombe sur 65° sans viser l'arrivée ; une raison de préférer Saint-Palais à Winchester qui ne vienne pas du dépôt guuigs ; la propriété des parcelles du Rebouchet (une demande à la mairie de Pontcharra) ; et, bien sûr, la visite de terrain ou la validation par l'auteur.
 
 ---
 
