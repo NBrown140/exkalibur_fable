@@ -567,7 +567,7 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 - **« 1F fois très parfaitement » = × π**, rappel de la table « parfaitement ronde, à la décimale près » de l'énigme 5. 193,1 km × π = **606,7 km**. Les autres lectures du symbole (16, 31, 1,6, φ) sortent de la carte ou ne mènent nulle part.
 - **L'angle du dernier chevalier.** Depuis Saint-Palais, le **château Bayard**, maison natale du narrateur, est à 606,6 km au cap 65°, soit 0,02 % de la distance attendue. La droite, prolongée « très finement » de 1,1 km, atteint la **tour d'Avalon**. L'auteur confirme que le lieu du dernier chevalier sert à « confirmer la méthode de décryptage de l'angle ». Le dernier chevalier lui-même est « un mythe » (FAQ07-222) : la lecture la plus cohérente est Ogier le Danois, emmené à Avalon par Morgane ; Bayard, « le dernier des chevaliers », en est la lecture historique. Limite : comme l'angle est choisi parce qu'il touche Bayard, l'écart de 0,02 % ne prouve que la distance (193,1 km × π), pas l'angle.
 
-**Le résultat.** La **tour d'Avalon**, « chemin de rempart » de l'énigme 12. Sur la traversée, on passe à 0,4 km du monastère de la **Grande-Chartreuse**, sixième et dernier C (Cluny, Cîteaux, Clairvaux, Chartreuse ; Hugues d'Avalon y fut moine ; 60 %).
+**Le résultat.** La **tour d'Avalon**, « chemin de rempart » de l'énigme 12. Sur la traversée, on passe à 0,4 km du monastère de la **Grande-Chartreuse**, sixième et dernier C, après les quatre de l'énigme 6 (Clermont, Cluny, Cîteaux, Clairvaux) et Chartres (énigme 9). Elle prolonge aussi la série des grands monastères réformateurs, Cluny, Cîteaux, Clairvaux, et Hugues d'Avalon y fut moine (60 %).
 
 ![L'ultime traversée](images/carte_e11_ultime_traversee.jpg)
 
