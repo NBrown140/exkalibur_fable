@@ -4,7 +4,7 @@
 
 1. **Où.** Le coffre est près de la **tour d'Avalon**, à Saint-Maximin (Isère), à côté de Pontcharra, dans la vallée du Grésivaudan entre Grenoble et Chambéry (45.4291 N, 6.0308 E). Plus précisément : dans le vallon boisé du ruisseau de Rebouchet, au sud-est de la tour, à environ un kilomètre de son « chemin de rempart ».
 2. **Comment on y arrive.** Les onze premières énigmes se résolvent en traçant des lignes sur une carte de l'Europe : une épée, une garde, un « royaume », des distances. La dernière ligne, « l'ultime traversée », aboutit à la tour. Deux autres indices, indépendants de ces tracés, désignent le même lieu : saint Hugues d'Avalon (énigme 8) et le chevalier Bayard, né à un kilomètre (énigme 9).
-3. **Le mode d'emploi final.** Depuis le rempart, on repère au matin une clairière à un carrefour de chemins (meilleur candidat : K1, 45.42337 N, 6.04166 E). On suit le ruisseau à gauche jusqu'à une grosse roche mouillée (cascade à 45.42364 N, 6.04402 E). Dix pas au nord, dix pas à l'est : une souche. Huit pas **plein est**. On creuse à 40 cm.
+3. **Le mode d'emploi final.** Depuis le rempart, on repère au matin une clairière à un carrefour de chemins (meilleur candidat : K1, 45.42337 N, 6.04166 E). On suit le ruisseau à gauche jusqu'à une grosse roche mouillée qui barre le passage (deux candidates : le ressaut en aval, à 45.42496 N, 6.04075 E, ou la cascade en amont, à 45.42364 N, 6.04402 E). Dix pas au nord, dix pas à l'est : une souche. Huit pas **plein est**. On creuse à 40 cm, sans détecteur de métaux : le coffre n'est pas détectable.
 4. **Point de fouille n° 1 : 45.42371 N, 6.04419 E**, soit 7,5 m au nord et 13,5 m à l'est de la roche avec un pas de 0,75 m.
 5. **Confiance.** Zone de la tour d'Avalon : 60 %. Vallon du Rebouchet : 45 %. Carrefour K1 : environ 14 %. Point de fouille n° 1 : 5 à 10 %. Coffre quelque part sur le parcours des quatre carrefours candidats : environ 20 %. La zone est donc notre meilleure hypothèse, pas une certitude ; le § V.5 explique comment ces chiffres sont obtenus.
 
@@ -926,6 +926,21 @@ Les pourcentages sont des degrés de conviction, pas des probabilités calculée
 | Coffre sur le parcours du protocole (K1, K2, K4, N1) | 85 % pour les quatre carrefours, roche ≈ 60 %, cap ≈ 85 % | **≈ 20 %** |
 
 Ce qui ferait le plus monter ces chiffres : une dérivation de l'angle de l'énigme 11 qui tombe sur 65° sans viser l'arrivée ; une raison de préférer Saint-Palais à Winchester qui ne vienne pas du dépôt guuigs ; la propriété des parcelles du Rebouchet (une demande à la mairie de Pontcharra) ; et, bien sûr, la visite de terrain ou la validation par l'auteur.
+
+## V.6 La fin de chasse relue (19 octobre 2026)
+
+Le passage de la tour au coffre (parties III et IV) a été relu contre toutes les réponses de l'auteur (FAQ 1 à 8) et les rapports A9 à A63. Six changements comptent pour le terrain.
+
+1. **Le point de fouille n° 1 est à 40-60 m d'une maison**, alors que le coffre est « éloigné de tout bâtiment » (FAQ05-107). C'est un argument contre la cascade en amont de K1 comme grande roche (§ IV.5).
+2. **« À senestre », à K1, désigne l'aval.** Face au ruisseau depuis le carrefour, la gauche est l'aval : la roche serait le ressaut M2 (fouille 45.42503 N, 6.04092 E) ; aucune maison n'est visible autour sur la photo aérienne, mais son environnement bâti n'a pas été vérifié. Le protocole teste désormais l'aval en premier (§ IV.4 et IV.6).
+3. **L'enluminure 11 n'est plus lue comme le plan de la clairière** (30 % → 15 %) : le chemin peint ne représente pas un lieu réel, et on peut « l'oublier » une fois au rempart (FAQ 8).
+4. **Pas de détecteur de métaux** : le coffre n'est pas détectable (FAQ01-200). Il faut sonder et creuser.
+5. **Le cap de 63,5° pour les huit pas tombe à 5 %**, parce qu'il faudrait « lever la tête », ce que la FAQ 8 exclut. Le plein est passe à 50 %.
+6. **Les troisième et onzième sont des choses qu'on voit, qu'on touche, sur lesquelles on marche**, et la onzième peut donner une écharde (FAQ07-172, FAQ06-247, FAQ07-068). La lecture par les heures de la parabole n'y répond qu'après coup : c'est sa principale faiblesse (§ IV.3).
+
+La relecture a aussi corrigé des chiffres : la cascade de K4 est à 87 m en aval du carrefour (et non à 270 m en amont), le lever du 14 février a lieu à 08:19, et le « 0,02 % » de l'énigme 11 ne mesure que la distance. Elle a ajouté les points de fouille de toutes les roches candidates (§ IV.5), et les cartes 3 à 5 et le schéma des pas ont été refaits au cap plein est.
+
+**Deux points restent ouverts.** Le point de départ exact sur le rempart, « un point précis » (FAQ07-268) : la tour et la Rue du Rempart donnent des résultats qui diffèrent de 25 à 100 m (§ IV.2). Et « J'entends le chant retentir », qui n'a toujours aucune lecture (§ IV.1).
 
 ---
 
