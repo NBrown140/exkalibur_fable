@@ -247,4 +247,38 @@ def royaume():
       (C['e9'],'E9  depuis la croisée, 341 km vers l\'est → Chartres')],m.im.width-850,400,22,780)
     m.scale(100); m.save('carte_e5_royaume_carnac_stonehenge.jpg','E5 — le royaume, et à quoi il sert (énigme 9)')
 
+def traversee():
+    # E11 : l'ultime traversée Saint-Palais -> château Bayard -> tour d'Avalon, avec encart local
+    m=Map(carto,8,42.3,47.6,-3.2,8.2,256)
+    g=G.Inverse(*P['stpalais'],*P['bayard'])
+    m.line([P['valence'],P['urquhart']],C['e1'],5,dash=(16,10))
+    m.line([P['stpalais'],P['avalon']],C['e11'],7)
+    chart=(45.3647,5.7930)
+    m.mark(*P['stpalais'],'Saint-Palais = Montsalvage','black',9,26,-120,16,bold=True)
+    m.mark(*chart,'Grande-Chartreuse (6e C, à 0,4 km de la droite)','#555555',6,20,-200,22)
+    m.mark(*P['avalon'],"château Bayard et tour d'Avalon",'#b8860b',10,26,-150,-62,star=True,bold=True)
+    mid=G.Direct(*P['stpalais'],g['azi1'],g['s12']*0.45)
+    x,y=m.px(mid['lat2'],mid['lon2']); m.text(x-10,y+18,'193,1 km × π = 606,7 km',26,'black',True)
+    # angle de 65° au départ
+    x0,y0=m.px(*P['stpalais']); R=90
+    m.d.line([(x0,y0),(x0,y0-R-40)],fill='#555555',width=3)
+    m.d.arc([x0-R,y0-R,x0+R,y0+R],start=-90,end=-90+65,fill='#b8860b',width=5)
+    m.text(x0+18,y0-R-50,'cap 65° depuis le nord',22,'#b8860b',True)
+    lx,ly=m.px(43.9,-1.0); m.text(lx-300,ly,"lame de l'épée (énigme 1)",20,C['e1'])
+    # encart local : château Bayard -> tour d'Avalon
+    z=Map(ign('GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2','image/png'),15,45.415,45.438,6.003,6.045)
+    gz=G.Inverse(*P['stpalais'],*P['avalon'])
+    a=G.Direct(*P['avalon'],gz['azi2']+180,4000); b=G.Direct(*P['avalon'],gz['azi2'],1500)
+    z.line([(a['lat2'],a['lon2']),(b['lat2'],b['lon2'])],C['e11'],6)
+    z.mark(*P['bayard'],'château Bayard : 606,6 km','black',9,24,14,4,bold=True)
+    z.mark(*P['avalon'],"tour d'Avalon (+1,1 km)",'#b8860b',11,24,16,-36,star=True,bold=True)
+    z.text(14,10,"Encart : l'arrivée",26,'black',True)
+    W=int(m.im.width*0.30); H=int(z.im.height*W/z.im.width)
+    inset=z.im.resize((W,H)); ox,oy=700,40
+    sx,sy=m.px(*P['avalon'])
+    m.d.line([(ox+W,oy+H),(sx,sy)],fill='black',width=3)
+    m.d.rectangle([ox-4,oy-4,ox+W+4,oy+H+4],fill='black'); m.im.paste(inset,(ox,oy))
+    m.legend([(C['e11'],"E11  ultime traversée : Saint-Palais → Avalon"),(C['e1'],"E1  lame de l'épée (contrôle de Saint-Palais)")],30,70,22,620)
+    m.scale(100); m.save('carte_e11_ultime_traversee.jpg',"E11 — l'ultime traversée")
+
 for fn in sys.argv[1:]: globals()[fn]()
