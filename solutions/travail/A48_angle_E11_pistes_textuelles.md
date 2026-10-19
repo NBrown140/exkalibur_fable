@@ -19,3 +19,11 @@ Cap géodésique Saint-Palais → tour d'Avalon = 64,97° ; Château Bayard 64,9
 - Fenêtre ±0,6° (précision du cap exigée) autour de 65° : la probabilité qu'une date donnée y tombe est ≈ 2 % ; avec ~8 dates candidates, ≈ 15 %. Le résultat est donc à peine au-dessus du hasard, malgré un accord à 0,02° pour une convention.
 - Mécanisme séduisant (cohérent avec « lever », « horizon », NRP grégorien, date du narrateur) mais **contredit** par la FAQ 8 : l'angle ne se déduit pas d'un nombre de la bio (« Aucun des deux »), par FAQ06-088 (l'angle ne se trouve pas dans une énigme précédente) et il suppose que le dernier chevalier est Bayard.
 - **Test décisif non fait :** demander à la FAQ si la date du dernier chevalier intervient dans l'angle, ou si l'auteur a utilisé un calculateur d'azimut solaire.
+
+## 4. Balayage de 28 dates (`scripts/a49_dates.py`, demande utilisateur du 19 oct.)
+Dates : 12 batailles et épisodes de Bayard (Fornoue, Garigliano, Agnadello, Brescia, Ravenne, Guinegatte, Marignan 13-15 sept., Mézières, mort), Hastings, Roncevaux, couronnement et mort de Charlemagne, Clermont, Jérusalem 1099, Crucifixion, Camlann (21 mai 537/539), Jeanne d'Arc (Orléans, bûcher), La Hire, Du Guesclin, Pavie. Calendrier julien avant 1582 (lecture correcte) et grégorien proleptique (outil naïf) ; trois conventions d'horizon ; fenêtre 65° ± 0,6°.
+- **Part des jours de l'année dans la fenêtre : 1,6-1,9 %** (6 ou 7 jours sur 365).
+- **Résultats : 2 coups sur 28 dates.** (1) **Bayard, mort le 30/04/1524 (julien) : 64,67-65,54°** ; (2) Jeanne d'Arc 8/05/1429 : 65,45-66,31° seulement en grégorien proleptique, donc calendrier erroné : coïncidence parasite. Attendu par hasard : 28 × 1,7 % ≈ 0,5.
+- Naissance, baptême, Ogier, Lancelot : aucune date connue (légendes) ; naissance de Bayard seulement balayée au 21 mars hypothétique (84°).
+- **Lecture** : sur le balayage, P(≥ 1 coup) ≈ 38 % : non significatif. Mais la date de mort de Bayard est la seule candidate *a priori* (« dernier jour » déjà utilisé pour E12) : p ≈ 1,7 % pour ce seul coup. Aucun autre événement biographique, arthurien ou carolingien ne tombe sur 65°.
+- Verdict : **hypothèse compatible mais non prouvée** ; elle ne fonctionne que pour Bayard et elle exige le calendrier julien.
