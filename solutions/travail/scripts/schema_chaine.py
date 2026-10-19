@@ -9,7 +9,7 @@ nodes={ # name:(x,y,title,sub,color)
  'E3':(580,170,'E3 Ecce homo','Tintagel','#fde0dd'),
  'E2':(960,170,'E2 Terra incognita','Tour de Londres','#fde0dd'),
  'E5':(1340,170,'E5 Lux in tenebris','Carnac–Stonehenge = royaume ; π','#fde0dd'),
- 'E4':(390,380,'E4 Rex Dei gratia','chemin royal (sans suite connue)','#eeeeee'),
+ 'E4':(390,380,'E4 Rex Dei gratia','chemin royal : direction de la garde','#e0ecf4'),
  'E6':(960,380,'E6 Libera nos a malo','4 C = 341 km ; Sainte-Chapelle','#e0ecf4'),
  'E7':(1340,380,'E7 Sub rosa','nouvelle garde → Lorient','#e0ecf4'),
  'E8':(700,590,'E8 Ultima cena','Payns ; Hugues + Lincoln','#e0ecf4'),
@@ -48,7 +48,7 @@ for a,b in edges: arrow(a,b)
 BLUE='#1f5fa8'
 # E6 -> E9 : la distance de 341 km
 path([(960+BW/2-40,380+BH/2),(1340-BW/2+40,590-BH/2)],BLUE)
-label(1110,470,'341 km')
+label(1165,505,'341 km')
 # E5 -> E9 : le royaume, contourne E7 par la droite
 path([(1480,170+BH/2),(1540,250),(1540,520),(1480,590-BH/2)])
 label(1548,300,'royaume',GREY)
@@ -61,13 +61,13 @@ label(1568,780,'Bayard')
 # E5 -> E11 : pi
 path([(1340+BW/2,170),(1940,170),(1940,920-BH/2-60),(1760+BW/2-30,920-BH/2)],BLUE)
 label(1530,140,'π')
-# E1 -> E7 : la garde d'E1 sert de référence (parallèle)
-path([(200,170-BH/2),(200,92),(1150,92),(1150,380),(1340-BW/2,380)],BLUE,dash=True)
-label(520,70,"garde d'E1 = référence de la nouvelle garde (parallèle)")
+# E4 -> E7 : la direction du chemin royal est celle de la nouvelle garde (A54)
+path([(480,380+BH/2),(480,480),(1225,480),(1225,380+BH/2)],BLUE)
+label(560,452,'même direction (cap 74° sur la carte) : la nouvelle garde')
 # E1 -> E11 : la lame contrôle Saint-Palais
 path([(200-BW/2,170),(18,170),(18,1150),(1575,1150),(1575,940),(1760-BW/2,940)],BLUE,dash=True)
 label(40,1124,'lame d\'E1 : passe à 0,2 km de Saint-Palais (contrôle de Montsalvage)')
 for n in nodes: box(n)
 d.text((20,16),"Enchaînement des énigmes (flèche = « est nécessaire pour »)",font=F(28,True),fill='black')
-d.text((20,H-40),"rose : lieux et tracés de base · bleu : constructions dérivées · gris : sans suite connue · jaune : le monument · vert : l'itinéraire local · pointillés : contrôle",font=F(19),fill='#333333')
+d.text((20,H-40),"rose : lieux et tracés de base · bleu : constructions dérivées · jaune : le monument · vert : l'itinéraire local · pointillés : contrôle",font=F(19),fill='#333333')
 im.save('images/schema_00_chaine_enigmes.png'); print('ok')
