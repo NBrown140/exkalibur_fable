@@ -6,7 +6,7 @@
 2. **Comment on y arrive.** Les onze premières énigmes se résolvent en traçant des lignes sur une carte de l'Europe : une épée, une garde, un « royaume », des distances. La dernière ligne, « l'ultime traversée », aboutit à la tour. Deux autres indices, indépendants de ces tracés, désignent le même lieu : saint Hugues d'Avalon (énigme 8) et le chevalier Bayard, né à un kilomètre (énigme 9).
 3. **Le mode d'emploi final.** Depuis le rempart, on repère au matin une clairière à un carrefour de chemins (meilleur candidat : K1, 45.42337 N, 6.04166 E). On suit le ruisseau à gauche jusqu'à une grosse roche mouillée (cascade à 45.42364 N, 6.04402 E). Dix pas au nord, dix pas à l'est : une souche. Huit pas **plein est**. On creuse à 40 cm.
 4. **Point de fouille n° 1 : 45.42371 N, 6.04419 E**, soit 7,5 m au nord et 13,5 m à l'est de la roche avec un pas de 0,75 m.
-5. **Confiance.** Zone de la tour d'Avalon : 60 %. Vallon du Rebouchet : 45 %. Carrefour K1 : environ 14 %. Point de fouille n° 1 : 5 à 10 %. Coffre quelque part sur le parcours des quatre carrefours candidats : environ 20 %. La zone est donc notre meilleure hypothèse, pas une certitude ; le § V.4 explique comment ces chiffres sont obtenus.
+5. **Confiance.** Zone de la tour d'Avalon : 60 %. Vallon du Rebouchet : 45 %. Carrefour K1 : environ 14 %. Point de fouille n° 1 : 5 à 10 %. Coffre quelque part sur le parcours des quatre carrefours candidats : environ 20 %. La zone est donc notre meilleure hypothèse, pas une certitude ; le § V.5 explique comment ces chiffres sont obtenus.
 
 ---
 
@@ -93,7 +93,7 @@ Ce zodiaque sert une deuxième fois, à la toute fin, pour lire « le jour derni
 
 # Partie II — De l'Europe à une tour : les énigmes 1 à 11
 
-Chaque énigme suit le même plan : le signe et l'enluminure ; le texte original ; **Pour situer** (personnages, lieux, références) ; **La clé** (comment on décode) ; **Le résultat** ; **Ce qu'on garde** pour la suite ; **Confiance**. Pour les énigmes 1 à 11, la confiance suppose que les énigmes dont elle dépend sont justes (voir § V.4).
+Chaque énigme suit le même plan : le signe et l'enluminure ; le texte original ; **Pour situer** (personnages, lieux, références) ; **La clé** (comment on décode) ; **Le résultat** ; **Ce qu'on garde** pour la suite ; **Confiance**. Pour les énigmes 1 à 11, la confiance suppose que les énigmes dont elle dépend sont justes (voir § V.5).
 
 ## Énigme 1 — *In principio* : l'épée posée sur l'Europe
 
@@ -806,7 +806,17 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 - L'étoile et l'arc-en-ciel du ciel de l'enluminure 9, hors de la table des planètes.
 - Le rôle de la fissure de la lame et du calice entre les pattes des dragons (« crucial en fin de chasse », selon l'auteur) ; la face cachée de l'épée réelle n'a pas été vue.
 
-## V.4 Comment lire les pourcentages
+## V.4 Liens transversaux à explorer (19 octobre 2026)
+
+Un audit du document a relevé cinq liens entre énigmes que la solution ne fait pas encore. Ils sont notés ici pour ne pas les perdre ; chacun fait l'objet d'une enquête (rapports A54 à A58).
+
+1. **La nouvelle garde (E7) est parallèle au chemin royal (E4).** Sur la carte (projection de Mercator), le chemin royal Tintagel → Westminster est au cap 74,1° et la nouvelle garde Sainte-Chapelle → Rennes → Lorient au cap 73,8° à 74,4° ; la garde de l'épée León → Montségur est à 87,1°, soit 13° d'écart. En cap géodésique, le chemin royal arrive à Westminster à 75,91° et la nouvelle garde part de la Sainte-Chapelle à 75,99° (0,09° d'écart, environ 3 chances sur 1 000 par hasard). La « nouvelle garde » serait les quillons déployés sur le chemin royal par l'énigme 4, reportés à la Sainte-Chapelle, ce qui donnerait une suite à l'énigme 4 (et à Tintagel). Rapport A54.
+2. **« Elle est encore dans son rocher » (E1) et « la grande roche » (E12).** L'énigme 1 se termine sur l'épée « encore dans son rocher » ; l'énigme 12 dit qu'elle « était revenue là où elle n'avait jamais cessé d'être », puis mène à « la grande roche ». Rapport A55.
+3. **« Tombée par trois fois » (E12).** Le texte (transcription du parchemin) dit « Tombée », non « Confiée ». Deux lectures possibles : les trois déploiements de la garde (E1, E4, E7), ou Excalibur rejetée au lac au troisième essai dans la mort d'Arthur. Rapport A56.
+4. **Les 24 chevaliers de Winchester (E5) et les 24 intersections du plateau (E6).** Le plateau porte les 24 lettres du *Pater* sur 24 intersections (« preux contre dieux ») ; la Table de Winchester numérote 24 chevaliers, et l'auteur annonce que c'est « la même Table ronde » dans l'énigme 11. Le 24e, « dernier » chevalier de Winchester, est Mordred, le traître du jour de honte (compatible avec FAQ07-062 selon A30, mais la FAQ 8 exclut un angle tiré de la place à la Table). Rapport A57.
+5. **Les nombres se convertissent en lettres.** L'énigme 5 lit des décimales de π comme des lettres (CARNAC) ; l'énigme 6 lit le 5 et le 10 comme V et X (CLAIRVAUX). La même conversion n'a pas été essayée sur les chiffres 1, 3, 5 et « ? » de l'enluminure 11, ni sur les livres chiffrés (I, II, III, VI, X). Rapport A58.
+
+## V.5 Comment lire les pourcentages
 
 Les pourcentages sont des degrés de conviction, pas des probabilités calculées. Ils ont été recalibrés le 19 octobre 2026 après une relecture critique : les chiffres de la fin de chasse avaient monté d'une campagne à l'autre par réinterprétation, sans fait nouveau décisif.
 
