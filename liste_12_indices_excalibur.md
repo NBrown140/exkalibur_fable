@@ -521,7 +521,7 @@ dix stades romains séparaient les
 troisième et onzième. Le roi avait
 rejoint les fées, et laissé son épée aux portes d'Avalon. L'épée,
 évidemment. L'épée, depuis toujours ! Là était la dernière clé
-de la quête du Graal. Confiée par trois fois, elle était revenue
+de la quête du Graal. Tombée par trois fois, elle était revenue
 là où elle n'avait jamais cessé d'être.
 Tout commence et tout s'achève. J'entends le chant retentir.
 J'ai fait une dernière veille au chemin de rempart, et

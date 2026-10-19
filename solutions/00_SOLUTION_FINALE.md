@@ -245,9 +245,13 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **Le résultat.** Tintagel → Silchester → Westminster : trois points alignés (azimut 72°), sur lesquels la Dame du Lac « déploie les quillons » : la garde de l'épée est redéployée sur ce chemin. L'enluminure 4 montre Westminster sous la neige, l'anneau suspendu à la garde peinte, et le crabe qui numérote l'énigme.
 
-**Ce qu'on garde.** La preuve que la chasse compte en unités romaines : milles ici, pieds en 8, stades en 12.
+**Ce qu'on garde.** D'abord la preuve que la chasse compte en unités romaines : milles ici, pieds en 8, stades en 12. Mais le lieu et le tracé, eux, ne resservent nulle part, ce qui est rare chez cet auteur (« il est très rare que des solutions finales ne soient pas réutilisées », FAQ03-115). Trois réutilisations ont été cherchées et retenues comme confirmations, pas comme dérivations (rapports A49 et A50) :
 
-**Confiance : 85 %.**
+- **La neige date l'aube.** L'énigme 4 et l'énigme 12 sont les deux seules à décrire une aube (« l'aurore… embrassait le royaume… en ce jour béni » ; « l'endroit m'est apparu au matin, illuminé par l'astre glorieux »). L'auteur dit que la neige « a son importance » (FAQ02-330) et que, dans l'énigme 12, l'astre du matin donne la direction depuis le rempart (FAQ06-166, 07-152). Or cette direction dépend de la saison : la neige dit « hiver » (§ IV.3).
+- **Les quillons gardent leur taille.** L'auteur refuse trois fois de dire si la garde déplacée garde sa longueur (« trop tôt », FAQ02-200, 03-026). Elle mesure 606,5 km (León → Montségur), et l'ultime traversée de l'énigme 11 en mesure 606,6 : écart 0,02 % (§ énigme 11).
+- **L'enluminure montre la fin.** Le serpent couronné est enroulé sur « un mix entre un animal et une souche » (FAQ03-358) : une souche à couronne, la « souche-majesté » de l'énigme 12, dans la neige, avec le crabe à son pied ; la porte verte d'où sort le cheval blanc est le départ au matin (« ces deux éléments vous seront utiles », avec la ruine de l'enluminure 12, FAQ07-139).
+
+**Confiance : 85 % pour les lieux ; réutilisation partielle seulement.**
 
 <div class="pb"></div>
 
@@ -513,6 +517,8 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 **Le résultat.** La **tour d'Avalon**, « chemin de rempart » de l'énigme 12. Sur la traversée, on passe à 0,4 km du monastère de la **Grande-Chartreuse**, sixième et dernier C (Cluny, Cîteaux, Clairvaux, Chartreuse ; Hugues d'Avalon y fut moine ; 60 %).
 
+**Une confirmation par l'épée.** La garde de l'énigme 1 (León → Montségur) mesure **606,5 km** ; l'ultime traversée en mesure **606,6** (193,1 × π), soit 0,02 % d'écart. La traversée finale a la longueur de la garde : c'est le sens de « L'épée, évidemment. L'épée, depuis toujours ! » dans l'énigme 12, et la réponse à la question que l'auteur repousse dans l'énigme 4 (les quillons gardent-ils leur taille ?). Ce n'est pas une dérivation, la distance venant de l'énigme 10, mais une confirmation indépendante de × π (rapport A50).
+
 **Ce qui manque : le calcul de l'angle.** La règle qui donne 65° (l'auteur parle d'« un rapporteur » et d'une « bonne idée ») n'a pas été trouvée. Environ 200 000 essais par programme ont échoué : sièges de la Table de Winchester, π, cartes à jouer, vagues de la carte, six C, enluminure 11, azimuts du soleil (rapports A18, A20-A22, A30, A35, A36-A38, A42-A48). L'angle est donc mesuré sur l'arrivée, pas calculé. L'arrivée reste crédible parce que les deux autres chemins (énigmes 8 et 9) mènent au même endroit.
 
 **Pour le spécialiste : les points ouverts de l'énigme 11.**
@@ -557,7 +563,7 @@ Les deux solutions de repli, Winchester → Urquhart (si Montsalvage est Winches
 > troisième et onzième. Le roi avait
 > rejoint les fées, et laissé son épée aux portes d'Avalon. L'épée,
 > évidemment. L'épée, depuis toujours ! Là était la dernière clé
-> de la quête du Graal. Confiée par trois fois, elle était revenue
+> de la quête du Graal. Tombée par trois fois, elle était revenue
 > là où elle n'avait jamais cessé d'être.
 > Tout commence et tout s'achève. J'entends le chant retentir.
 > J'ai fait une dernière veille au chemin de rempart, et
@@ -602,12 +608,28 @@ La tour (45.4291 N, 6.0308 E) a été rebâtie en 1895 par les Chartreux sur la 
 
 ![Les heures de la parabole vues du rempart](images/schema_parabole_heures.png)
 
+**Le relief change les azimuts (rapports A50 et A51).** Les calculs ci-dessus supposent un horizon plat. Or, vu du rempart, le sud-est est barré par la crête du vallon de Rebouchet, à 2,7 km et 1 100 m d'altitude, qui monte à **13 à 15° au-dessus de l'horizon**. Le soleil n'y « apparaît » donc pas à l'azimut théorique mais bien plus au sud, et l'écart dépend fortement de la date (modèle de terrain européen à 25 m, éphéméride) :
+
+| Date | Azimut d'apparition | Heure (UTC) |
+|---|---|---|
+| Équinoxe (21 mars, 23 sept.) | 101° | 06:46 |
+| 13 octobre | 116° | 07:14 |
+| 28 octobre, 14 février | 127° | 07:50 |
+| 1er novembre | 129° | 07:55 |
+| 2 février (Chandeleur) | 132,5° | 08:36 |
+| 17 novembre | 136° | 08:18 |
+| Noël, solstice d'hiver | 147° | 09:17 |
+
+Entre le solstice et l'équinoxe, l'azimut balaie 46°, soit 800 m de déplacement latéral à 1 km : **la date de « l'aube » est le paramètre dominant de la fin d'énigme.** Si la neige de l'énigme 4 fixe la saison, l'aube est d'hiver. Le cœur de l'hiver (Noël, Épiphanie, 145-147°) vise un versant sans ruisseau dont les carrefours sont cachés du rempart : exclu (FAQ05-155). La **fin de l'hiver (début février) ou son début (début novembre)**, à 127-133°, vise le ravin du Rebouchet : le rayon de la Chandeleur suit l'axe du ravin et passe à 31 m de **K1** et à 37 m de **K4**, tous deux visibles du rempart. C'est la seule configuration où « l'astre glorieux magnifiait le ruisseau » se lit littéralement, le soleil se levant dans l'axe du torrent. Un carrefour supplémentaire, K7 (45.41856 N, 6.04873 E), à exactement dix stades du rempart sur ce rayon et sur le ruisseau, a été vérifié au LiDAR HD : il est **caché du rempart de 1,5 à 1,9°** par la croupe boisée entre les deux ravins, et il est écarté (rapport A51, 5 %). Le même LiDAR confirme la **cascade de K4** (14,7 m de chute sur 9 m, haut à 45.41678 N, 6.05047 E) comme la plus grande roche du vallon, sans pouvoir voir de souche sous les résineux.
+
+Cette lecture ne remplace pas celle des heures de la parabole : elle la recoupe. Avec un horizon plat, la tierce de l'équinoxe donne 125,5° ; avec le vrai relief, le lever de début février ou de début novembre donne 127-133°. Les deux désignent le ravin de K1 et K4, et c'est le ruisseau, pas le degré, qui fait la décision.
+
 **Le terrain.** Pour vérifier, nous avons utilisé les données de l'IGN (routes et chemins, ruisseaux, 11 312 bâtiments, relief, photos aériennes) : 598 carrefours testés dans un rayon de 2,6 km, avec un calcul de ce qui est visible depuis le chemin de ronde et une vérification du cadastre (propriétaire de chaque parcelle). Sur l'anneau de 1 068 m, **K1 est le seul carrefour**, et son ravin est le seul ruisseau visible du rempart sur toute sa longueur dans la direction du soleil du matin. Les autres « séries numérotées » possibles (parcelles, bornes, pylônes, ponts) ont toutes été testées à 1 850 m : aucune ne tombe (rapport A29).
 
 | Candidat | Coordonnées | Pour | Contre | Confiance si le vallon est juste |
 |---|---|---|---|---|
 | **K1**, trois sentiers au-dessus du ravin du Rebouchet | **45.42337 N, 6.04166 E** (1 062 m, cap 126,8°) | sur la direction de 9 h et l'anneau des dix stades ; ruisseau visible du rempart ; clairière permanente (tranchée de ligne électrique) | parcelles privées (bois non clos) ; maison à 161 m | **30 %** |
-| **K4**, trois chemins en haut du vallon | 45.41707 N, 6.05150 E (2 100 m) | seul carrefour en forêt communale ; aucun bâtiment à 618 m | 2,1 km ; ravin fait de cascades successives | 25 % |
+| **K4**, trois chemins en haut du vallon | 45.41707 N, 6.05150 E (2 100 m) | seul carrefour en forêt communale ; aucun bâtiment à 618 m ; sur le rayon du lever de début février, comme K1 ; la plus grande roche du vallon (cascade de 14,7 m) est à 270 m en amont de la fourche | 2,1 km ; ravin fait de cascades successives | 25 % |
 | **N1**, deux chemins et un sentier | 45.41630 N, 6.05584 E (2 415 m) | parcelle communale ; ruisseau à 4 m | 2,4 km, 945 m d'altitude | 20 % |
 | **K2**, croisée à quatre branches de la piste | 45.42204 N, 6.04783 E (1 545 m) | quatre branches, comme la croix de pierres de l'enluminure 11 | parcelles privées ; la « roche » repérée était un remblai | 10 % |
 
@@ -631,7 +653,7 @@ L'**enluminure 11**, que l'auteur décrit comme une « carte rudimentaire » aid
 
 ## IV.5 La souche et les huit pas
 
-1. **De la roche, 10 pas au nord puis 10 pas à l'est** : la **souche-majesté**, une grosse souche sur laquelle on peut s'asseoir, visible depuis la cache.
+1. **De la roche, 10 pas au nord puis 10 pas à l'est** : la **souche-majesté**, une grosse souche sur laquelle on peut s'asseoir, visible depuis la cache. L'auteur la dit « appellation très concrète » (FAQ05-008) ; l'enluminure 4 en est probablement le portrait, une souche-animal coiffée d'un serpent couronné, dans la neige, le crabe à son pied (rapport A50, 35 %).
 2. **De la souche, 8 pas « suivant le jour dernier ».** L'auteur dit qu'il n'y a « pas besoin de lever la tête » et qu'« un élément du parchemin » donne ces huit pas. Cet élément est le **zodiaque** de la chasse (§ I.3). Les douze énigmes sont les douze signes ; la dernière est celle des Poissons. Le dernier jour des Poissons est aussi le premier du Bélier (« qui dit dernier jour dit aussi premier jour ») : c'est l'**équinoxe de printemps**, le jour où le soleil se lève **plein est**. Lecture convergente : le dimanche, jour du Soleil, dernier jour de la semaine civile et premier jour de la semaine chrétienne (*Noli me tangere* se passe « le premier jour de la semaine », et l'Évangile de Jean lie *vitam aeternam* au « dernier jour »). Le pommeau de l'épée réelle est gravé des lettres N, E, S, O, comme une boussole ; la rose des vents de la carte numérote les directions de I (nord) à VIII (nord-ouest), et III est l'est.
 3. **Creuser à environ 40 cm.**
 
@@ -670,7 +692,7 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 ## V.1 Solide, fragile, inconnu
 
 - **Solide** : les lieux des énigmes 1 à 6 (85 à 95 %), parce que les décodages produisent des mots exacts (TROIA NOVA, TINTAGEL, STANENGES, CARNAC) et que les distances tombent à moins de 1 %. Le vecteur roche → coffre est fiable à ± 6 m une fois la roche vue.
-- **Fragile** : les maillons 7 à 11. Le calcul 666 → Payns (40 %), le narrateur (65 %), Montsalvage = Saint-Palais (50 %), et surtout l'angle de l'énigme 11, mesuré et non calculé.
+- **Fragile** : les maillons 7 à 11. Le calcul 666 → Payns (40 %), le narrateur (65 %), Montsalvage = Saint-Palais (50 %), et surtout l'angle de l'énigme 11, mesuré et non calculé. Et l'énigme 4, dont les lieux sont sûrs mais dont rien n'est réutilisé de façon nécessaire : la neige, les quillons et l'enluminure n'ont donné que des confirmations (rapports A49, A50).
 - **Inconnu** : la bonne clairière (quatre candidats sur le même versant), la grande roche et la souche, qu'il faut voir sur place.
 
 ## V.2 Ce qui ferait tomber la solution
@@ -678,13 +700,14 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 - **Si Montsalvage n'est pas Saint-Palais.** Winchester est la lecture la plus littérale de l'indice officiel, mais elle ne mène à aucune arrivée cohérente ; Hugues d'Avalon et le texte de l'énigme 12 tiennent sans l'énigme 11.
 - **Si « Avalon » est Avallon (Yonne).** Ses armes sont peintes sur la carte et le rayon de Lancelot y conduit à 1 % près, mais l'énigme 12 n'y trouve ni clairière convenable, ni ruisseau visible, ni terrain public (rapport A41). L'auteur prévient que certains blasons de la carte sont de « pires fausses pistes ».
 - **Si le narrateur n'est pas Bayard.** Dix-huit candidats ont été testés (rapport A32), aucun ne satisfait les contraintes. Un autre narrateur déplacerait le « jour de gloire », mais pas Avalon (chemin 1).
-- **Si la clairière n'est pas K1.** C'est le vrai risque (70 %). Les trois autres candidats sont sur le même versant ; le protocole les couvre en une journée.
+- **Si la clairière n'est pas K1.** C'est le vrai risque (70 %). Les trois autres candidats sont sur le même versant ; le protocole les couvre en une journée. Le seul candidat nouveau de la campagne du 19 octobre, K7, à dix stades du rempart sur le ruisseau, est caché du rempart au LiDAR (rapport A51) et n'entre pas dans le protocole.
 - **Si le cap des huit pas est autre.** Les lectures plausibles tiennent dans 6 m.
 
 ## V.3 Ce que la solution n'explique pas encore
 
 - La règle qui calcule l'angle de 65° de l'énigme 11, l'identité exacte du « dernier chevalier » (Ogier, Lancelot, Perceval, Bayard) et la lecture du symbole « 1F' ».
-- La convention exacte des « troisième et onzième » : l'équinoxe et l'heure de 9 h donnent K1 ; d'autres conventions déplacent le point de 100 à 300 m sur le même versant.
+- La convention exacte des « troisième et onzième » : l'équinoxe et l'heure de 9 h donnent K1 ; d'autres conventions déplacent le point de 100 à 300 m sur le même versant. Et la date de l'aube de l'énigme 12 : avec le vrai relief, elle déplace le rayon de 46° entre solstice et équinoxe ; la neige de l'énigme 4 dit l'hiver, sans dire le jour.
+- Le lieu et le tracé de l'énigme 4 (Westminster, chemin royal), que rien ne réutilise ; le bâtiment d'où sort le cheval blanc, que l'auteur dit « utile » (FAQ07-139), reconnu (Royal Mews de Windsor) mais sans rôle.
 - Le nombre total de maillons d'or (39) et le nombre « compte-les » de l'énigme 10, que l'auteur dit utiles ailleurs.
 - L'étoile et l'arc-en-ciel du ciel de l'enluminure 9, hors de la table des planètes.
 - Le rôle de la fissure de la lame et du calice entre les pattes des dragons (« crucial en fin de chasse », selon l'auteur) ; la face cachée de l'épée réelle n'a pas été vue.
@@ -817,6 +840,6 @@ L'auteur recommande de dresser un « tableau macro » des éléments qui travers
 
 # Annexe B — Méthode et sources
 
-Les énigmes 1 à 11 ont été résolues à partir des textes, des enluminures, de la carte et des FAQ 1 à 7 (transcrites intégralement, 1 959 réponses) et 8 (transcription du live du 4 juin 2026), avec des agents indépendants pour chaque point difficile, puis vérification croisée. La campagne des 16-18 octobre 2026 (rapports A27 à A35) a porté sur les indices que l'auteur déclare utiles et que la solution n'exploitait pas : audit complet des FAQ (A31, 152 éléments), chaînons (A27), ciel et zodiaque (A28), séries numérotées (A29), angle (A30), narrateur et jour de honte (A32), épée et six C (A33), titres, lettrines, têtes casquées et préambule (A34), heures de la parabole (A35). Les rapports A36 à A48 sont des contre-vérifications de l'énigme 11 (résolutions aveugles, Avallon, dates solaires). L'énigme 12 s'appuie sur les données IGN (BD TOPO, RGE ALTI, LiDAR HD brut, orthophotos), un calcul de visibilité, le cadastre, les fichiers fonciers, les forêts ONF, les PLU et les inventaires naturalistes (A10, A11). Le dépôt communautaire guuigs/exkalibur a été consulté pour la FAQ 8 et les photos haute définition ; ses conclusions ont été re-vérifiées. Le dossier voisin exkalibur_astra n'a pas été lu.
+Les énigmes 1 à 11 ont été résolues à partir des textes, des enluminures, de la carte et des FAQ 1 à 7 (transcrites intégralement, 1 959 réponses) et 8 (transcription du live du 4 juin 2026), avec des agents indépendants pour chaque point difficile, puis vérification croisée. La campagne des 16-18 octobre 2026 (rapports A27 à A35) a porté sur les indices que l'auteur déclare utiles et que la solution n'exploitait pas : audit complet des FAQ (A31, 152 éléments), chaînons (A27), ciel et zodiaque (A28), séries numérotées (A29), angle (A30), narrateur et jour de honte (A32), épée et six C (A33), titres, lettrines, têtes casquées et préambule (A34), heures de la parabole (A35). Les rapports A36 à A48 sont des contre-vérifications de l'énigme 11 (résolutions aveugles, Avallon, dates solaires). Les rapports A49 à A51 (19 octobre) traitent de l'énigme 4 : le constat qu'elle ne resservait nulle part (A49), sa réutilisation par la neige, les quillons et l'enluminure, avec le calcul du lever du soleil sur le vrai relief (A50, figures `A50_rayons_lever_soleil.png` et `A50_zoom_rebouchet.png`), et la vérification au LiDAR HD du carrefour K7 (A51). L'énigme 12 s'appuie sur les données IGN (BD TOPO, RGE ALTI, LiDAR HD brut, orthophotos), un calcul de visibilité, le cadastre, les fichiers fonciers, les forêts ONF, les PLU et les inventaires naturalistes (A10, A11). Le dépôt communautaire guuigs/exkalibur a été consulté pour la FAQ 8 et les photos haute définition ; ses conclusions ont été re-vérifiées. Le dossier voisin exkalibur_astra n'a pas été lu.
 
 **Sources des images.** Cartes 1, 2 et E5 : fond OpenStreetMap (ODbL), script `travail/scripts/cartes_explication.py`. Cartes 3 à 5 : IGN géoplateforme (plan, LiDAR HD, orthophotos). Enluminures : photos du parchemin dans `../Photos/`, réduites dans `images/enluminures/` ; textes originaux transcrits dans `../liste_12_indices_excalibur.md` (la photo fait foi pour la calligraphie). Schémas : `travail/scripts/schema_chaine.py`, `travail/scripts/schemas_lecture.py`. PDF : `travail/scripts/md_to_pdf.py 00_SOLUTION_FINALE.md 00_SOLUTION_FINALE.pdf`. Versions précédentes archivées dans `travail/archive/`.
