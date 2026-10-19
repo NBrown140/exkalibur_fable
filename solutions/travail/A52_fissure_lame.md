@@ -4,7 +4,7 @@
 
 Sources : FAQ 1-7 (`faq_1_a_7_transcription.txt`, recherche par mots-clés « fissure », « rayure », « lame », « ligne », « tracé », « roche », « élément », « vous donne ») ; FAQ 8 (transcription du dépôt public guuigs, `faq8_guuigs.txt`, lue autour des mêmes mots) ; photos `Photos/00_parchemin_enluminures_vue_ensemble.jpg` et la photo HD communautaire `rayure_photo_guilhem.jpg` (960 × 1280) avec son tracé vectoriel `rayure_epee_guilhem.svg` ; MNT LiDAR HD 0,5 m de la campagne A51 ; BD TOPO (ruisseaux, chemins, cours d'eau nommés) ; contours Natural Earth 10 m ; profil d'horizon du rempart calculé pour A50. Rapports lus d'abord : A33 (§ 0.4, § 2, § 4.1-4.2), A31 (§ 1.2), et, dans le dépôt guuigs, les essais `O_rayure_match`, `O_rayure_chemins`, `O_rayure_lidar` et `T14_rayure_profil`. Les dossiers `exkalibur/` et `exkalibur_astra/` n'ont pas été ouverts. Aucun fichier n'a été téléchargé : toutes les données étaient déjà sur le disque. Trois recherches web (lecture seule) ont servi à vérifier deux passages de Chrétien de Troyes et de ses continuateurs (§ 4.8).
 
-Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du tracé, Procrustes, témoins), `a52_releve.py` (recalage, mesures, planche), `a52_angles.py` (axes), `a52_lidar.py` (itinéraire d'E12 sur le réseau d'écoulement LiDAR), `a52_bdtopo.py` (reprise d'A33 § 4.1), `a52_carte.py` (côtes et frontières), `a52_horizon.py` (ligne d'horizon), `a52_figure.py` (figure des essais), `a52_coherence.py` (indices de cohérence, § 9), `a52_horizon360.py` et `a52_horizon_coherence.py` (horizon sur 360°, § 9.4), `a52_fleuves_dl.py` et `a52_fleuves.py` (grands fleuves, § 9.5). Images : `A52_fissure_releve.png`, `A52_essais_formes.png`, `A52_coherence.png`, `A52_horizon360.png`, `A52_fleuves.png` ; profil d'horizon `A52_horizon360.json` ; indices par cours d'eau `A52_fleuves_ic.csv`.
+Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du tracé, Procrustes, témoins), `a52_releve.py` (recalage, mesures, planche), `a52_angles.py` (axes), `a52_lidar.py` (itinéraire d'E12 sur le réseau d'écoulement LiDAR), `a52_bdtopo.py` (reprise d'A33 § 4.1), `a52_carte.py` (côtes et frontières), `a52_horizon.py` (ligne d'horizon), `a52_figure.py` (figure des essais), `a52_coherence.py` (indices de cohérence, § 9), `a52_horizon360.py` et `a52_horizon_coherence.py` (horizon sur 360°, § 9.4), `a52_fleuves_dl.py` et `a52_fleuves.py` (grands fleuves, § 9.5), `a52_numerisation.py`, `a52_numerisation_affine.py`, `a52_toile_dl.py`, `a52_toile.py` et `a52_injection.py` (nouvelle numérisation et match précis, § 10). Images : `A52_fissure_releve.png`, `A52_essais_formes.png`, `A52_coherence.png`, `A52_horizon360.png`, `A52_fleuves.png` ; profil d'horizon `A52_horizon360.json` ; indices par cours d'eau `A52_fleuves_ic.csv` ; nouvelle numérisation `A52_fissure_hd.json` (planches `A52_numerisation_controle.png`, `A52_numerisation_zones.png`, `A52_numerisation_boucle.png`) ; match précis `A52_toile.png`, `A52_toile_lieux.csv`.
 
 ---
 
@@ -20,6 +20,7 @@ Scripts (`solutions/travail/scripts/`) : `a52_commun.py` (lecture et recalage du
 4. **Pas de direction non plus.** Les axes de la fissure sont à 5-9° de l'axe de la lame et à 11-16° de la verticale de la page. Aucun cap de la chasse (65°, 90°, 0°, 63,5°, 126,8°, levers de 101° à 147°…) n'en tombe à moins de 4,8°, sauf une coïncidence à 0,3° (le complément de l'axe principal, rapporté à la page, tombe sur l'azimut du soleil de la 11e heure, 259°). Mais avec autant de lectures possibles, un axe tiré au hasard trouve un cap à ± 1° dans 82 % des cas : cette coïncidence ne vaut rien.
 5. **La seule lecture qui tienne est symbolique, et elle vient de Chrétien de Troyes, la source principale de l'auteur** (FAQ01-111). Une épée fêlée sur la face où deux dragons tiennent le Graal évoque l'**épée brisée du Graal**. Chez Chrétien, le Roi Pêcheur, qui pêche en barque sur une rivière, envoie Perceval monter par une gorge qui fend la roche (« *that cuts through the rock* », traduction Kline) vers une maison dans un val, « *between the water and the wood* », où une tour lui apparaît. Il lui donne ensuite l'épée qui se brisera. Chez les continuateurs, Perceval ressoude cette épée, mais **une fêlure reste**, signe qu'il n'a pas encore achevé la quête. La fissure « donnerait » ainsi l'identité de l'épée peinte (l'épée du Graal, côté coupe, à l'opposé du côté « Arthurus Pendragon ») et l'épisode du Roi Pêcheur (rivière, poissons, roche fendue). Cette lecture rejoint deux réponses de l'auteur : l'étang aux deux poissons de l'enluminure 9 est « très important pour cette énigme », et la grande roche, au bout du ruisseau, « vous bloquera vraiment le chemin ». **Confiance 25 %.** Elle ne se démontre pas depuis chez soi et ne donne aucune coordonnée.
 6. **Conclusion : échec documenté pour toute lecture géométrique** (tracé, plan, carte, horizon, cap ; confiance 90 % que la fissure n'est rien de cela), **et une hypothèse symbolique non prouvée** (épée du Graal, 25 % ; eau, 10 % ; autres symboles, < 5 % chacun ; « autre chose que je n'ai pas vu », 35 %). Seule conséquence pratique : sur place, regarder si la grande roche candidate est **fendue** (une brèche où passe l'eau). Ce serait un confirmateur, sans rien changer aux calculs.
+8. **Match précis sur la « toile » de la chasse** (§ 10, nouvelle photo fournie par l'utilisateur, numérisation relue par lui) : parmi les ruisseaux, rivières, côtes et contours de plans d'eau à moins de 8 km des 27 lieux de la solution, aucun accord n'approche la précision d'une copie. Le meilleur (un ruisseau de 263 m à Clermont) s'écarte de 1,29 % de la longueur, contre 0,5 à 1,0 % pour une copie redessinée injectée dans un faux ruisseau ; 95 % des fissures tirées au hasard trouvent sur la même toile un accord au moins aussi précis. Aucun lieu n'atteint l'indice 95 (meilleur : Clermont, 78), et la fourche n'est reproduite par un affluent nulle part plus souvent qu'au hasard.
 7. **Indice de cohérence, cible par cible** (§ 9, ajouté à la demande de l'utilisateur) : sur 17 cibles (le ruisseau du Rebouchet au LiDAR et dans la BD TOPO, les ruisseaux à 5 km, 13 régions de côtes ou de frontières, l'horizon du rempart), la fissure ne ressemble à aucune mieux qu'une ligne tirée au hasard. Indice de 11 à 26 sur 100 pour le Rebouchet, 0 pour l'horizon du lever et 5 pour l'horizon complet sur 360° (§ 9.4), 73 pour l'Isère parmi 152 fleuves et rivières (§ 9.5, aucun à 95), 59 au mieux pour les côtes (Manche et Flandres), alors que 50 est le niveau du hasard et 95 le seuil du remarquable. Les ressemblances brutes paraissent fortes (corrélation des lobes 0,82 à 0,90 partout) parce qu'on cherche dans des dizaines de milliers de fenêtres ; une fissure quelconque obtient les mêmes.
 
 ---
@@ -316,4 +317,55 @@ Lecture :
 ![Grands fleuves](A52_fleuves.png)
 
 **Bilan des § 9.2 à 9.5** : 170 cibles (le Rebouchet, les ruisseaux voisins, 13 régions de côtes et frontières, l'horizon partiel et complet, 152 fleuves et rivières). Aucun indice n'atteint 95, et le meilleur de chaque famille reste dans ce que donnent des lignes tirées au hasard. La conclusion du § 6 tient : la fissure n'est la forme d'aucun élément géographique testé.
+
+---
+
+## 10. Nouvelle numérisation et recherche d'un match précis sur la « toile » de la chasse (19 octobre, soir)
+
+### 10.1 La photo et la numérisation
+
+L'utilisateur a fourni une photo plus nette de la lame (`Photos/epee_lame_fissure_hd.jpg`, 1 500 × 2 000 px, lame large d'environ 330 px, deux fois la photo communautaire). La fissure y a été renumérisée indépendamment du tracé communautaire :
+1. le tracé SVG, recalé sur la photo puis décalé localement (± 30 px) pour corriger la différence de prise de vue, ne sert qu'à délimiter un couloir de recherche (`a52_numerisation.py`) ;
+2. dans ce couloir, le tracé est un chemin de coût minimal **contraint à l'axe du trait peint** : masque du trait (luminosité / fond local < 0,72), coût minimal sur la ligne médiane (`a52_numerisation_affine.py`) ;
+3. trois relectures par l'utilisateur ont fait corriger le haut du tronc (zigzags fins), la fourche (où la fissure longe le bord de la gouttière), la pointe en V du petit triangle au bas du 3e lobe et le côté bas de la boucle, par des points de passage relevés sur des agrandissements × 3 à × 5. La version retenue a été validée par l'utilisateur.
+
+Résultat (`A52_fissure_hd.json`) : tronc 2 142 px, queue 300 px, branche 99 px, boucle 91 px ; 100 % du tracé sur le trait. L'écart avec le tracé communautaire est faible (disparité de Procrustes 0,0019, soit un écart RMS de **0,81 % de la longueur** de la fissure) : c'est le **plancher de mesure**, l'écart entre deux bonnes numérisations de la même fissure. Les § 4 à 9, faits avec le tracé communautaire, ne sont pas remis en cause par cette différence.
+
+![Contrôle de la numérisation](A52_numerisation_controle.png)
+
+### 10.2 La méthode : un match précis parmi des cibles liées
+
+Remarque de l'utilisateur : dans une chasse au trésor, les éléments sont reliés ; on ne cherche pas une ligne « plus ressemblante que le hasard » dans un grand ensemble, mais **un accord précis** avec une cible que la chasse désigne déjà. La méthode a été changée en conséquence (`a52_toile.py`) :
+- **cibles a priori seulement** : les eaux et côtes à moins de 8 km de chacun des 27 lieux de la solution (12 km pour la zone finale) — León, Montségur, Valence, Urquhart, Tour de Londres, Tintagel, Silchester, Windsor, Stonehenge, Carnac, Clermont, Cluny, Cîteaux, Clairvaux, Sainte-Chapelle, Rennes, Lorient, Lincoln, Payns, Camors, Chartres, Eilean Donan, Machrie Moor, Saint-Palais, Grande-Chartreuse, tour d'Avalon, et Avallon (Yonne) en variante. Données téléchargées avec l'accord de l'utilisateur (`a52_toile_dl.py`, 29 Mo) : BD TOPO (tronçons hydrographiques, limite terre-mer, contours des surfaces en eau) pour la France, OpenStreetMap (cours d'eau, trait de côte, contours des plans d'eau) pour le Royaume-Uni et l'Espagne. Au total 15 400 km de lignes et 1,1 million de fenêtres de 300 m à 15 km ;
+- **précision absolue** : écart RMS entre la fissure calée et la fenêtre, en % de la longueur de la fissure, comparé au plancher de 0,81 % ;
+- **cadrage fin** : les 100 meilleures fenêtres de chaque lieu sont recadrées en continu (début et longueur). Sans ce recadrage, une copie exacte cachée dans un faux ruisseau n'était retrouvée qu'à 1,2-2,8 %, le niveau des meilleurs accords réels : la recherche était trop grossière. Avec lui (`a52_injection.py`), une copie exacte est retrouvée à **0,01-0,05 %**, et une copie redessinée avec un tremblé de l'ordre du plancher à **0,5-1,0 %** ;
+- **détail secondaire** : une copie d'un vrai cours d'eau doit reproduire la fourche (un affluent au même endroit). Pour les 5 meilleures fenêtres de chaque lieu, on vérifie si une autre ligne passe à moins de 3 % de la longueur du bout de la branche et de la fourche calés, et on compare au même test en des points tirés au hasard dans le cadre ;
+- **hasard lieu par lieu** : 150 fissures de substitution passent par exactement la même recherche, recadrage compris.
+
+### 10.3 Résultats
+
+| Lieu (énigme) | Meilleur écart | IC | Cible | Fourche reproduite (5 meilleures / hasard) |
+|---|---|---|---|---|
+| Clermont (E6) | **1,29 %** | 78 | ruisseau de 263 m | 0 / 0,0 |
+| Rennes (E7) | 1,34 % | 36 | contour d'un plan d'eau, 945 m | 0 / 0,3 |
+| Cîteaux (E6) | 1,35 % | 59 | contour, 503 m | 1 / 1,0 |
+| Urquhart (E1) | 1,41 % | 21 | cours d'eau, 770 m | 0 / 0,0 |
+| Cluny (E6) | 1,41 % | 31 | ruisseau, 249 m | 0 / 0,0 |
+| Tour de Londres (E2, E4) | 1,42 % | 49 | cours d'eau, 944 m | 1 / 0,2 |
+| Saint-Palais (E11) | 1,42 % | 37 | ruisseau, 354 m | 1 / 1,1 |
+| Tour d'Avalon (E12) | 1,46 % | 21 | ruisseau de 520 m à l'ouest de La Rochette (pas le vallon du Rebouchet) | 0 / 0,2 |
+| … (19 autres lieux) | 1,43 à 1,83 % | 0 à 21 | — | — |
+
+Tableau complet : `A52_toile_lieux.csv`.
+
+- **Aucun accord n'est précis.** Le meilleur de toute la toile s'écarte de 1,29 %, soit 1,6 fois le plancher de mesure et nettement au-dessus d'une copie redessinée (0,5-1,0 %). Aucune fenêtre, dans aucun lieu, ne descend sous 1,15 % (le double du plancher, compté en disparité). Les meilleurs accords restent entre 1,29 et 1,83 % et ne reproduisent pas les zigzags fins : sur la figure, la fissure calée ondule autour de la cible sans la suivre dans le détail.
+- **Les fissures tirées au hasard font mieux** : leur meilleur accord sur la même toile vaut 1,09 % en médiane, et 95 % d'entre elles trouvent un accord au moins aussi précis que la vraie. La forme fine de la fissure (zigzags serrés) est *plus difficile* à retrouver dans la nature qu'une ligne quelconque de même sinuosité.
+- **Indice de cohérence** : aucun lieu n'atteint 95 ; le meilleur, Clermont, est à 78, et un substitut atteint au moins ce maximum sur l'un des 27 lieux dans 82 % des cas.
+- **La fourche** n'est reproduite par un affluent que là où il y a beaucoup de lignes, à peu près au taux du hasard (au total 12 fois sur 135 fenêtres examinées, contre 9,9 attendues au hasard).
+
+![Match précis sur la toile](A52_toile.png)
+
+### 10.4 Conclusion du § 10
+
+Même en ne regardant que les eaux et les côtes que la chasse désigne déjà, et avec une méthode capable de retrouver une copie cachée à 0,5-1 % près, la fissure ne correspond précisément à aucune. Elle ressemble à un ruisseau ou à une côte au premier coup d'œil, parce qu'elle en a la sinuosité, mais pas au tracé de l'un d'eux en particulier. La conclusion du § 6 tient, avec une confiance portée à 95 % : la fissure n'est pas la carte d'un lieu de la chasse. Restent hors de portée de ce test : un lieu de la chasse non listé ici, une cible à plus de 8 km d'un lieu, ou une représentation très libre (déformée, schématisée) d'un cours d'eau, qu'aucune comparaison de forme ne peut établir.
 
