@@ -26,6 +26,8 @@ Confiance globale : **92 %** (Londres / Tour de Londres). LAC : **60 %**.
 
 Enluminure 2 (confirmée) : la tour blanche à quatre tourelles avec l'écu aux trois lions, la statue sur le chemin de ronde (FAQ02-139), le taureau, les neuf hommes en armes.
 
+La statue, sans bras, est la **Vénus de Milo** (nom donné en FAQ02-187, non contredit ; « cahier des charges »). Vénus est la mère d'Énée : elle illustre « fille d'Énée » et la lignée Énée → Brutus → Troia Nova (et Énée → Iule → César → Auguste). Elle confirme E2 sans rien y ajouter : « pas grande importance » (FAQ02-139), aucun lien avec le rempart d'E12 (FAQ07-183) ni avec la sphère rouge (FAQ07-205). Le « casse du siècle à la Fantômette » (FAQ05-040) est probablement une plaisanterie sur le vol des joyaux du Louvre (octobre 2025), musée de la Vénus de Milo.
+
 ## LAC
 
 - « C'est LAC qui dit “trouve mon tout” » (FAQ01-006), LAC énonce toute la charade et « ce n'est pas vraiment LAC qui parle, c'est le LAC qu'on fait parler » (FAQ02-055) ; « peut être des initiales, un nom propre, du latin » (FAQ01-096) ; n'est pas le narrateur, n'est pas contemporain du narrateur (FAQ04-183) ; LAC « agit un peu comme un prophète » (FAQ07-074) ; pas crucial (FAQ07-207).
