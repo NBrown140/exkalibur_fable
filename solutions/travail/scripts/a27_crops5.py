@@ -1,7 +1,7 @@
 """A27 — vérifications : coin haut droit (q0 + photo), dame du lac, couronne x10, Vierge (q2)."""
 from PIL import Image, ImageEnhance, ImageFilter
 ROOT = "/Users/nbrown/code/personnal/exkalibur_fable"
-P = ROOT + "/Photos/"
+P = ROOT + "/Photos/non_recadrees/"  # photos complètes : les coordonnées ci-dessous sont en pixels de ces photos
 COM = "/private/tmp/claude-501/-Users-nbrown-code-personnal-exkalibur-fable/53ff3800-7e62-4489-a628-6ea999160d18/scratchpad/community/exkalibur/images_travail/"
 OUT = ROOT + "/solutions/travail/crops_A27/"
 E1=P+"enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg"; E2=P+"enluminure_02_r1_droite_neuf_chevaliers_tour.jpg"

@@ -2,7 +2,7 @@
 Usage : uv run --with pillow --with numpy python -I a27_annotate.py  ->  solutions/travail/A27_chainons.png"""
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
 ROOT = "/Users/nbrown/code/personnal/exkalibur_fable"
-P = ROOT + "/Photos/"
+P = ROOT + "/Photos/non_recadrees/"  # photos complètes : les coordonnées ci-dessous sont en pixels de ces photos
 COM = "/private/tmp/claude-501/-Users-nbrown-code-personnal-exkalibur-fable/53ff3800-7e62-4489-a628-6ea999160d18/scratchpad/community/exkalibur/images_travail/"
 E = {1:"enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg",2:"enluminure_02_r1_droite_neuf_chevaliers_tour.jpg",
 3:"enluminure_03_r2_gauche_biche_pont_grille.jpg",4:"enluminure_04_r2_droite_serpent_couronne_saint.jpg",

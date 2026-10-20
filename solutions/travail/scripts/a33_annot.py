@@ -7,10 +7,10 @@ try: F=ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc",22); Fb=ImageFon
 except: F=Fb=None
 def fit(im,w,h):
     r=min(w/im.width,h/im.height); return im.resize((int(im.width*r),int(im.height*r)),Image.LANCZOS)
-e1=Image.open(P+'enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg')
-e3=Image.open(P+'enluminure_03_r2_gauche_biche_pont_grille.jpg')
-e4=Image.open(P+'enluminure_04_r2_droite_serpent_couronne_saint.jpg')
-e12=Image.open(P+'enluminure_12_r6_droite_tour_yeux_tombe_saint.jpg')
+e1=Image.open(P+'non_recadrees/enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg')
+e3=Image.open(P+'non_recadrees/enluminure_03_r2_gauche_biche_pont_grille.jpg')
+e4=Image.open(P+'non_recadrees/enluminure_04_r2_droite_serpent_couronne_saint.jpg')
+e12=Image.open(P+'non_recadrees/enluminure_12_r6_droite_tour_yeux_tombe_saint.jpg')
 q1=Image.open(D+'planche_q1.jpg'); gu=Image.open(D+'rayure_photo_guilhem.jpg'); svg=Image.open(D+'rayure_svg_render.png').convert('RGB')
 reel=Image.open(P+'epee_reelle_puydufou_grand_plan.jpg')
 panels=[

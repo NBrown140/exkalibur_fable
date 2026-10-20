@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 from a53_plateau import RELEVE, ORDRES, PATER, ILLUSTRES
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', '..')
-SRC = os.path.join(ROOT, 'Photos', 'enluminure_07_r4_gauche_moulin_harold_1066.jpg')
+SRC = os.path.join(ROOT, 'Photos', 'non_recadrees', 'enluminure_07_r4_gauche_moulin_harold_1066.jpg')
 OUT = os.path.join(ROOT, 'solutions', 'travail', 'A53_plateau_releve.png')
 
 # Centre de chaque intersection en pixels de la photo originale (2560 x 1920), relevés au zoom.

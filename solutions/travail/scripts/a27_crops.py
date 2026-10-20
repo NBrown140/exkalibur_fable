@@ -5,7 +5,7 @@ from PIL import Image
 import os
 
 ROOT = "/Users/nbrown/code/personnal/exkalibur_fable"
-P = ROOT + "/Photos/"
+P = ROOT + "/Photos/non_recadrees/"  # photos complètes : les coordonnées ci-dessous sont en pixels de ces photos
 COM = "/private/tmp/claude-501/-Users-nbrown-code-personnal-exkalibur-fable/53ff3800-7e62-4489-a628-6ea999160d18/scratchpad/community/exkalibur/images_travail/"
 OUT = ROOT + "/solutions/travail/crops_A27/"
 os.makedirs(OUT, exist_ok=True)

@@ -5,7 +5,8 @@ m=re.search(r'^# (.+)$',md,re.M); title=m.group(1).strip() if m else src.stem
 html=markdown.markdown(md,extensions=['tables','fenced_code'])
 base=src.parent.as_uri()+'/'
 css="""
-@page { size: A4; margin: 16mm 14mm; }
+@page { size: A4; margin: 16mm 14mm 18mm; @bottom-center { content: counter(page) " / " counter(pages); font-family: Helvetica, Arial, sans-serif; font-size: 8.5pt; color: #777; } }
+@page :first { @bottom-center { content: none; } }
 body { font-family: Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.38; color:#111; }
 h1 { font-size: 22pt; margin-top:0; } h2 { font-size: 16pt; margin-top: 26pt; border-bottom: 2px solid #b8860b; padding-bottom:3pt; page-break-after: avoid; }
 h3 { font-size: 12.5pt; margin-top: 16pt; page-break-after: avoid; }
@@ -17,12 +18,16 @@ em { color:#444; } blockquote { border-left: 3px solid #b8860b; margin: 8pt 0; p
 code { font-family: Menlo, monospace; font-size: 9pt; background:#f3f3f3; padding: 0 2pt; }
 hr { border:0; border-top:1px solid #ccc; margin: 14pt 0; }
 .pb { break-before: page; page-break-before: always; height: 0; }
-img[alt^="Enluminure"] { max-height: 118mm; }
-img[alt="Enluminure 9"] { max-height: 90mm; }
+img[alt^="Enluminure"] { max-height: 125mm; }
 img[alt^="Clochers"] { max-height: 55mm; }
-img[alt="Enluminure 7"] { max-height: 100mm; }
 img[alt^="Le plateau"] { max-height: 86mm; }
 img[alt="Les 4 C"] { max-height: 136mm; }
+img[alt^="Le frontispice"] { max-height: 48mm; }
+img[alt^="L'épée posée"] { max-height: 150mm; }
+img[alt^="Les deux créatures"] { max-height: 60mm; }
+img[alt="Carte détail"] { max-height: 120mm; }
+img[alt^="Les heures de la parabole"] { max-height: 88mm; }
+img[alt^="L'aube vue"] { max-height: 100mm; }
 img[alt^="Le préambule"] { max-height: 110mm; }
 h3 + p, h3 + ul { page-break-before: avoid; }
 """

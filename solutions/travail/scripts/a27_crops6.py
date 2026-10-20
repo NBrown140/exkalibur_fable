@@ -1,7 +1,7 @@
 """A27 — couronne (chaîne) en deux moitiés x10, biche élargie, cheval gauche."""
 from PIL import Image, ImageEnhance, ImageFilter
 ROOT = "/Users/nbrown/code/personnal/exkalibur_fable"
-P = ROOT + "/Photos/"
+P = ROOT + "/Photos/non_recadrees/"  # photos complètes : les coordonnées ci-dessous sont en pixels de ces photos
 OUT = ROOT + "/solutions/travail/crops_A27/"
 E1=P+"enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg"
 E3=P+"enluminure_03_r2_gauche_biche_pont_grille.jpg"

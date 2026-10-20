@@ -234,6 +234,22 @@ def schema():
     d.text((20,16),"De la grande roche au coffre (E12), pas de 0,75 m (doubler si pas romain de 1,48 m)",font=F(22,True),fill='black')
     im.save(OUT+'schema_06_pas_roche_souche_coffre.png'); print('schema ok')
 
+def epee():
+    # E1 : l'épée posée sur l'Europe
+    m=Map(carto,6,38.6,59.3,-12.0,13.0,256)
+    m.line([P['leon'],P['montsegur']],C['e1'],9)
+    m.line([P['valence'],P['urquhart']],C['e1'],7)
+    x,y=m.px(*P['valence']); m.d.ellipse([x-16,y-16,x+16,y+16],fill=C['e1'],outline='white',width=3)
+    m.mark(*P['leon'],'León','black',8,26,-70,14,bold=True)
+    m.mark(*P['montsegur'],'Montségur','black',8,26,14,-36,bold=True)
+    m.mark(*P['rlc'],'Rennes-le-Château','#555555',5,20,12,4)
+    m.text(x+24,y-14,'Valence (pommeau)',26,'black',True)
+    m.mark(*P['urquhart'],'Urquhart, Loch Ness (pointe)','black',8,26,16,-14,bold=True)
+    m.mark(*P['croisement'],'','#c0392b',10)
+    cx,cy=m.px(*P['croisement']); m.text(cx-40,cy+26,'« tombeau de Pyrène »',22,'#c0392b',True)
+    gx,gy=m.px(42.75,-4.6); m.text(gx-20,gy-52,'GARDE',30,C['e1'],True)
+    lx,ly=m.px(48.6,-2.7); m.text(lx+22,ly,'LAME',30,C['e1'],True)
+    m.scale(200); m.save('carte_e1_epee.jpg',"E1 — l'épée posée sur l'Europe")
 def royaume():
     # E5 : le royaume Carnac -> Stonehenge, et son usage en E9 (croisée avec la garde d'E7, puis 341 km vers l'est)
     m=Map(carto,8,46.9,51.8,-5.6,2.9,256)

@@ -4,7 +4,7 @@ import glob, os
 ROOT = "/Users/nbrown/code/personnal/exkalibur_fable"
 OUT = ROOT + "/solutions/travail/crops_A27/tiles/"
 os.makedirs(OUT, exist_ok=True)
-for f in sorted(glob.glob(ROOT + "/Photos/enluminure_??_r*.jpg")):
+for f in sorted(glob.glob(ROOT + "/Photos/non_recadrees/enluminure_??_r*.jpg")):
     n = os.path.basename(f)[11:13]
     im = Image.open(f)
     W, H = im.size

@@ -5,8 +5,8 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 TRAVAIL = os.path.dirname(HERE)
 # photo lue dans le dépôt principal (lecture seule) ; repli sur la copie du worktree
-CANDS = [os.path.join(TRAVAIL, '..', '..', 'Photos', 'enluminure_07_r4_gauche_moulin_harold_1066.jpg'),
-         '/Users/nbrown/code/personnal/exkalibur_fable/Photos/enluminure_07_r4_gauche_moulin_harold_1066.jpg']
+CANDS = [os.path.join(TRAVAIL, '..', '..', 'Photos', 'non_recadrees', 'enluminure_07_r4_gauche_moulin_harold_1066.jpg'),
+         '/Users/nbrown/code/personnal/exkalibur_fable/Photos/non_recadrees/enluminure_07_r4_gauche_moulin_harold_1066.jpg']
 SRC = next(p for p in CANDS if os.path.exists(p))
 OUT = os.path.join(TRAVAIL, 'A62_plateau_partie.png')
 
