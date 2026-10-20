@@ -6,7 +6,7 @@
 2. **Comment on y arrive.** Les onze premières énigmes se résolvent en traçant des lignes sur une carte de l'Europe : une épée, une garde, un « royaume », des distances. La dernière ligne, « l'ultime traversée », aboutit à la tour. Deux autres indices, indépendants de ces tracés, désignent le même lieu : saint Hugues d'Avalon (énigme 8) et le chevalier Bayard, né à un kilomètre (énigme 9).
 3. **Le mode d'emploi final.** Depuis le rempart, on repère au matin une clairière à un carrefour de chemins (meilleur candidat : K1, 45.42337 N, 6.04166 E). On suit le ruisseau à gauche jusqu'à une grosse roche mouillée qui barre le passage (deux candidates : le ressaut en aval, à 45.42496 N, 6.04075 E, ou la cascade en amont, à 45.42364 N, 6.04402 E). Dix pas au nord, dix pas à l'est : une souche. Huit pas **plein est**. On creuse à 40 cm, sans détecteur de métaux : le coffre n'est pas détectable.
 4. **Point de fouille n° 1 : 45.42371 N, 6.04419 E**, soit 7,5 m au nord et 13,5 m à l'est de la roche avec un pas de 0,75 m.
-5. **Confiance.** Zone de la tour d'Avalon : 60 %. Vallon du Rebouchet : 45 %. Carrefour K1 : environ 14 %. Point de fouille n° 1 : 5 à 10 %. Coffre quelque part sur le parcours des quatre carrefours candidats : environ 20 %. La zone est donc notre meilleure hypothèse, pas une certitude ; le § V.3 explique comment ces chiffres sont obtenus.
+5. **Confiance.** Zone de la tour d'Avalon : 75 %. Vallon du Rebouchet : 60 %. Carrefour K1 : environ 27 %. Point de fouille n° 1 : 10 à 15 %. Coffre quelque part sur le parcours des quatre carrefours candidats : environ 25 %. La zone est donc notre meilleure hypothèse, pas une certitude ; le § V.3 explique comment ces chiffres sont obtenus.
 
 ---
 
@@ -408,11 +408,13 @@ L'ordre sans aller-retour suit le sud vers le nord et la chronologie : **Clermon
 - **La bannière donne le château.** FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan** : « le château de la gardienne de lumière ».
 - **Les lettres donnent les cercles.** **ROMAMOR** (« Rome et Amour, nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple en français) + **IEH** (les trois premières lettres d'*Iehova*) : ces onze lettres forment l'anagramme exacte de **MACHRIE MOOR**, la seule de ce type parmi 93 554 noms de lieux britanniques et irlandais.
 
-**Le résultat.** Les cercles de Machrie Moor « entourent le roi » sur « l'île au sud ». Eilean Donan → Machrie Moor : **193,1 km**, la « même distance » de l'énigme 11 ; multipliée par π, elle tombe sur le château Bayard à 0,02 % près. La numérotation officielle des cercles (1 à 5, puis 11) sert à lire les chiffres de l'enluminure 11.
+**Le résultat.** Les cercles de Machrie Moor « entourent le roi » sur « l'île au sud ». Eilean Donan → Machrie Moor : **193,1 km**, la « même distance » de l'énigme 11 ; multipliée par π, elle tombe sur le château Bayard à 0,02 % près.
 
-**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse, et le texte latin de la Règle donne M (Meaux) au lieu de C, avec lequel rien ne fonctionne (environ 20 %). Détail : dossier `10_omnia_vincit_amor.md`.
+**Le « compte-les ».** L'auteur annonce deux résultats différents : compter, puis mesurer (FAQ07-147). Le compte est « un résultat intermédiaire » qui « va vous servir plus tard » (FAQ07-064, 07-151), « autrement » que la distance (FAQ 8). Ce sont les pierres des six cercles de Machrie Moor, données par les notices en ligne (« vous trouverez toutes les informations dans vos recherches en ligne », FAQ05-021) : **11** (cercle 1), **8** (cercle 2), **9** (cercle 3), **4** (cercle 4), **23** (cercle 5, le siège de Fingal, 8 + 15) et **10** (cercle 11). Leur total, **65**, donne l'angle de l'énigme 11, à travers la carte de Machrie Moor peinte sur l'enluminure 11 (rapport A65).
 
-**Confiance : 80 %.**
+**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse, et le texte latin de la Règle donne M (Meaux) au lieu de C, avec lequel rien ne fonctionne (environ 20 %). Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65. Détail : dossier `10_omnia_vincit_amor.md`.
+
+**Confiance : 80 % ; usage du « compte-les » 60 %.**
 
 <div class="pb"></div>
 
@@ -440,7 +442,13 @@ L'ordre sans aller-retour suit le sud vers le nord et la chronologie : **Clermon
 ![Le frontispice : cheval noir, écu rouge, lion](images/frontispice_navarre.jpg)
 
 - **« 1F fois très parfaitement » veut dire « π fois ».** Le symbole se lit en numération grecque, ιϜʹ = 16, et la 16e lettre de l'alphabet grec est π, rappel de la table « parfaitement ronde, à la décimale près » de l'énigme 5. 193,1 km × π = **606,7 km**.
-- **L'angle du dernier chevalier.** Depuis Saint-Palais, le château Bayard, maison natale du narrateur, est à 606,6 km au cap 65° ; la droite, prolongée de 1,1 km, atteint la tour d'Avalon. Selon l'auteur, le lieu du dernier chevalier sert à « confirmer la méthode de décryptage de l'angle » ; le dernier chevalier lui-même est « un mythe » (FAQ07-222), sans doute Ogier le Danois, emmené à Avalon par la fée Morgane.
+- **L'angle se lit sur l'enluminure 11.** L'enluminure contient plusieurs cryptos distincts (FAQ07-190, 07-035) : la croix de pierres aux quatre R, quatre pierres à enseignes de cartes (♥ D, ♣ C, ♦, ♠) et quatre pierres chiffrées (3, 5, 1, ?), ces deux dernières séries étant « deux cryptos différentes » (FAQ 8). La croix découpe l'image en quatre quadrants, chacun avec une enseigne et un chiffre (FAQ07-127). L'auteur décrit le mécanisme : une aide pour « confirmer que vous êtes dans la bonne zone de l'angle », puis « repréciser au sein de cette zone quel est le bon rayon » (FAQ07-086).
+  - *La zone* : le quadrant nord-est, 0° à 90°, où se trouvent ♣ C et le « ? ». Le « ? » vaut 11, et le 11 de trèfle est le valet, ou chevalier, de trèfle : Lancelot, qui siège dans le quart nord-est de la Table de Winchester. « N'oubliez pas l'épée » (FAQ05-101) : le pommeau de l'épée réelle porte la rose N, E, S, O, et son octogone place une arête entre le nord-est et l'est vers 64 à 67°.
+  - *Le rayon* : les chiffres 1, 3, 5 et « ? » sont les numéros de quatre cercles de Machrie Moor, disposés comme sur le plan du site (« carte rudimentaire », FAQ 8). Ils sont « à corriger, à compléter, à agréger » (FAQ06-150) : on remplace chaque numéro par le nombre de pierres du cercle (11, 9, 23, 10), on complète avec les deux cercles centraux absents du dessin (8 et 4), et l'on additionne : 11 + 8 + 9 + 4 + 23 + 10 = **65°**. L'auteur dit que les quatre chiffres « ne se suffisent pas à eux-mêmes » et laisse « compter par vous-même » (FAQ06-100, 07-294).
+
+![Enluminure 11 : les quatre quadrants, la zone et le rayon de l'angle](images/a65_enluminure11_quadrants.png)
+
+- **Le dernier chevalier confirme l'angle.** Depuis Saint-Palais, au cap 65°, la droite passe à 606,6 km du départ (azimut 64,995°, écart 0,02 % avec 193,1 × π) au **château Bayard**, maison natale du narrateur, puis atteint 1,1 km plus loin la tour d'Avalon. L'auteur précise l'ordre des choses : on arrive « au lieu qui a été découvert grâce au dernier chevalier », et le dernier chevalier, « par son emplacement », est bien « un confirmateur de la méthode de décryptage de l'angle » (FAQ 8). L'angle est donc décrypté d'abord, et Bayard le confirme ensuite. Le dernier chevalier lui-même est « un mythe » (FAQ07-222), sans doute Ogier le Danois, valet de pique, emmené à Avalon par la fée Morgane.
 
 ![L'ultime traversée](images/carte_e11_ultime_traversee.jpg)
 
@@ -450,14 +458,14 @@ L'ordre sans aller-retour suit le sud vers le nord et la chronologie : **Clermon
 
 **Limites.**
 
-- **L'angle n'est pas calculé.** La règle qui donne 65° (l'auteur parle d'« un rapporteur ») n'a pas été trouvée, malgré environ 212 500 essais par programme. L'angle est mesuré sur l'arrivée : l'écart de 0,02 % ne prouve que la distance. L'arrivée reste crédible parce que les énigmes 8 et 9 mènent au même endroit.
+- **Le comptage de l'angle dépend des conventions.** Selon qu'on compte les pierres d'origine, les pierres debout ou les seuls cercles peints, on obtient neuf sommes naturelles (20 à 65) ; l'une d'elles tombe sur 65 par hasard dans 13 à 15 % des cas. Ce qui rend la lecture probante, c'est qu'elle explique à la fois le « compte-les », les quatre chiffres qui « ne se suffisent pas », et les trois verbes « corriger, compléter, agréger » (rapport A65).
 - **« À dextre » ne colle pas.** Sur le frontispice, l'écu est à la gauche propre du cheval (à senestre) ; seule la lecture « à droite sur l'image » fonctionne. Trois résolutions menées sans connaître l'arrivée ont lu Montsalvage comme **Winchester**, dont l'écu est vraiment à la dextre du cheval blanc de l'enluminure 10, mais depuis Winchester aucun multiplicateur ne mène à un rempart crédible. Saint-Palais vient du dépôt communautaire guuigs.
 - **ιϜʹ = π** a été trouvé après coup ; une coïncidence de ce genre arrive environ 4 fois sur 100.
 - **Pistes écartées** : le lever du soleil du 30 avril 1524 à Saint-Palais (65° à 0,5° près, mais contraire à la FAQ 8) ; Avallon (Yonne), visé par le siège de Lancelot à la Table ronde, mais sans terrain compatible avec l'énigme 12 (rapport A41).
 
-Détail : dossier `11_consummatum_est.md`, rapports A16, A36 à A48 et A58.
+Détail : dossier `11_consummatum_est.md`, rapports A16, A36 à A48, A58 et A65.
 
-**Confiance : Saint-Palais 50 %, π 80 %, arrivée à Avalon par cette énigme 50 % ; calcul de l'angle < 10 %.**
+**Confiance : Saint-Palais 50 %, π 80 %, angle de 65° 55 % ; arrivée à Avalon par cette énigme 75 %.**
 
 <div class="pb"></div>
 
@@ -469,11 +477,11 @@ Aucune énigme seule ne prouve la tour d'Avalon. Ce qui la rend crédible, c'est
 
 1. **Par un nom (énigme 8).** Hugues (de Payns) + Lincoln = saint Hugues d'Avalon, né dans ce donjon. Ne dépend ni du calcul 666 ni de l'énigme 11.
 2. **Par l'histoire (énigmes 9 et 12).** Le jour de honte est la trahison ; le roi trahi « rejoint les fées » à Avalon et « laisse son épée aux portes d'Avalon » (texte de l'énigme 12) ; le narrateur Bayard est né à 1,15 km. L'auteur dit que ce raccourci « évite d'autres étapes plus longues ».
-3. **Par la géométrie (énigme 11).** Saint-Palais, 193,1 km × π, cap 65° : le château Bayard à la bonne distance à 0,02 % près (606,6 km pour 606,7), mais à 270 m de la droite, puis la tour 1,1 km plus loin le long de cette droite. Le 0,02 % mesure la distance, pas l'angle, choisi pour toucher Bayard.
+3. **Par la géométrie (énigme 11).** Saint-Palais, 193,1 km × π, cap 65° : le château Bayard à la bonne distance à 0,02 % près (606,6 km pour 606,7), puis la tour 1,1 km plus loin le long de cette droite. L'angle est décrypté sur l'enluminure 11 (pierres de Machrie Moor), et le château Bayard le confirme.
 
 D'autres indices vont dans le même sens. Le nom même : Avalon vient d'un mot celte qui signifie « la pommeraie », comme l'île des pommes de la légende ; le préambule du parchemin invite à « croquer la pomme au bord de l'eau », et l'enluminure 9 montre un arbre aux pommes d'or. L'enceinte de 1266 avait réellement deux portes, Rachestia et Dreytaz (Jagodzinski, 2016) : « les portes d'Avalon » existent à la lettre. Ogier, emmené à Avalon par Morgane, est un candidat au « dernier chevalier ». « Dieu sut se montrer favorable », première phrase de l'énigme 12, est selon l'auteur un « confirmateur crucial » de la zone, laissé exprès en français dans la version anglaise (FAQ07-088). L'auteur ajoute qu'il n'est « pas obligatoire » d'avoir trouvé Montsalvage pour trouver le coffre (FAQ 8), ce qui laisse leur poids aux chemins 1 et 2 si l'énigme 11 est fausse. Enfin, il a dit en juin 2026 que plus de vingt joueurs avaient trouvé « le rempart » et que les trois équipes de tête avaient, « dans au moins une de leurs résolutions », un point à moins de 150 m du coffre, sans que personne ait le « pile-poil ».
 
-**Les limites.** Ces trois chemins sont moins indépendants qu'ils n'en ont l'air. « Aux portes d'Avalon » est une formule qu'on attendrait dans n'importe quel récit arthurien, qu'un lieu nommé Avalon existe ou non. Le chemin 2 dépend de l'identification du narrateur (65 %). « Hugues + Lincoln » est une concaténation trouvée après coup. L'angle du chemin 3 est mesuré sur l'arrivée. Le rapport A17 estimait la chaîne des énigmes 8 à 11, prise maillon par maillon, à environ 15 %. Et rien ne dit que le rempart des vingt joueurs est le nôtre. C'est pourquoi nous donnons la zone à 60 %, pas davantage.
+**Les limites.** Ces trois chemins sont moins indépendants qu'ils n'en ont l'air. « Aux portes d'Avalon » est une formule qu'on attendrait dans n'importe quel récit arthurien, qu'un lieu nommé Avalon existe ou non. Le chemin 2 dépend de l'identification du narrateur (65 %). « Hugues + Lincoln » est une concaténation trouvée après coup. L'angle du chemin 3 repose sur un comptage de pierres qui tomberait sur 65 par hasard dans 13 à 15 % des cas. Et rien ne dit que le rempart des vingt joueurs est le nôtre. C'est pourquoi nous donnons la zone à 75 %, pas davantage.
 
 Les deux solutions de repli, Winchester → Urquhart (si Montsalvage est Winchester) et Avallon dans l'Yonne (par homonymie), ne bénéficient d'aucune de ces convergences.
 
@@ -511,8 +519,8 @@ L'énigme continue le zoom : une suite de repères emboîtés, chacun environ di
 
 | Étape | Repère | Distance au repère précédent | Comment on le trouve | État |
 |---|---|---|---|---|
-| 1 | Le chemin de rempart | — | arrivée de l'énigme 11 : la tour d'Avalon | 60 % |
-| 2 | La clairière, « à la jonction des chemins » | ~ 1 km | vue du rempart au matin ; les « troisième et onzième » | K1 : 30 % si le vallon est juste |
+| 1 | Le chemin de rempart | — | arrivée de l'énigme 11 : la tour d'Avalon | 75 % |
+| 2 | La clairière, « à la jonction des chemins » | ~ 1 km | vue du rempart au matin ; les « troisième et onzième » | K1 : 45 % si le vallon est juste |
 | 3 | La grande roche | ~ 100-200 m | à gauche en suivant le ruisseau | repérée au LiDAR, pas vue |
 | 4 | La souche-majesté | ~ 10 m | 10 pas au nord, 10 pas à l'est de la roche | pas vue |
 | 5 | Le coffre | ~ 6 m | 8 pas « suivant le jour dernier » depuis la souche (plein est retenu) | ± 6 m une fois la roche vue (pas de 0,75 m ; le double avec un pas romain) |
@@ -537,6 +545,10 @@ La tour (45.4291 N, 6.0308 E) a été rebâtie en 1895 par les Chartreux sur la 
 
 ![Les heures de la parabole vues du rempart](images/schema_parabole_heures.png)
 
+**Le triangle d'Avalon.** Les dix stades se retrouvent aussi entre le château Bayard, le lieu du narrateur, et K1. Le carrefour K1 (45.42337 N, 6.04166 E) est **plein est** du château Bayard (45.42341 N, 6.01857 E), à la même latitude à 4 m près : azimut 90,13°, distance 1 802 m. Le ruisseau face à K1 (45.42380 N, 6.04230 E), où l'on rejoint les eaux enchantées, est à 1 852,5 m au cap 88,65°, soit **dix stades romains** (1 850 m) à 0,13 % près. Sur les 1 367 jonctions de chemins de la zone (rayon de 3,4 km autour de la tour), K1 est la seule à moins de 3 % de 1 850 m et de 3° du plein est du château Bayard (rapport A65).
+
+![Le triangle d'Avalon : tour, château Bayard et K1](images/a65_triangle_avalon.png)
+
 **L'aube recoupe la direction.** Vu du rempart, le sud-est est barré par une crête à 13-15° au-dessus de l'horizon : le soleil y « apparaît » bien plus au sud que sur un horizon plat, et sa direction dépend surtout de la date (rapport A50). Seules les aubes de début novembre à mi-février, à 127-133°, visent le ravin du Rebouchet ; c'est la seule configuration où « l'astre glorieux magnifiait le ruisseau » se lit à la lettre, le soleil se levant dans l'axe du torrent. La neige de l'énigme 4 dit justement l'hiver. Les heures de la parabole (horizon plat) et l'aube d'hiver (vrai relief) désignent donc le même ravin : c'est le ruisseau, pas le degré, qui décide.
 
 ![L'aube vue du rempart, selon la date](images/schema_e12_aubes.png)
@@ -547,18 +559,19 @@ La tour (45.4291 N, 6.0308 E) a été rebâtie en 1895 par les Chartreux sur la 
 
 | Candidat | Coordonnées | Pour | Contre | Confiance si le vallon est juste |
 |---|---|---|---|---|
-| **K1**, trois sentiers au-dessus du ravin | **45.42337 N, 6.04166 E** (1 062 m) | sur la direction de 9 h et l'anneau des dix stades ; ruisseau visible du rempart ; clairière permanente (tranchée de ligne électrique) | parcelles privées (FAQ02-097) ; une maison à 40-60 m du point de fouille n° 1 (FAQ05-107) ; clairière moderne ; ravin noté intermittent ; visible du rempart à 4 m près | **30 %** |
-| **K4**, trois chemins en haut du vallon | 45.41707 N, 6.05150 E (2 100 m) | seul carrefour en forêt communale ; aucun bâtiment à 618 m ; sur le rayon de février ; cascade de 14,7 m à 87 m en aval | 2,1 km, en tension avec « pas loin du rempart » (FAQ06-244) ; visible à 0,7 m près ; cascades successives plutôt qu'une roche unique | 25 % |
-| **N1**, deux chemins et un sentier | 45.41630 N, 6.05584 E (2 415 m) | parcelle communale ; ruisseau à 4 m | 2,4 km, à 945 m d'altitude ; roche candidate de 1,8 m seulement | 20 % |
-| **K2**, croisée de la piste forestière | 45.42204 N, 6.04783 E (1 545 m) | isolé des bâtiments ; ruisseau qui traverse la piste | parcelles privées ; ressaut de 2,8 m seulement, 92 m en aval | 10 % |
+| **K1**, trois sentiers au-dessus du ravin | **45.42337 N, 6.04166 E** (1 062 m) | sur la direction de 9 h et l'anneau des dix stades ; à dix stades plein est du château Bayard ; ruisseau visible du rempart ; clairière permanente (tranchée de ligne électrique) | parcelles privées (FAQ02-097) ; une maison à 40-60 m du point de fouille n° 1 (FAQ05-107) ; clairière moderne ; ravin noté intermittent ; visible du rempart à 4 m près | **45 %** |
+| **K4**, trois chemins en haut du vallon | 45.41707 N, 6.05150 E (2 100 m) | seul carrefour en forêt communale ; aucun bâtiment à 618 m ; sur le rayon de février ; cascade de 14,7 m à 87 m en aval | 2,1 km, en tension avec « pas loin du rempart » (FAQ06-244) ; visible à 0,7 m près ; cascades successives plutôt qu'une roche unique | 20 % |
+| **N1**, deux chemins et un sentier | 45.41630 N, 6.05584 E (2 415 m) | parcelle communale ; ruisseau à 4 m | 2,4 km, à 945 m d'altitude ; roche candidate de 1,8 m seulement | 16 % |
+| **K2**, croisée de la piste forestière | 45.42204 N, 6.04783 E (1 545 m) | isolé des bâtiments ; ruisseau qui traverse la piste | parcelles privées ; ressaut de 2,8 m seulement, 92 m en aval | 8 % |
 
-Il reste 15 % pour un autre carrefour. K1 ne monte pas plus haut parce qu'il est sur des parcelles privées, et parce que la lecture par les heures a été trouvée quand K1 était déjà favori, avec plusieurs paramètres libres (date, heure antique ou civile, rayon de 1 000 à 1 070 m). Les trois équipes de tête ont un point « à moins de 150 m » du coffre ; les carrefours étant à 350 m ou plus les uns des autres, 150 m ressemble plutôt à une mauvaise roche sur le bon ruisseau qu'à un mauvais carrefour.
+Il reste 11 % pour un autre carrefour. K1 est le seul carrefour qui cumule l'anneau de la tour, la direction de l'aube et les dix stades plein est du château Bayard. Il ne monte pas plus haut parce qu'il est sur des parcelles privées, et parce que ces lectures ont été trouvées quand K1 était déjà favori, avec plusieurs paramètres libres (date, heure antique ou civile, rayon de 1 000 à 1 070 m). Les trois équipes de tête ont un point « à moins de 150 m » du coffre ; les carrefours étant à 350 m ou plus les uns des autres, 150 m ressemble plutôt à une mauvaise roche sur le bon ruisseau qu'à un mauvais carrefour.
 
 **Limites.**
 
 - L'accord de K1 n'est pas significatif à lui seul : au hasard, un des 598 carrefours tombe à moins de 30 m d'un point donné dans 8 % des cas (rapport A35). Il ne tient qu'avec l'équinoxe et la fin de la troisième heure (le début de l'heure donne 112°, le 30 avril 107°).
 - Selon l'auteur, les troisième et onzième sont des choses qu'on peut « voir et toucher », sur lesquelles on marche, et la onzième peut donner une écharde (FAQ07-172, 06-247, 07-068). Une heure ne le permet pas, sauf à supposer qu'elle désigne un lieu : c'est la principale faiblesse de cette lecture. Les lectures concurrentes sont plus faibles sur le terrain : les parcelles forestières C et K de Saint-Maximin (rapport A29, 15 %), les pierres de l'enluminure 11, les stations d'un chemin de croix.
 - Le calcul des heures prend l'équinoxe, celui de l'aube l'hiver : le texte distingue peut-être l'aube de la « dernière veille », qui donne la direction du ruisseau, et le « jour dernier », que suit la boussole.
+- Le triangle d'Avalon a été cherché quand K1 était déjà favori, et la règle « dix stades plein est du château Bayard » n'est pas écrite dans le texte : elle lit « les troisième et onzième » comme le carrefour et le lieu du narrateur.
 - L'auteur fait de l'épée la « dernière clé » de la clairière (FAQ 8) ; cette méthode s'en passe.
 
 ## IV.4 La grande roche, vue au laser
@@ -633,7 +646,8 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 ## V.1 Le bilan
 
 - **Solide** : les lieux des énigmes 1 à 6 (85 à 95 %), parce que les décodages produisent des mots exacts (TROIA NOVA, TINTAGEL, STANENGES, CARNAC, CLAIRVAUX) et que les distances tombent à moins de 1 %. Une fois la roche vue, le vecteur roche → coffre est fiable à ± 6 m (± 12 m avec le pas romain).
-- **Fragile** : les maillons 7 à 11. Le calcul 666 → Payns (40 %), le narrateur (65 %), Montsalvage = Saint-Palais (50 %), et surtout l'angle de l'énigme 11, mesuré et non calculé.
+- **Fragile** : les maillons 7 à 11. Le calcul 666 → Payns (40 %), le narrateur (65 %), Montsalvage = Saint-Palais (50 %).
+- **Résolu, à confirmer** : le « compte-les » de l'énigme 10 (60 %) et l'angle de 65° de l'énigme 11 (55 %), tous deux tirés des pierres des six cercles de Machrie Moor (rapport A65).
 - **Inconnu** : la bonne clairière (quatre candidats dans le même ravin), la grande roche et la souche, qu'il faut voir sur place.
 
 ## V.2 Ce qui ferait tomber la solution
@@ -641,7 +655,7 @@ L'autre voie est la validation gratuite à distance proposée par l'auteur (brou
 - **Si Montsalvage est Winchester.** C'est la lecture la plus littérale de l'indice officiel, mais elle ne mène à aucune arrivée cohérente ; Hugues d'Avalon (énigme 8) et le raccourci de l'énigme 9 tiennent sans l'énigme 11.
 - **Si « Avalon » est Avallon (Yonne).** Ses armes sont peintes sur la carte, mais l'énigme 12 n'y trouve ni clairière convenable, ni ruisseau visible, ni terrain public (rapport A41).
 - **Si le narrateur n'est pas Bayard.** Le « jour de gloire » changerait, mais pas le nom d'Avalon (énigme 8).
-- **Si la clairière n'est pas K1.** C'est le vrai risque (70 %) ; les trois autres candidats sont dans le même ravin, et le protocole les couvre en une journée.
+- **Si la clairière n'est pas K1.** C'est le vrai risque (55 %) ; les trois autres candidats sont dans le même ravin, et le protocole les couvre en une journée.
 - **Si le cap des huit pas est autre.** Les lectures plausibles tiennent dans 6 m.
 
 ## V.3 Comment lire les pourcentages
@@ -650,15 +664,15 @@ Ce sont des degrés de conviction, pas des probabilités calculées. Pour les é
 
 | Étape | Si l'étape précédente est juste | Absolue |
 |---|---|---|
-| Zone de la tour d'Avalon | — | 60 % |
-| Vallon du Rebouchet | 75 % | 45 % |
-| Carrefour K1 | 30 % | ≈ 14 % |
-| Bonne grande roche identifiée sur place | ≈ 60 % | ≈ 8 % |
-| Bon cap des huit pas (rayon de 6 m) | ≈ 85 % | ≈ 7 % |
-| **Point de fouille n° 1** | | **≈ 5-10 %** |
-| Coffre sur le parcours du protocole (K1, K2, K4, N1) | 85 % pour les quatre carrefours, roche ≈ 60 %, cap ≈ 85 % | **≈ 20 %** |
+| Zone de la tour d'Avalon | — | 75 % |
+| Vallon du Rebouchet | 80 % | 60 % |
+| Carrefour K1 | 45 % | ≈ 27 % |
+| Bonne grande roche identifiée sur place | ≈ 60 % | ≈ 16 % |
+| Bon cap des huit pas (rayon de 6 m) | ≈ 85 % | ≈ 14 % |
+| **Point de fouille n° 1** | | **≈ 10-15 %** |
+| Coffre sur le parcours du protocole (K1, K2, K4, N1) | 89 % pour les quatre carrefours, roche ≈ 60 %, cap ≈ 85 % | **≈ 25 %** |
 
-Ce qui ferait le plus monter ces chiffres : une règle qui donne l'angle de 65° sans viser l'arrivée ; une raison de préférer Saint-Palais à Winchester qui ne vienne pas du dépôt guuigs ; la propriété des parcelles du Rebouchet (mairie de Pontcharra) ; la visite de terrain ou la validation par l'auteur.
+Ce qui ferait le plus monter ces chiffres : une raison de préférer Saint-Palais à Winchester qui ne vienne pas du dépôt guuigs ; la propriété des parcelles du Rebouchet (mairie de Pontcharra) ; la visite de terrain ou la validation par l'auteur.
 
 ## V.4 Les liens entre énigmes
 
@@ -674,12 +688,12 @@ Cinq liens possibles ont été examinés (rapports A54 à A63).
 
 ## V.5 Ce qui reste ouvert
 
-- **La règle de l'angle de 65°** (énigme 11) et l'identité du « dernier chevalier » (Ogier, Lancelot, Perceval, Bayard).
+- **L'identité du « dernier chevalier »** (Ogier, Lancelot, Perceval, Bayard) : l'angle de 65° est décrypté, mais pas le nom.
 - **Les troisième et onzième** : la lecture par les heures ne dit pas comment on peut les « voir et toucher » ni marcher dessus (§ IV.3) ; la date de l'aube reste à fixer.
 - **Le point de départ exact sur le rempart**, « un point précis » (FAQ07-268) : la tour et la Rue du Rempart donnent des résultats qui diffèrent de 25 à 100 m.
 - **Le rôle complet des six C** : l'auteur demande de les « relier » (FAQ 8) ; reliés, ils ne donnent ni angle ni distance (rapport A33).
 - **Les livres chiffrés** (chapitres de Luc ou de l'Apocalypse) et le livre jaune de l'enluminure 7, « utile, mais pas dans un passage aléatoire » (FAQ06-091).
-- **Des détails déclarés utiles et non exploités** : le bâtiment d'où sort le cheval blanc de l'enluminure 4 (Royal Mews de Windsor ?), le nombre de maillons d'or (39), le « compte-les » de l'énigme 10, l'étoile et l'arc-en-ciel de l'enluminure 9, le calice entre les pattes des dragons, « J'entends le chant retentir ».
+- **Des détails déclarés utiles et non exploités** : le bâtiment d'où sort le cheval blanc de l'enluminure 4 (Royal Mews de Windsor ?), le nombre de maillons d'or (39), l'étoile et l'arc-en-ciel de l'enluminure 9, le calice entre les pattes des dragons, « J'entends le chant retentir ».
 - **L'épée comme « dernière clé »** de la clairière (FAQ 8) : notre méthode trouve la clairière sans elle (rapport A55).
 - **Le dragon blanc à trois têtes**, peint sur l'enluminure 1 (la bête du Loch Ness, au bout de la lame) et sur l'enluminure 11. C'est voulu (FAQ01-086, FAQ 8), mais l'auteur refuse de dire pourquoi. Lecture retenue (≈ 40 %) : un renvoi de l'énigme 11 vers la lame de l'énigme 1, d'où part l'ultime traversée. Détail : dossier 11.
 

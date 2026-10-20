@@ -1,6 +1,6 @@
 # Énigme 11 — Consummatum est
 
-Confiance (révisée le 15 oct. 2026, rapports `travail/A16_E11_alternatives.md` et `travail/A18_angle_E11_derivation.md`) : Montsalvage = Saint-Palais **60 %** (avant 75 % ; Winchester 20 %) ; multiplicateur π **75 %** (16, 31, 1,6 et φ éliminés) ; arrivée château Bayard / tour d'Avalon **65 %** (avant 70 %) ; dérivation de l'angle **non établie** (< 10 %, environ 9 100 essais) ; **énigme dans son ensemble ≈ 58-60 %**.
+Confiance (révisée le 15 oct. 2026, rapports `travail/A16_E11_alternatives.md` et `travail/A18_angle_E11_derivation.md`) : Montsalvage = Saint-Palais **60 %** (avant 75 % ; Winchester 20 %) ; multiplicateur π **75 %** (16, 31, 1,6 et φ éliminés) ; arrivée château Bayard / tour d'Avalon **65 %** (avant 70 %) ; dérivation de l'angle **non établie** (< 10 %, environ 9 100 essais) ; **énigme dans son ensemble ≈ 58-60 %**. **Révisée le 20 oct. 2026 (rapport A65)** : angle de 65° dérivé de l'enluminure 11 et des pierres de Machrie Moor **55 %** ; arrivée à Avalon **75 %**.
 
 ## Texte (rappel)
 
@@ -92,3 +92,20 @@ Environ 9 100 essais au total, sans dérivation naturelle de 65° ; l'angle rest
 4. **Simple signature de l'enlumineuse, sans fonction (≈ 25 %).**
 
 **Ce que cela change.** Rien au calcul : le dragon ne donne ni l'angle de 65° ni une distance. Il reste un point à surveiller, parce que l'auteur l'a rendu volontaire et refuse d'en parler.
+
+## Mise à jour du 20 octobre 2026 (rapport A65) : l'angle de 65° est dérivé
+
+**L'enluminure 11 contient trois cryptos distincts** (FAQ07-190 : « plusieurs éléments à trouver » ; FAQ07-035 : la croix et les pierres périphériques « vous servent différemment » ; FAQ 8, l. 186 : chiffres et enseignes sont « deux cryptos différentes ») :
+
+1. **La croix aux quatre R** (anagramme PATERNOSTER, FAQ07-098) découpe l'image en **quatre quadrants** (FAQ07-127), chacun avec une pierre à enseigne et une pierre chiffrée ; seule l'appartenance au quadrant compte (FAQ 8, l. 139-147).
+2. **Les enseignes** (♥ D au nord-ouest, ♣ C au nord-est, ♦ au sud-est, ♠ au sud-ouest) **confirment la zone de l'angle** (FAQ07-086) : le **quadrant nord-est, 0° à 90°**, qui réunit ♣ C et le « ? ». Le « ? » vaut 11, et le 11 de trèfle est le valet, ou chevalier, de trèfle : Lancelot, assis dans le quart nord-est de la Table de Winchester (FAQ05-108 : « la même table ronde »). « N'oubliez pas l'épée » (FAQ05-101) : le pommeau de l'épée réelle porte N, E, S, O ; sur l'octogone peint, l'arête entre nord-est et est tombe vers 63,7° (67,5° en théorie).
+3. **Les chiffres** (3 au nord-ouest, ? au nord-est, 1 au sud-est, 5 au sud-ouest) **reprécisent le rayon** : ils reproduisent le plan de Machrie Moor (FAQ 8, l. 561 et 1001), et sont « à corriger, à compléter, à agréger » (FAQ06-150 ; FAQ07-215, sur « leur compte 1, 3, 5 peut-il être erroné ? » : « je vois que certains d'entre vous avancent »).
+   - corriger : numéros remplacés par les nombres de pierres, cercle 1 = 11, cercle 3 = 9, cercle 5 = 23 ;
+   - compléter : « ? » = cercle 11 = 10, plus les cercles centraux absents du dessin, cercle 2 = 8 et cercle 4 = 4 (les quatre chiffres « ne se suffisent pas à eux-mêmes », FAQ06-100 ; « je vous laisse compter par vous-même », FAQ07-294) ;
+   - agréger : 11 + 8 + 9 + 4 + 23 + 10 = **65°**.
+
+**Plus de circularité.** La FAQ 8 (l. 524-527) corrige une réponse antérieure : « Vous arriviez au lieu qui a été découvert grâce au dernier chevalier. C'est comme ça que je l'entendais dans ma réponse. » Et (l. 255) le dernier chevalier, « par son emplacement », est bien « un confirmateur de la méthode de décryptage de l'angle ». L'angle est donc décrypté sur l'enluminure, puis confirmé par le château Bayard : Saint-Palais → 65° → 193,1 × π = 606,7 km passe à 606,59 km (azimut 64,995°, écart 0,02 %) au château Bayard, puis à 607,70 km (azimut 64,970°) à la tour d'Avalon.
+
+**Limite.** Neuf sommes naturelles possibles selon la manière de compter (20, 26, 41, 48, 48, 53, 57, 64, 65) ; une somme tombe sur 65 dans un intervalle d'angles plausibles dans 13 à 15 % des cas. La force de la lecture tient à ce qu'elle explique en même temps le « compte-les », FAQ06-100, FAQ06-150 et FAQ07-215.
+
+**Confiance** : angle de 65° **55 %** ; arrivée à Avalon par cette énigme **75 %**. Figure : `travail/A65_enluminure11_et_triangle_avalon.png`.

@@ -1,6 +1,6 @@
 # Énigme 12 — Ad vitam aeternam
 
-Confiance : point de départ (chemin de rempart = tour d'Avalon, Saint-Maximin, Isère) **70 %** ; zone finale (rayon ~1,5 km autour de la tour) **65 %** ; identification des « troisième et onzième » **non résolue** (hypothèses classées) ; clairière candidate n° 1 (K1) **25 %** ; point de fouille au mètre près **impossible sans repérage sur place** (la grande roche et la souche ne sont pas cartographiées).
+Confiance : point de départ (chemin de rempart = tour d'Avalon, Saint-Maximin, Isère) **70 %** ; zone finale (rayon ~1,5 km autour de la tour) **65 %** ; identification des « troisième et onzième » **non résolue** (hypothèses classées) ; clairière candidate n° 1 (K1) **25 %** (révisée à **45 %** si le vallon est juste, **27 %** en absolu, le 20 oct. 2026, rapport A65) ; point de fouille au mètre près **impossible sans repérage sur place** (la grande roche et la souche ne sont pas cartographiées).
 
 ## Texte (rappel)
 
@@ -157,3 +157,20 @@ Le fichier `00_SOLUTION_FINALE.md` (§ IV.1 à IV.6) fait foi ; ce qui suit rés
 - **Troisième et onzième** : on peut les « voir et toucher » (FAQ07-172), marcher surtout sur l'une (FAQ06-247), se prendre une écharde sur la onzième (FAQ07-068) ; la lecture par les heures de la parabole n'y répond que par une explication après coup (vigne près du château Bayard). Rayons : 1 006 m (heures exactes, A35) ou 1 068 m (trigone, A9/A28).
 - **Point de départ** : « un point précis » (FAQ07-268), non fixé ; la tour et la Rue du Rempart (80 m au nord-nord-est) donnent des résultats différents de 25 à 100 m.
 - Figures refaites au cap plein est : `images/carte_03_zone_avalon.jpg`, `carte_04_lidar_K1_K2.jpg`, `carte_05_ortho_K2_vecteur.jpg`, `schema_06_pas_roche_souche_coffre.png`.
+
+## 10. Mise à jour du 20 octobre 2026 (rapport A65) : le triangle d'Avalon
+
+Entre la tour d'Avalon (45.42910 N, 6.03080 E), le château Bayard (45.42341 N, 6.01857 E) et le carrefour K1 (45.42337 N, 6.04166 E) avec son ruisseau (45.42380 N, 6.04230 E, à 64 m au nord-est de K1) :
+
+| Segment | Distance | Écart à 10 stades (1 850 m) | Azimut |
+|---|---|---|---|
+| Tour → château Bayard | 1 145,1 m | — | 236,46° |
+| Tour → K1 | 1 060,3 m | (anneau de 1 068 m) | 126,93° |
+| Château Bayard (centre) → K1 | **1 802,0 m** | −2,59 % | **90,13°** |
+| Château Bayard (terrasse ouest) → K1 | 1 846,5 m | −0,19 % | 89,99° |
+| Château Bayard (centre) → ruisseau face à K1 | **1 852,5 m** | **+0,13 %** | **88,65°** |
+
+- **K1 est plein est du château Bayard**, à la même latitude à 4 m près, et le ruisseau de K1 est à **dix stades romains** du château à 0,13 % près.
+- **Unicité** : sur les 1 367 jonctions de la BD TOPO dans un rayon de 3,4 km autour de la tour (`travail/scripts/a64_jonctions.json`), K1 est la seule à 1 850 m ± 3 % et 90° ± 3° du château Bayard. Elle est aussi visible du chemin de rempart, à 65 m d'un ruisseau, à 161 m du bâtiment le plus proche, et sur l'anneau de 1 068 m de la tour.
+- **Lecture** : « dix stades romains séparaient les troisième et onzième » relierait le carrefour (tierce, direction de l'aube depuis la tour) et le lieu du narrateur (onzième heure, la vigne aux échalas). Limite : relation cherchée quand K1 était déjà favori.
+- **Confiance** : zone finale **75 %**, vallon du Rebouchet **60 %**, K1 **45 %** si le vallon est juste (**27 %** en absolu). Réserves de terrain inchangées : parcelles privées, maison à 40-60 m du point de fouille n° 1, ressauts M2 (aval, « à senestre »), M3 et M4 à tester à égalité ; K4 et N1 en repli.
