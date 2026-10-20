@@ -12,7 +12,7 @@
 
 ## Comment lire ce document
 
-Les réponses de l'auteur sont notées `FAQ07-019` (FAQ n° 7, question 19) et les rapports de travail A1 à A63 (dans `travail/`). Chaque énigme s'ouvre sur un paragraphe **« Pour situer »** qui présente les personnages, les lieux et les références nécessaires ; un index alphabétique des personnages, des lieux et des termes techniques est en **annexe A**.
+Les réponses de l'auteur sont notées `FAQ07-019` (FAQ n° 7, question 19) et les rapports de travail A1 à A63 (dans `travail/`). Chaque énigme s'ouvre sur un paragraphe **« Pour situer »** qui présente les personnages, les lieux et les références nécessaires.
 
 Les textes originaux du parchemin sont reproduits en citation, mot pour mot ; les retours à la ligne de la calligraphie ne sont pas conservés ; la photo du texte est à côté. Toutes les distances sont mesurées de la même façon, à vol d'oiseau sur une sphère de 6 371 km de rayon, comme le font Google Maps et MyMaps, les outils des joueurs ; les écarts en pour cent sont calculés ainsi. Le plan :
 
@@ -22,7 +22,7 @@ Les textes originaux du parchemin sont reproduits en citation, mot pour mot ; le
 - **Partie IV — De la tour au coffre** : l'énigme 12, pas à pas, et le protocole de terrain.
 - **Partie V — Ce qui est sûr, ce qui ne l'est pas.**
 - **Partie VI — Les fils cachés du parchemin.**
-- **Annexes** : A. Qui est qui, lieux et termes ; B. Méthode et sources.
+- **Annexe** : méthode et sources.
 
 Les fichiers `01_…` à `12_…` restent la référence détaillée de chaque énigme.
 
@@ -709,93 +709,7 @@ Sur la lame peinte, le long des enluminures 7 et 8, court une fine fissure noire
 
 <div class="pb"></div>
 
-# Annexe A — Qui est qui, lieux et termes
-
-## Personnages
-
-- **Archimède** (IIIe siècle av. J.-C.) : savant grec ; on lui attribue le cri « eurêka » et le premier calcul précis de π. *Énigme 5.*
-- **Arthur** : roi légendaire des Bretons, fils d'Uther Pendragon et d'Ygerne, conçu à Tintagel. Blessé à mort à Camlann, il est emmené par les fées à Avalon. *Fil conducteur du parchemin.*
-- **Bayard** (Pierre Terrail, seigneur de, vers 1476-1524) : chevalier dauphinois né au château Bayard à Pontcharra, « sans peur et sans reproche », surnommé « le dernier chevalier ». Mort le 30 avril 1524 face à l'armée où combattait le connétable de Bourbon, le traître. *Notre narrateur ; énigmes 9, 11, 12.*
-- **Bédivère** : compagnon d'Arthur qui, chez Malory, jette Excalibur au lac au troisième essai ; siège 8 de la Table de Winchester. *Énigme 12.*
-- **Bourbon** (Charles III, connétable de, 1490-1527) : premier seigneur de France après le roi, il trahit François Ier en 1523 et passe au service de Charles Quint. *Énigme 9.*
-- **Brutus de Troie** : descendant légendaire d'Énée, fondateur mythique de Londres (*Troia Nova*). *Énigme 2.*
-- **Charon** : passeur des morts sur le Styx, payé d'une obole. *Énigmes 8 et 11.*
-- **Le Cid** (Rodrigo Díaz de Vivar, vers 1043-1099) : chevalier castillan, prince de Valence en 1094. *Énigme 1.*
-- **Columba** (saint, VIe siècle) : moine irlandais, évangélisateur de l'Écosse ; il aurait repoussé un monstre de la Ness. *Énigme 1.*
-- **Conan II de Bretagne** : duc de Bretagne, poursuivi par Guillaume de Dol à Rennes dans la tapisserie de Bayeux. *Énigme 7.*
-- **La Dame du Lac** (Viviane, Niniane) : fée qui élève Lancelot et remet Excalibur à Arthur. *Énigmes 1 et 4.*
-- **Étienne Picand** : auteur des énigmes d'Exkalibur.
-- **Fingal** (Fionn mac Cumhaill) : héros gaélique ; un des cercles de Machrie Moor porte le nom de son siège. *Énigme 10.*
-- **Geoffroy de Monmouth** (vers 1100-1155) : clerc gallois, auteur de l'*Historia regum Britanniae*, qui fixe la légende d'Arthur. *Énigmes 2, 4, 5.*
-- **Girflet** : compagnon d'Arthur qui, dans la *Mort le roi Artu*, jette Excalibur au lac au troisième essai, puis finit ermite. *Énigme 12.*
-- **Guenièvre** : épouse d'Arthur, aimée de Lancelot. *Énigme 3.*
-- **Guillaume le Conquérant** (vers 1028-1087) : duc de Normandie, roi d'Angleterre après Hastings (1066), bâtisseur de la Tour de Londres. *Énigmes 2, 6, 7.*
-- **Harold** : dernier roi anglo-saxon, tué à Hastings en 1066. *Énigme 6.*
-- **Hugues d'Avalon** (saint Hugues de Lincoln, vers 1140-1200) : né au château d'Avalon (Isère), moine chartreux, évêque de Lincoln en 1186. *Énigme 8 ; la tour d'Avalon lui est dédiée.*
-- **Hugues de Payns** (vers 1070-1136) : fondateur et premier maître de l'ordre du Temple. *Énigme 8.*
-- **Iseut** : princesse irlandaise aimée de Tristan. *Énigme 3.*
-- **Judas** : apôtre qui livra le Christ pour trente deniers ; vêtu de jaune dans l'art médiéval. *Énigmes 8 et 9.*
-- **Lancelot** : meilleur chevalier de la Table ronde, amant de Guenièvre ; valet de trèfle du jeu français. *Énigmes 3 et 11.*
-- **Merlin** : enchanteur, conseiller d'Arthur ; il rend possible la conception d'Arthur et, selon Geoffroy, transporte les pierres de Stonehenge. *Énigmes 5 et 6.*
-- **Mordred** : neveu (ou fils) d'Arthur qui le trahit et le blesse à mort à Camlann ; 24e nom de la Table de Winchester. *Énigmes 5 et 9.*
-- **Morgane** : fée, demi-sœur d'Arthur, qui l'emmène à Avalon ; elle y emmène aussi Ogier dans les romans tardifs. *Énigme 11.*
-- **Ogier le Danois** : paladin de Charlemagne, emmené à Avalon par Morgane ; valet de pique du jeu français. *Énigme 11.*
-- **Pyrène** : princesse mythique ensevelie dans les Pyrénées. *Énigme 1.*
-- **Tibère** (42 av. J.-C.-37 apr. J.-C.) : empereur romain, nommé en tête de la datation de l'Évangile de Luc (Luc 3,1) ; mort en 37. *Énigme 8.*
-- **Tristan** : chevalier de Cornouailles, vainqueur du Morholt et d'un dragon, amant d'Iseut. *Énigme 3.*
-- **Urbain II** (pape de 1088 à 1099) : prêche la première croisade à Clermont en 1095. *Énigme 6.*
-- **Uther Pendragon** : roi, père d'Arthur. *Énigme 3.*
-
-## Lieux
-
-- **Avalon (mythe)** : île des pommes où les fées emmènent Arthur blessé. **Avalon (Isère)** : hameau de Saint-Maximin, berceau des seigneurs d'Avalon et de saint Hugues ; la tour actuelle date de 1895. **Avallon (Yonne)** : ville homonyme de Bourgogne, fausse piste probable.
-- **Battle** : ville et abbaye bâties sur le champ de bataille d'Hastings. *Énigme 6.*
-- **Brocéliande** : forêt légendaire de Merlin, identifiée à la forêt de Paimpont (Ille-et-Vilaine). *Énigme 7.*
-- **Camlann** : bataille où Arthur et Mordred s'entretuent. *Énigme 9.*
-- **Camors** (forêt de) : Morbihan, croisement de la garde et du royaume. *Énigme 9.*
-- **Carnac** : alignements de menhirs (Morbihan). *Énigme 5.*
-- **Chartres** : cathédrale gothique, labyrinthe au sol, vitrail du Zodiaque. *Énigmes 9 et 10.*
-- **Château Bayard** : maison natale de Bayard à Pontcharra, à 1,15 km de la tour d'Avalon. *Énigmes 9 et 11.*
-- **Clermont, Cluny, Cîteaux, Clairvaux** : les « 4 C ». *Énigme 6.*
-- **Eilean Donan** : château écossais sur un îlot, au confluent de trois lochs. *Énigme 10.*
-- **Grande-Chartreuse** : monastère fondé par saint Bruno en 1084 (Isère), maison mère des Chartreux. *Énigme 11.*
-- **León, Montségur, Valence, Urquhart** : les quatre points de l'épée. *Énigme 1.*
-- **Lincoln** : cathédrale anglaise, plus haut édifice du monde de 1311 à 1548. *Énigme 8.*
-- **Machrie Moor** : cercles de pierres de l'île d'Arran (Écosse). *Énigme 10.*
-- **Montsalvage** : château du Graal dans le *Parzival* de Wolfram von Eschenbach. *Énigme 11.*
-- **Payns** : village de l'Aube, patrie d'Hugues de Payns. *Énigme 8.*
-- **Rebouchet** (ruisseau de) : vallon boisé au sud-est de la tour d'Avalon, zone du coffre. *Énigme 12.*
-- **Saint-Palais** : ancienne capitale de la Basse-Navarre (Pyrénées-Atlantiques). *Énigme 11.*
-- **Sainte-Chapelle** : chapelle palatine de Saint Louis, île de la Cité, Paris. *Énigmes 6, 7, 8.*
-- **Silchester** : ville romaine (*Calleva*), lieu du couronnement d'Arthur chez Geoffroy. *Énigme 4.*
-- **Stonehenge** : cercle de pierres du Wiltshire. *Énigme 5.*
-- **Tintagel** : promontoire de Cornouailles où Arthur fut conçu. *Énigme 3.*
-- **Tour de Londres** : forteresse de Guillaume le Conquérant. *Énigmes 2 et 6.*
-- **Westminster** : abbaye des sacres anglais, sur l'ancienne Thorney Island. *Énigme 4.*
-- **Winchester** : ancienne capitale anglaise ; son Great Hall abrite la Table ronde. *Énigmes 5 et 11.*
-
-## Termes
-
-- **Azimut, cap** : direction en degrés depuis le nord, dans le sens des aiguilles d'une montre (90° = est).
-- **Cadastre** : registre des parcelles et de leurs propriétaires ; il permet de savoir si un terrain est public.
-- **Dextre, senestre** : droite et gauche en héraldique, du point de vue du porteur de l'écu.
-- **Enluminure** : peinture qui illustre un manuscrit. **Lettrine** : grande initiale ornée qui ouvre un texte.
-- **Équinoxe** : jour où le jour et la nuit sont égaux ; le soleil s'y lève plein est.
-- **FAQ** : vidéos où l'auteur répond aux joueurs ; `FAQ07-019` = FAQ n° 7, question 19.
-- **Garde, quillons, pommeau** : parties de l'épée (voir énigme 1).
-- **Gueules, azur, sinople, sable** : rouge, bleu, vert, noir en héraldique.
-- **Heures antiques** : le jour est compté à partir du lever du soleil ; la troisième heure ≈ 9 h, la onzième ≈ 17 h.
-- **LiDAR** : relevé du relief par laser aéroporté, qui « voit » le sol sous la forêt.
-- **Lieue** : ancienne mesure ; la lieue de Paris vaut 3,25 km.
-- **Mille romain** : mille pas, environ 1 480 m. **Pied romain** : environ 0,296 m. **Pas romain** : cinq pieds, environ 1,48 m. **Stade romain** : environ 185 m.
-- **ONF** : Office national des forêts, qui gère les forêts publiques.
-- **Orthophoto** : photo aérienne redressée pour se superposer exactement à une carte.
-- **π (pi)** : rapport du périmètre d'un cercle à son diamètre, 3,14159…
-- **ZNIEFF, Natura 2000** : zones naturelles protégées, où l'auteur exclut d'avoir enterré le coffre.
-
----
-
-# Annexe B — Méthode et sources
+# Annexe — Méthode et sources
 
 Les énigmes 1 à 11 ont été résolues à partir des textes, des enluminures, de la carte et des FAQ 1 à 7 (transcrites intégralement, 1 959 réponses) et 8 (transcription du live du 4 juin 2026), avec des agents indépendants pour chaque point difficile, puis vérification croisée. Les rapports A27 à A35 portent sur les indices que l'auteur déclare utiles : audit complet des FAQ (A31, 152 éléments), chaînons (A27), ciel et zodiaque (A28), séries numérotées (A29), angle (A30), narrateur et jour de honte (A32), épée et six C (A33), titres, lettrines, têtes casquées et préambule (A34), heures de la parabole (A35). Les rapports A36 à A48 sont des contre-vérifications de l'énigme 11 (résolutions aveugles, Avallon, dates solaires). Les rapports A49 à A51 traitent de l'énigme 4 : son rôle dans la chaîne (A49), sa réutilisation par la neige, les quillons et l'enluminure, avec le calcul du lever du soleil sur le vrai relief (A50, figures `A50_rayons_lever_soleil.png` et `A50_zoom_rebouchet.png`), et la vérification au LiDAR HD du carrefour K7 (A51). Le rapport A52 traite de la fissure de la lame peinte : relevé sur une photo haute définition, comparaison de sa forme à l'itinéraire de l'énigme 12, aux ruisseaux, aux fleuves, aux côtes de la carte, à l'horizon et aux eaux et côtes des lieux de la chasse, chaque fois contre des fissures tirées au hasard (§ VI.1). Le rapport A53 décode le plateau de l'énigme 6 (CLAIRVAUX). Les rapports A54 à A58, puis A59 à A63, examinent les liens entre énigmes du § V.4. L'énigme 12 s'appuie sur les données IGN (BD TOPO, RGE ALTI, LiDAR HD brut, orthophotos), un calcul de visibilité, le cadastre, les fichiers fonciers, les forêts ONF, les PLU et les inventaires naturalistes (A10, A11). Le dépôt communautaire guuigs/exkalibur a été consulté pour la FAQ 8 et les photos haute définition ; ses conclusions ont été re-vérifiées. Le dossier voisin exkalibur_astra n'a pas été lu.
 
