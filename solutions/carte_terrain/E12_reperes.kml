@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Exkalibur E12</name>
+<Placemark><name>Tour d'Avalon (chemin de rempart)</name><description>départ (45.42910, 6.03080)</description><Point><coordinates>6.0308,45.4291,0</coordinates></Point></Placemark>
+<Placemark><name>Rue du Rempart</name><description> (45.42977, 6.03118)</description><Point><coordinates>6.03118,45.42977,0</coordinates></Point></Placemark>
+<Placemark><name>Château Bayard</name><description> (45.42341, 6.01857)</description><Point><coordinates>6.01857,45.42341,0</coordinates></Point></Placemark>
+<Placemark><name>K1 clairière (3 sentiers)</name><description>clairière n° 1 (45.42337, 6.04166)</description><Point><coordinates>6.04166,45.42337,0</coordinates></Point></Placemark>
+<Placemark><name>Ruisseau face à K1</name><description> (45.42380, 6.04230)</description><Point><coordinates>6.0423,45.4238,0</coordinates></Point></Placemark>
+<Placemark><name>Maison du carrefour de tête</name><description>à éviter (45.42402, 6.04375)</description><Point><coordinates>6.04375,45.42402,0</coordinates></Point></Placemark>
+<Placemark><name>M1 ressaut face à K1</name><description> (45.42397, 6.04181)</description><Point><coordinates>6.04181,45.42397,0</coordinates></Point></Placemark>
+<Placemark><name>M2 ressaut aval 3,8 m</name><description>grande roche 1A (45.42496, 6.04075)</description><Point><coordinates>6.04075,45.42496,0</coordinates></Point></Placemark>
+<Placemark><name>M7 ressaut 2,2 m</name><description> (45.42523, 6.04052)</description><Point><coordinates>6.04052,45.42523,0</coordinates></Point></Placemark>
+<Placemark><name>M3 cascade 3,6 m</name><description>rétrogradée (45.42364, 6.04402)</description><Point><coordinates>6.04402,45.42364,0</coordinates></Point></Placemark>
+<Placemark><name>M4 ressaut amont 2,8 m</name><description>grande roche 1B (45.42288, 6.04469)</description><Point><coordinates>6.04469,45.42288,0</coordinates></Point></Placemark>
+<Placemark><name>Objet LiDAR 1,4 m (souche ?)</name><description> (45.42293, 6.04481)</description><Point><coordinates>6.04481,45.42293,0</coordinates></Point></Placemark>
+<Placemark><name>FOUILLE 1A (M2)</name><description>7,5 m N, 13,5 m E de M2 (45.42503, 6.04092)</description><Point><coordinates>6.04092,45.42503,0</coordinates></Point></Placemark>
+<Placemark><name>FOUILLE 1B (M4)</name><description>7,5 m N, 13,5 m E de M4 (45.42295, 6.04486)</description><Point><coordinates>6.04486,45.42295,0</coordinates></Point></Placemark>
+<Placemark><name>FOUILLE 2 (M1)</name><description> (45.42404, 6.04198)</description><Point><coordinates>6.04198,45.42404,0</coordinates></Point></Placemark>
+<Placemark><name>FOUILLE 5 (M3)</name><description>rétrogradée (45.42371, 6.04419)</description><Point><coordinates>6.04419,45.42371,0</coordinates></Point></Placemark>
+<Placemark><name>K2 croisée de la piste</name><description> (45.42204, 6.04783)</description><Point><coordinates>6.04783,45.42204,0</coordinates></Point></Placemark>
+<Placemark><name>K4 forêt communale</name><description> (45.41707, 6.05150)</description><Point><coordinates>6.0515,45.41707,0</coordinates></Point></Placemark>
+<Placemark><name>Cascade K4 14,7 m</name><description> (45.41678, 6.05047)</description><Point><coordinates>6.05047,45.41678,0</coordinates></Point></Placemark>
+<Placemark><name>FOUILLE 3 (K4)</name><description> (45.41685, 6.05064)</description><Point><coordinates>6.05064,45.41685,0</coordinates></Point></Placemark>
+<Placemark><name>N1 parcelle communale</name><description> (45.41630, 6.05584)</description><Point><coordinates>6.05584,45.4163,0</coordinates></Point></Placemark>
+<Placemark><name>Ressaut N1 1,8 m</name><description> (45.41639, 6.05619)</description><Point><coordinates>6.05619,45.41639,0</coordinates></Point></Placemark>
+<Placemark><name>FOUILLE 4 (N1)</name><description> (45.41646, 6.05636)</description><Point><coordinates>6.05636,45.41646,0</coordinates></Point></Placemark>
+</Document></kml>

@@ -1,6 +1,6 @@
 # Énigme 11 — Consummatum est
 
-Confiance (révisée le 15 oct. 2026, rapports `travail/A16_E11_alternatives.md` et `travail/A18_angle_E11_derivation.md`) : Montsalvage = Saint-Palais **60 %** (avant 75 % ; Winchester 20 %) ; multiplicateur π **75 %** (16, 31, 1,6 et φ éliminés) ; arrivée château Bayard / tour d'Avalon **65 %** (avant 70 %) ; dérivation de l'angle **non établie** (< 10 %, environ 9 100 essais) ; **énigme dans son ensemble ≈ 58-60 %**. **Révisée le 20 oct. 2026 (rapport A65)** : angle de 65° dérivé de l'enluminure 11 et des pierres de Machrie Moor **55 %** ; arrivée à Avalon **75 %**.
+Confiance (révisée le 15 oct. 2026, rapports `travail/A16_E11_alternatives.md` et `travail/A18_angle_E11_derivation.md`) : Montsalvage = Saint-Palais **60 %** (avant 75 % ; Winchester 20 %) ; multiplicateur π **75 %** (16, 31, 1,6 et φ éliminés) ; arrivée château Bayard / tour d'Avalon **65 %** (avant 70 %) ; dérivation de l'angle **non établie** (< 10 %, environ 9 100 essais) ; **énigme dans son ensemble ≈ 58-60 %**. **Révisée le 20 oct. 2026 (rapport A65)** : angle de 65° dérivé de l'enluminure 11 et des pierres de Machrie Moor **55 %** ; arrivée à Avalon **65–70 %**.
 
 ## Texte (rappel)
 
@@ -108,4 +108,4 @@ Environ 9 100 essais au total, sans dérivation naturelle de 65° ; l'angle rest
 
 **Limite.** Neuf sommes naturelles possibles selon la manière de compter (20, 26, 41, 48, 48, 53, 57, 64, 65) ; une somme tombe sur 65 dans un intervalle d'angles plausibles dans 13 à 15 % des cas. La force de la lecture tient à ce qu'elle explique en même temps le « compte-les », FAQ06-100, FAQ06-150 et FAQ07-215.
 
-**Confiance** : angle de 65° **55 %** ; arrivée à Avalon par cette énigme **75 %**. Figure : `travail/A65_enluminure11_et_triangle_avalon.png`.
+**Confiance** : angle de 65° **55 %** ; arrivée à Avalon par cette énigme **65–70 %**. Figure : `travail/A65_enluminure11_et_triangle_avalon.png`.
