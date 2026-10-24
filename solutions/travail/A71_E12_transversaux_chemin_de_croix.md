@@ -65,27 +65,7 @@ Chaque piste a été menée avec une prédiction écrite avant tout calcul. Les 
 4. **Narrateur** : FAQ8 L451 (un joueur le dit « connu des écoliers dans une autre matière que l'histoire ») et FAQ06-175 (a-t-il traduit un ouvrage clé pour l'enl. 9 ? pas de réponse). Ce sont des questions de joueurs, sans valeur de preuve, mais à confronter à la lecture « Bayard » (65 %).
 5. **Pascha** : « les plaies du Sauveur furent six mille six cent soixante-six » ; et le Calvaire « fendu » à quatre pieds du trou de la croix.
 
-## 5. Prompt proposé pour une prochaine session (Fable)
-
-```text
-Tu reprends l'énigme 12 (Ad vitam aeternam) de la chasse Exkalibur, dans /Users/nbrown/code/personnal/exkalibur_fable (n'ouvre jamais exkalibur/ ni exkalibur_astra/). Lis d'abord e12_lab/AGENTS.md, e12_lab/dossier/00_etat_des_faits.md, e12_lab/dossier/contraintes_E12.md, e12_lab/dossier/enigmes/textes_parchemin.md, puis solutions/travail/A71_E12_transversaux_chemin_de_croix.md (ce qui a déjà été testé et fermé : ne le refais pas).
-
-Règles de l'utilisateur :
-- Les réponses de l'auteur (FAQ) sont les contraintes ; une hypothèse qui en contredit une est fausse.
-- Le joueur n'a que le parchemin, des recherches en ligne et MyMaps / Google Maps. Les couches IGN servent à vérifier, jamais à produire.
-- N'utilise aucun ancien candidat (K1, K2, K4, N1, M2, etc.) ; l'ancienne solution d'E12 n'est que des fragments possibles. Fais tes propres points.
-- Écris une prédiction dans e12_lab/hypotheses/<nom>/prediction.md avant tout calcul ; compte les essais et estime le hasard.
-
-Question : on admet provisoirement que les « troisième et onzième » sont les stations 3 et 11 du chemin de croix, que le ciel de l'enluminure 9 montre la Croix entre le Soleil (l'aurore) et la Lune, et que le « jour dernier » est le 25 mars (Vendredi saint et Annonciation en 1524). Cherche la règle qui pose ces deux stations depuis le chemin de rempart de la tour d'Avalon (45.4291 N, 6.0308 E ; rue du Rempart 45.42977 N, 6.03118 E), à 1 850 m ± 1 % l'une de l'autre, et qui mène à une jonction de chemins dans une clairière, au bord d'un ruisseau, loin de tout bâtiment, visible du rempart. Pistes non testées :
-1. « l'endroit m'est apparu au matin, illuminé par l'astre glorieux » : un lieu éclairé par le soleil levant, vu du rempart, est plutôt à l'ouest ou au sud-ouest (versant est à contre-jour) ;
-2. ce que veut dire « il faudra marcher surtout sur l'une des deux » (06-247) pour une station ;
-3. le rôle de l'épée, « dernière clé » et « dernière intuition cruciale » pour la clairière (FAQ8 L479, L545), en lien avec la Croix ;
-4. le mur d'enceinte et la terrasse sommitale en bois de la tour (rapport Pichat 2018) comme « chemin de rempart ».
-Contrôle tes points avec l'inventaire neutre e12_lab/hypotheses/inventaire_clairieres/ et l'orthophoto IGN. Si aucune règle ne sort, dis-le, et propose plutôt une autre nature des 3e et 11e qui respecte toutes les FAQ du registre.
-Écris le résultat dans e12_lab/hypotheses/<nom>/resultat.md et termine par un tableau des confiances.
-```
-
-## 6. Fichiers et sources
+## 5. Fichiers et sources
 
 - Dossiers : `e12_lab/hypotheses/{calque_machrie_moor, franchissements_tous_ruisseaux, anneaux_crypto, six_C, ecurie_ruine_cloche, apotres_livres, chemin_de_croix_reel, stations_depuis_rempart, crucifixion_troisieme_heure, ciel_passion, inventaire_clairieres, distances_pelerins}`.
 - Note sur `inventaire_clairieres/` : `clairieres.json` contient la liste élargie (lisières de la plaine) ; B3 est dans `jonctions_boisees_ouverture.json` (vignettes dans `vignettes_jonctions_boisees.jpg`).
