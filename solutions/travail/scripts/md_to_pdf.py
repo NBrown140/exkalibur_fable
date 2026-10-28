@@ -33,6 +33,10 @@ img[alt="Carte détail"] { max-height: 120mm; }
 img[alt^="Les heures de la parabole"] { max-height: 88mm; }
 img[alt^="L'aube vue"] { max-height: 100mm; }
 img[alt^="Le préambule"] { max-height: 110mm; }
+img[alt^="Le chemin de pierres"] { max-height: 95mm; }
+img[alt^="La rose des vents"] { max-height: 70mm; }
+img[alt^="Les lettrines"] { max-height: 120mm; }
+img[alt^="La garde de l'épée"] { max-height: 60mm; }
 h3 + p, h3 + ul { page-break-before: avoid; }
 """
 doc=f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><base href="{base}"><title>{title}</title><style>{css}</style></head><body>{html}</body></html>'
