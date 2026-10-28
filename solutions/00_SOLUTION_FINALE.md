@@ -4,9 +4,9 @@
 
 1. **Où.** Le coffre est près de la **tour d'Avalon**, à Saint-Maximin (Isère), à côté de Pontcharra, dans la vallée du Grésivaudan entre Grenoble et Chambéry (45.4291 N, 6.0308 E). Plus précisément : dans l'un des vallons boisés qui descendent au levant de la motte, à moins de deux kilomètres de son « chemin de rempart ».
 2. **Comment on y arrive.** Les onze premières énigmes se résolvent en traçant des lignes sur une carte de l'Europe : une épée, une garde, un « royaume », des distances. La dernière ligne, « l'ultime traversée » (au cap 65°, décrypté grâce aux pierres de Machrie Moor et à l'enluminure 11), aboutit à la tour. Deux autres indices, indépendants de ces tracés, désignent le même lieu : saint Hugues d'Avalon (énigme 8) et le chevalier Bayard, né à un kilomètre (énigme 9).
-3. **Le mode d'emploi final.** L'énigme 12 ne se résout pas avec des données de terrain, mais avec les résultats des onze premières énigmes et les éléments qui traversent tout le parchemin : c'est la fin d'un récit, qui boucle la boucle. Son premier paragraphe décrit la zone phrase par phrase. L'auteur impose un ordre : le point de départ (une porte de l'enceinte, là où s'arrête l'ultime traversée), puis les « troisième et onzième » séparés de dix stades romains (1 850 m), puis la clairière ; le ciel ne sert qu'à désigner le côté du matin et à confirmer. Les troisième et onzième sont, avec la plus grande vraisemblance, un **seuil de pierre au pied de la motte** et **la grande roche** du texte, celle qui barre le ruisseau ; la clairière est la jonction de chemins voisine sur ce ruisseau, dans le champ de vision du rempart. De la roche, dix pas au nord, dix à l'est, la souche-majesté ; huit pas, probablement vers l'est ; le coffre à 40 cm, sans détecteur.
-4. **Points de fouille.** Aucun n'est retenu. La règle qui place les troisième et onzième n'est pas encore lue dans le parchemin. L'anneau de dix stades depuis le pied de la motte ne coupe que deux ruisseaux dans le secteur du matin ; le seul lieu qui y réunisse une jonction de chemins, une ouverture visible du ciel et le ruisseau, le carrefour **K7** (45.41856 N, 6.04873 E, cap 130°), est caché du rempart d'après le relief. Le ravin de **K1** (45.42337 N, 6.04166 E), visible du rempart, est à un kilomètre, sans roche à dix stades du pied de la motte.
-5. **Confiance.** Zone de la tour d'Avalon : 65 à 70 %. Résolution de l'énigme 12 par le parchemin et les énigmes 1 à 11, non par le terrain : 90 %. Nature des troisième et onzième (seuil, grande roche) : 50 à 55 %. Huit pas vers l'est : 55 %. Aucun point existant au-dessus de 10 %. Le § V.3 détaille ces estimations.
+3. **Le mode d'emploi final.** L'énigme 12 ne se résout pas avec des données de terrain, mais avec les résultats des onze premières énigmes et les éléments qui traversent tout le parchemin : c'est la fin d'un récit, qui boucle la boucle. Son premier paragraphe décrit la zone phrase par phrase. L'auteur impose un ordre : le point de départ (une porte de l'enceinte, là où s'arrête l'ultime traversée), puis les « troisième et onzième » séparés de dix stades romains (1 850 m), puis la clairière ; le ciel ne sert qu'à désigner le côté du matin et à confirmer. Les troisième et onzième sont, avec la plus grande vraisemblance, **les lieux des énigmes 3 et 11 eux-mêmes**, Tintagel et la tour d'Avalon, deux places fortes : on pose le troisième au pied de la motte et le onzième à dix stades dans la direction de la droite Tintagel → Avalon, la droite de la vie du roi prolongée au-delà d'Avalon ; le onzième ainsi placé est la clairière. L'autre lecture, un seuil de pierre au pied de la motte et la grande roche du texte à dix stades, donne la même topologie sans la direction. De la roche, dix pas au nord, dix à l'est, la souche-majesté ; huit pas, probablement vers l'est ; le coffre à 40 cm, sans détecteur.
+4. **Point de fouille.** Un seul candidat sort de cette règle : le carrefour **K7** (45.41856 N, 6.04873 E), sur la fourche du ruisseau de Rebouchet, à 22 m du point calculé, avec une plate-forme de sol nu visible du ciel et un accès public. Il est à 25 %, pas davantage : le relief le cache du rempart, et la grande roche et la souche n'ont pas été vues. On ne creuse pas sans la souche ; la capture vue du ciel se soumet d'abord à l'auteur, gratuitement. Le ravin de **K1** (45.42337 N, 6.04166 E), visible du rempart, est à un kilomètre, sans roche à dix stades du pied de la motte.
+5. **Confiance.** Zone de la tour d'Avalon : 65 à 70 %. Résolution de l'énigme 12 par le parchemin et les énigmes 1 à 11, non par le terrain : 90 %. Troisième et onzième = les lieux des énigmes 3 et 11, et leur direction portée au départ : 30 %. K7 comme clairière : 25 %. Huit pas vers l'est : 55 %. Aucun autre point au-dessus de 10 %. Le § V.3 détaille ces estimations.
 
 ---
 
@@ -24,7 +24,7 @@ Les textes originaux du parchemin sont reproduits en citation, mot pour mot ; le
 - **Partie VI — Les fils cachés du parchemin.**
 - **Annexe** : méthode et sources.
 
-Les fichiers `01_…` à `12_…` restent la référence détaillée de chaque énigme. Pour l'énigme 12, le détail est dans `12_ad_vitam_aeternam_fondation_2026-10-27.md` et dans le laboratoire `../e12_lab/`.
+Les fichiers `01_…` à `12_…` restent la référence détaillée de chaque énigme. Pour l'énigme 12, le détail est dans `12_ad_vitam_aeternam_fondation_2026-10-27.md` et dans le laboratoire `../e12_lab/` ; les points de fouille, leurs branches et leurs protocoles de terrain sont dans `12_points_finaux.md` et les fichiers `12_point_final_ID.md`, jamais ici.
 
 <div class="pb"></div>
 
@@ -538,7 +538,7 @@ Cet ordre **exclut** de chercher la clairière par un azimut solaire au degré p
 |---|---|---|---|
 | **A. Le point de départ** | un point précis (FAQ07-268) ; l'arrivée de la traversée ; « aux portes d'Avalon » | des coordonnées à 10 m | une porte de l'enceinte, non fixée (§ IV.4) |
 | **B. L'astre glorieux** | « le ciel qui va vous guider », pas une direction ; en tout dernier lieu | le côté du levant ; un confirmateur | le côté est acquis (§ IV.6) |
-| **C. Les troisième et onzième** | deux points de même nature, à 1 850 m, placés depuis le départ | deux objets de la zone | nature probable, règle de placement non lue (§ IV.5) |
+| **C. Les troisième et onzième** | deux points de même nature, à 1 850 m, placés depuis le départ | deux objets de la zone | une règle candidate, sans paramètre libre (§ IV.5) |
 | **D. La dernière clé (l'épée)** | une idée, pas un tracé ; l'épée réelle et l'épée peinte ; le calice entre les dragons « crucial en fin de chasse » (FAQ07-048) | l'intuition qui fait trouver la clairière | ouvert |
 | **E. Le jour dernier (huit pas)** | un jour ; « qui dit dernier jour dit premier jour » (FAQ07-107) ; un élément du parchemin le donne, sans lever la tête (L207-209, L465-466) ; « pas dit à l'ouest » (L765-774) | une direction de la rose des vents | est 55 %, nord 25 % (§ IV.7) |
 
@@ -613,7 +613,24 @@ Deux contraintes dessinent leur forme. La contrainte **méta** (FAQ05-115) : ce 
 
 « Les troisième et onzième » sans substantif, après onze énigmes numérotées, désigne d'abord ce couple-là. Reste à savoir ce que ce couple dépose dans la zone.
 
-### Ce qu'ils sont, avec la plus grande vraisemblance
+### La lecture principale : les lieux des énigmes 3 et 11, et la droite du roi
+
+« Les troisième et onzième », après onze énigmes numérotées, se lit d'abord à la lettre : l'énigme 3 et l'énigme 11, ou leurs textes (« le ou la », FAQ03-293). Leurs résultats sont deux places fortes : **Tintagel**, « la place forte » où « Pendragon conçut son garçon », et **la tour d'Avalon**, « le lieu découvert grâce au dernier chevalier ». Même nature ; les deux lettrines à château ; les deux titres de Jean 19. Le treizième texte est le préambule, qui n'a pas de lieu : « il ne mènerait pas au bon endroit » ; le huitième mène à Lincoln. Tintagel est une ruine de pierre, sans écharde ; la tour d'Avalon se monte par un escalier de chêne de quarante et une marches jusqu'à une terrasse de bois (rapport Pichat 2018) : « sur le onzième, oui, c'est possible ». Ils sont introuvables sans les énigmes précédentes, puisqu'ils en sont les résultats ; rien ne les marque sur Google Maps ; et à qui demande s'ils « se voient des remparts », l'auteur répond que ce n'est pas « ce que peuvent être » les troisième et onzième (FAQ06-227) : ce sont des résultats, pas des objets du terrain.
+
+**La règle.** « Toute la question, c'est de savoir quels sont ces troisième et onzième et comment les positionner par rapport à un point de départ » (FAQ07-120) ; « certains tracés sont à déduire de vos résultats » (FAQ05-145). On pose le troisième au départ, au pied de la motte, comme le « 3 » de l'enluminure 11 est « posé au pied du château » ; on pose le onzième à dix stades dans **la direction de la droite Tintagel → Avalon**, la droite de la vie du roi, de sa conception à sa fin, prolongée au-delà d'Avalon : « Tout commence et tout s'achève ». La droite n'a aucun paramètre libre. Tracée sur l'ellipsoïde (Google Earth, MyMaps), elle mesure 991,7 km et **arrive à Avalon au cap 129,8°** ; tracée sur un écran de Mercator, à 126,0°.
+
+| Origine | Cap | Point à 1 850 m | Jonction la plus proche |
+|---|---|---|---|
+| Tour (45.4291, 6.0308) | 129,8° | 45.41843, 6.04895 | **K7** (45.41856, 6.04873), à **22 m** |
+| Porte Rachestia | 129,8° | 45.41858, 6.04903 | K7, à 24 m |
+| Rue du Rempart | 129,8° | 45.41911, 6.04933 | K7, à 77 m |
+| Tour | 126,0° (Mercator) | 45.41931, 6.04992 | aucune à moins de 110 m |
+
+Le onzième ainsi placé est **la clairière** (« les troisième et onzième permettent directement d'identifier la clairière », FAQ07-133), et l'astre glorieux la confirme : sur cette crête, le premier rayon se lève à 129,8° les 3 novembre et 8 février, à un degré de la Toussaint et du jour des morts.
+
+**Ce que vaut la coïncidence.** Un point tiré au hasard sur l'anneau de dix stades, côté matin, tombe à 25 m d'une jonction posée sur un ruisseau dans 0,7 % des cas ; en comptant les libertés qui restaient (l'origine à 30 m près, la géodésique plutôt que la droite d'écran), 2 à 3 %. La même règle appliquée aux vingt-cinq autres lieux de la chasse ne tombe sur aucune jonction de ruisseau. **Confiance : 30 %.** Ce qui la fragilise : K7 est caché du rempart (§ IV.6) ; seule la géodésique touche K7 ; la grande roche et la souche n'ont pas été vues. Prédiction et vérification : `../e12_lab/hypotheses/ligne_tintagel_avalon_2026-10-28/`.
+
+### La lecture seconde : un seuil de pierre au pied de la motte et la grande roche
 
 Trois séries passent la grille et disent la même chose aux rangs 3 et 11 :
 
@@ -630,11 +647,11 @@ Ce qu'elles disent ensemble :
 3. **Dix stades séparent donc le seuil de la roche.** L'anneau de 1 850 m se trace depuis le pied de la motte et se cherche sur des **roches de ruisseau**, pas sur des jonctions ; la clairière est la jonction voisine sur le même ruisseau.
 4. **Le treizième** tombe deux fois sur *Ultima cena*, c'est-à-dire sur le lieu de l'énigme 8, sans forçage : c'est la meilleure explication de « le treizième ne vous mènerait pas au bon endroit ».
 
-**Confiance : 50 à 55 %** pour la paire seuil / grande roche ; 35 % pour que la série soit celle des textes ou d'un livre de Jean plutôt qu'une série extérieure. Les autres séries examinées (stations du chemin de croix, chapitres du *Roman de la Rose*, travaux d'Hercule portés par les anneaux, cercles de Machrie Moor, parcelles forestières lettrées) disent la même chose aux rangs 3 et 11, ou sont fermées ; le détail est dans la note de fondation (§ 6.3) et dans `12_ad_vitam_aeternam.md`.
+**Confiance : 25 %** pour la paire seuil / grande roche comme lecture principale. Elle donne la même topologie que la droite du roi, le onzième au levant à dix stades du pied de la motte, sans en donner la direction ; les deux lectures désignent le même tronçon de ruisseau. Les autres séries examinées (stations du chemin de croix, chapitres du *Roman de la Rose*, travaux d'Hercule portés par les anneaux, cercles de Machrie Moor, parcelles forestières lettrées) disent la même chose aux rangs 3 et 11, ou sont fermées ; le détail est dans la note de fondation (§ 6.3) et dans `12_ad_vitam_aeternam.md`.
 
 ### Ce qui n'est pas établi
 
-- **La règle qui place les deux points.** Les séries convergent sur une topologie, pas sur une règle : ni les textes, ni Jean, ni l'Apocalypse ne transforment un rang en un point. Elle est dans le parchemin et n'a pas encore été lue (80 %).
+- **La règle n'est pas prouvée.** La droite du roi est la seule règle sans paramètre libre qui tombe sur une jonction de ruisseau ; sa chance d'y tomber par hasard est de 2 à 3 %, et l'auteur ne l'a pas confirmée. Les séries extérieures (Jean, Apocalypse, stations) ne transforment aucun rang en point.
 - **Les constructions géométriques sont au niveau du hasard.** Angle de l'énigme 11 reporté de la tour, directions tirées de l'épée, cadrans de douze et quatorze secteurs, calques de la Via Dolorosa, de Jérusalem et de Machrie Moor, stations à pas égal, triangle plein est depuis le château Bayard : dans le secteur du matin il y a deux jonctions admissibles au kilomètre carré, et toute règle à cap libre en touche une dans 20 à 50 % des cas (rapports A60, A64, A70). Le schéma de l'enluminure 11 posé nord en haut avec l'échelle 3→? = 1 850 m est réfuté sur Google Maps : ses roches tombent en futaie sans ruisseau, ses croisées dans des prés sans carrefour. La FAQ 8 dit d'ailleurs que le chemin de l'enluminure 11 n'est pas un lieu réel.
 - **La nature exacte du troisième** : porte, Roche du lieu-dit ou rocher « 3 », trois objets à moins de 300 m les uns des autres. La Roche n'a pas été située.
 - **Les rôles des anneaux d'or** (quatorze porteurs, trois d'entre eux portant trois maillons dans les enluminures des textes 3, 9 et 11), **des quatre vagues de la carte** et de l'égalité des diagonales de l'enluminure 11 restent sans emploi.
@@ -648,14 +665,14 @@ Ce qu'elles disent ensemble :
 | Croisement | Coordonnées | Cap | Distance selon l'origine | Ce que montre Google Maps | Ce que dit le relief (rapports A50, A51, A68) |
 |---|---|---|---|---|---|
 | **Ruisseau de Tapon**, la jonction du Tapon | 45.42907 N, 6.05576 E | 91-93° | 1 826 m de Dreytaz ; 1 942 m de Rachestia | le ruisseau passe au point ; futaie fermée ; le hameau Le Crêt à 250 m ; aucune clairière | sous couvert fermé ; terrain privé |
-| **Ruisseau de Rebouchet** (« Rechouchet » sur Google Maps), le carrefour **K7** | 45.41856 N, 6.04873 E | 130-135° | 1 831 m de Rachestia ; 1 852 m de la rue du Rempart ; 1 791 m de Dreytaz | une piste descend du nord et finit sur la rive par **une plate-forme de sol nu d'environ 12 × 8 m**, seule ouverture visible du ciel sur tout le tronçon ; carrefour de trois chemins ; le ruisseau juste à l'est | **caché du rempart** par la croupe boisée à 1,3 km (marge de −1,5° au mieux, depuis la rue, la motte et le sommet de la tour) ; en amont : un bloc de 2,2 m à 68 m, un ressaut de 3,6 m à 151 m, la cascade de 14,7 m de K4 à 240 m |
+| **Ruisseau de Rebouchet** (« Rechouchet » sur Google Maps), le carrefour **K7** | 45.41856 N, 6.04873 E | 130-135° | 1 831 m de Rachestia ; 1 852 m de la rue du Rempart ; 1 791 m de Dreytaz | une piste descend du nord et finit sur la rive par **une plate-forme de sol nu d'environ 12 × 8 m**, seule ouverture visible du ciel sur tout le tronçon ; carrefour de trois chemins ; le ruisseau juste à l'est | **caché du rempart** par la croupe boisée à 1,3 km (marge de −1,5° au mieux, depuis la rue, la motte et le sommet de la tour) ; en amont : un bloc de 2,2 m à 68 m, un ressaut de 3,6 m à 151 m, la cascade de 14,7 m de K4 à 240 m ; accès public (voie non cadastrée, rive publique sur 390 m) |
 
 Le carrefour **K1** (45.42337 N, 6.04166 E), en lisière du couloir déboisé de la ligne électrique et visible du rempart, est à 1 060 m de la motte ; les marches rocheuses de son ravin (M2, 3,8 m ; M4, 2,8 m) sont à 0,9 et 1,3 km du pied de la motte, pas à dix stades. Il ne satisfait la lecture retenue que si le troisième n'est pas au pied de la motte.
 
 **La fourche qui reste.** Tout tient au sens de « l'endroit est dans le champ de vision » (FAQ05-155, L161-162) :
 
 - si l'auteur parle de la **jonction elle-même**, K7 est exclu, et l'anneau de dix stades ne laisse rien sur le Rebouchet ni sur le Tapon ;
-- s'il parle du **haut du vallon** (visible depuis le rempart à 23-25 %, rapport A51), K7 est le seul point du secteur où l'anneau, le ruisseau, la jonction et l'ouverture coïncident, à la portée d'un joueur qui trace un cercle de 1 850 m sur MyMaps, et la grande roche se cherche sur ses bras amont en suivant « à senestre ».
+- s'il parle du **haut du vallon** (visible depuis le rempart à 23-25 %, rapport A51), K7 est le seul point du secteur où l'anneau, le ruisseau, la jonction et l'ouverture coïncident, et le point que désigne la droite du roi (§ IV.5), à la portée d'un joueur qui trace deux lignes sur MyMaps, et la grande roche se cherche sur ses bras amont en suivant « à senestre ».
 
 Le parchemin seul ne tranche pas cette alternative ; c'est la prochaine question à instruire sur les réponses de l'auteur (§ IV.8).
 
@@ -667,7 +684,7 @@ Le parchemin seul ne tranche pas cette alternative ; c'est la prochaine question
 
 ![Les lettrines : signe, planète maîtresse, couleur](images/e12_lettrines_signes_planetes.jpg)
 
-**De la clairière à la roche.** De la jonction, on descend au ruisseau et l'on suit l'eau « à senestre » jusqu'à une grande roche mouillée qui barre le lit comme un mur (FAQ06-195), loin de tout bâtiment (FAQ05-107) : c'est le onzième. La roche de l'enluminure 9 est fendue ; la lame peinte porte une fissure qui « donne un élément » (L986-989) : sur place, regarder si la roche est fendue (§ VI.1).
+**De la clairière à la roche.** De la jonction, on descend au ruisseau et l'on suit l'eau « à senestre » jusqu'à une grande roche mouillée qui barre le lit comme un mur (FAQ06-195), loin de tout bâtiment (FAQ05-107). À K7, le bras est du ruisseau, à gauche, porte un ressaut de 3,6 m à 151 m de la jonction (45.41843, 6.05065) ; le bras aval, un double ressaut de 6,1 m à 145 m ; la branche principale, la cascade de 14,7 m à 240 m. Aucune souche n'a été détectée au relief près de ces marches, sur des pentes où il détecte peu : rien ne se décide avant d'avoir vu. La roche de l'enluminure 9 est fendue ; la lame peinte porte une fissure qui « donne un élément » (L986-989) : sur place, regarder si la roche est fendue (§ VI.1).
 
 **La souche-majesté.** Dix pas au nord, dix pas à l'est (7,5 m et 7,5 m avec un pas de 0,75 m) : une grosse souche, annoncée par le serpent couronné enroulé sur « un mix entre un animal et une souche » de l'enluminure 4 (FAQ03-358) ; on peut s'y asseoir (FAQ07-167) : c'est « le siège » du préambule (45 %). De la souche, on ne voit plus la roche (FAQ06-167). On « traverse » l'arbre (FAQ06-226), c'est-à-dire qu'on passe de l'autre côté de la souche (FAQ03-027), et l'on fait huit pas, sans aller-retour, « ma boussole suivait le jour dernier ».
 
@@ -693,13 +710,13 @@ L'écart au sol entre les deux premières lectures est de 8 m. Le coffre est à 
 
 Chaque étape se fait sur le parchemin ou sur Google Maps ; aucune couche IGN, cadastrale, ONF ou LiDAR n'est ouverte avant l'étape 6.
 
-1. **Fixer le point de départ** : tracer sur MyMaps la droite de l'ultime traversée (Saint-Palais, cap 65°) et noter où elle rencontre l'enceinte de 1266 ; comparer avec Rachestia, Dreytaz et la terrasse ; décider d'un point unique, écrit, avec son incertitude.
-2. **Trancher « champ de vision »** sur les réponses de l'auteur (FAQ05-155, 06-025, 07-258, L161-162) : la jonction, ou le haut du vallon. Cette réponse décide entre les deux ravins.
-3. **Situer la Roche** du lieu-dit « Le Chêne, la Roche et le Vivier » : si c'est une roche réelle au pied de la motte, c'est le meilleur candidat pour le troisième, et l'anneau se trace depuis elle.
-4. **Lire la carte comme un ciel** : les quatre vagues, le disque pâle derrière la vergue, la femme qui regarde la rose, l'ange qui souffle. L'auteur dit que la carte contient « une partie du ciel » (FAQ06-151) et « au moins un élément crucial pour la fin » (L689-692).
-5. **Écrire une prédiction** (point de départ, troisième, onzième, clairière, et l'explication des « moins de 150 m » des trois équipes), puis seulement regarder Google Maps : la jonction prédite doit être une vraie jonction de chemins visible en vue satellite, en clairière, et la roche doit être sur un ruisseau.
-6. **Vérifier, pas chercher** : les couches de terrain (visibilité, bâti, foncier) servent à éliminer une prédiction, jamais à en fabriquer une.
-7. **Soumettre à l'auteur** une capture vue du ciel et un paragraphe (FAQ07-078) plutôt que creuser : la validation à distance est gratuite.
+1. **Soumettre K7 à l'auteur** : une capture vue du ciel de la plate-forme et un paragraphe (FAQ07-078). C'est gratuit, et c'est le test qui vaut le plus.
+2. **Trancher « champ de vision »** sur les réponses de l'auteur (FAQ05-155, 06-025, 07-258) : la jonction, ou le haut du vallon. Cette réponse décide de K7.
+3. **Fixer le point de départ** : tracer sur MyMaps la droite de l'ultime traversée (Saint-Palais, cap 65°) et noter où elle rencontre l'enceinte de 1266 ; comparer avec Rachestia, Dreytaz et la terrasse ; décider d'un point unique, écrit, avec son incertitude. À 1 850 m, trente mètres d'origine déplacent le onzième de trente mètres.
+4. **Sur place, sans creuser** : la plate-forme, la fourche, le ressaut du bras est à gauche, le double ressaut aval, et une souche à dix pas au nord et dix à l'est de l'un d'eux. Le protocole de terrain, avec ses embranchements, est dans `12_point_final_K7.md` ; l'index des points est `12_points_finaux.md`.
+5. **Situer la Roche** du lieu-dit « Le Chêne, la Roche et le Vivier » : si c'est une roche réelle au pied de la motte, c'est un candidat pour le troisième de la lecture seconde.
+6. **Lire la carte comme un ciel** : les quatre vagues, le disque pâle derrière la vergue, la femme qui regarde la rose, l'ange qui souffle. L'auteur dit que la carte contient « une partie du ciel » (FAQ06-151) et « au moins un élément crucial pour la fin » (L689-692).
+7. **Vérifier, pas chercher** : toute nouvelle prédiction s'écrit avant d'ouvrir Google Maps ; les couches de terrain (visibilité, bâti, foncier) servent à éliminer, jamais à fabriquer.
 
 <div class="pb"></div>
 
@@ -708,17 +725,17 @@ Chaque étape se fait sur le parchemin ou sur Google Maps ; aucune couche IGN, c
 ## V.1 Le bilan
 
 - **Solide** : les lieux des énigmes 1 à 6 (85 à 95 %), parce que les décodages produisent des mots exacts (TROIA NOVA, TINTAGEL, STANENGES, CARNAC, CLAIRVAUX) et que les distances tombent à moins de 1 %. Pour l'énigme 12 : le cadre fixé par l'auteur (une intuition, plusieurs voies, le parchemin et Google Maps suffisent), l'ordre des opérations, le caractère topographique du premier paragraphe, et le fait que le parchemin relie trois fois les rangs 3 et 11 (titres, carré SATOR et sa croix PATERNOSTER, lettrines). Le lieu-dit cadastral **« Le Chêne, la Roche et le Vivier »** au pied de la tour est un confirmateur documentaire de l'enluminure 9. Une fois la roche vue, le vecteur roche → coffre est fiable à ± 8 m.
-- **Défendable, avec réserves explicites** : le « compte-les » de l'énigme 10 (60 %) et l'angle de 65° de l'énigme 11 (55 %, 13 à 15 % de chance de tomber sur 65 par hasard) ; la nature des troisième et onzième, un seuil de pierre au pied de la motte et la grande roche (50 à 55 %) ; le point de départ à une porte de l'enceinte (50 %) ; les huit pas vers l'est (55 %) ; le jour de gloire au 30 avril 1524 (60 %).
+- **Défendable, avec réserves explicites** : le « compte-les » de l'énigme 10 (60 %) et l'angle de 65° de l'énigme 11 (55 %, 13 à 15 % de chance de tomber sur 65 par hasard) ; la droite du roi (les troisième et onzième sont les lieux des énigmes 3 et 11, leur direction portée au départ donne la clairière, 30 %) et K7 comme clairière (25 %) ; la lecture seconde, un seuil de pierre au pied de la motte et la grande roche (25 %) ; le point de départ à une porte de l'enceinte (50 %) ; les huit pas vers l'est (55 %) ; le jour de gloire au 30 avril 1524 (60 %).
 - **Fragile ou partiel** : le calcul 666 → Payns (40 %), le narrateur Bayard (65 %), Montsalvage = Saint-Palais (50 %), le ciel de l'enluminure 9 (40 %), le siège du préambule comme souche (45 %), le chant du cygne (40 %).
-- **Non résolu** : la règle qui place les troisième et onzième depuis le départ ; le point de départ exact ; le sens de « champ de vision », qui décide entre les deux ravins du levant ; la clairière. Aucun point de fouille existant ne dépasse 10 %.
+- **Non résolu** : la confirmation de la règle par l'auteur ; le point de départ exact ; le sens de « champ de vision », qui décide de K7 ; la grande roche et la souche, à voir sur place. K7 est à 25 % ; aucun autre point ne dépasse 10 %.
 
 ## V.2 Ce qui ferait tomber la solution
 
 - **Si Montsalvage est Winchester.** C'est la lecture la plus littérale de l'indice officiel, mais elle ne mène à aucune arrivée cohérente ; Hugues d'Avalon (énigme 8) et le raccourci de l'énigme 9 tiennent sans l'énigme 11.
 - **Si « Avalon » est Avallon (Yonne).** Ses armes sont peintes sur la carte, mais l'énigme 12 n'y trouve ni clairière convenable, ni ruisseau visible, ni terrain public (rapport A41).
 - **Si le narrateur n'est pas Bayard.** Le jour de gloire changerait, mais pas le nom d'Avalon (énigme 8) ; l'ordre des opérations et la lecture des troisième et onzième ne dépendent pas de lui.
-- **Si les troisième et onzième ne sont pas le seuil et la grande roche.** Les séries examinées convergent, mais une série extérieure non encore testée pourrait placer les deux points ailleurs ; la grille des contraintes (§ IV.5) permettrait de la juger vite.
-- **Si « champ de vision » désigne la jonction elle-même.** L'anneau de dix stades depuis le pied de la motte ne laisse alors rien sur les deux ruisseaux du levant, et c'est le point de départ ou la nature du troisième qu'il faudrait revoir.
+- **Si les troisième et onzième ne sont ni les lieux des énigmes 3 et 11 ni le seuil et la grande roche.** Les deux lectures désignent le même tronçon de ruisseau ; une série extérieure non encore testée pourrait placer les deux points ailleurs ; la grille des contraintes (§ IV.5) permettrait de la juger vite.
+- **Si « champ de vision » désigne la jonction elle-même.** K7 tombe, et avec lui la seule jonction de ruisseau que désignent la droite du roi et l'anneau de dix stades ; c'est alors le point de départ qu'il faudrait revoir.
 
 ## V.3 Comment lire les pourcentages
 
@@ -732,16 +749,17 @@ Ce sont des degrés de conviction, pas des probabilités calculées. Pour les é
 | Le premier paragraphe est topographique | sûr (FAQ06-069) |
 | Le parchemin relie les rangs 3 et 11 par les titres, les enluminures et les lettrines | vérifié |
 | Le point de départ est une porte de l'enceinte, sur la route du cap 65° | 50 % |
-| Les troisième et onzième sont un seuil de pierre au pied de la motte et la grande roche ; dix stades les séparent | 50-55 % |
-| La série est celle des textes de la chasse ou d'un livre de Jean plutôt qu'une série extérieure | 35 % |
-| La règle de placement est dans le parchemin et n'a pas encore été lue | 80 % |
+| Les troisième et onzième sont les lieux des énigmes 3 et 11, et leur droite portée au départ sur dix stades donne la clairière | 30 % |
+| K7 est la clairière | 25 % |
+| Les troisième et onzième sont un seuil de pierre au pied de la motte et la grande roche (lecture seconde) | 25 % |
+| La grande roche est le ressaut du bras est de K7, à gauche | 10 % |
 | Le parchemin ne contient pas d'azimut du rempart à la clairière | 85 % |
 | Huit pas vers l'est (III) | 55 % ; nord 25 % |
 | Le jour de gloire est la mort de Bayard, le 30 avril 1524 | 60 % |
 | Le siège du préambule est la souche ; le chant est celui du cygne | 45 % ; 40 % |
-| Un point existant (K7, la jonction du Tapon, K1, M2, M4) est le bon | moins de 10 % chacun |
+| Un autre point existant (la jonction du Tapon, K1, M2, M4) est le bon | moins de 10 % chacun |
 
-Ce qui ferait le plus monter ces chiffres : la lecture de la règle de placement dans le parchemin, le point de départ fixé, le sens de « champ de vision » tranché, ou la validation gratuite à distance par l'auteur.
+Ce qui ferait le plus monter ces chiffres : la validation à distance de K7 par l'auteur, le sens de « champ de vision » tranché, la grande roche et la souche vues sur place.
 
 ## V.4 Les liens entre énigmes
 
@@ -749,6 +767,7 @@ Ce qui ferait le plus monter ces chiffres : la lecture de la règle de placement
 |---|---|
 | La nouvelle garde (E7) et le parallélogramme de 341 km avec le chemin royal (E4) | **Retenu, environ 80 %.** En E4, les quillons pivotent à 74,05° (Mercator) / 75,87° (Londres) sur une longueur de 340,1 km (`Tintagel → Londres`, 341,1 km WGS84 = distance des 4 C, FAQ07-160), puis sont translatés de 341 km vers le sud en E6–E7 (`Londres → Sainte-Chapelle` = 341,6 km, `X4 → X7` = 339,3 km, `Stonehenge → Rennes` = 341,2 km, `Tintagel → Camors / Lorient` = 340,1 / 339,7 km), ce qui atteint Brocéliande à 340,1 km et évite le piège de Dol (85,1° ≈ garde d'E1 à 84,6°). Voir `04_rex_dei_gratia.md`. |
 | Le carré SATOR (E3) et le chemin de pierres (E11) | **Vérifié.** Le chemin aux quatre R est la croix PATERNOSTER du carré, R aux positions 5 et 11 ; l'auteur parle d'« une action à faire » (FAQ07-098). Les lettres de reste, A et O, sont « Tout commence et tout s'achève » (E12). |
+| La droite Tintagel → Avalon (E3, E11) prolongée de dix stades (E12) | **Retenu, 30 %.** La droite de la vie du roi, de sa conception à Avalon, arrive au cap 129,8° ; prolongée de 1 850 m depuis le pied de la motte, elle tombe à 22 m du carrefour K7, sur le ruisseau (§ IV.5). |
 | Le *Roman de la Rose* de Marteau (E7 et E12) | **Sûr pour les citations.** E7 cite le chapitre XIII (v. 1777-1778), E12 ouvre sur le vers 1524 du chapitre XI. Les chapitres III et XI (la porte du verger, la fontaine sous le pin) disent la même chose que les autres séries aux rangs 3 et 11, sans donner de cap. |
 | « Tombée par trois fois » (E12) | Les trois poses de la garde (E1, E4, E7) et son retour sur la lame avec la même longueur (E11) ; Excalibur rendue au lac au troisième essai. Aucune règle ne donne l'angle. |
 | « Encore dans son rocher » (E1) et « la grande roche » (E12) | Lien narratif : pas de rocher à trouver sur la carte (FAQ01-137), aucun calcul ne relie l'épée aux roches. |
@@ -758,7 +777,7 @@ Ce qui ferait le plus monter ces chiffres : la lecture de la règle de placement
 
 ## V.5 Ce qui reste ouvert
 
-- **La règle qui place les troisième et onzième** depuis le point de départ : le principal verrou. Leur nature (seuil, grande roche) se défend ; aucune construction sans paramètre libre n'est démontrée (§ IV.5).
+- **La confirmation de la droite du roi** : une règle sans paramètre libre existe (§ IV.5), mais elle tient à 30 % tant que l'auteur ne l'a pas validée et que la grande roche et la souche n'ont pas été vues.
 - **Le point de départ exact** : porte Rachestia, porte Dreytaz, terrasse ou rue, un écart de 25 à 250 m (§ IV.4).
 - **Le sens de « champ de vision »** (FAQ05-155) : la jonction ou le haut du vallon ; c'est ce qui départage K7, à dix stades mais caché, et le ravin de K1, visible mais à un kilomètre (§ IV.6).
 - **La Roche du lieu-dit** : une roche réelle au pied de la motte, ou un simple nom de parcelle.
