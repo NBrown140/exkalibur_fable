@@ -47,8 +47,8 @@ save(fig, "schema_zoom_echelles.png")
 fig, ax = plt.subplots(figsize=(11, 4.4))
 ax.set_xlim(0, 11); ax.set_ylim(0, 4.4); ax.axis("off")
 paths = [
-    (3.6, "1 · Énigme 8 : par un nom", "Hugues de Payns + Lincoln =\nsaint Hugues d'Avalon, né dans ce donjon", LAPIS),
-    (2.2, "2 · Énigmes 9 et 12 : par l'histoire", "le roi trahi « rejoint les fées » à Avalon ;\nle narrateur Bayard est né à 1,15 km", GREEN),
+    (3.6, "1 · Énigme 9 : par le narrateur", "Bayard, né « auprès d'ung chasteau royal\ndict Avalon » (Champier, 1525)", GREEN),
+    (2.2, "2 · Énigme 8 : par un nom", "Hugues de Payns + Lincoln =\nsaint Hugues d'Avalon, né dans ce donjon", LAPIS),
     (0.8, "3 · Énigme 11 : par la géométrie", "Saint-Palais, 193,1 km × π, cap 65° :\nchâteau Bayard, puis la tour", RED),
 ]
 tx, ty = 8.6, 2.2
