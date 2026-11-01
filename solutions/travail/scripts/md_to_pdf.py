@@ -4,6 +4,8 @@ htmlpath=pathlib.Path(sys.argv[3]).resolve() if len(sys.argv)>3 else out.with_su
 md=src.read_text()
 m=re.search(r'^# (.+)$',md,re.M); title=m.group(1).strip() if m else src.stem
 html=markdown.markdown(md,extensions=['tables','fenced_code','md_in_html'])
+# dans le PDF, un lien vers un fichier du dossier (01_….md, F05_….md) pointe vers son PDF
+html=re.sub(r'href="([0-9A-Z][^"/:]*?)\.md"',r'href="\1.pdf"',html)
 base=src.parent.as_uri()+'/'
 css="""
 @page { size: A4; margin: 16mm 14mm 18mm; @bottom-center { content: counter(page) " / " counter(pages); font-family: Helvetica, Arial, sans-serif; font-size: 8.5pt; color: #777; } }

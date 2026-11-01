@@ -81,6 +81,12 @@ L'auteur donne la clé : il faut identifier « une chose dans l'énigme et une c
 
 **Confiance : Lincoln 90 % ; Hugues d'Avalon 95 % comme fait historique ; calcul 666 → Payns 40 %.**
 
+## Questions ouvertes
+
+- **Le calcul désigne-t-il bien Payns ?** Le point d'arrivée est à 1,4 km du musée Hugues-de-Payns, soit 1,07 % de la distance (40 %) ; le prénom Hugues, et donc Hugues d'Avalon, tient sans ce calcul.
+- **Combien de pétales compte la fleur de Patmos ?** 18 (6 puis 12) est retenu ; 12 et 36 se défendent sur la rose.
+- **Les livres chiffrés se lisent-ils dans Luc ou dans l'Apocalypse ?** Lus comme des chapitres de Luc, ils mènent à Tibère (35 %) ; lus dans l'Apocalypse, ils confirment Patmos (30 %).
+
 <div class="pb"></div>
 
 ## Annexe — mesures et contrôles

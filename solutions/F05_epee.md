@@ -1,0 +1,64 @@
+# Fil 5 — L'épée
+
+<p class="sous-titre">Fil transversal · énigmes 1, 4, 7, 11, 12 · tracée, peinte et réelle ; les poses de la garde ; le pommeau ; la fissure</p>
+
+## Ce que c'est
+
+Trois objets portent le même nom, et le parchemin passe de l'un à l'autre sans prévenir.
+
+1. **L'épée tracée sur la carte** (énigme 1). La Dame du Lac la forge « à même le continent » : la **garde** (la barre transversale, dont les deux bras sont les quillons) va de la cathédrale de León au château de Montségur, 604,9 km ; la **lame** va de la cathédrale de Valence, où est posé le **pommeau**, au château d'Urquhart, sur le Loch Ness, 2 006,4 km ; les deux droites se croisent dans la vallée de Roncal, en Navarre, « le tombeau de Pyrène ». Seule la garde se déplacera, jamais la lame ni le pommeau (FAQ04-063, 03-260).
+2. **L'épée peinte sur la planche.** Elle est posée par-dessus les douze cadres, pommeau sur l'enluminure 1, garde à cheval sur les enluminures 3 et 4, pointe sur l'enluminure 12 ; ce placement n'a pas d'importance (FAQ06-289), et l'image ne définit aucun tracé (FAQ04-169, 03-151). Ce qui compte est la **face** représentée, « un côté précis de l'épée » (FAQ03-032, FAQ 8). Trois détails sont peints sur cette face : au centre de la garde, un **calice** enserré par les pattes de deux dragons dont les têtes terminent les quillons, « un élément crucial en fin de chasse » (FAQ07-048), qui représente « la même chose » que la coupe de l'enluminure 9 (L233-235) ; sur la lame, le long des enluminures 7 et 8, une fine **fissure** noire, qui « donne un élément » (L986-989) ; au pommeau, un octogone à huit faces striées (53 à 55 traits) autour d'un disque rouge à trois losanges blancs.
+3. **L'épée réelle**, forgée à Carcassonne, sertie et dorée par le Puy du Fou, promise au gagnant. Elle « fait partie intégrante du jeu » (L652-657) et elle est « capitale » (FAQ01-155). Son **pommeau** octogonal porte, sur quatre de ses huit facettes, les lettres gothiques N, E, S, O, dans le sens des aiguilles d'une montre à partir du haut (FAQ05-092), des entrelacs sur les quatre autres, et une collerette d'une cinquantaine de stries (48 à 52, rapport A23). La face photographiée par le Puy du Fou porte une triquetra au centre de la garde, une croix celtique au ricasso et l'inscription « Arthurus Pendragon » sur la lame ; la planche montre aux mêmes places le calice, un dragon dans des rinceaux et la fissure : la face peinte est l'autre face de l'épée réelle (rapport A33, 85 %).
+
+## Où on le voit
+
+Le texte 1 décrit le tracé pièce par pièce ; l'enluminure 1 le dessine en pointillés blancs sur une Europe rouge, « approximatif, bien qu'il se rapproche vraiment du tracé » (FAQ01-093), et la Dame du Lac y tient l'épée hors de l'eau. Les textes 4 et 7 déplacent la garde (« La Dame du Lac déploya les quillons sur ce chemin royal » ; « trace la nouvelle garde »), et l'enluminure 4 peint la poignée avec une bague pendue au quillon, l'anneau du sacre. Le texte 5 fait sortir « d'un fourreau sang et or une large épée ». Le texte 12 y revient trois fois de suite : « laissé son épée aux portes d'Avalon. L'épée, évidemment. L'épée, depuis toujours ! Là était la dernière clé de la quête du Graal. Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être », puis « ma boussole suivait le jour dernier ». Le préambule promet que « l'épée s'offrira à ton bras ».
+
+![L'épée peinte et l'épée réelle : les pommeaux et la garde](images/fils/epee_peinte_pommeaux_garde.jpg)
+
+*À gauche, le pommeau peint sur l'enluminure 1 : huit faces striées, trois losanges blancs sur fond rouge. Au centre, le pommeau de l'épée réelle : le rubis, et les lettres N, E, S, O en alternance avec des entrelacs. À droite, la garde de l'épée peinte : deux dragons tiennent le calice, l'anneau du sacre pend au quillon droit.*
+
+![La fissure de la lame peinte, l'épée couchée](images/fils/epee_fissure_lame_couchee.jpg)
+
+*La fissure de la lame peinte, la garde à gauche et la pointe à droite : un trait noir à trois grands lobes, une petite boucle et une fourche d'où part une courte branche vers le bord de la lame. Elle longe les enluminures 7 et 8 ; sa position et son sens sont indifférents (FAQ03-059, 06-161).*
+
+![Les quatre poses de la garde sur la lame](images/fils/epee_quatre_poses.jpg)
+
+*Les quatre poses de la garde. La lame reste fixe ; la garde coulisse le long d'elle : en Navarre (énigme 1), en Angleterre (énigme 4), en Bretagne (énigme 7), puis elle repart de Saint-Palais, sur la lame, avec sa longueur d'origine, jusqu'à la tour d'Avalon (énigme 11).*
+
+## Ce qu'il donne
+
+La lame ne bouge jamais ; la garde est posée trois fois, puis revient sur la lame ; le pommeau et la face peinte servent à la fin.
+
+| Énigme | Ce que l'épée apporte | Confiance |
+|---|---|---|
+| 1 | La garde León → Montségur (604,9 km, cap 84,6°) et la lame Valence → Urquhart (2 006,4 km, cap 352,9°). Le pommeau est posé sur le *Santo Cáliz* de Valence, vénéré comme le Graal : « la dernière clé de la quête du Graal » est au bout de l'épée dès la première énigme. « Elle est encore dans son rocher » est une métaphore, sans rocher à trouver sur la carte (FAQ01-137) | 90 % |
+| 4 | Deuxième pose de la garde : les quillons sont déployés sur le chemin royal Tintagel → Silchester → Westminster ; ils croisent la lame au point X4, à 8,5 km de Glastonbury Tor. Le chemin royal mesure 340,1 km de Tintagel à la Tour de Londres, la distance des 4 C (fil « Les distances, les unités et les nombres réutilisés », `F06_distances_unites_nombres.md`) | lieux 90 % ; rôle 80 % |
+| 7 | Troisième pose : la nouvelle garde Sainte-Chapelle → Rennes → Lorient, « juste la garde » (FAQ03-260), parallèle sur la carte au chemin royal (0,3°) et non à la garde de l'énigme 1 (13°) ; elle croise la lame en X7 | 82 % |
+| 11 | La lame sert d'axe de contrôle : Saint-Palais, le départ, est à 0,2 km d'elle. L'ultime traversée a la longueur de la garde, 606,7 km pour 604,9, à 0,3 % près : la garde repart de la lame, à 56 km de son croisement d'origine. Le pommeau de l'épée réelle confirme la zone de l'angle : « N'oubliez pas l'épée dans tout cela » (FAQ05-101) ; une arête de son octogone tombe entre le nord-est et l'est, vers 64 à 67°. La créature blanche à trois têtes peinte au bout de la lame sur l'enluminure 1 revient sur l'enluminure 11 : un renvoi à la lame d'où part la traversée | Saint-Palais 50 % ; angle 55 % ; dragon 40 % |
+| 12 | La dernière pose finit « aux portes d'Avalon » : elle arrive de l'ouest-sud-ouest, et la porte qu'elle trouve est la porte ouest de l'enceinte de 1266, Rachestia : l'épée place le **troisième**. « Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être » résume les trois poses et le retour sur la lame. « Ma boussole » est le pommeau gravé N, E, S, O ; la rose des vents de la carte, à chiffres romains, se lit avec lui (I nord, III est, V sud, VII ouest) : les huit facettes sont la table des huit chiffres (50 %), ou le doigt posé sur le I dit où est le premier (30 %) ; les huit derniers pas se font « suivant votre boussole » (FAQ04-139), vers l'est (55 %) ou le nord (25 %). La fissure fait de l'épée peinte l'épée brisée du Graal (25 %), et la roche de l'enluminure 9 est fendue | troisième = porte Rachestia 40 % |
+
+## Les liens entre énigmes
+
+| Lien | Verdict |
+|---|---|
+| « Tombée par trois fois » (énigme 12) | **Lecture.** Les trois poses de la garde (énigmes 1, 4, 7) et son retour sur la lame avec la même longueur (énigme 11) ; dans la légende, Excalibur est rendue au lac au troisième essai (Girflet dans la *Mort le roi Artu*, Bédivère chez Malory) et retourne à la Dame du Lac qui l'avait forgée, celle que l'enluminure 1 montre l'épée hors de l'eau : « Tout commence et tout s'achève ». Le rapport A56 donne 50 % à la légende comme source de la formule et 40 % aux trois poses ; les deux sens se superposent. L'auteur ne dit pas si l'épée est revenue « à la position tracée en énigme une » (FAQ07-136). La dernière pose finit à la porte ouest d'Avalon : elle place le troisième (énigme 12). Aucune règle des poses ne donne l'angle de l'énigme 11 : 47 règles chronologiques, une seule à 0,25° de 65°, ce qu'un cap tiré au hasard obtient dans 12 % des cas (A56) ; 57 valeurs de « quatrième pose », 10,8 % de hasard (A59) ; l'auteur exclut un angle trouvé dans une énigme précédente (FAQ06-088). |
+| « Encore dans son rocher » (énigme 1) et « la grande roche » (énigme 12) | **Lien narratif.** L'auteur relie les deux phrases en métaphore : pas de rocher à trouver sur la carte (FAQ01-137), on peut faire « comme si » l'épée n'avait jamais quitté son rocher (FAQ06-210). Aucun calcul ne relie l'épée aux roches : les droites des lieux de l'épée vers la tour, prolongées, passent à plus de 500 m des cascades du Rebouchet ; probabilité que l'épée serve à reconnaître la grande roche : 10 % au plus (A55). Ce qui caractérise la roche vient de l'enluminure 9, un bloc fendu d'où tombe l'eau. |
+| La lame (énigme 1) et Saint-Palais (énigme 11) | **Vérifié.** Saint-Palais est à 0,2 km de la lame. L'ancrage a servi à choisir Saint-Palais : il ne compte qu'une fois. |
+| La longueur de la garde (énigme 1) et l'ultime traversée (énigme 11) | **Lecture.** 604,9 contre 606,7 km, à 0,3 % près, l'une et l'autre mesurées au sol ; 2 à 3 % de chances d'être fortuit (A55). Cette égalité vaut pour les longueurs au sol ; conservée sur l'écran, la garde s'arrêterait à 18,8 km de la tour (A59). |
+| Le pommeau réel et la zone de l'angle (énigme 11) | **Lecture.** L'arête entre les facettes NE et E tombe vers 64 à 67°, dans le quadrant nord-est que désignent ♣ C et le « ? » de l'enluminure 11. Les stries de la collerette ne donnent pas l'angle : 9 stries sur 50 font 64,8°, 9 sur 48 font 67,5°, et rien ne désigne 9 (A23, 15 %) ; les « troisième et onzième » ne sont pas des stries (FAQ07-156). |
+| La créature blanche à trois têtes (enluminures 1 et 11) | **Lecture, 40 %.** Les deux traits sont voulus (FAQ01-086, FAQ 8) ; l'auteur refuse de les relier. Lecture retenue : un renvoi de l'énigme 11 à la lame, d'où part la traversée. |
+| L'épée posée sur le terrain (énigme 12) | **Écarté.** « Vous n'aurez pas besoin de tracer une épée » après *Consummatum est* (L177-179). Depuis la tour, 29 directions tirées de l'épée (pommeau, rose, lame, gardes, traversée prolongée, axe peint, ombres d'un gnomon) touchent 7 carrefours éligibles pour 7,8 attendus par hasard, et aucun candidat ; l'épée peinte posée à l'échelle du terrain (138 points) touche 1 carrefour pour 1,7 attendu (A60). L'épée rendue au lac ne désigne aucun plan d'eau réel : la Dame du Lac est absente de l'énigme 12 (FAQ07-034 ; A61, 10 %). Les rapports A33, A55, A56, A59, A60 et A61 concluent tous de même : les directions de l'épée ne désignent rien au-dessus du hasard. |
+| La fissure de la lame | **Écarté comme tracé, lecture symbolique à 25 %.** Relevée au pixel près sur la photo haute définition, comparée à l'itinéraire de l'énigme 12 au LiDAR, aux ruisseaux et chemins à 5 km de la tour, aux côtes de la carte, à l'horizon du rempart, à 152 fleuves et aux eaux des 27 lieux de la chasse, elle ne fait jamais mieux que des fissures tirées au hasard ; elle ne donne pas de cap non plus (A52, 95 %). Lecture retenue : une épée fêlée sur la face où deux dragons tiennent le Graal est l'épée brisée du Graal de Chrétien de Troyes, que Perceval reçoit du Roi Pêcheur après être monté par une gorge « qui fend la roche » (25 %). |
+
+![Les deux créatures blanches à trois têtes : enluminure 1 (gauche) et enluminure 11 (droite)](images/dragons_enl1_enl11.jpg)
+
+*La même créature blanche à trois têtes, peinte au bout de la lame sur l'enluminure 1 (la bête du Loch Ness) et sur l'enluminure 11.*
+
+## Questions ouvertes
+
+- **Que porte le revers de l'épée réelle, celui que la planche représente ?** Les photos des deux faces existent en haute définition (FAQ 8), mais la face « calice et dragon » n'a pas été vue ; on ignore si le revers du pommeau porte aussi N, E, S, O, et dans quel sens.
+- **Quel est le rôle du calice entre les pattes des dragons, « crucial en fin de chasse » ?** Il est la coupe de l'enluminure 9, donc le coffre ; aucune géométrie n'en sort (A33), et aucun emploi n'est trouvé.
+- **Quelle est la « dernière intuition » que l'épée fournit pour trouver la clairière (L478-479) ?** La lecture retenue est que sa dernière pose place le troisième à la porte Rachestia (40 %) ; l'épée fichée au rempart comme style d'un cadran (15 %) et l'épée-boussole (10 %) sont des lectures sans preuve (A60).
+- **Que « donne » la fissure ?** Ni un tracé ni un cap (A52) ; l'épée brisée du Graal, à 25 %, ne donne aucune coordonnée.
+- **L'épée est-elle revenue « à la position tracée en énigme une » ?** L'auteur ne répond pas (FAQ07-136). La lecture retenue : la garde repart de Saint-Palais, sur la lame, à 56 km de son croisement d'origine, avec sa longueur à 0,3 % près.

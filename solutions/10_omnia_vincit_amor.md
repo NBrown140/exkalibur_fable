@@ -85,9 +85,14 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 
 *Carte sommaire. D'Eilean Donan, le château de la gardienne, à l'île au sud : Machrie Moor, à 193,1 km ; en encart, les six cercles et leurs pierres, 65 au total. En gris, ce que l'énigme transmet à l'énigme 11.*
 
-**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse ; mais la décomposition est unique et redonne le C, obtenu indépendamment par la Règle. Le texte latin de la Règle insère l'évêque de Chartres en quatrième position, ce qui fait de Meaux le dixième père : avec M, rien ne fonctionne (environ 20 %). Aucune occurrence d'*Iehova* n'a été trouvée dans les énigmes. La distance discrimine peu : elle confirme le couple Eilean Donan / centre-ouest d'Arran, c'est l'anagramme qui désigne Machrie Moor. Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65. La gardienne elle-même n'est pas identifiée.
+**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse ; mais la décomposition est unique et redonne le C, obtenu indépendamment par la Règle. Le texte latin de la Règle insère l'évêque de Chartres en quatrième position, ce qui fait de Meaux le dixième père : avec M, rien ne fonctionne (environ 20 %). Aucune occurrence d'*Iehova* n'a été trouvée dans les énigmes. La distance discrimine peu : elle confirme le couple Eilean Donan / centre-ouest d'Arran, c'est l'anagramme qui désigne Machrie Moor. Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65.
 
 **Confiance : 80 % ; usage du « compte-les » 60 %.**
+
+## Questions ouvertes
+
+- **Le château de la gardienne est-il Eilean Donan ?** La bannière FAC ET SPERA le désigne ; Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %).
+- **Qui est la « gardienne de lumière » ?** Elle est « faite de lumière » (FAQ06-228) et son château a un lien avec le Graal (FAQ07-112) ; elle n'est pas identifiée.
 
 <div class="pb"></div>
 

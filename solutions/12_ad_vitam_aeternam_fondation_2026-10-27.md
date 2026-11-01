@@ -33,7 +33,7 @@ Ces réponses fondent la méthode. Elles n'étaient pas dans le registre E12, sa
 
 ### P1. La zone : la tour d'Avalon (probable, 65-70 %)
 
-Inchangé (`00_SOLUTION_FINALE.md`, partie III). Trois chemins indépendants (Hugues d'Avalon, le narrateur Bayard, l'ultime traversée), plus les confirmateurs propres à E12 : « Dieu sut se montrer favorable » (FAQ07-088), le lieu-dit cadastral « Le Chêne, la Roche et le Vivier » au pied de la tour, les deux portes de l'enceinte de 1266 (« aux portes d'Avalon »). S'y ajoute un fait établi le 25 octobre : la phrase d'ouverture est le vers 1524 du chapitre XI du *Roman de la Rose* dans la traduction de Marteau (Gutenberg 16816), et l'énigme 7 cite mot pour mot le chapitre XIII de la même traduction. L'auteur a travaillé avec ce texte, « facilement accessible sur Internet » (L149-153).
+Inchangé (`11_consummatum_est.md`, « Pourquoi la tour d'Avalon »). Trois chemins indépendants (Hugues d'Avalon, le narrateur Bayard, l'ultime traversée), plus les confirmateurs propres à E12 : « Dieu sut se montrer favorable » (FAQ07-088), le lieu-dit cadastral « Le Chêne, la Roche et le Vivier » au pied de la tour, les deux portes de l'enceinte de 1266 (« aux portes d'Avalon »). S'y ajoute un fait établi le 25 octobre : la phrase d'ouverture est le vers 1524 du chapitre XI du *Roman de la Rose* dans la traduction de Marteau (Gutenberg 16816), et l'énigme 7 cite mot pour mot le chapitre XIII de la même traduction. L'auteur a travaillé avec ce texte, « facilement accessible sur Internet » (L149-153).
 
 ### P2. Le point de départ : un point précis du rempart, pas encore fixé (sûr sur le principe)
 

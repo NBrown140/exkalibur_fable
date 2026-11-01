@@ -1,4 +1,4 @@
-"""Schéma de l'énigme 5 pour 00_SOLUTION_FINALE.md : les deux décodages (Table de Winchester → STANENGES, décimales de π → CARNAC).
+"""Schéma de l'énigme 5 pour 05_lux_in_tenebris.md : les deux décodages (Table de Winchester → STANENGES, décimales de π → CARNAC).
 
 Usage : uv run --with matplotlib python schema_e5.py <dossier images>
 """

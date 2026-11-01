@@ -1,4 +1,4 @@
-"""Schéma de l'énigme 8 pour 00_SOLUTION_FINALE.md : Lincoln, le calcul 666, Payns, puis Hugues d'Avalon.
+"""Schéma de l'énigme 8 pour 08_ultima_cena.md : Lincoln, le calcul 666, Payns, puis Hugues d'Avalon.
 
 Usage : uv run --with matplotlib python schema_e8.py <dossier images>
 """

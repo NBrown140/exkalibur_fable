@@ -71,9 +71,18 @@ Le texte est écrit à la première personne : il faut identifier ce « je », p
 
 *Carte sommaire. En gris, la garde de l'énigme 7 et le royaume de l'énigme 5 ; leur croisée en forêt de Camors ; la même distance que les 4 C, vers l'est, jusqu'à Chartres (Chambord en contre-exemple) ; en encart, le château Bayard, maison natale du narrateur, à 1,1 km de la tour d'Avalon.*
 
-**Limites.** Le lien arthurien tient à l'épithète de Bayard, que d'autres lui ont donnée : aucun texte ne dit qu'un roman l'a lui-même « fortement inspiré » (FAQ04-116). La « gardienne de lumière » que le combat d'une vie lui a coûtée (FAQ05-104) et la couleur commune au jour de honte et au jour de gloire (FAQ05-129) restent sans explication documentée. La fenêtre de date dépend de la peinture de la Table de Winchester, datée de 1516 par Martin Biddle et de 1522 par d'autres. La FAQ 8 laisse entendre que le « dernier chevalier » et le narrateur pourraient être deux personnes. Bayard est identifié sans utiliser sa naissance près d'Avalon, sinon le raccourci tournerait en rond. Le vitrail du Zodiaque de Chartres est assez célèbre pour avoir été choisi indépendamment de l'énigme 9. La lettrine montre un tambour en relief de cinq ou six anneaux, pas le pavement plat à onze circuits de Chartres.
+**Limites.** Le lien arthurien tient à l'épithète de Bayard, que d'autres lui ont donnée : aucun texte ne dit qu'un roman l'a lui-même « fortement inspiré » (FAQ04-116). La fenêtre de date dépend de la peinture de la Table de Winchester, datée de 1516 par Martin Biddle et de 1522 par d'autres. Bayard est identifié sans utiliser sa naissance près d'Avalon, sinon le raccourci tournerait en rond. Le vitrail du Zodiaque de Chartres est assez célèbre pour avoir été choisi indépendamment de l'énigme 9. La lettrine montre un tambour en relief de cinq ou six anneaux, pas le pavement plat à onze circuits de Chartres.
 
 **Confiance : Bayard 55-60 % ; Chartres 75 % (Chambord 10 %) ; Camors 60 %.**
+
+## Questions ouvertes
+
+- **Le narrateur est-il Bayard ?** C'est la lecture retenue (55-60 %), et la zone d'Avalon en dépend d'abord. Dans des sessions isolées du projet, Bayard sort premier deux fois sur trois avec la fenêtre de date, de justesse ; sans elle, Christophe Colomb fait jeu égal. Ses rivaux, Jean Parisot de La Valette et Thomas More, n'ont aucun lien avec Avalon.
+- **Qui est la « gardienne de lumière » que le combat d'une vie a coûtée au narrateur (FAQ05-104) ?** Aucune explication n'est documentée chez Bayard ; la meilleure lecture est la dame de Fluxas, perdue à cause de l'expédition de Naples (*Loyal Serviteur*, chap. XIII ; rapports A76, A77).
+- **Quelle couleur partagent le jour de honte et le jour de gloire (FAQ05-129) ?** La meilleure lecture est l'argent des trente deniers ; elle n'est pas documentée.
+- **Le « dernier chevalier » et le narrateur sont-ils la même personne ?** La FAQ 8 laisse entendre qu'ils pourraient être deux ; le lieu du dernier chevalier est la maison natale de Bayard.
+- **À quelle date le parchemin est-il écrit ?** Avant le 30 avril 1524 (FAQ06-040), à une date « très particulière » (FAQ03-331) qui n'est pas établie : le Vendredi saint 25 mars 1524, qui tombe aussi le jour de l'Annonciation, ou le jour même de la mort de Bayard.
+- **À quoi sert la ceinture à trois maillons d'or du géant ?** La lecture « ceinture d'Hippolyte, neuvième travail d'Hercule » (25 %) ne place rien ; aucun rôle final n'est trouvé.
 
 <div class="pb"></div>
 

@@ -1,4 +1,4 @@
-"""Schémas pédagogiques de 00_SOLUTION_FINALE.md : zoom des échelles, trois chemins vers Avalon, heures de la parabole.
+"""Schémas pédagogiques (dont les trois chemins vers Avalon de 11_consummatum_est.md) : zoom des échelles, trois chemins vers Avalon, heures de la parabole.
 
 Usage : uv run --with matplotlib python schemas_lecture.py <dossier images>
 """

@@ -75,9 +75,13 @@ Quatre liens intègrent cette énigme à la suite ; le détail des mesures est e
 
 *Carte sommaire. Le chemin royal et ses deux haltes ; en gris, la lame de l'énigme 1, et ce qui sort de la garde : sa translation de 341 km vers la nouvelle garde de l'énigme 7 (Sainte-Chapelle → Rennes → Lorient), et le piège de Dol.*
 
-**Limites.** Les lieux sont solides. Le rôle de la garde dans la suite l'est moins : le parallélisme avec la nouvelle garde de l'énigme 7 est celui de l'écran, et les nombreuses longueurs voisines de 341 km ont été relevées après coup. Le bâtiment au cheval blanc n'est pas identifié avec certitude.
+**Limites.** Les lieux sont solides. Le rôle de la garde dans la suite l'est moins : le parallélisme avec la nouvelle garde de l'énigme 7 est celui de l'écran, et les nombreuses longueurs voisines de 341 km ont été relevées après coup.
 
 **Confiance : 90 % pour les lieux ; 80 % pour l'intégration géométrique et structurelle.**
+
+## Questions ouvertes
+
+- **Quel édifice est le bâtiment au cheval blanc ?** L'auteur le dit utile et l'apparie à la ruine de l'enluminure 12 (FAQ07-139, 02-306) ; l'écurie royale de Westminster et le manoir Tudor de The Vyne, où est gardé l'anneau de Silvianus, sont les deux lectures, sans certitude.
 
 <div class="pb"></div>
 

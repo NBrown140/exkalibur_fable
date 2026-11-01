@@ -27,14 +27,14 @@
 | « J'entends le chant retentir » | texte | le chant du cygne : le narrateur est seul à l'entendre (FAQ03-184) et écrit parce que son temps est compté (FAQ06-129) (40 %) |
 | « J'ai fait une dernière veille au chemin de rempart » | texte | le point de départ : le chemin de rempart de la motte d'Avalon, arrivée de l'ultime traversée (FAQ05-195) |
 | « l'endroit m'est apparu au matin, illuminé par l'astre glorieux qui magnifiait le ruisseau » | texte | le côté du levant, pas un degré (FAQ07-132) ; l'endroit est la clairière (FAQ05-165), sur un ruisseau, dans le champ de vision du rempart (FAQ05-155) |
-| « Dans la clairière, à la jonction des chemins » | texte | une jonction de chemins restée clairière (FAQ03-274), à montrer « vue du ciel » (FAQ07-078) : le onzième |
+| « Dans la clairière, à la jonction des chemins » | texte | une jonction de chemins restée clairière (FAQ03-274), reconnaissable vue du ciel (FAQ07-078) : le onzième |
 | « j'ai suivi à senestre les eaux enchantées jusqu'à la grande roche » | texte | suivre le ruisseau à gauche jusqu'à une roche mouillée qui barre le lit comme un mur (FAQ06-195) |
 | « puis fis dix pas au nord, autant à l'est » | texte | 7,5 m puis 7,5 m avec un pas de 0,75 m ; une seule unité de pas pour tout le parcours (FAQ06-034) |
 | « Arrivé à la souche-majesté » | texte | une grosse souche sur laquelle on peut s'asseoir (FAQ07-167), d'où l'on ne voit plus la roche (FAQ06-167) |
 | « je fis huit derniers pas, et ma boussole suivait le jour dernier » | texte | une direction de la rose des vents, donnée par un jour : « qui dit dernier jour dit aussi premier jour » (FAQ07-107) |
-| « Là, tu trouveras la coupe du charpentier » | texte | le Graal, coupe du fils du charpentier : le coffre (FAQ07-005), à 40 cm (FAQ04-091), sans détecteur (FAQ01-200) |
+| « Là, tu trouveras la coupe du charpentier » | texte | le Graal, coupe du fils du charpentier : le coffre (FAQ07-005), à 40 cm (FAQ04-091), non détectable au détecteur de métaux (FAQ01-200) |
 | deux poissons dans un bassin | enluminure | ♓, le signe de l'énigme 12 ; un bassin à poissons vivants est un **vivier** |
-| la grande roche fendue d'où tombe l'eau ; la coupe rayonnante devant elle | enluminure | la grande roche et le Graal ; la roche est fendue : à regarder sur place |
+| la grande roche fendue d'où tombe l'eau ; la coupe rayonnante devant elle | enluminure | la grande roche et le Graal ; la roche peinte est fendue |
 | le soldat romain désigne un tronc coupé | enluminure | la souche-majesté |
 | le lac allongé aux deux cygnes, au pied d'une tour sur sa motte | enluminure | l'**étang d'Avalon** (225 × 66 m), à 170 m au sud-est de la tour ; le cygne est l'emblème de saint Hugues |
 | l'arbre, la roche et le vivier | enluminure | la parcelle communale B 1969, au bord de l'étang, porte au cadastre le lieu-dit **« Le Chêne, la Roche et le Vivier »** |
@@ -57,20 +57,20 @@
 
 ### Le cadre fixé par l'auteur
 
-L'énigme 12 est la seule dont la solution n'est pas un lieu d'Europe mais un trou de 40 cm, et la seule qui reprend un élément de chaque énigme précédente. L'auteur a dit comment il l'a construite : le final « repose plus sur une intuition, un parti pris » qu'une « résolution bête et méchante » (FAQ02-332) ; il y a toujours une voie savante et une voie « plus directe » (FAQ06-160) ; des « résultats en latence » attendent d'être exploités (FAQ07-102) ; le parchemin, Internet et Google Maps suffisent (FAQ07-162). Les repères (le départ, les troisième et onzième, la clairière) se **construisent** donc avec les résultats des énigmes 1 à 11 et les fils qui traversent le parchemin, puis se vérifient sur Google Maps ; le cadastre, le LiDAR et le criblage des jonctions servent à éliminer une hypothèse, jamais à en produire une (détail en annexe, A.1).
+L'énigme 12 est la seule dont la solution n'est pas un lieu d'Europe mais un trou de 40 cm, et la seule qui reprend un élément de chaque énigme précédente. L'auteur a dit comment il l'a construite : le final « repose plus sur une intuition, un parti pris » qu'une « résolution bête et méchante » (FAQ02-332) ; il y a toujours une voie savante et une voie « plus directe » (FAQ06-160) ; des « résultats en latence » attendent d'être exploités (FAQ07-102) ; le parchemin, Internet et Google Maps suffisent (FAQ07-162). Les repères (le départ, les troisième et onzième, la clairière) se **construisent** donc avec les résultats des énigmes 1 à 11 et les fils qui traversent le parchemin, et se reconnaissent sur Google Maps ; aucune couche de terrain (cadastre, LiDAR, criblage des jonctions) n'en produit une (détail en annexe, A.1).
 
 ### L'ordre des opérations
 
 Les réponses de l'auteur, mises bout à bout, donnent un seul ordre :
 
-1. faire l'ultime traversée d'abord ; son arrivée est le départ de l'énigme 12 (FAQ04-134, 05-195) ;
+1. l'ultime traversée vient d'abord ; son arrivée est le départ de l'énigme 12 (FAQ04-134, 05-195) ;
 2. du chemin de rempart, « c'est l'astre glorieux qui vous indique où aller » et « c'est là que les troisième et onzième seront utiles » (FAQ06-166) ;
-3. identifier les troisième et onzième et « voir ce que vous en faites avec la distance, le point de départ » (FAQ07-180) ;
+3. les troisième et onzième s'identifient, puis se combinent « avec la distance, le point de départ » (FAQ07-180) ;
 4. « une fois la direction de l'astre glorieux identifiée, les troisième et onzième permettent directement d'identifier la clairière » (FAQ07-133) ;
 5. l'astre glorieux guide « en tout dernier lieu », sans « direction en tant que telle » (L971-972, FAQ07-132) ;
 6. une fois la clairière trouvée, « il n'y a pas beaucoup de mystère sur le dernier parcours » (FAQ07-078).
 
-Cet ordre exclut de chercher la clairière par un azimut solaire au degré près, ou par une construction qui ignore les troisième et onzième. La clairière sort de trois données, le départ, la paire (troisième, onzième) et les dix stades ; le ciel ne fait que désigner le côté où regarder.
+Dans cet ordre, la clairière ne se déduit ni d'un azimut solaire au degré près, ni d'une construction qui ignore les troisième et onzième. Elle sort de trois données, le départ, la paire (troisième, onzième) et les dix stades ; le ciel ne fait que désigner le côté du matin.
 
 ### Le premier paragraphe décrit la zone
 
@@ -114,15 +114,15 @@ La lecture passe la grille des contraintes de l'auteur (annexe, A.4) : deux chap
 
 ### L'astre glorieux et le champ de vision
 
-Le ciel donne un côté, pas un degré : « je ne parlerai pas de direction en tant que telle » (FAQ07-132), « ne soyez pas obnubilé par la direction de l'astre glorieux » (FAQ07-180). Les trois fils du parchemin qui pourraient porter un cap (le jour de gloire, la rose des vents, la carte) n'en contiennent aucun. Au matin, depuis le rempart, on regarde le levant ; sur le relief réel, le soleil s'y lève entre 95° et 135° de l'équinoxe à la mi-novembre. La sélection se fait par les objets eux-mêmes : une jonction de chemins en clairière sur un ruisseau, à dix stades de la porte, puis une grande roche qui barre le ruisseau.
+Le ciel donne un côté, pas un degré : « je ne parlerai pas de direction en tant que telle » (FAQ07-132), « ne soyez pas obnubilé par la direction de l'astre glorieux » (FAQ07-180). Les trois fils du parchemin qui pourraient porter un cap (le jour de gloire, la rose des vents, la carte) n'en contiennent aucun. Au matin, depuis le rempart, le ciel désigne le levant ; sur le relief réel, le soleil s'y lève entre 95° et 135° de l'équinoxe à la mi-novembre. Dans ce secteur, ce sont les objets du texte qui distinguent le lieu : une jonction de chemins en clairière sur un ruisseau, à dix stades de la porte, puis une grande roche qui barre le ruisseau.
 
 « Étant moi-même monté sur ce chemin de rempart, je peux confirmer que l'endroit est dans le champ de vision » (FAQ05-155). Au sens strict, le sol de la clairière vu du rempart, cela n'a aucune solution autour de la tour : parmi les 1 654 jonctions et les 1 720 points de ruisseau du secteur du matin, ceux dont le sol se voit du rempart sont sous futaie fermée, dans des hameaux ou au bord des prés, et aucun n'est une clairière à une jonction. « Dans le champ de vision » veut donc dire que l'endroit est dans le panorama du rempart, le versant boisé du matin. K7, derrière une croupe boisée à 1,3 km, est dans ce panorama comme tous les autres candidats (85 %, si la zone est juste).
 
 ### De la clairière au coffre
 
-**La grande roche.** De la jonction, on descend au ruisseau et l'on suit l'eau « à senestre » jusqu'à une grande roche mouillée qui barre le lit comme un mur (FAQ06-195), loin de tout bâtiment (FAQ05-107). À K7, le ruisseau coule du sud-est vers le nord-ouest et se partage en deux bras à 39 m. « À senestre » se lit de deux façons, et le relief donne une marche de chaque côté : face à l'eau depuis la plate-forme, la gauche est l'aval (double ressaut de 6,1 m à 145 m) ; en remontant depuis la fourche, la gauche est le bras est (ressaut de 3,6 m à 151 m) ; la branche principale porte la cascade de 14,7 m à 240 m. Aucune souche n'a été détectée au relief près de ces marches, sur des pentes où il voit peu : rien ne se décide avant d'avoir vu. La roche de l'enluminure 9 est fendue, et la lame peinte porte une fissure qui « donne un élément » (L986-989) : sur place, regarder si la roche l'est.
+**La grande roche.** De la jonction, le narrateur suit l'eau « à senestre » jusqu'à une grande roche mouillée qui barre le lit comme un mur (FAQ06-195), loin de tout bâtiment (FAQ05-107). À K7, le ruisseau coule du sud-est vers le nord-ouest et se partage en deux bras à 39 m. « À senestre » se lit de deux façons, et le relief donne une marche de chaque côté : face à l'eau depuis la plate-forme, la gauche est l'aval (double ressaut de 6,1 m à 145 m) ; en remontant depuis la fourche, la gauche est le bras est (ressaut de 3,6 m à 151 m) ; la branche principale porte la cascade de 14,7 m à 240 m. Aucune souche n'a été détectée au relief près de ces marches, sur des pentes où le LiDAR voit peu. La roche de l'enluminure 9 est fendue, et la lame peinte porte une fissure qui « donne un élément » (L986-989) ; on ne sait pas si l'une des marches de K7 est fendue.
 
-**La souche-majesté.** Dix pas au nord, dix pas à l'est (7,5 m et 7,5 m avec un pas de 0,75 m) : une grosse souche, annoncée par le serpent couronné de l'enluminure 4 ; on peut s'y asseoir (FAQ07-167), c'est « le siège » du préambule (45 %). De la souche, on ne voit plus la roche (FAQ06-167). On « traverse » l'arbre (FAQ06-226), c'est-à-dire qu'on passe de l'autre côté de la souche (FAQ03-027), puis on fait huit pas, sans aller-retour.
+**La souche-majesté.** Dix pas au nord, dix pas à l'est (7,5 m et 7,5 m avec un pas de 0,75 m) : une grosse souche, annoncée par le serpent couronné de l'enluminure 4 ; on peut s'y asseoir (FAQ07-167), c'est « le siège » du préambule (45 %). De la souche, on ne voit plus la roche (FAQ06-167). Le narrateur « traverse » l'arbre (FAQ06-226), c'est-à-dire qu'il passe de l'autre côté de la souche (FAQ03-027), puis fait huit pas, sans aller-retour.
 
 **La boussole et son aide.** La boussole est le pommeau de l'épée réelle, gravé N, E, S, O sur huit facettes (FAQ05-092). La rose des vents de la carte est « pas banale » parce que des chiffres romains remplacent les lettres (FAQ01-117) : droite, I en haut sous le doigt de la femme qui la regarde, seize aires, un soleil d'or au centre ; elle numérote I le nord, III l'est, V le sud, VII l'ouest. « Vous avez une aide là-dessus » (FAQ07-110) : les huit facettes du pommeau sont la table de lecture des huit chiffres (50 %), ou le doigt sur le I dit où est le premier (30 %).
 
@@ -174,7 +174,7 @@ Le narrateur est Bayard (énigme 9). Son jour de gloire, « probablement l'aide 
 | C | la branche principale | cascade de 14,7 m, à 240 m | 45.41678 N, 6.05047 E | 45.41685, 6.05057 | 45.41685, 6.05064 |
 | D | la fourche | confluence perchée de 2,7 m, à 40 m | 45.41825 N, 6.04899 E | 45.41832, 6.04909 | 45.41832, 6.04916 |
 
-Si les huit pas vont au nord (25 %), le coffre est à 6 m au nord de la souche au lieu de 6 m à l'est. Sur le terrain, c'est la souche qui fixe le point, pas la coordonnée : **on ne creuse pas sans la souche**, pas de détecteur, 30 à 40 cm, on rebouche.
+Si les huit pas vont au nord (25 %), le coffre est à 6 m au nord de la souche au lieu de 6 m à l'est. Les coordonnées de la souche et du coffre sont déduites de celles de la roche ; le point exact dépend de la souche elle-même. Le coffre est à 30-40 cm et n'est pas détectable au détecteur de métaux (FAQ04-091, 01-200).
 
 </div>
 
@@ -182,19 +182,23 @@ Si les huit pas vont au nord (25 %), le coffre est à 6 m au nord de la souche a
 
 *Carte sommaire. En gris, ce qui vient des énigmes précédentes : l'ultime traversée, qui arrive au cap 65° par le château Bayard, et la droite Tintagel → Avalon prolongée au-delà de la tour (129,8°, pointillés). En couleur, ce que produit l'énigme 12 : la porte Rachestia, l'anneau de dix stades du côté du matin, le carrefour K7 et les quatre branches de la grande roche. En encart, la fin du parcours.*
 
-**Le programme.**
-
-1. **Soumettre K7 à l'auteur** : une capture vue du ciel de la plate-forme et un paragraphe (la porte Rachestia, dix stades du côté du matin, la jonction sur le ruisseau ; FAQ07-078). C'est gratuit, et c'est le test qui vaut le plus.
-2. **Sur place, sans creuser** : à la porte Rachestia, les traces du mur ou du fossé sur la rue ouest ; à K7, la plate-forme, la fourche, les marches A à D, une souche à dix pas au nord et dix à l'est de l'une d'elles.
-3. **Situer la Roche** du lieu-dit « Le Chêne, la Roche et le Vivier » : une roche réelle au pied de la motte appuierait les séries de Jean et de l'Apocalypse, sans changer la porte.
-4. **Lire la carte comme un ciel** : les quatre vagues, le disque pâle derrière la vergue, la femme qui regarde la rose, l'ange qui souffle (« une partie du ciel », FAQ06-151).
-5. **Vérifier, pas chercher** : toute nouvelle prédiction s'écrit avant d'ouvrir Google Maps ; les couches de terrain servent à éliminer, jamais à fabriquer.
-
-Le protocole de terrain, en arbre, est dans `12_point_final_K7.md` ; l'index des points est `12_points_finaux.md`.
-
 **Limites.** L'auteur n'a validé ni la série du *Roman de la Rose*, ni la porte, ni K7, et la grande roche et la souche n'ont pas été vues. K7 est caché du rempart par une croupe boisée : la lecture « panorama » du champ de vision est une interprétation, imposée par l'absence de toute clairière visible au sol dans la zone. La règle de la porte n'est pas un test aveugle : K7 était repéré avant. Le tracé exact de l'enceinte de 1266 n'est pas connu (360 m selon le rapport de 2016, 410 à 530 m sur le cadastre de 1838), mais toutes les positions de la porte le long de la rue ouest sont dans l'anneau de K7. Enfin, tout repose sur la zone d'Avalon (60-65 %) et sur le narrateur Bayard (55-60 %).
 
 **Confiance : résolution par le parchemin et les énigmes 1 à 11, non par le terrain, 90 % ; troisième et onzième = chapitres III et XI de Marteau, 45 % ; troisième = porte Rachestia, 40 % ; K7 est la clairière, 30 % ; huit pas vers l'est, 55 % (nord 25 %). Aucun autre point au-dessus de 10 %.**
+
+## Questions ouvertes
+
+- **Les troisième et onzième sont-ils les chapitres III et XI du *Roman de la Rose* ?** C'est la lecture principale (45 %) ; l'auteur ne l'a pas confirmée, et deux autres lectures, la droite du roi (15 %) et les séries de Jean et de l'Apocalypse (10 %), désignent le même tronçon de ruisseau.
+- **Le troisième est-il la porte Rachestia ?** C'est la porte où finit la dernière pose de l'épée (40 %) ; le tracé exact de l'enceinte de 1266 n'est pas connu (360 m selon le rapport de 2016, 410 à 530 m sur le cadastre de 1838), mais toutes les positions de la porte le long de la rue ouest sont dans l'anneau de K7.
+- **K7 est-il la clairière ?** C'est la seule jonction posée sur un ruisseau à dix stades de la porte, du côté du matin (30 %) ; il est caché du rempart par une croupe boisée, et ni l'auteur ni le terrain ne l'ont confirmé.
+- **« Dans le champ de vision » désigne-t-il le panorama vu du rempart, ou le sol de la clairière ?** Au sens strict, aucune clairière de la zone n'a son sol visible du rempart : sur les 1 654 jonctions et les 1 720 points de ruisseau du secteur du matin, les endroits visibles sont sous futaie fermée, dans des hameaux ou au bord des prés. La lecture « panorama » est retenue (85 %) ; si c'est le sol, c'est la zone elle-même qui ne tient plus.
+- **La fin du parcours suit-elle aussi la vie de saint Hugues à rebours ?** « Le jour dernier » comme direction depuis la tour (lever des 16 et 17 novembre, 136,0-136,5°) ne tombe sur aucune jonction au bord de l'eau à 20 m près. « On finit là où il est né » désigne les abords de l'étang du Vivier : quatre carrefours publics à 231-259 m de la tour et le bout du chemin de la Scierie, aucun en clairière forestière, et l'étang n'a pas de ruisseau cartographié.
+- **Quelle marche est la grande roche ?** Le relief en donne quatre autour de K7 (branches A à D, 3 à 10 % chacune) ; aucune n'a été vue, et l'on ne sait pas si l'une d'elles est fendue comme la roche de l'enluminure 9.
+- **Où est la souche-majesté ?** Aucune souche n'est détectée au relief à dix pas au nord et dix à l'est des marches, sur des pentes où le LiDAR voit peu.
+- **Les huit pas vont-ils à l'est ou au nord ?** L'est, par la fin des Poissons et le début du Bélier, est la lecture principale (55 %) ; le nord, par le dimanche et le doigt sur le I de la rose, suit (25 %) ; les deux points sont à 8 m l'un de l'autre.
+- **La « Roche » du lieu-dit « Le Chêne, la Roche et le Vivier » est-elle une roche réelle au pied de la motte ?** Elle n'est pas située ; une roche réelle appuierait les séries de Jean et de l'Apocalypse, sans changer la porte.
+- **Quelle est l'« action à faire » avec la croix PATERNOSTER ?** L'auteur ne nie pas le lien entre le carré SATOR et le chemin de pierres de l'enluminure 11 (FAQ07-098) ; l'action elle-même n'est pas élucidée.
+- **Le « siège » et le « chant » sont-ils la souche et le chant du cygne ?** Ce sont les lectures retenues (45 % et 40 %) ; l'*Exsultet* de la Vigile pascale reste possible pour le chant.
 
 <div class="pb"></div>
 
@@ -317,7 +321,7 @@ Qui identifie le bassin sur la carte « n'est pas proche du pile-poil, mais s'es
 
 ### A.9 Le ciel de l'enluminure 9
 
-Dans le haut de l'image s'alignent six symboles, dont l'ancre est « l'avant-dernière étape » (FAQ06-181), plus le pommier d'or qu'il faut « traverser » avant le dernier (FAQ06-226). La chasse a deux tables de correspondance : la table héraldique du héraut Sicile (or Soleil dimanche, argent Lune lundi, gueules Mars mardi, pourpre Mercure mercredi, azur Jupiter jeudi, sinople Vénus vendredi, sable Saturne samedi ; FAQ02-088) et le code des lettrines, où chaque texte porte la couleur de la planète maîtresse de son signe (rouge Mars pour 1 et 8, vert Vénus pour 2 et 7, argent bleuté Mercure pour 3 et 6, blanc Lune pour 4, or Soleil pour 5, bleu-violet Jupiter pour 9, noir Saturne pour 10 et 11, arc-en-ciel pour 12), vérifié sur les photos.
+Dans le haut de l'image s'alignent six symboles, dont l'ancre est « l'avant-dernière étape » (FAQ06-181), plus le pommier d'or que le parcours « traverse » avant le dernier (FAQ06-226). La chasse a deux tables de correspondance : la table héraldique du héraut Sicile (or Soleil dimanche, argent Lune lundi, gueules Mars mardi, pourpre Mercure mercredi, azur Jupiter jeudi, sinople Vénus vendredi, sable Saturne samedi ; FAQ02-088) et le code des lettrines, où chaque texte porte la couleur de la planète maîtresse de son signe (rouge Mars pour 1 et 8, vert Vénus pour 2 et 7, argent bleuté Mercure pour 3 et 6, blanc Lune pour 4, or Soleil pour 5, bleu-violet Jupiter pour 9, noir Saturne pour 10 et 11, arc-en-ciel pour 12), vérifié sur les photos.
 
 | N° | Élément du ciel (de gauche à droite) | Table | Jour | Rôle |
 |---|---|---|---|---|
@@ -337,20 +341,16 @@ Ce ciel donne le côté (le levant) et, par l'ancre, l'avant-dernière étape ; 
 
 ### A.10 Les règles de la fin du parcours
 
-- **Les eaux enchantées** : le ruisseau (FAQ03-152), « merveilleuses » (FAQ05-025), à voir sur place (FAQ06-060) ; elles coulent jusqu'à la grande roche et continuent au-delà (FAQ03-082).
-- **La grande roche** : unique, « très difficile à manquer » (FAQ03-211), mouillée (FAQ 8), elle « vous bloquera vraiment le chemin » comme un mur (FAQ06-195) ; on se mouille les pieds avant la roche, pas après (FAQ06-090) ; on peut la trouver sans aller sur place (FAQ 8). Critère sur le terrain : une marche rocheuse mouillée, de plus de 2 m, qui barre le lit et oblige à sortir de l'eau. Si l'on remonte, on arrive à son pied ; si l'on descend, sur son sommet : les dix pas partent de là où l'on est bloqué.
+- **Les eaux enchantées** : le ruisseau (FAQ03-152), « merveilleuses » (FAQ05-025), visibles sur place (FAQ06-060) ; elles coulent jusqu'à la grande roche et continuent au-delà (FAQ03-082).
+- **La grande roche** : unique, « très difficile à manquer » (FAQ03-211), mouillée (FAQ 8), elle « vous bloquera vraiment le chemin » comme un mur (FAQ06-195) ; on se mouille les pieds avant la roche, pas après (FAQ06-090) ; on peut la trouver sans aller sur place (FAQ 8). Ces réponses décrivent une marche rocheuse mouillée, de plus de 2 m, qui barre le lit et oblige à sortir de l'eau ; les dix pas partent du point où le lit est barré, au pied de la marche en remontant, à son sommet en descendant.
 - **La souche-majesté** : appellation « très concrète » (FAQ05-008) ; on peut s'y asseoir (FAQ07-167) ; aucun roi n'y est passé (FAQ05-188, 07-168) ; elle est au bout des dix pas au nord et dix à l'est (FAQ05-043) ; de la souche on ne voit plus la roche (FAQ06-167), mais de la cache on voit la souche (FAQ04-030).
-- **Les huit pas** : une seule unité de pas pour 10 + 10 + 8 (FAQ06-034) ; le premier pas donne la direction, en se plaçant du côté correspondant de la souche (FAQ03-027) ; le jour dernier est un jour, pas un moment de la journée (FAQ07-186). Au bout, on creuse directement (FAQ06-043), à 30-40 cm (FAQ01-024, 04-091), sans détecteur : le coffre n'est pas détectable (FAQ01-200).
+- **Les huit pas** : une seule unité de pas pour 10 + 10 + 8 (FAQ06-034) ; le premier pas donne la direction, en se plaçant du côté correspondant de la souche (FAQ03-027) ; le jour dernier est un jour, pas un moment de la journée (FAQ07-186). Au bout, le coffre est enterré directement (FAQ06-043), à 30-40 cm (FAQ01-024, 04-091) ; il n'est pas détectable au détecteur de métaux (FAQ01-200).
 - **L'environnement** : loin de tout bâtiment, public ou privé (FAQ05-107) ; sur le domaine public, hors zone protégée (FAQ01-235, 02-097, FAQ 8).
-- **Le vecteur roche → coffre**, cap des huit pas plein est : avec un pas de 0,75 m, 7,5 m au nord et 13,5 m à l'est de la roche ; avec le pas romain (*passus*, 1,48 m), 14,8 m au nord et 26,6 m à l'est. Une fois la roche vue, ce vecteur est fiable à ± 8 m.
+- **Le vecteur roche → coffre**, cap des huit pas plein est : avec un pas de 0,75 m, 7,5 m au nord et 13,5 m à l'est de la roche ; avec le pas romain (*passus*, 1,48 m), 14,8 m au nord et 26,6 m à l'est. À partir de la roche, ce vecteur est connu à ± 8 m.
 
-### A.11 Ce qui n'est pas établi
+### A.11 Les constructions géométriques écartées
 
-- **La règle n'est pas confirmée.** L'auteur n'a validé ni la série du *Roman de la Rose*, ni la porte, ni K7.
-- **Les constructions géométriques sont au niveau du hasard.** Angle de l'énigme 11 reporté de la tour, directions tirées de l'épée, cadrans de douze et quatorze secteurs, calques de la Via Dolorosa, de Jérusalem et de Machrie Moor, stations à pas égal, triangle plein est depuis le château Bayard : dans le secteur du matin, il y a deux jonctions admissibles au kilomètre carré, et toute règle à cap libre en touche une dans 20 à 50 % des cas. Le schéma de l'enluminure 11 posé nord en haut, avec l'échelle 3 → ? = 1 850 m, est réfuté sur Google Maps : ses roches tombent en futaie sans ruisseau, ses croisées dans des prés sans carrefour.
-- **Le tracé exact de l'enceinte de 1266.** Sur le cadastre de 1838, le contour lavé fait environ 530 m avec l'enclos de la motte, et le seul bourg vieux environ 410 m, pour 360 m selon le rapport de 2016 ; la porte Rachestia est sur la rue ouest dans tous les cas.
-- **Les éléments désignés pour la fin, sans emploi** : les anneaux d'or (39 maillons sur quatorze porteurs, dont trois portant trois maillons dans les enluminures des textes 3, 9 et 11), les quatre vagues et le disque pâle de la carte, l'égalité des diagonales de l'enluminure 11, le calice entre les dragons de l'épée.
-- **La Roche du lieu-dit** : une roche réelle au pied de la motte, ou un simple nom de parcelle.
+Angle de l'énigme 11 reporté de la tour, directions tirées de l'épée, cadrans de douze et quatorze secteurs, calques de la Via Dolorosa, de Jérusalem et de Machrie Moor, stations à pas égal, triangle plein est depuis le château Bayard : dans le secteur du matin, il y a deux jonctions admissibles au kilomètre carré, et toute règle à cap libre en touche une dans 20 à 50 % des cas. Le schéma de l'enluminure 11 posé nord en haut, avec l'échelle 3 → ? = 1 850 m, est réfuté sur Google Maps : ses roches tombent en futaie sans ruisseau, ses croisées dans des prés sans carrefour.
 
 ### A.12 Les confiances de l'énigme 12
 
@@ -376,6 +376,6 @@ Ce ciel donne le côté (le levant) et, par l'ancre, l'avant-dernière étape ; 
 | Le siège du préambule est la souche ; le chant est celui du cygne | 45 % ; 40 % |
 | Un autre point existant (la jonction du Tapon, K1, M2, M4) est le bon | moins de 10 % chacun |
 
-Ce qui ferait le plus monter ces chiffres : la validation à distance de K7 par l'auteur, la grande roche et la souche vues sur place.
+Aucun de ces chiffres ne repose sur une validation de l'auteur ni sur une observation de terrain.
 
 Détail : la note de fondation `12_ad_vitam_aeternam_fondation_2026-10-27.md`, le laboratoire `../e12_lab/` (prédictions et vérifications, dont `hypotheses/lieu_du_troisieme_2026-10-31/`), les rapports A50, A51, A64 à A70 dans `travail/`.

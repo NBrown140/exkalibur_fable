@@ -90,9 +90,14 @@ Le thème est la croisade et la réforme monastique, autour de 1095-1115. Chaque
 
 *Carte sommaire. Les 4 C reliés un à un, puis la même distance depuis la Tour de Londres, par Battle, jusqu'à la Sainte-Chapelle ; en gris, la Tour de Londres héritée de l'énigme 2.*
 
-**Limites.** Cîteaux a été choisi en partie parce qu'il ferme la chaîne à la bonne longueur : l'accord de 0,14 % ne confirme vraiment que les trois autres C. Les pions bleus et les cases vides ne forment aucun lieu, et le rôle du jeton bleu « T » reste inexpliqué.
+**Limites.** Cîteaux a été choisi en partie parce qu'il ferme la chaîne à la bonne longueur : l'accord de 0,14 % ne confirme vraiment que les trois autres C.
 
 **Confiance : 4 C 95 % (Clairvaux 98 %, Cluny 95 %, Clermont 90 %, Cîteaux 85 %) ; Sainte-Chapelle 90 %.**
+
+## Questions ouvertes
+
+- **À quoi servent le jeton bleu « T », les pions bleus et les cases vides ?** Ils ne forment aucun lieu (P T E R T I E avec le T ; N O S E Q E S I N S pour les cases vides ; rapports A57, A62) ; le rôle du T n'est pas expliqué.
+- **À quoi sert le livre jaune à croix rouge posé au sol ?** Aucun emploi n'est établi.
 
 <div class="pb"></div>
 

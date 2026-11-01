@@ -1,4 +1,4 @@
-"""Schémas de 00_SOLUTION_FINALE.md : le narrateur (énigme 9), le calcul de l'ultime traversée (énigme 11),
+"""Schémas des énigmes 9, 11 et 12 : le narrateur (énigme 9), le calcul de l'ultime traversée (énigme 11),
 l'aube vue du rempart (énigme 12, § IV.3).
 
 Usage : uv run --with matplotlib python schemas_e9_e11_e12.py <dossier images>
@@ -41,7 +41,7 @@ def save(fig, name):
 fig, ax = canvas(12, 4.75)
 ax.text(0.1, 4.57, "QUI PARLE ? TROIS FILTRES", fontsize=9, color=LAPIS, fontweight="bold")
 filtres = [
-    ("1 · L'époque", "« un millénaire a passé »\naprès Camlann (vers 540) :\nvers 1500-1550"),
+    ("1 · L'époque", "« un millénaire a passé »\naprès Camlann (vers 540) :\nentre 1516 ou 1522\net 1548"),
     ("2 · Le profil", "homme d'armes ; se souvient\nd'une trahison ; veut changer\n« ce jour de honte en gloire »"),
     ("3 · Le portrait (FAQ)", "réel, enseigné à l'école, statues ;\n« pur », pas saint ; mort pour\nsa cause ; « dernier chevalier » ?"),
 ]
@@ -53,12 +53,12 @@ box(ax, 8.4, 2.7, 3.5, 1.7, "Bayard (vers 1476-1524)", "« sans peur et sans rep
 ax.text(0.1, 2.38, "18 candidats écartés, chacun sur au moins un trait : Du Guesclin et Jacques de Molay (trop tôt), Jeanne d'Arc et Thomas More (saints)…",
         fontsize=8.2, color=MUTED, style="italic")
 ax.text(0.1, 1.83, "LE RACCOURCI : « UN PAS DE GÉANT » (FAQ07-069)", fontsize=9, color=RED, fontweight="bold")
-box(ax, 0.1, 0.05, 3.6, 1.5, "Jour de honte", "la trahison : Arthur, trahi par Mordred,\nest emmené par les fées à Avalon\n→ un nom : Avalon", RED, ssize=8.2)
+box(ax, 0.1, 0.05, 3.6, 1.5, "Jour de honte", "la trahison (trente deniers), lue aussi\ncomme Camlann, d'où le roi trahi\npart pour Avalon → un nom : Avalon", RED, ssize=8.2)
 ax.text(3.93, 0.8, "+", fontsize=22, fontweight="bold", color=RED, ha="center", va="center")
-box(ax, 4.15, 0.05, 3.6, 1.5, "Jour de gloire", "Bayard répare la trahison de Bourbon\n→ un lieu réel : le château Bayard,\nPontcharra (Isère)", RED, ssize=8.2)
+box(ax, 4.15, 0.05, 3.6, 1.5, "Jour de gloire", "sa mort, le 30 avril 1524 (60 %)\n→ un lieu réel : sa maison natale,\nle château Bayard (Pontcharra)", RED, ssize=8.2)
 arrow(ax, (10.15, 2.65), (6.6, 1.6), LAPIS, rad=-0.1)
 arrow(ax, (7.8, 0.8), (8.35, 0.8), RED)
-box(ax, 8.4, 0.05, 3.5, 1.5, "Tour d'Avalon", "le nom et le lieu se rejoignent :\nAvalon est à 1,15 km\ndu château Bayard", GOLD, fc=SOFT, ssize=8.4)
+box(ax, 8.4, 0.05, 3.5, 1.5, "Tour d'Avalon", "le nom et le lieu se rejoignent :\nAvalon est à 1,1 km\ndu château Bayard", GOLD, fc=SOFT, ssize=8.4)
 save(fig, "schema_e9_narrateur.png")
 
 

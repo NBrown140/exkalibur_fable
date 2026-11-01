@@ -72,6 +72,12 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 *Carte sommaire. Le château de Tintagel sur son promontoire ; en gris, le départ du chemin royal de l'énigme 4, vers Silchester et Westminster (encart).*
 
-**Limites.** Le lieu ne dépend d'aucune hypothèse fragile : l'anagramme est confirmée par l'auteur. Le rôle de la biche, de la lune bleue et de la lettrine n'est pas établi ; il ne touche pas au lieu.
+**Limites.** Le lieu ne dépend d'aucune hypothèse fragile : l'anagramme est confirmée par l'auteur. Les éléments sans rôle établi ne touchent pas au lieu.
 
 **Confiance : 95 %.**
+
+## Questions ouvertes
+
+- **À quoi sert la biche au collier de trois maillons d'or ?** Ses maillons font partie de la chaîne de Navarre (énigme 11) ; la lecture « biche de Cérynie, troisième travail d'Hercule » (25 %) ne place rien.
+- **À quoi sert la lune bleue ?** L'auteur dit sa couleur « importante » (FAQ06-063) ; aucun rôle n'est trouvé.
+- **Quelle est l'« action à faire » avec la croix PATERNOSTER ?** Le carré complété se réordonne en la croix du chemin de pierres de l'enluminure 11, et l'auteur parle d'« une action à faire » (FAQ07-098) ; cette croix relie les rangs 3 et 11 (énigme 12), mais l'action n'est pas élucidée.

@@ -69,7 +69,7 @@ L'énigme donne trois choses à assembler, un départ, une distance et un angle,
 
 **La croix de pierres sert plus loin.** Ses quatre R sont la croix PATERNOSTER du carré SATOR de l'énigme 3. Ce fil ne sert pas à l'angle ; il lie les rangs 3 et 11 pour l'énigme 12.
 
-Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométrie (le narrateur, saint Hugues) : voir `99_SOLUTION_FINALE.md`, partie II, « Pourquoi la tour d'Avalon ».
+Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométrie (le narrateur, saint Hugues) : voir « Pourquoi la tour d'Avalon », après la solution.
 
 ## Solution
 
@@ -103,6 +103,29 @@ Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométri
 - **L'arrivée ne repose pas sur cette énigme seule.** Le compte de pierres qui donne 65° a été cherché en connaissant l'arrivée : il confirme la tour sans la prouver.
 
 **Confiance : Saint-Palais 50 %, π 80 %, angle de 65° 55 %.**
+
+## Pourquoi la tour d'Avalon
+
+Aucune énigme seule ne prouve la tour d'Avalon. Ce qui la rend crédible, c'est qu'on y arrive par trois chemins différents.
+
+![Trois chemins vers la tour d'Avalon](images/schema_trois_chemins_avalon.png)
+
+1. **Par le narrateur (énigmes 9 et 12).** Le narrateur est Bayard, identifié par les réponses de l'auteur sans utiliser son lieu de naissance (énigme 9). Sa première biographie le fait naître « auprès d'ung chasteau royal dict Avalon » (Champier, 1525) ; il possède depuis 1521 des terres à Saint-Maximin et demande à être enterré à Grignon, à 1,3 km de la tour. Le roi trahi « rejoint les fées » et « laisse son épée aux portes d'Avalon » (texte de l'énigme 12). C'est le raccourci que l'auteur promet à qui comprend le jour de honte, et qui « évite d'autres étapes plus longues » (FAQ07-069), et le « lien fort et évident » entre le narrateur et la fin du jeu (FAQ07-030).
+2. **Par un nom et une vie parcourue à rebours (énigmes 2, 4, 6, 8 et 11).** Hugues (de Payns) + Lincoln = saint Hugues d'Avalon, né dans ce donjon. La chasse remonte sa vie de la mort à la naissance. Il meurt à **Londres** le 16 novembre 1200, à l'Old Temple, résidence des évêques de Lincoln (énigme 2). Il a été sacré évêque à **Westminster** en 1186 (énigme 4). Son dernier voyage en France, en 1199-1200, passe par Fontevraud et la Grande-Chartreuse, et selon certaines biographies par **Cluny** et **Cîteaux** (énigme 6). Il a bâti la cathédrale et le palais épiscopal de **Lincoln** (énigme 8), après avoir été moine à la **Grande-Chartreuse** (6e C, énigme 11). Il est né à la **tour d'Avalon** (énigme 4). L'ordre est inversé par grandes étapes (mort, évêque, moine, naissance), avec une entorse : le sacre de 1186 vient avant le voyage de 1200. Son emblème, le cygne, nage en double au pied de la tour de l'enluminure 9. Ce chemin ne dépend ni du calcul 666 ni de l'énigme 11.
+3. **Par la géométrie (énigme 11).** Saint-Palais, 193,1 km × π, cap 65° : le château Bayard à la bonne distance à 0,02 % près (606,6 km pour 606,7), puis la tour 1,1 km plus loin le long de cette droite. L'angle est décrypté sur l'enluminure 11 (pierres de Machrie Moor), et le château Bayard le confirme.
+
+D'autres indices vont dans le même sens. Le nom même : Avalon vient d'un mot celte qui signifie « la pommeraie », comme l'île des pommes de la légende ; le préambule du parchemin invite à « croquer la pomme au bord de l'eau », et l'enluminure 9 montre un arbre aux pommes d'or. La première phrase de l'énigme 12 est un vers du chapitre XI du *Roman de la Rose* dans la traduction de Marteau (vers 1524, Gutenberg n° 16816), et l'énigme 7 cite mot pour mot le chapitre XIII de la même traduction : l'auteur a travaillé avec ce texte, « facilement accessible sur Internet » (L149-153). L'enceinte de 1266 avait réellement deux portes, Rachestia et Dreytaz (Jagodzinski, 2016) : « les portes d'Avalon » existent à la lettre. Ogier, emmené à Avalon par Morgane, est un candidat au « dernier chevalier ». « Dieu sut se montrer favorable », première phrase de l'énigme 12, est selon l'auteur un « confirmateur crucial » de la zone, laissé exprès en français dans la version anglaise (FAQ07-088). L'auteur ajoute qu'il n'est « pas obligatoire » d'avoir trouvé Montsalvage pour trouver le coffre (FAQ 8), ce qui laisse leur poids aux chemins 1 et 2 si l'énigme 11 est fausse. Enfin, il a dit en juin 2026 que plus de vingt joueurs avaient trouvé « le rempart » et que les trois équipes de tête avaient, « dans au moins une de leurs résolutions », un point à moins de 150 m du coffre, sans que personne ait le « pile-poil ».
+
+**Les limites.** Le premier chemin vaut ce que vaut l'identification du narrateur : 55 à 60 %. Elle a été éprouvée dans des sessions isolées, qui ne savaient rien d'Avalon. Sans date, Bayard et Christophe Colomb y font jeu égal. Avec la fenêtre de rédaction, que d'autres sessions isolées ont fixée sans partir d'un narrateur (entre 1516 ou 1522 et 1548), Bayard sort premier, de justesse (rapports A72 à A75). Si le narrateur n'est pas Bayard, aucun de ses rivaux (Jean Parisot de La Valette, Thomas More) n'a de lien avec Avalon. Le troisième chemin n'est pas indépendant : le compte de pierres qui donne 65° a été cherché en connaissant l'arrivée, et il tomberait sur 65 par hasard dans 13 à 15 % des cas. « Hugues + Lincoln » est une concaténation trouvée après coup. « Aux portes d'Avalon » est une formule qu'on attendrait dans n'importe quel récit arthurien. Et rien ne dit que le rempart des vingt joueurs est le nôtre. C'est pourquoi la zone est à 60-65 %, pas davantage.
+
+Les deux solutions de repli, Winchester → Urquhart (si Montsalvage est Winchester) et Avallon dans l'Yonne (par homonymie), ne bénéficient d'aucune de ces convergences.
+
+## Questions ouvertes
+
+- **Montsalvage est-il Saint-Palais ?** Le frontispice et les chaînes d'or recomposent les armes de Navarre (50 %) ; prise à la lettre, « à dextre » désigne mieux l'écu de Winchester, d'où aucun multiplicateur ne mène à un rempart crédible.
+- **Qui est le « dernier chevalier » ?** C'est « un mythe » (FAQ07-222) ; Ogier le Danois, valet de pique emmené à Avalon par Morgane, est la lecture retenue, Lancelot et Perceval restent possibles ; son lieu, la maison natale de Bayard, confirme l'angle.
+- **L'Avalon de la chasse est-il bien la tour d'Avalon ?** La zone est à 60-65 % ; elle tient d'abord au narrateur. Les rivaux de Bayard (Jean Parisot de La Valette, Thomas More) n'ont aucun lien avec Avalon ; Avallon (Yonne), dont les armes sont peintes sur la carte, n'offre à l'énigme 12 ni clairière convenable, ni ruisseau visible, ni terrain public (rapport A41) ; Glastonbury Tor, l'Avalon de la légende, est à 1,25 km de la lame de l'énigme 1 mais n'a pas été confronté à l'énigme 12, et aucun narrateur identifié n'y mène.
+- **Pourquoi la même créature blanche à trois têtes est-elle peinte sur les enluminures 1 et 11 ?** C'est voulu (FAQ01-086, FAQ 8), sans explication de l'auteur ; la lecture retenue est un renvoi à la lame de l'énigme 1 (40 %).
 
 <div class="pb"></div>
 

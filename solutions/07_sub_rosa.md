@@ -71,9 +71,14 @@
 
 *Carte sommaire. La nouvelle garde, de la Sainte-Chapelle à Lorient par Rennes et Brocéliande ; en gris, les quillons de l'énigme 4 sur le chemin royal et leur déplacement de 341 km ; en rouge pointillé, le piège de Dol.*
 
-**Limites.** Le parallélisme est celui de l'écran (projection de Mercator) ; en géométrie stricte, l'écart avec le chemin royal est de 1,7°, et un accord aussi bon arrive par hasard dans 0,4 à 3 % des cas. Conan fuit *à* Dol : Rennes ne vient que de la motte peinte et du mot suivant de la tapisserie. En anglais (« the East »), le jeu de mots sur Lorient disparaît : Lorient confirme la garde plus qu'il ne la fixe, puisque la Sainte-Chapelle et Rennes suffisent à la tracer. La « cité de l'Autre Monde » n'est pas identifiée avec certitude ; elle n'est pas nécessaire au tracé. L'auteur dit que c'est l'énigme qui envoie le plus souvent sur de fausses pistes ; le contrôle par l'énigme 9 (Chartres à 0,2 %) rassure.
+**Limites.** Le parallélisme est celui de l'écran (projection de Mercator) ; en géométrie stricte, l'écart avec le chemin royal est de 1,7°, et un accord aussi bon arrive par hasard dans 0,4 à 3 % des cas. Conan fuit *à* Dol : Rennes ne vient que de la motte peinte et du mot suivant de la tapisserie. En anglais (« the East »), le jeu de mots sur Lorient disparaît : Lorient confirme la garde plus qu'il ne la fixe, puisque la Sainte-Chapelle et Rennes suffisent à la tracer. L'auteur dit que c'est l'énigme qui envoie le plus souvent sur de fausses pistes ; le contrôle par l'énigme 9 (Chartres à 0,2 %) rassure.
 
 **Confiance : 82 %** (ancrage à Rennes, et non à Dol, environ 88 %).
+
+## Questions ouvertes
+
+- **Quelle est la « cité de l'Autre Monde » ?** Les bois qui y mènent sont Brocéliande ; la cité elle-même n'est pas identifiée avec certitude, et elle n'est pas nécessaire au tracé.
+- **À quoi servent les deux juments de la balance ?** Elles sont voulues (FAQ07-191) ; le jeu *equa* / *aequa*, l'équinoxe, est une lecture sans emploi établi.
 
 <div class="pb"></div>
 

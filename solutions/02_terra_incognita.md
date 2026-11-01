@@ -39,7 +39,7 @@
 | deux maillons d'or dans le rinceau du cadre, au-dessus de l'image | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
 | le lion à la boule verte et l'écu rouge | transversal : frontispice | avec le cheval noir à la chaîne d'or, les armes de Navarre (énigme 11) |
 | la tête casquée du médaillon | transversal : têtes casquées | l'un des quatre valets du jeu de cartes français (Lancelot, Hector, Ogier, La Hire), qui servent à l'énigme 11 |
-| Londres, où meurt saint Hugues | transversal : saint Hugues à rebours | **Hugues d'Avalon** meurt à Londres le 16 novembre 1200, à l'Old Temple, résidence des évêques de Lincoln : la première étape de sa vie parcourue à rebours, de sa mort à sa naissance à Avalon (`99_SOLUTION_FINALE.md`, partie II) |
+| Londres, où meurt saint Hugues | transversal : saint Hugues à rebours | **Hugues d'Avalon** meurt à Londres le 16 novembre 1200, à l'Old Temple, résidence des évêques de Lincoln : la première étape de sa vie parcourue à rebours, de sa mort à sa naissance à Avalon (fil « Les deux chronologies », `F15_deux_chronologies.md`) |
 
 ## Interprétation
 
@@ -79,6 +79,11 @@
 
 *Carte sommaire. La Tour de Londres au centre de la ville ; en gris, Westminster, lieu final de l'énigme 4, et le départ du tracé de l'énigme 6, vers Battle et la Sainte-Chapelle.*
 
-**Limites.** L'identité de LAC (60 %) et le rôle des neuf hommes en armes ne sont pas établis ; ni l'un ni l'autre ne change le lieu.
+**Limites.** Le lieu ne dépend ni de l'identité de LAC ni du rôle des neuf hommes en armes.
 
 **Confiance : 92 %.**
+
+## Questions ouvertes
+
+- **Qui est LAC ?** La lecture retenue est Lucius Artorius Castus, « l'Arthur historique » (60 %) ; LAC n'est ni le narrateur (FAQ04-183) ni un élément crucial (FAQ07-207).
+- **Que représentent les neuf hommes en armes ?** Probablement les Neuf Preux ; ils « serviront à un moment du jeu » (FAQ01-089), mais aucun emploi n'est trouvé.

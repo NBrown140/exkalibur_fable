@@ -108,7 +108,7 @@ class Carte:
                         '-co','DPI=300','-co','TILED=YES','-co',f'TITLE={titre}','-co','CREATOR=exkalibur_fable',tif,pdf],check=True)
         print(nom, s.im.size, f'{s.mpp:.2f} m/px', f'{os.path.getsize(pdf)/1e6:.1f} Mo')
 
-# --- repères (coordonnées de 00_SOLUTION_FINALE.md et 12_ad_vitam_aeternam.md) ---
+# --- repères (coordonnées de 12_ad_vitam_aeternam.md) ---
 TOUR=(45.4291,6.0308); RUE=(45.42977,6.03118); BAYARD=(45.42341,6.01857)
 K1=(45.42337,6.04166); RUIS=(45.42380,6.04230); MAISON=(45.42402,6.04375)
 M1=(45.42397,6.04181); M2=(45.42496,6.04075); M3=(45.42364,6.04402); M4=(45.42288,6.04469); M7=(45.42523,6.04052)

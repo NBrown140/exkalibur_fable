@@ -12,11 +12,11 @@ Le matériel tient en trois pièces : **douze énigmes calligraphiées**, une pl
 
 ## Comment lire le dossier
 
-Le dossier tient en quatorze fichiers, chacun en Markdown et en PDF tiré du même texte :
+Le dossier tient en vingt-neuf fichiers, chacun en Markdown et en PDF tiré du même texte :
 
-- **`00_Intro`**, ce fichier : le défi, son matériel en images entières, la clé du zodiaque et les fils transversaux ;
-- **`01_…` à `12_…`** : une énigme par fichier, toujours dans le même ordre : la photo du texte et sa transcription, l'enluminure, les éléments utilisables (texte, enluminure, fils transversaux), l'interprétation, puis la solution avec sa carte sommaire, ses limites et sa confiance ;
-- **`99_SOLUTION_FINALE`** : la solution complète, qui se lit seule : la réponse en cinq lignes, les douze résultats en un tableau, pourquoi la chasse mène à la tour d'Avalon, les liens entre énigmes et le bilan.
+- **`00_Intro`**, ce fichier : le défi, son matériel en images entières, la clé du zodiaque, et le tableau des fils qui traversent les douze énigmes ;
+- **`F01_…` à `F16_…`** : un fil transversal par fichier, toujours dans le même ordre : ce que c'est, où on le voit, ce qu'il donne énigme par énigme, les liens qu'il établit entre les énigmes, les questions ouvertes ;
+- **`01_…` à `12_…`** : une énigme par fichier, toujours dans le même ordre : la photo du texte et sa transcription, l'enluminure, les éléments utilisables (texte, enluminure, fils transversaux), l'interprétation, la solution avec sa carte sommaire, ses limites et sa confiance, puis, si l'énigme n'est pas entièrement résolue, les questions ouvertes ; au besoin, une annexe de mesures et de contrôles.
 
 Les réponses de l'auteur sont notées `FAQ07-019` (FAQ n° 7, question 19) ou `L971` (ligne de la transcription de la FAQ 8). Toutes les distances sont mesurées à vol d'oiseau sur une sphère de 6 371 km de rayon, comme le font Google Maps et MyMaps.
 
@@ -136,40 +136,24 @@ Ce zodiaque sert une deuxième fois, à la toute fin : « le jour dernier » de 
 
 ## Les fils transversaux
 
-L'auteur recommande de dresser un « tableau macro » des éléments qui traversent tout le parchemin (FAQ06-160). Rien d'utile ne se perd : un élément déclaré utile et absent des onze premières solutions doit servir dans la douzième, ou être une fausse piste assumée.
+L'auteur recommande de dresser un « tableau macro » des éléments qui traversent tout le parchemin (FAQ06-160). Rien d'utile ne se perd : un élément déclaré utile et absent des onze premières solutions doit servir dans la douzième, ou être une fausse piste assumée. Le zodiaque, première de ces clés, a sa section ci-dessus. Les seize autres fils ont chacun leur fichier (`F01_…` à `F16_…`), toujours dans le même ordre : ce que c'est, où on le voit, ce qu'il donne, les liens qu'il établit entre les énigmes, les questions ouvertes.
 
-| Élément | Ce que c'est | Où ça sert |
+| Fil | En bref | Énigmes |
 |---|---|---|
-| **Le zodiaque** | Chaque enluminure porte le signe de son énigme (ci-dessus) | Associer textes et images ; lire « le jour dernier » (fin des Poissons, début du Bélier : l'équinoxe, plein est) |
-| **Les planètes et les couleurs** | Deux tables : l'héraldique du héraut Sicile (couleur, pierre, planète, jour) et le code des lettrines (chaque texte porte la couleur de la planète maîtresse de son signe, vérifié) | Le ciel de l'enluminure 9 (40 %) ; la charnière souche → traverser l'arbre → jour dernier ; la couleur « métallique » du prix de la trahison, qui est celle du jour de gloire (énigme 12) |
-| **Les titres** | Six des douze viennent de l'Évangile de Jean ; « Dieu sut se montrer favorable » est le sens du prénom Jean ; « une clé pour un élément crucial » (L965-966) | Confirmateur de zone ; les titres 3 et 11 sont les deux seuls tirés de Jean 19 ; le titre 8 est Jean 13, le titre 9 Jean 20 (énigme 12) |
-| **Le carré SATOR et la croix PATERNOSTER** | Le carré de l'enluminure 3 se réordonne en PATERNOSTER écrit deux fois en croix, A et O de reste ; le chemin de pierres de l'enluminure 11 est cette croix | Lier les rangs 3 et 11 ; « Tout commence et tout s'achève » ; « une action à faire » non élucidée (énigme 12) |
-| **Le *Roman de la Rose* (traduction Marteau)** | L'énigme 7 cite le chapitre XIII, l'énigme 12 le chapitre XI ; texte « facilement accessible sur Internet » | Les troisième et onzième : la porte (III) et la fontaine sous le pin (XI) ; le XIII mène aux lieux de l'énigme 7 (énigme 12) |
-| **Les chaînes d'or** | 38 ou 39 maillons sur quatorze porteurs ; « précieux pour la onzième ou la douzième énigme » ; « compter, associer » ; « à un ou deux près, pas grave » | Avec l'écu rouge et l'émeraude du frontispice, les armes de Navarre : Saint-Palais (énigme 11) ; trois porteurs de trois maillons dans les enluminures des textes 3, 9 et 11 (travaux d'Hercule, 25 %) ; rôle final non trouvé |
-| **Les livres chiffrés** | I, II, III, VI, peut-être X et XII, tenus par les personnages auréolés : « le même livre » | Énigme 8 : chapitres de Luc, vers Tibère (35 %), ou de l'Apocalypse (30 %) |
-| **L'épée réelle et l'épée peinte** | Pommeau octogonal gravé N, E, S, O ; calice entre les pattes des dragons, « crucial en fin de chasse », « la même chose » que la coupe de l'enluminure 9 ; fissure de la lame | Confirmer le secteur nord-est de l'angle (énigme 11) ; la dernière pose de la garde désigne la porte du troisième (énigme 12) ; « ma boussole » et l'aide de la rose (énigme 12) ; la fissure (`99`, § III.3) |
-| **Les têtes casquées** | Les quatre valets du jeu de cartes français : Lancelot, Hector, Ogier, La Hire | Identifier le chevalier (Lancelot 11♣ au nord-est, Ogier ♠ à Avalon) |
-| **La carte** | Rose des vents à chiffres romains (I = nord, III = est, V = sud, VII = ouest), droite, sous le doigt d'une femme ; quatre vagues décroissantes et un disque pâle, « une partie du ciel » ; blasons de villes ; « au moins un élément crucial pour la fin » | La direction des huit pas (énigme 12) ; les vagues et le disque sans emploi |
-| **Le narrateur et ses jours** | Bayard ; le jour de honte (la trahison, trente pièces d'argent) et le jour de gloire, de même couleur, daté au jour près | Borner la date du parchemin (écrit avant le 30 avril 1524, 60 %) ; le nombre trente est une date, pas une quantité (énigme 12) |
-| **Le préambule** | « Quand tout t'apparaîtra… je te céderai le siège… croquer la pomme au bord de l'eau… rayonnera d'un trait glorieux » | L'énigme 12 racontée à l'envers : le matin au rempart, la souche-siège, le coffre, Avalon, la honte changée en gloire (énigme 12) |
-| **Les deux chronologies** | La chasse suit l'histoire d'Arthur dans l'ordre : conçu à Tintagel (3), sacré (4), la Table ronde (5), mort à Camlann (9), Avalon (12). Elle suit la vie de saint Hugues à rebours, de sa mort à Londres (2) à sa naissance à Avalon (12) (`99`, partie II). L'ordre des énigmes « respecte une chronologie » (FAQ02-256), et il y en a « plusieurs » (FAQ03-328). L'inversion revient ailleurs : ROMA et AMOR (énigme 10), A et O de la croix PATERNOSTER, le préambule | Avalon est le point où les deux chronologies se croisent : la fin d'Arthur, le début de Hugues. C'est le sens le plus littéral de « Tout commence et tout s'achève ». Pour l'énigme 12 : « le jour dernier » comme direction (lever des 16 et 17 novembre, 136,0-136,5°) est réfuté ; la fin près du donjon natal tient, et désigne les abords de l'étang du Vivier ; remonter les eaux et les huit pas au cap 136° se vérifient sur place |
-
-![Le frontispice : cheval noir, écu rouge, lion](images/frontispice_navarre.jpg)
-
-*Le frontispice de la planche. Le cheval noir à la chaîne d'or, l'écu rouge et le lion qui tient une boule verte recomposent les armes de Navarre, chaînes d'or sur fond rouge, une émeraude au centre : Saint-Palais, ancienne capitale de la Basse-Navarre, départ de l'énigme 11.*
-
-![La garde de l'épée peinte : le calice entre les pattes des dragons](images/e12_fable_planche_garde_calice.jpg)
-
-*La garde de l'épée peinte : le calice entre les pattes des dragons, « crucial en fin de chasse » (FAQ07-048).*
-
-![Le chemin de pierres de l'enluminure 11 : la croix aux quatre R, le rocher « 3 » au pied du château, la roche « ? » et la souche](images/e12_fable_enl11_croix_chemins.jpg)
-
-*Le chemin de pierres de l'enluminure 11. Ses quatre R sont aux positions 5 et 11 du mot PATERNOSTER écrit deux fois en croix, la structure cachée du carré SATOR de l'enluminure 3.*
-
-![La rose des vents de la carte, sous le doigt de la femme](images/e12_fable_carte_rose_des_vents.jpg)
-
-*La rose des vents de la carte : des chiffres romains à la place des lettres (I au nord, III à l'est, V au sud, VII à l'ouest), sous le doigt d'une femme qui la regarde.*
-
-![Les deux créatures blanches à trois têtes : enluminure 1 (gauche) et enluminure 11 (droite)](images/dragons_enl1_enl11.jpg)
-
-*La même créature blanche à trois têtes, peinte au bout de la lame sur l'enluminure 1 (la bête du Loch Ness) et sur l'enluminure 11.*
+| Le zodiaque | chaque enluminure porte le signe de son texte (section précédente) ; « le jour dernier » | toutes ; 12 |
+| [1. Les titres latins](F01_titres_latins.md) | six titres tirés de Jean, six d'autres sources ; les titres 3 et 11, seuls tirés de Jean 19 | toutes ; 12 |
+| [2. Les planètes et les couleurs](F02_planetes_couleurs.md) | l'héraldique du héraut Sicile et la couleur des lettrines ; les astres peints ; le ciel de l'enluminure 9 | 8, 9, 12 |
+| [3. Le carré SATOR et la croix PATERNOSTER](F03_sator_paternoster.md) | TINTAGEL, le plateau CLAIRVAUX, la croix aux quatre R ; l'Alpha et l'Oméga | 3, 6, 11, 12 |
+| [4. Le *Roman de la Rose* de Marteau](F04_roman_de_la_rose.md) | le chapitre XIII cité dans l'énigme 7, le chapitre XI dans l'énigme 12 ; les troisième et onzième | 7, 12 |
+| [5. L'épée](F05_epee.md) | tracée, peinte et réelle ; les poses de la garde ; le pommeau ; la fissure | 1, 4, 7, 11, 12 |
+| [6. Les distances, les unités et les nombres réutilisés](F06_distances_unites_nombres.md) | lieue, milles, pieds, stades ; 341 km, π, 193,1 km, 65 | 1, 4 à 12 |
+| [7. Les six C](F07_six_c.md) | Clermont, Cluny, Cîteaux, Clairvaux, Chartres, la Grande-Chartreuse | 6, 9, 11 |
+| [8. Les chaînes d'or et le frontispice](F08_chaines_or_frontispice.md) | 38 ou 39 maillons sur quatorze porteurs ; les armes de Navarre | 11, 12 |
+| [9. Les livres chiffrés et les personnages auréolés](F09_livres_chiffres.md) | un personnage au livre par enluminure ; les livres I, II, III, VI | 8, 9 |
+| [10. Les têtes casquées](F10_tetes_casquees.md) | les quatre valets : Lancelot, Hector, Ogier, La Hire | 11 |
+| [11. La carte de l'Europe médiévale](F11_carte.md) | pictogrammes, blasons, rose des vents, vagues, disque pâle, ange | 1, 12 |
+| [12. La colonne EXKALIBUR et les bâtiments des marges](F12_colonne_exkalibur_batiments.md) | les neuf lettres ornées ; l'écurie et la ruine appariées | 4, 8, 12 |
+| [13. Le narrateur et ses jours](F13_narrateur.md) | Bayard ; les jours de honte et de gloire ; le nombre trente ; la date du parchemin | 9, 11, 12 |
+| [14. Le préambule « Amis aventuriers »](F14_preambule.md) | l'énigme 12 racontée de l'autre côté | 12 |
+| [15. Les deux chronologies](F15_deux_chronologies.md) | Arthur dans l'ordre, saint Hugues à rebours ; la droite du roi | 2 à 12 |
+| [16. Les liens écartés](F16_liens_ecartes.md) | les rapprochements testés sans résultat | 1, 5, 6, 9, 12 |

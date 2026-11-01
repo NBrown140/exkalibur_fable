@@ -1,5 +1,5 @@
 """Génération de la grande carte unifiée de l'énigme 12 (avec zooms B et C)
-et des deux figures épurées de l'enluminure 9 pour 00_SOLUTION_FINALE.md (Partie IV).
+et des deux figures épurées de l'enluminure 9 pour 12_ad_vitam_aeternam.md.
 """
 import io
 import json
