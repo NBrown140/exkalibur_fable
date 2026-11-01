@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="exkalibur_fable" xmlns="http://www.topografix.com/GPX/1/1">
+<wpt lat="45.428890" lon="6.031020"><name>Tour d'Avalon (départ)</name></wpt>
+<wpt lat="45.429282" lon="6.030712"><name>Porte Rachestia (3e) ±15 m</name></wpt>
+<wpt lat="45.429522" lon="6.030996"><name>Porte Rachestia variante (départ chemin ouest)</name></wpt>
+<wpt lat="45.429870" lon="6.032390"><name>Porte Dreytaz ±10 m</name></wpt>
+<wpt lat="45.424310" lon="6.043490"><name>Route de Varanger (entrée des pistes)</name></wpt>
+<wpt lat="45.421720" lon="6.043790"><name>Croupe qui cache K7</name></wpt>
+<wpt lat="45.418560" lon="6.048730"><name>K7 clairière (11e)</name></wpt>
+<wpt lat="45.418780" lon="6.048720"><name>Jonction voisine de K7</name></wpt>
+<wpt lat="45.418250" lon="6.048990"><name>Fourche</name></wpt>
+<wpt lat="45.419370" lon="6.047310"><name>Roche A : double ressaut 6,1 m, aval, 145 m</name></wpt>
+<wpt lat="45.419437" lon="6.047406"><name>Souche A (pas 0,75 m)</name></wpt>
+<wpt lat="45.419437" lon="6.047482"><name>Coffre A 8 pas est</name></wpt>
+<wpt lat="45.419491" lon="6.047406"><name>Coffre A 8 pas nord</name></wpt>
+<wpt lat="45.419503" lon="6.047499"><name>Souche A (pas romain)</name></wpt>
+<wpt lat="45.419503" lon="6.047650"><name>Coffre A 8 pas est (pas romain)</name></wpt>
+<wpt lat="45.418430" lon="6.050650"><name>Roche B : ressaut 3,6 m, bras est, 151 m</name></wpt>
+<wpt lat="45.418497" lon="6.050746"><name>Souche B (pas 0,75 m)</name></wpt>
+<wpt lat="45.418497" lon="6.050822"><name>Coffre B 8 pas est</name></wpt>
+<wpt lat="45.418551" lon="6.050746"><name>Coffre B 8 pas nord</name></wpt>
+<wpt lat="45.418563" lon="6.050839"><name>Souche B (pas romain)</name></wpt>
+<wpt lat="45.418563" lon="6.050990"><name>Coffre B 8 pas est (pas romain)</name></wpt>
+<wpt lat="45.416780" lon="6.050470"><name>Roche C : cascade 14,7 m, branche principale, 240 m</name></wpt>
+<wpt lat="45.416847" lon="6.050566"><name>Souche C (pas 0,75 m)</name></wpt>
+<wpt lat="45.416847" lon="6.050642"><name>Coffre C 8 pas est</name></wpt>
+<wpt lat="45.416901" lon="6.050566"><name>Coffre C 8 pas nord</name></wpt>
+<wpt lat="45.416913" lon="6.050659"><name>Souche C (pas romain)</name></wpt>
+<wpt lat="45.416913" lon="6.050810"><name>Coffre C 8 pas est (pas romain)</name></wpt>
+<wpt lat="45.418250" lon="6.048990"><name>Roche D : confluence perchée 2,7 m, fourche, 40 m</name></wpt>
+<wpt lat="45.418317" lon="6.049086"><name>Souche D (pas 0,75 m)</name></wpt>
+<wpt lat="45.418317" lon="6.049162"><name>Coffre D 8 pas est</name></wpt>
+<wpt lat="45.418371" lon="6.049086"><name>Coffre D 8 pas nord</name></wpt>
+<wpt lat="45.418383" lon="6.049179"><name>Souche D (pas romain)</name></wpt>
+<wpt lat="45.418383" lon="6.049330"><name>Coffre D 8 pas est (pas romain)</name></wpt>
+<wpt lat="45.416750" lon="6.050820"><name>Marche P269 2,6 m</name></wpt>
+<wpt lat="45.416780" lon="6.050470"><name>Marche P241 10,6 m</name></wpt>
+<wpt lat="45.416780" lon="6.050410"><name>Marche P236 3,5 m</name></wpt>
+<wpt lat="45.416780" lon="6.050240"><name>Marche P223 2,0 m</name></wpt>
+<wpt lat="45.417040" lon="6.049590"><name>Marche P145 2,1 m</name></wpt>
+<wpt lat="45.417580" lon="6.049100"><name>Marche P74 2,2 m</name></wpt>
+<wpt lat="45.416030" lon="6.050120"><name>Marche S263 5,3 m</name></wpt>
+<wpt lat="45.416660" lon="6.049900"><name>Marche S193 2,0 m</name></wpt>
+<wpt lat="45.418620" lon="6.052360"><name>Marche E270 6,4 m</name></wpt>
+<wpt lat="45.418600" lon="6.052100"><name>Marche E250 6,7 m</name></wpt>
+<wpt lat="45.418610" lon="6.051790"><name>Marche E226 3,4 m</name></wpt>
+<wpt lat="45.418440" lon="6.050990"><name>Marche E161 6,9 m</name></wpt>
+<wpt lat="45.418430" lon="6.050650"><name>Marche E135 3,6 m</name></wpt>
+<wpt lat="45.418410" lon="6.049950"><name>Marche E81 2,5 m</name></wpt>
+<wpt lat="45.418250" lon="6.048990"><name>Marche E1 2,7 m</name></wpt>
+<wpt lat="45.418580" lon="6.048670"><name>Marche A44 5,9 m</name></wpt>
+<wpt lat="45.419370" lon="6.047310"><name>Marche A184 2,6 m</name></wpt>
+<wpt lat="45.419400" lon="6.047280"><name>Marche A188 3,0 m</name></wpt>
+<wpt lat="45.428340" lon="6.037800"><name>V20 croix de chemin 1</name></wpt>
+<wpt lat="45.429220" lon="6.036740"><name>V20 croix de chemin 2</name></wpt>
+<wpt lat="45.430780" lon="6.034810"><name>V20 croix de chemin 3</name></wpt>
+<wpt lat="45.428890" lon="6.031020"><name>V1 tour : lever 8 h 55 au cap 128,6°, visée de K7</name></wpt>
+<wpt lat="45.429660" lon="6.031080"><name>V2 coude de la rue du Rempart : même visée</name></wpt>
+<wpt lat="45.429282" lon="6.030712"><name>V3 porte Rachestia ± 15 m : vestiges, seuil</name></wpt>
+<wpt lat="45.429870" lon="6.032390"><name>V4 porte Dreytaz : vestiges</name></wpt>
+<wpt lat="45.430230" lon="6.031580"><name>V5 mur nord-est : un chemin de rempart ?</name></wpt>
+<wpt lat="45.428380" lon="6.032820"><name>V6 étang, la Roche du lieu-dit</name></wpt>
+<wpt lat="45.424310" lon="6.043490"><name>V7 écart GPS / carte (aussi à la tour et à K7)</name></wpt>
+<wpt lat="45.421720" lon="6.043790"><name>V8 croupe : voit-on la tour ? le vallon de K7 ?</name></wpt>
+<wpt lat="45.423370" lon="6.041660"><name>V9 K1 : clairière ou lisière ?</name></wpt>
+<wpt lat="45.418560" lon="6.048730"><name>V10 K7 : 3 voies, plate-forme, âge, ruisseau, soleil</name></wpt>
+<wpt lat="45.418780" lon="6.048720"><name>V11 jonction voisine à 24 m</name></wpt>
+<wpt lat="45.418250" lon="6.048990"><name>V12 D : confluence perchée 2,7 m</name></wpt>
+<wpt lat="45.419370" lon="6.047310"><name>V13 A : double ressaut 6 m, aval</name></wpt>
+<wpt lat="45.418430" lon="6.050650"><name>V14 B : ressaut 3,6 m (+ 2,5 m avant, 6,9 m après)</name></wpt>
+<wpt lat="45.416780" lon="6.050470"><name>V15 C : cascade 14,7 m (+ marches de 2 m avant)</name></wpt>
+<wpt lat="45.417990" lon="6.049040"><name>V16 bloc 2,2 m à 68 m de K7</name></wpt>
+<trk><name>Tour d'Avalon → K7</name><trkseg>
+<trkpt lat="45.429092" lon="6.030907"><ele>402</ele></trkpt>
+<trkpt lat="45.429085" lon="6.030798"><ele>400</ele></trkpt>
+<trkpt lat="45.429155" lon="6.030858"><ele>399</ele></trkpt>
+<trkpt lat="45.429225" lon="6.030921"><ele>398</ele></trkpt>
+<trkpt lat="45.429300" lon="6.030975"><ele>396</ele></trkpt>
+<trkpt lat="45.429371" lon="6.031010"><ele>396</ele></trkpt>
+<trkpt lat="45.429451" lon="6.031026"><ele>396</ele></trkpt>
+<trkpt lat="45.429515" lon="6.031020"><ele>395</ele></trkpt>
+<trkpt lat="45.429530" lon="6.031020"><ele>395</ele></trkpt>
+<trkpt lat="45.429593" lon="6.031019"><ele>395</ele></trkpt>
+<trkpt lat="45.429634" lon="6.031052"><ele>395</ele></trkpt>
+<trkpt lat="45.429658" lon="6.031089"><ele>395</ele></trkpt>
+<trkpt lat="45.429675" lon="6.031153"><ele>395</ele></trkpt>
+<trkpt lat="45.429748" lon="6.031502"><ele>395</ele></trkpt>
+<trkpt lat="45.429769" lon="6.031626"><ele>395</ele></trkpt>
+<trkpt lat="45.429781" lon="6.031742"><ele>395</ele></trkpt>
+<trkpt lat="45.429794" lon="6.031858"><ele>395</ele></trkpt>
+<trkpt lat="45.429898" lon="6.032003"><ele>392</ele></trkpt>
+<trkpt lat="45.429920" lon="6.032112"><ele>390</ele></trkpt>
+<trkpt lat="45.429851" lon="6.032278"><ele>389</ele></trkpt>
+<trkpt lat="45.429860" lon="6.032368"><ele>387</ele></trkpt>
+<trkpt lat="45.429872" lon="6.032387"><ele>387</ele></trkpt>
+<trkpt lat="45.429829" lon="6.032526"><ele>385</ele></trkpt>
+<trkpt lat="45.429790" lon="6.032723"><ele>382</ele></trkpt>
+<trkpt lat="45.429732" lon="6.033047"><ele>378</ele></trkpt>
+<trkpt lat="45.429707" lon="6.033114"><ele>377</ele></trkpt>
+<trkpt lat="45.429536" lon="6.033465"><ele>372</ele></trkpt>
+<trkpt lat="45.429491" lon="6.033534"><ele>371</ele></trkpt>
+<trkpt lat="45.429328" lon="6.033697"><ele>369</ele></trkpt>
+<trkpt lat="45.429226" lon="6.033836"><ele>368</ele></trkpt>
+<trkpt lat="45.429161" lon="6.033950"><ele>368</ele></trkpt>
+<trkpt lat="45.429098" lon="6.033992"><ele>368</ele></trkpt>
+<trkpt lat="45.429026" lon="6.034027"><ele>369</ele></trkpt>
+<trkpt lat="45.428970" lon="6.034054"><ele>369</ele></trkpt>
+<trkpt lat="45.428921" lon="6.034165"><ele>370</ele></trkpt>
+<trkpt lat="45.428822" lon="6.034323"><ele>371</ele></trkpt>
+<trkpt lat="45.428744" lon="6.034456"><ele>372</ele></trkpt>
+<trkpt lat="45.428684" lon="6.034555"><ele>373</ele></trkpt>
+<trkpt lat="45.428631" lon="6.034584"><ele>373</ele></trkpt>
+<trkpt lat="45.428579" lon="6.034592"><ele>374</ele></trkpt>
+<trkpt lat="45.428533" lon="6.034800"><ele>374</ele></trkpt>
+<trkpt lat="45.428408" lon="6.035167"><ele>375</ele></trkpt>
+<trkpt lat="45.428301" lon="6.035535"><ele>376</ele></trkpt>
+<trkpt lat="45.428164" lon="6.035995"><ele>379</ele></trkpt>
+<trkpt lat="45.428109" lon="6.036178"><ele>380</ele></trkpt>
+<trkpt lat="45.428090" lon="6.036277"><ele>381</ele></trkpt>
+<trkpt lat="45.428127" lon="6.036360"><ele>382</ele></trkpt>
+<trkpt lat="45.428219" lon="6.036480"><ele>382</ele></trkpt>
+<trkpt lat="45.428196" lon="6.036551"><ele>383</ele></trkpt>
+<trkpt lat="45.428015" lon="6.037047"><ele>387</ele></trkpt>
+<trkpt lat="45.427906" lon="6.037053"><ele>388</ele></trkpt>
+<trkpt lat="45.427534" lon="6.037126"><ele>391</ele></trkpt>
+<trkpt lat="45.427365" lon="6.037150"><ele>392</ele></trkpt>
+<trkpt lat="45.427185" lon="6.037144"><ele>393</ele></trkpt>
+<trkpt lat="45.427126" lon="6.037115"><ele>393</ele></trkpt>
+<trkpt lat="45.427068" lon="6.037104"><ele>393</ele></trkpt>
+<trkpt lat="45.427006" lon="6.037123"><ele>394</ele></trkpt>
+<trkpt lat="45.426945" lon="6.037158"><ele>394</ele></trkpt>
+<trkpt lat="45.426816" lon="6.037246"><ele>396</ele></trkpt>
+<trkpt lat="45.426711" lon="6.037336"><ele>396</ele></trkpt>
+<trkpt lat="45.426655" lon="6.037421"><ele>398</ele></trkpt>
+<trkpt lat="45.426587" lon="6.037495"><ele>398</ele></trkpt>
+<trkpt lat="45.426408" lon="6.037642"><ele>400</ele></trkpt>
+<trkpt lat="45.426362" lon="6.037726"><ele>401</ele></trkpt>
+<trkpt lat="45.426339" lon="6.037822"><ele>402</ele></trkpt>
+<trkpt lat="45.426323" lon="6.037967"><ele>403</ele></trkpt>
+<trkpt lat="45.426315" lon="6.038100"><ele>405</ele></trkpt>
+<trkpt lat="45.426321" lon="6.038197"><ele>406</ele></trkpt>
+<trkpt lat="45.426344" lon="6.038290"><ele>407</ele></trkpt>
+<trkpt lat="45.426383" lon="6.038370"><ele>408</ele></trkpt>
+<trkpt lat="45.426430" lon="6.038459"><ele>408</ele></trkpt>
+<trkpt lat="45.426515" lon="6.038548"><ele>409</ele></trkpt>
+<trkpt lat="45.426464" lon="6.038647"><ele>410</ele></trkpt>
+<trkpt lat="45.426264" lon="6.039034"><ele>418</ele></trkpt>
+<trkpt lat="45.426224" lon="6.039114"><ele>419</ele></trkpt>
+<trkpt lat="45.426212" lon="6.039196"><ele>420</ele></trkpt>
+<trkpt lat="45.426223" lon="6.039295"><ele>422</ele></trkpt>
+<trkpt lat="45.426251" lon="6.039376"><ele>423</ele></trkpt>
+<trkpt lat="45.426168" lon="6.039963"><ele>434</ele></trkpt>
+<trkpt lat="45.426151" lon="6.040081"><ele>436</ele></trkpt>
+<trkpt lat="45.426048" lon="6.040267"><ele>440</ele></trkpt>
+<trkpt lat="45.425898" lon="6.040424"><ele>444</ele></trkpt>
+<trkpt lat="45.425610" lon="6.040655"><ele>452</ele></trkpt>
+<trkpt lat="45.425312" lon="6.040946"><ele>462</ele></trkpt>
+<trkpt lat="45.425036" lon="6.041236"><ele>470</ele></trkpt>
+<trkpt lat="45.424809" lon="6.041375"><ele>477</ele></trkpt>
+<trkpt lat="45.424690" lon="6.041533"><ele>483</ele></trkpt>
+<trkpt lat="45.424635" lon="6.041670"><ele>486</ele></trkpt>
+<trkpt lat="45.424594" lon="6.041899"><ele>493</ele></trkpt>
+<trkpt lat="45.424576" lon="6.042209"><ele>500</ele></trkpt>
+<trkpt lat="45.424556" lon="6.042598"><ele>507</ele></trkpt>
+<trkpt lat="45.424418" lon="6.043078"><ele>514</ele></trkpt>
+<trkpt lat="45.424312" lon="6.043488"><ele>520</ele></trkpt>
+<trkpt lat="45.424281" lon="6.043476"><ele>521</ele></trkpt>
+<trkpt lat="45.424198" lon="6.043491"><ele>521</ele></trkpt>
+<trkpt lat="45.424139" lon="6.043549"><ele>522</ele></trkpt>
+<trkpt lat="45.424086" lon="6.043619"><ele>523</ele></trkpt>
+<trkpt lat="45.424022" lon="6.043745"><ele>525</ele></trkpt>
+<trkpt lat="45.423988" lon="6.043826"><ele>526</ele></trkpt>
+<trkpt lat="45.423852" lon="6.043953"><ele>527</ele></trkpt>
+<trkpt lat="45.423821" lon="6.044046"><ele>530</ele></trkpt>
+<trkpt lat="45.423778" lon="6.044175"><ele>532</ele></trkpt>
+<trkpt lat="45.423665" lon="6.044419"><ele>539</ele></trkpt>
+<trkpt lat="45.423542" lon="6.044622"><ele>549</ele></trkpt>
+<trkpt lat="45.423443" lon="6.044767"><ele>556</ele></trkpt>
+<trkpt lat="45.423311" lon="6.044894"><ele>562</ele></trkpt>
+<trkpt lat="45.423129" lon="6.045026"><ele>569</ele></trkpt>
+<trkpt lat="45.422672" lon="6.045248"><ele>579</ele></trkpt>
+<trkpt lat="45.422482" lon="6.045360"><ele>583</ele></trkpt>
+<trkpt lat="45.422234" lon="6.045466"><ele>590</ele></trkpt>
+<trkpt lat="45.422014" lon="6.045572"><ele>595</ele></trkpt>
+<trkpt lat="45.421862" lon="6.045666"><ele>597</ele></trkpt>
+<trkpt lat="45.421681" lon="6.045783"><ele>602</ele></trkpt>
+<trkpt lat="45.421552" lon="6.045886"><ele>609</ele></trkpt>
+<trkpt lat="45.421329" lon="6.045968"><ele>614</ele></trkpt>
+<trkpt lat="45.421095" lon="6.046068"><ele>617</ele></trkpt>
+<trkpt lat="45.420788" lon="6.046262"><ele>622</ele></trkpt>
+<trkpt lat="45.420364" lon="6.046604"><ele>632</ele></trkpt>
+<trkpt lat="45.420071" lon="6.046821"><ele>636</ele></trkpt>
+<trkpt lat="45.419929" lon="6.047143"><ele>639</ele></trkpt>
+<trkpt lat="45.419835" lon="6.047431"><ele>644</ele></trkpt>
+<trkpt lat="45.419712" lon="6.047619"><ele>646</ele></trkpt>
+<trkpt lat="45.419560" lon="6.047800"><ele>648</ele></trkpt>
+<trkpt lat="45.419185" lon="6.048281"><ele>655</ele></trkpt>
+<trkpt lat="45.418966" lon="6.048481"><ele>654</ele></trkpt>
+<trkpt lat="45.418863" lon="6.048601"><ele>656</ele></trkpt>
+<trkpt lat="45.418777" lon="6.048716"><ele>659</ele></trkpt>
+<trkpt lat="45.418672" lon="6.048746"><ele>660</ele></trkpt>
+<trkpt lat="45.418609" lon="6.048752"><ele>660</ele></trkpt>
+<trkpt lat="45.418560" lon="6.048734"><ele>660</ele></trkpt>
+</trkseg></trk></gpx>

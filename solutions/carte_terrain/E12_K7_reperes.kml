@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Exkalibur E12 - K7</name>
+<Placemark><name>Tour d'Avalon (départ)</name><Point><coordinates>6.031020,45.428890,0</coordinates></Point></Placemark>
+<Placemark><name>Porte Rachestia (3e) ±15 m</name><Point><coordinates>6.030712,45.429282,0</coordinates></Point></Placemark>
+<Placemark><name>Porte Rachestia variante (départ chemin ouest)</name><Point><coordinates>6.030996,45.429522,0</coordinates></Point></Placemark>
+<Placemark><name>Porte Dreytaz ±10 m</name><Point><coordinates>6.032390,45.429870,0</coordinates></Point></Placemark>
+<Placemark><name>Route de Varanger (entrée des pistes)</name><Point><coordinates>6.043490,45.424310,0</coordinates></Point></Placemark>
+<Placemark><name>Croupe qui cache K7</name><Point><coordinates>6.043790,45.421720,0</coordinates></Point></Placemark>
+<Placemark><name>K7 clairière (11e)</name><Point><coordinates>6.048730,45.418560,0</coordinates></Point></Placemark>
+<Placemark><name>Jonction voisine de K7</name><Point><coordinates>6.048720,45.418780,0</coordinates></Point></Placemark>
+<Placemark><name>Fourche</name><Point><coordinates>6.048990,45.418250,0</coordinates></Point></Placemark>
+<Placemark><name>Roche A : double ressaut 6,1 m, aval, 145 m</name><Point><coordinates>6.047310,45.419370,0</coordinates></Point></Placemark>
+<Placemark><name>Souche A (pas 0,75 m)</name><Point><coordinates>6.047406,45.419437,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre A 8 pas est</name><Point><coordinates>6.047482,45.419437,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre A 8 pas nord</name><Point><coordinates>6.047406,45.419491,0</coordinates></Point></Placemark>
+<Placemark><name>Souche A (pas romain)</name><Point><coordinates>6.047499,45.419503,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre A 8 pas est (pas romain)</name><Point><coordinates>6.047650,45.419503,0</coordinates></Point></Placemark>
+<Placemark><name>Roche B : ressaut 3,6 m, bras est, 151 m</name><Point><coordinates>6.050650,45.418430,0</coordinates></Point></Placemark>
+<Placemark><name>Souche B (pas 0,75 m)</name><Point><coordinates>6.050746,45.418497,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre B 8 pas est</name><Point><coordinates>6.050822,45.418497,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre B 8 pas nord</name><Point><coordinates>6.050746,45.418551,0</coordinates></Point></Placemark>
+<Placemark><name>Souche B (pas romain)</name><Point><coordinates>6.050839,45.418563,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre B 8 pas est (pas romain)</name><Point><coordinates>6.050990,45.418563,0</coordinates></Point></Placemark>
+<Placemark><name>Roche C : cascade 14,7 m, branche principale, 240 m</name><Point><coordinates>6.050470,45.416780,0</coordinates></Point></Placemark>
+<Placemark><name>Souche C (pas 0,75 m)</name><Point><coordinates>6.050566,45.416847,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre C 8 pas est</name><Point><coordinates>6.050642,45.416847,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre C 8 pas nord</name><Point><coordinates>6.050566,45.416901,0</coordinates></Point></Placemark>
+<Placemark><name>Souche C (pas romain)</name><Point><coordinates>6.050659,45.416913,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre C 8 pas est (pas romain)</name><Point><coordinates>6.050810,45.416913,0</coordinates></Point></Placemark>
+<Placemark><name>Roche D : confluence perchée 2,7 m, fourche, 40 m</name><Point><coordinates>6.048990,45.418250,0</coordinates></Point></Placemark>
+<Placemark><name>Souche D (pas 0,75 m)</name><Point><coordinates>6.049086,45.418317,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre D 8 pas est</name><Point><coordinates>6.049162,45.418317,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre D 8 pas nord</name><Point><coordinates>6.049086,45.418371,0</coordinates></Point></Placemark>
+<Placemark><name>Souche D (pas romain)</name><Point><coordinates>6.049179,45.418383,0</coordinates></Point></Placemark>
+<Placemark><name>Coffre D 8 pas est (pas romain)</name><Point><coordinates>6.049330,45.418383,0</coordinates></Point></Placemark>
+<Placemark><name>Marche P269 2,6 m</name><Point><coordinates>6.050820,45.416750,0</coordinates></Point></Placemark>
+<Placemark><name>Marche P241 10,6 m</name><Point><coordinates>6.050470,45.416780,0</coordinates></Point></Placemark>
+<Placemark><name>Marche P236 3,5 m</name><Point><coordinates>6.050410,45.416780,0</coordinates></Point></Placemark>
+<Placemark><name>Marche P223 2,0 m</name><Point><coordinates>6.050240,45.416780,0</coordinates></Point></Placemark>
+<Placemark><name>Marche P145 2,1 m</name><Point><coordinates>6.049590,45.417040,0</coordinates></Point></Placemark>
+<Placemark><name>Marche P74 2,2 m</name><Point><coordinates>6.049100,45.417580,0</coordinates></Point></Placemark>
+<Placemark><name>Marche S263 5,3 m</name><Point><coordinates>6.050120,45.416030,0</coordinates></Point></Placemark>
+<Placemark><name>Marche S193 2,0 m</name><Point><coordinates>6.049900,45.416660,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E270 6,4 m</name><Point><coordinates>6.052360,45.418620,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E250 6,7 m</name><Point><coordinates>6.052100,45.418600,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E226 3,4 m</name><Point><coordinates>6.051790,45.418610,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E161 6,9 m</name><Point><coordinates>6.050990,45.418440,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E135 3,6 m</name><Point><coordinates>6.050650,45.418430,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E81 2,5 m</name><Point><coordinates>6.049950,45.418410,0</coordinates></Point></Placemark>
+<Placemark><name>Marche E1 2,7 m</name><Point><coordinates>6.048990,45.418250,0</coordinates></Point></Placemark>
+<Placemark><name>Marche A44 5,9 m</name><Point><coordinates>6.048670,45.418580,0</coordinates></Point></Placemark>
+<Placemark><name>Marche A184 2,6 m</name><Point><coordinates>6.047310,45.419370,0</coordinates></Point></Placemark>
+<Placemark><name>Marche A188 3,0 m</name><Point><coordinates>6.047280,45.419400,0</coordinates></Point></Placemark>
+<Placemark><name>V20 croix de chemin 1</name><Point><coordinates>6.037800,45.428340,0</coordinates></Point></Placemark>
+<Placemark><name>V20 croix de chemin 2</name><Point><coordinates>6.036740,45.429220,0</coordinates></Point></Placemark>
+<Placemark><name>V20 croix de chemin 3</name><Point><coordinates>6.034810,45.430780,0</coordinates></Point></Placemark>
+<Placemark><name>V1 tour : lever 8 h 55 au cap 128,6°, visée de K7</name><Point><coordinates>6.031020,45.428890,0</coordinates></Point></Placemark>
+<Placemark><name>V2 coude de la rue du Rempart : même visée</name><Point><coordinates>6.031080,45.429660,0</coordinates></Point></Placemark>
+<Placemark><name>V3 porte Rachestia ± 15 m : vestiges, seuil</name><Point><coordinates>6.030712,45.429282,0</coordinates></Point></Placemark>
+<Placemark><name>V4 porte Dreytaz : vestiges</name><Point><coordinates>6.032390,45.429870,0</coordinates></Point></Placemark>
+<Placemark><name>V5 mur nord-est : un chemin de rempart ?</name><Point><coordinates>6.031580,45.430230,0</coordinates></Point></Placemark>
+<Placemark><name>V6 étang, la Roche du lieu-dit</name><Point><coordinates>6.032820,45.428380,0</coordinates></Point></Placemark>
+<Placemark><name>V7 écart GPS / carte (aussi à la tour et à K7)</name><Point><coordinates>6.043490,45.424310,0</coordinates></Point></Placemark>
+<Placemark><name>V8 croupe : voit-on la tour ? le vallon de K7 ?</name><Point><coordinates>6.043790,45.421720,0</coordinates></Point></Placemark>
+<Placemark><name>V9 K1 : clairière ou lisière ?</name><Point><coordinates>6.041660,45.423370,0</coordinates></Point></Placemark>
+<Placemark><name>V10 K7 : 3 voies, plate-forme, âge, ruisseau, soleil</name><Point><coordinates>6.048730,45.418560,0</coordinates></Point></Placemark>
+<Placemark><name>V11 jonction voisine à 24 m</name><Point><coordinates>6.048720,45.418780,0</coordinates></Point></Placemark>
+<Placemark><name>V12 D : confluence perchée 2,7 m</name><Point><coordinates>6.048990,45.418250,0</coordinates></Point></Placemark>
+<Placemark><name>V13 A : double ressaut 6 m, aval</name><Point><coordinates>6.047310,45.419370,0</coordinates></Point></Placemark>
+<Placemark><name>V14 B : ressaut 3,6 m (+ 2,5 m avant, 6,9 m après)</name><Point><coordinates>6.050650,45.418430,0</coordinates></Point></Placemark>
+<Placemark><name>V15 C : cascade 14,7 m (+ marches de 2 m avant)</name><Point><coordinates>6.050470,45.416780,0</coordinates></Point></Placemark>
+<Placemark><name>V16 bloc 2,2 m à 68 m de K7</name><Point><coordinates>6.049040,45.417990,0</coordinates></Point></Placemark>
+<Placemark><name>Itinéraire tour → K7</name><LineString><coordinates>6.030907,45.429092,0 6.030798,45.429085,0 6.030858,45.429155,0 6.030921,45.429225,0 6.030975,45.429300,0 6.031010,45.429371,0 6.031026,45.429451,0 6.031020,45.429515,0 6.031020,45.429530,0 6.031019,45.429593,0 6.031052,45.429634,0 6.031089,45.429658,0 6.031153,45.429675,0 6.031502,45.429748,0 6.031626,45.429769,0 6.031742,45.429781,0 6.031858,45.429794,0 6.032003,45.429898,0 6.032112,45.429920,0 6.032278,45.429851,0 6.032368,45.429860,0 6.032387,45.429872,0 6.032526,45.429829,0 6.032723,45.429790,0 6.033047,45.429732,0 6.033114,45.429707,0 6.033465,45.429536,0 6.033534,45.429491,0 6.033697,45.429328,0 6.033836,45.429226,0 6.033950,45.429161,0 6.033992,45.429098,0 6.034027,45.429026,0 6.034054,45.428970,0 6.034165,45.428921,0 6.034323,45.428822,0 6.034456,45.428744,0 6.034555,45.428684,0 6.034584,45.428631,0 6.034592,45.428579,0 6.034800,45.428533,0 6.035167,45.428408,0 6.035535,45.428301,0 6.035995,45.428164,0 6.036178,45.428109,0 6.036277,45.428090,0 6.036360,45.428127,0 6.036480,45.428219,0 6.036551,45.428196,0 6.037047,45.428015,0 6.037053,45.427906,0 6.037126,45.427534,0 6.037150,45.427365,0 6.037144,45.427185,0 6.037115,45.427126,0 6.037104,45.427068,0 6.037123,45.427006,0 6.037158,45.426945,0 6.037246,45.426816,0 6.037336,45.426711,0 6.037421,45.426655,0 6.037495,45.426587,0 6.037642,45.426408,0 6.037726,45.426362,0 6.037822,45.426339,0 6.037967,45.426323,0 6.038100,45.426315,0 6.038197,45.426321,0 6.038290,45.426344,0 6.038370,45.426383,0 6.038459,45.426430,0 6.038548,45.426515,0 6.038647,45.426464,0 6.039034,45.426264,0 6.039114,45.426224,0 6.039196,45.426212,0 6.039295,45.426223,0 6.039376,45.426251,0 6.039963,45.426168,0 6.040081,45.426151,0 6.040267,45.426048,0 6.040424,45.425898,0 6.040655,45.425610,0 6.040946,45.425312,0 6.041236,45.425036,0 6.041375,45.424809,0 6.041533,45.424690,0 6.041670,45.424635,0 6.041899,45.424594,0 6.042209,45.424576,0 6.042598,45.424556,0 6.043078,45.424418,0 6.043488,45.424312,0 6.043476,45.424281,0 6.043491,45.424198,0 6.043549,45.424139,0 6.043619,45.424086,0 6.043745,45.424022,0 6.043826,45.423988,0 6.043953,45.423852,0 6.044046,45.423821,0 6.044175,45.423778,0 6.044419,45.423665,0 6.044622,45.423542,0 6.044767,45.423443,0 6.044894,45.423311,0 6.045026,45.423129,0 6.045248,45.422672,0 6.045360,45.422482,0 6.045466,45.422234,0 6.045572,45.422014,0 6.045666,45.421862,0 6.045783,45.421681,0 6.045886,45.421552,0 6.045968,45.421329,0 6.046068,45.421095,0 6.046262,45.420788,0 6.046604,45.420364,0 6.046821,45.420071,0 6.047143,45.419929,0 6.047431,45.419835,0 6.047619,45.419712,0 6.047800,45.419560,0 6.048281,45.419185,0 6.048481,45.418966,0 6.048601,45.418863,0 6.048716,45.418777,0 6.048746,45.418672,0 6.048752,45.418609,0 6.048734,45.418560,0</coordinates></LineString></Placemark>
+</Document></kml>
