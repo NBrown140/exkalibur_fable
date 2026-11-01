@@ -1,6 +1,12 @@
 # Énigme 5 — *Lux in tenebris* : Stonehenge et Carnac
 
-<p class="sous-titre">Signe ♌ Lion · enluminure 10 · résultat : STANENGES et CARNAC, le « royaume » Carnac → Stonehenge, et le nombre π · confiance 95 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_05.jpg" alt="Lettrine 5">
+<div>
+<p><b>Signe :</b> ♌ Lion, 5<sup>e</sup> signe du zodiaque · enluminure 10</p>
+<p><b>Lettrine :</b> <b>L</b> d'or <span class="pastille" style="background:#c9a227"></span>, couleur de le Soleil, planète maîtresse du Lion</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_05_texte_lux_in_tenebris.jpg" alt="Texte 5" style="width:46%; height:auto; margin:0;">
@@ -26,14 +32,12 @@
 | « sur ces pierres, je bâtirai mon royaume » | texte | le **royaume** se bâtit sur les deux sites, et il est plus vaste qu'eux (FAQ06-219) ; les chiffres servent dans cette énigme (FAQ03-104) |
 | le cercle de pierres et le mage | enluminure | **Stonehenge**, que Merlin fait venir d'Irlande chez Geoffroy de Monmouth |
 | l'écu de gueules aux châteaux d'or et aux lions du cavalier | enluminure | les armes de **Winchester**, la ville de la Table ronde |
-| le cheval blanc cabré, le cavalier couronné | enluminure | le roi, « dernier arrivé », qui sort sa « large épée » |
 | le grand soleil à visage | transversal : zodiaque | le Soleil « gouverne » le Lion, ♌, cinquième signe : il relie ce texte à l'enluminure 10 |
 | la lettrine **L** d'or aux menhirs | transversal : lettrines | l'or du Soleil, planète maîtresse du Lion ; les menhirs annoncent les pierres dressées |
 | le livre bleu VI de saint Barthélemy | transversal : livres chiffrés | un des livres chiffrés de la planche, lus comme des chapitres à l'énigme 8 |
 | le titre *Lux in tenebris* (Jn 1,5) | transversal : titres | un des six titres tirés de l'Évangile de Jean |
 | la même Table ronde | transversal : Winchester | la Table « de *Consummatum est* » (FAQ05-108) : Lancelot y siège dans le quart nord-est, qui confirme la zone de l'angle de l'énigme 11 ; la date de sa peinture ouvre la fenêtre de rédaction du parchemin (énigme 9) |
 | π | transversal : nombres | « 1F fois très parfaitement » : le multiplicateur de l'ultime traversée (énigme 11) |
-| les 24 chevaliers et les 24 cases du plateau de l'énigme 6 | transversal : nombres | aucun lien : 3 552 correspondances testées, rien au-dessus du hasard |
 
 ## Interprétation
 

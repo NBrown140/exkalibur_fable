@@ -36,11 +36,25 @@ h3 + p, h3 + ul { page-break-before: avoid; }
 .solution { border: 2px solid #2e6b3a; background:#f2f7f0; padding: 6pt 12pt; margin: 10pt 0; page-break-inside: avoid; }
 .solution p { margin: 4pt 0; } .solution ul { margin: 4pt 0; padding-left: 16pt; }
 .solution table { background: white; }
-table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
+.fiche { display:flex; align-items:center; gap:10pt; margin: 4pt 0 12pt; padding: 5pt 8pt; border: 1px solid #e0d4ad; background:#faf6ea; page-break-inside: avoid; }
+.fiche img { width: 19mm; height: 19mm; margin: 0; border: 1px solid #c9b98a; }
+.fiche p { margin: 2pt 0; font-size: 10pt; color:#333; }
+.pastille { display:inline-block; width: 8pt; height: 8pt; border-radius: 50%; border: 1px solid #777; vertical-align: -0.5pt; margin: 0 1pt; }
+.legende-elements { font-size: 8.4pt; color:#555; margin: 4pt 0 -2pt; }
+.cle { display:inline-block; width: 11pt; height: 8pt; vertical-align: -0.5pt; margin-right: 3pt; }
+.cle.local { background:#fdf9ee; border-left: 3px solid #c9a227; } .cle.transversal { background:#edf2f8; border-left: 3px solid #6f8bb3; margin-left: 10pt; }
+table.elements tr.local td { background:#fdf9ee; } table.elements tr.local td:first-child { border-left: 3px solid #c9a227; }
+table.elements tr.transversal td { background:#edf2f8; } table.elements tr.transversal td:first-child { border-left: 3px solid #6f8bb3; }
 img[alt^="Carte sommaire"] { max-height: 215mm; }
 p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </style></head><body><h1>Énigme 8 — <em>Ultima cena</em> : Lincoln, Payns, et le premier nom d'Avalon</h1>
-<p class="sous-titre">Signe ♏ Scorpion · enluminure 12 · résultat : Hugues (de Payns) + Lincoln = saint Hugues d'Avalon · confiance : Lincoln 90 %, calcul 666 → Payns 40 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_08.jpg" alt="Lettrine 8">
+<div>
+<p><b>Signe :</b> ♏︎ Scorpion, 8<sup>e</sup> signe du zodiaque · enluminure 12</p>
+<p><b>Lettrine :</b> <b>U</b> rouge <span class="pastille" style="background:#c0392b"></span>, couleur de Mars, planète maîtresse du Scorpion</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_08_texte_ultima_cena.jpg" alt="Texte 8" style="width:46%; height:auto; margin:0;">
@@ -54,7 +68,7 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 <p><img alt="Enluminure 12" src="images/enluminures/enluminure_12_r6_droite_tour_yeux_tombe_saint.jpg" /></p>
 <p><em>Enluminure 12. Une tour ronde en chantier, avec son échafaudage et son échelle, porte un œil rouge reptilien et un œil vert humain ; à gauche, un ciel rouge d'orage ; au centre, une porte gothique ouverte sur un ciel bleu rayonnant ; en bas, le Christ seul à une longue table ; à droite, saint Simon à la scie, un livre bleu marqué I à la main, devant une tour carrée en ruine.</em></p>
 <h2>Éléments utilisables</h2>
-<table>
+<p class="legende-elements"><span class="cle local"></span>propre à l'énigme : texte, enluminure, indice <span class="cle transversal"></span>transversal : un fil qui relie plusieurs énigmes</p><table class="elements">
 <thead>
 <tr>
 <th>Élément</th>
@@ -63,112 +77,112 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="local">
 <td>« L'un d'eux l'avait trahi », « deux manquaient à l'appel »</td>
 <td>texte</td>
 <td>la Cène, où le Christ annonce la trahison de Judas ; les deux absents des Douze sont les évangélistes <strong>Marc et Luc</strong></td>
 </tr>
-<tr>
+<tr class="local">
 <td>« la plus haute tour jamais construite », « ses deux yeux »</td>
 <td>texte</td>
 <td>la tour centrale de la cathédrale de <strong>Lincoln</strong>, plus haut édifice du monde de 1311 à la chute de sa flèche en 1548 ; elle « existe encore, mais pas en entier » (FAQ07-016) ; ses deux rosaces portent un nom (FAQ05-059), le <em>Dean's Eye</em> au nord et le <em>Bishop's Eye</em> au sud</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« du nord au sud, de l'entrée du Styx aux grilles de Saint-Pierre »</td>
 <td>texte</td>
 <td>la <em>Vie métrique de saint Hugues</em> associe la rose nord au diable et la rose sud au Saint-Esprit ; un seul lieu (FAQ03-315)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« la fleur de Patmos », « ces deux tours de pétales »</td>
 <td>texte, indice vidéo</td>
 <td>la rose de l'Apocalypse de la <strong>Sainte-Chapelle</strong> (saint Jean écrit l'Apocalypse à Patmos) : pas une fleur botanique (FAQ03-218), une fleur déjà rencontrée (FAQ04-009) ; 6 grands pétales autour du centre, puis 12 autour d'eux : <strong>18</strong></td>
 </tr>
-<tr>
+<tr class="local">
 <td>« l'an de grâce qui vit mourir le numéro 1 », « les chiffres bien classés de l'un des deux absents »</td>
 <td>texte, indice vidéo</td>
 <td>une référence chapitre-verset de Luc : Luc 3,1, qui s'ouvre sur « la quinzième année de <strong>Tibère</strong> César » et mène « aux eaux du fils » (le baptême, Lc 3,21-22) ; Tibère, premier nommé, meurt en <strong>37</strong> ; « numéro un colle tout à fait » (FAQ06-154)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Multiplie-les au carré, car il y a deux monstres »</td>
 <td>texte</td>
 <td>18 × 37 = <strong>666</strong>, le nombre de la Bête ; les deux bêtes d'Apocalypse 13, de même nature (FAQ04-037) : 666² = 443 556</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« depuis l'île sainte »</td>
 <td>texte</td>
 <td>l'<strong>île de la Cité</strong>, celle de la Sainte-Chapelle (énigme 6) : une île déjà identifiée (FAQ03-275, 04-012)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« en mesure de pèlerin », « pas un, pas deux, pas trois, mais cinq »</td>
 <td>texte, indice vidéo</td>
 <td>le pèlerin marche, et le pas romain vaut cinq pieds : l'unité est le <strong>pied romain</strong> (0,2957 m), soit 131,2 km ; « cinq jours et cinq nuits » de marche</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« marche vers la Jérusalem terrestre »</td>
 <td>texte</td>
 <td>le cap de Jérusalem depuis Paris, 112,4° ; on s'arrête en chemin (FAQ03-153)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« l'humble serviteur du Graal », « Va, pauvre chevalier »</td>
 <td>texte, indice vidéo</td>
 <td><strong>Hugues de Payns</strong> (vers 1070-1136), fondateur des « pauvres chevaliers du Christ », les Templiers, qui gardent le Graal dans le <em>Parzival</em> de Wolfram ; un homme réel, nom et prénom (FAQ06-130)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>une chose dans l'énigme, une chose dans l'enluminure</td>
 <td>indice de l'auteur</td>
 <td>« en les concaténant, on obtient quelque chose de très précieux » (FAQ07-019)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>la tour ronde en chantier, l'œil rouge reptilien et l'œil vert humain</td>
 <td>enluminure</td>
 <td>la tour de Lincoln, inachevée, et ses deux roses, l'enfer et le ciel</td>
 </tr>
-<tr>
+<tr class="local">
 <td>le ciel rouge d'orage, la porte ouverte sur le ciel bleu</td>
 <td>enluminure</td>
 <td>« de l'entrée du Styx aux grilles de Saint-Pierre »</td>
 </tr>
-<tr>
+<tr class="local">
 <td>le Christ seul à une longue table</td>
 <td>enluminure</td>
 <td>la Cène incomplète : « deux manquaient à l'appel »</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le ciel rouge d'orage</td>
 <td>transversal : zodiaque</td>
-<td>Mars, maître du Scorpion (♏) : un lien faible ; l'association de ce texte à cette image tient par la tour aux deux yeux</td>
+<td>Mars, maître du Scorpion (♏︎) : un lien faible ; l'association de ce texte à cette image tient par la tour aux deux yeux</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la lettrine <strong>U</strong> rouge, au dragon vert</td>
 <td>transversal : lettrines</td>
 <td>le rouge de Mars, planète maîtresse du Scorpion</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le livre bleu de saint Simon, marqué I</td>
 <td>transversal : livres chiffrés</td>
 <td>les livres I, II, III et VI des personnages auréolés sont « le même livre » ; lus comme des chapitres de Luc, ils mènent à Luc 3,1 et à Tibère (35 %) ; lus comme l'Apocalypse, ils confirment Patmos (30 %)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la tour carrée en ruine derrière saint Simon</td>
 <td>transversal : bâtiments des marges</td>
 <td>appariée par l'auteur à l'écurie de l'enluminure 4 (FAQ07-139) : le palais épiscopal qu'Hugues d'Avalon fit bâtir à Lincoln, ou son donjon natal</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la flèche de Lincoln, tombée en 1548</td>
 <td>transversal : date du parchemin</td>
 <td>la borne haute de la fenêtre de rédaction (1516 ou 1522 à 1548), qui sert à identifier le narrateur (énigme 9)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>Lincoln dans la vie de saint Hugues</td>
 <td>transversal : Hugues à rebours</td>
 <td>une étape de sa vie parcourue de la mort (Londres, énigme 2) à la naissance (Avalon) ; Lincoln y est la cathédrale qu'il a reconstruite</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td><em>Ultima cena</em> (Jn 13) et la Bête d'Apocalypse 13</td>
 <td>transversal : titres</td>
 <td>le « treizième » des séries de Jean et de l'Apocalypse, qui « ne mènerait pas au bon endroit » (FAQ06-133, énigme 12)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>Hugues de Payns, maître du Temple</td>
 <td>transversal : Templiers</td>
 <td>la Règle du Temple, dont la liste des « pères » sert à l'énigme 10</td>

@@ -1,6 +1,6 @@
 # Fil 15 — Les deux chronologies
 
-<p class="sous-titre">Fil transversal · énigmes 2 à 12 · Arthur dans l'ordre, saint Hugues à rebours ; la droite du roi</p>
+<p class="sous-titre">Fil transversal · énigmes 2 à 12 · Arthur dans l'ordre, saint Hugues à rebours ; la droite du roi · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

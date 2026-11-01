@@ -1,6 +1,6 @@
 # Fil 16 — Les liens écartés
 
-<p class="sous-titre">Fil transversal · énigmes 1, 5, 6, 9, 12 · les rapprochements testés sans résultat</p>
+<p class="sous-titre">Fil transversal · énigmes 1, 5, 6, 9, 12 · les rapprochements testés sans résultat · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

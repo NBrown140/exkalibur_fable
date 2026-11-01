@@ -1,6 +1,12 @@
 # Énigme 9 — *Noli me tangere* : le narrateur, la honte et la gloire, le cinquième C
 
-<p class="sous-titre">Signe ♐ Sagittaire · enluminure 8 · résultat : le narrateur Bayard, né « auprès d'ung chasteau royal dict Avalon », et Chartres, cinquième C · confiance : Bayard 55-60 %, Chartres 75 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_09.jpg" alt="Lettrine 9">
+<div>
+<p><b>Signe :</b> ♐ Sagittaire, 9<sup>e</sup> signe du zodiaque · enluminure 8</p>
+<p><b>Lettrine :</b> <b>N</b> bleu-violet <span class="pastille" style="background:#4b3c9e"></span>, couleur de Jupiter, planète maîtresse du Sagittaire</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_09_texte_noli_me_tangere.jpg" alt="Texte 9" style="width:46%; height:auto; margin:0;">
@@ -18,7 +24,6 @@
 | Élément | Source | Ce qu'il donne |
 |---|---|---|
 | « Il combattit vaillamment jusqu'à ce que l'adversaire lui porte un coup mortel » | texte | la mort du roi : Arthur à Camlann, trahi par Mordred ; en double lecture, la Passion (FAQ06-036) |
-| « Adieu mes frères. N'abandonnez pas la quête » | texte | le roi confie la quête ; le préambule la dit « à confier à d'autres » |
 | « Souvenez-vous toujours […] de vous tourner vers le ciel » | texte | l'annonce du ciel qui guide à la fin : l'astre glorieux et le ciel de l'enluminure 9 (énigme 12) |
 | « Je jurai de garder l'objet tant convoité, et me retirai » | texte | le texte passe à la première personne : un narrateur, gardien du Graal, à identifier |
 | « Un millénaire a passé » | texte | mille ans après Camlann (vers 540) : le parchemin s'écrit au XVIe siècle ; « 900 ans, vous commencez à vous éloigner » (FAQ07-060) |
@@ -26,7 +31,6 @@
 | « je transformerai ce jour de honte en jour de gloire » | texte | le jour de honte, le Vendredi saint, que le narrateur n'a pas vécu (FAQ06-095) ; le jour de gloire, une date précise de sa vie, de la même couleur (FAQ05-129) |
 | « la croisée des chemins, entre la garde et le royaume » | texte | l'intersection de la nouvelle garde (énigme 7) et du royaume Carnac → Stonehenge (énigme 5) : la forêt de **Camors** (Morbihan) |
 | « la même distance des 4 C, vers l'Est, jusqu'à l'avant-dernier C » | texte | 341,1 km (énigme 6), vers l'est, jusqu'à un cinquième lieu en C ; le sixième et dernier sera sur l'ultime traversée (énigme 11) |
-| le géant à trois têtes et le petit chevalier noir | enluminure | le combat et le « coup mortel » |
 | l'homme en jaune, sans auréole, la gourde et les pains | enluminure | **Judas**, que l'art médiéval habille de jaune (FAQ05-147) : la trahison |
 | l'archer et la planète Jupiter | transversal : zodiaque | ♐ Sagittaire et Jupiter, sa planète maîtresse : un lien fort entre ce texte et cette image |
 | la lettrine **N** en labyrinthe, bleu-violet | transversal : lettrines | le bleu-violet de Jupiter, maître du Sagittaire ; le labyrinthe « vous approche d'un endroit, mais pas du narrateur » (FAQ05-050) : celui de la cathédrale de Chartres |

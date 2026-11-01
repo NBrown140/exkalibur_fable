@@ -36,11 +36,19 @@ h3 + p, h3 + ul { page-break-before: avoid; }
 .solution { border: 2px solid #2e6b3a; background:#f2f7f0; padding: 6pt 12pt; margin: 10pt 0; page-break-inside: avoid; }
 .solution p { margin: 4pt 0; } .solution ul { margin: 4pt 0; padding-left: 16pt; }
 .solution table { background: white; }
-table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
+.fiche { display:flex; align-items:center; gap:10pt; margin: 4pt 0 12pt; padding: 5pt 8pt; border: 1px solid #e0d4ad; background:#faf6ea; page-break-inside: avoid; }
+.fiche img { width: 19mm; height: 19mm; margin: 0; border: 1px solid #c9b98a; }
+.fiche p { margin: 2pt 0; font-size: 10pt; color:#333; }
+.pastille { display:inline-block; width: 8pt; height: 8pt; border-radius: 50%; border: 1px solid #777; vertical-align: -0.5pt; margin: 0 1pt; }
+.legende-elements { font-size: 8.4pt; color:#555; margin: 4pt 0 -2pt; }
+.cle { display:inline-block; width: 11pt; height: 8pt; vertical-align: -0.5pt; margin-right: 3pt; }
+.cle.local { background:#fdf9ee; border-left: 3px solid #c9a227; } .cle.transversal { background:#edf2f8; border-left: 3px solid #6f8bb3; margin-left: 10pt; }
+table.elements tr.local td { background:#fdf9ee; } table.elements tr.local td:first-child { border-left: 3px solid #c9a227; }
+table.elements tr.transversal td { background:#edf2f8; } table.elements tr.transversal td:first-child { border-left: 3px solid #6f8bb3; }
 img[alt^="Carte sommaire"] { max-height: 215mm; }
 p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </style></head><body><h1>Fil 9 — Les livres chiffrés et les personnages auréolés</h1>
-<p class="sous-titre">Fil transversal · énigmes 8, 9 · un personnage au livre par enluminure ; les livres I, II, III, VI</p>
+<p class="sous-titre">Fil transversal · énigmes 8, 9 · un personnage au livre par enluminure ; les livres I, II, III, VI · <a href="travail/html/00_Intro.html">retour à l'introduction</a></p>
 
 <h2>Ce que c'est</h2>
 <p>Dans la marge de presque chaque enluminure se tient un personnage en pied, auréolé, reconnaissable à un attribut, qui tient un livre fermé de couleur ; certains livres portent un chiffre romain. L'auteur dit qu'il y a dix livres, que « c'est le même livre » (FAQ05-140) dont le contenu « est toujours le même » (FAQ05-174), qu'il faut « imaginer » ce qu'il y a « sous les couvertures, donc à l'intérieur » (FAQ04-018), que les chiffres comptent (FAQ01-202) et que tout se lit sans deviner ce qui est caché (FAQ03-251) ; l'orientation du livre n'importe pas (FAQ04-039) ; les couleurs répondent à un cahier des charges (FAQ04-011). Les livres « permettent de résoudre une énigme en particulier » (FAQ06-183) : dans <em>Ultima cena</em>, leur crypto « permet d'identifier le numéro 1 », « en partie » (FAQ07-291). « Seuls les six comportant des chiffres romains sont-ils utiles ? » : pas de réponse (FAQ05-184) ; « le livre est-il d'ordre religieux ? » : pas de réponse, mais « les indices à ce sujet dans les enluminures vous seront assez évocateurs » (FAQ06-158). L'auteur ne confirme pas qu'il s'agit d'apôtres ou de saints (FAQ01-079, 03-007) ; le « II » n'est pas « deuxième énigme » (FAQ01-176) ; les livres n'ont aucun rapport avec ceux du décor de l'enluminure 6 (FAQ03-298).</p>
@@ -114,6 +122,9 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </table>
 <p><img alt="Les six livres chiffrés" src="images/fils/livres_chiffres.jpg" /></p>
 <p><em>Les six livres chiffrés : II (enluminure 2), III (enluminure 5), VI (enluminure 10), le sautoir de Judas (enluminure 8), les quatre II en sautoir de l'ermite (enluminure 11), I (enluminure 12). Les livres des enluminures 1, 4, 6 et 7 ne portent aucun chiffre lisible.</em></p>
+<p><strong>Les deux Pierre.</strong> Pierre est le seul porteur de livre peint deux fois, et les deux figures ne se ressemblent pas. Celle de l'enluminure 1 suit le type classique, celui du <em>Saint Pierre</em> du Greco à l'Escorial : cheveux blancs courts et bouclés, barbe courte, front dégarni, la clé pendue à un anneau, les pieds nus sur un rocher. Elle s'en écarte par les couleurs (manteau rouge sur robe verte, là où le Greco peint du jaune sur du bleu), par la clé unique (FAQ01-062) et par le livre. Le rocher sous ses pieds est l'attribut ordinaire du type (« Tu es Pierre, et sur cette pierre », Mt 16,18) : il n'a rien d'un ajout propre au jeu. Celle de l'enluminure 4 n'a de Pierre que la croix renversée, et le lien avec l'abbaye Saint-Pierre de Westminster : cheveux et barbe longs, visage proche de celui du Christ, robe mauve, pieds chaussés. Philippe, parfois crucifié lui aussi la tête en bas, reste possible. Sur son livre rouge, une tache claire en haut de la couverture est illisible : sans doute un flocon ou un fermoir, pas un chiffre.</p>
+<p><img alt="Les deux Pierre et le Greco" src="images/fils/pierre_comparaison.jpg" /></p>
+<p><em>De gauche à droite : le vieillard à la clé de l'enluminure 1 ; le vieillard à la croix renversée de l'enluminure 4 ; le Greco, Saint Pierre, vers 1605-1610, monastère de l'Escorial (domaine public, Wikimedia Commons).</em></p>
 <h2>Ce qu'il donne</h2>
 <p>Les chiffres sûrs sont I, II, III et VI ; l'enluminure 11 ajoute un II (ou XII) et le sautoir de l'enluminure 8 est le seul moyen d'arriver aux « six livres à chiffres romains » dont parlait un joueur. Deux lectures tiennent pour l'énigme 8, la seule que les livres servent :</p>
 <table>
@@ -187,4 +198,5 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 <li><em>Le livre jaune de l'enluminure 7.</em> « Utile, mais pas dans un passage aléatoire » (FAQ06-091) : aucun rôle trouvé.</li>
 <li><em>Le soldat romain de l'enluminure 9.</em> Sans livre ; l'auteur dit utile de l'identifier ; aucune identité (Longin, Alban, Martin, le centurion) n'est établie.</li>
 <li><em>Les identités des porteurs de livres</em> (Pierre, Jacques, André, Jude, Matthieu, Barthélemy, Thomas, Simon) viennent des attributs ; l'auteur ne confirme ni apôtres ni saints.</li>
+<li><em>Pourquoi deux Pierre si différents ?</em> L'enlumineuse a pu suivre deux modèles, ou le vieillard de l'enluminure 4 n'est pas Pierre (Philippe ?). Aucun des deux livres ne porte de chiffre.</li>
 </ul></body></html>

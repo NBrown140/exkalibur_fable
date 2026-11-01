@@ -1,6 +1,12 @@
 # Énigme 8 — *Ultima cena* : Lincoln, Payns, et le premier nom d'Avalon
 
-<p class="sous-titre">Signe ♏ Scorpion · enluminure 12 · résultat : Hugues (de Payns) + Lincoln = saint Hugues d'Avalon · confiance : Lincoln 90 %, calcul 666 → Payns 40 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_08.jpg" alt="Lettrine 8">
+<div>
+<p><b>Signe :</b> ♏ Scorpion, 8<sup>e</sup> signe du zodiaque · enluminure 12</p>
+<p><b>Lettrine :</b> <b>U</b> rouge <span class="pastille" style="background:#c0392b"></span>, couleur de Mars, planète maîtresse du Scorpion</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_08_texte_ultima_cena.jpg" alt="Texte 8" style="width:46%; height:auto; margin:0;">

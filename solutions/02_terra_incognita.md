@@ -1,6 +1,12 @@
 # Énigme 2 — *Terra incognita* : la Tour de Londres
 
-<p class="sous-titre">Signe ♉ Taureau · enluminure 2 · résultat : TROIA NOVA, Londres, et la Tour de Londres · confiance 92 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_02.jpg" alt="Lettrine 2">
+<div>
+<p><b>Signe :</b> ♉ Taureau, 2<sup>e</sup> signe du zodiaque · enluminure 2</p>
+<p><b>Lettrine :</b> <b>T</b> verte <span class="pastille" style="background:#3a9a7f"></span>, couleur de Vénus, planète maîtresse du Taureau</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_02_texte_terra_incognita.jpg" alt="Texte 2" style="width:46%; height:auto; margin:0;">
@@ -29,9 +35,7 @@
 | « Trouve mon tout, dit LAC » | texte | le tout est le nom de la ville. LAC énonce la charade, « c'est le LAC qu'on fait parler » (FAQ02-055) ; il n'est pas le narrateur (FAQ04-183) et n'est pas crucial (FAQ07-207). Lecture retenue : **Lucius Artorius Castus**, officier romain présenté comme « l'Arthur historique » (60 %) ; autre lecture : Lancelot du Lac |
 | « Au centre, dès Guillaume, la Tour-Krak boréale s'éleva » | texte | au centre de « mon tout » (FAQ02-087), la forteresse (le « krak », comme le krak des Chevaliers) que **Guillaume le Conquérant**, roi d'Angleterre en 1066, fait bâtir dès 1078 : la **Tour de Londres**, la White Tower |
 | « et les joyaux du trône » | texte | les joyaux de la Couronne, gardés à la Tour (FAQ02-165) |
-| le titre *Terra incognita* | texte | une terre à découvrir, celle des cartes anciennes : « cette énigme nous fait découvrir un lieu » (FAQ02-005) |
 | la tour blanche à quatre tourelles, l'écu aux trois lions | enluminure | la White Tower, en Angleterre |
-| la statue sans bras sur le chemin de ronde | enluminure | la **Vénus de Milo** (FAQ02-187), mère d'Énée : la lignée Énée → Brutus → Troia Nova. Elle confirme sans rien ajouter (« pas grande importance », FAQ02-139) et n'a de lien ni avec le rempart de l'énigme 12 (FAQ07-183), ni avec la sphère rouge (FAQ07-205) |
 | neuf hommes en armes devant la tour | enluminure | probablement les **Neuf Preux** (Hector, Alexandre, César, Josué, David, Judas Maccabée, Arthur, Charlemagne, Godefroy de Bouillon) ; ils n'ont pas à être identifiés un par un (FAQ03-091) et serviront « à un moment du jeu » (FAQ01-089) |
 | le taureau blanc | transversal : zodiaque | ♉, deuxième signe : le numéro de l'énigme, lien fort entre ce texte et cette image ; c'est aussi Zeus qui enlève Europe |
 | la lettrine **T** verte, au guerrier casqué | transversal : lettrines | le vert de Vénus, planète maîtresse du Taureau |

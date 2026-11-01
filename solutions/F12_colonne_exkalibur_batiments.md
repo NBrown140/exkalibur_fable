@@ -1,6 +1,6 @@
 # Fil 12 — La colonne EXKALIBUR et les bâtiments des marges
 
-<p class="sous-titre">Fil transversal · énigmes 4, 8, 12 · les neuf lettres ornées ; l'écurie et la ruine appariées</p>
+<p class="sous-titre">Fil transversal · énigmes 4, 8, 12 · les neuf lettres ornées ; l'écurie et la ruine appariées · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

@@ -1,6 +1,6 @@
 # Fil 13 — Le narrateur et ses jours
 
-<p class="sous-titre">Fil transversal · énigmes 9, 11, 12 · Bayard ; les jours de honte et de gloire ; le nombre trente ; la date du parchemin</p>
+<p class="sous-titre">Fil transversal · énigmes 9, 11, 12 · Bayard ; les jours de honte et de gloire ; le nombre trente ; la date du parchemin · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

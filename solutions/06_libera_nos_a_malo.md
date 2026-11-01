@@ -1,6 +1,12 @@
 # Énigme 6 — *Libera nos a malo* : les 4 C et la Sainte-Chapelle
 
-<p class="sous-titre">Signe ♍ Vierge · enluminure 7 · résultat : Clermont → Cluny → Cîteaux → Clairvaux (341,1 km), puis Tour de Londres → Battle → Sainte-Chapelle (341,6 km) · confiance 95 % pour les 4 C, 90 % pour la Sainte-Chapelle</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_06.jpg" alt="Lettrine 6">
+<div>
+<p><b>Signe :</b> ♍ Vierge, 6<sup>e</sup> signe du zodiaque · enluminure 7</p>
+<p><b>Lettrine :</b> <b>L</b> argent bleuté <span class="pastille" style="background:#a9bccf"></span>, couleur de Mercure, planète maîtresse de la Vierge</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_06_texte_libera_nos_a_malo.jpg" alt="Texte 6" style="width:46%; height:auto; margin:0;">
@@ -30,13 +36,11 @@
 | le mot hébreu אמן (« Amen ») sur le toit | enluminure | la fin de la même prière |
 | l'arbre « HAROLD REX INTERFECTVS EST » et le ruban MLXVI | enluminure | la mort d'Harold à **Hastings**, en 1066 : le champ de bataille |
 | les quatre cloches de la Vierge reliées par un pointillé | enluminure | « relie-les une à une » : quatre points à joindre |
-| le jeton bleu « T », les pions bleus, les cases vides | enluminure | aucun lieu (P T E R T I E avec le T ; N O S E Q E S I N S pour les vides) |
 | la Vierge en bleu et Mercure | transversal : zodiaque | ♍, sixième signe, et Mercure, son maître : ils relient ce texte à l'enluminure 7 |
 | la lettrine **L** argent bleuté, à la vieille femme voilée tenant une épée | transversal : lettrines | la couleur de Mercure, planète maîtresse de la Vierge |
 | le titre *Libera nos a malo* (Mt 6,13) | transversal : titres | la dernière demande du *Pater* : le titre, la partie et l'*Amen* disent la même prière |
 | le *Pater noster* | transversal : PATERNOSTER | la même prière que la croix PATERNOSTER cachée dans le carré SATOR (énigme 3) et le chemin de pierres de l'enluminure 11 |
 | deux maillons d'or dans la main de Mercure, deux dans celle de la Vierge | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
-| le livre jaune à croix rouge, au sol | transversal : livres | sans emploi établi |
 | la distance des 4 C | transversal : 341 km | reparcourue à l'énigme 9 ; « utile à plusieurs reprises » (FAQ07-160) : c'est aussi la longueur des quillons de l'énigme 4 et le déplacement de la garde vers l'énigme 7 |
 | la série des C | transversal : les six C | le cinquième, Chartres, vient à l'énigme 9 ; le sixième, la Grande-Chartreuse, est sur l'ultime traversée (énigme 11) |
 | la Sainte-Chapelle et l'île de la Cité | transversal : énigme 8 | la rose de l'Apocalypse de la Sainte-Chapelle est la « fleur de Patmos », l'île de la Cité l'« île sainte » |

@@ -1,6 +1,6 @@
 # Fil 5 — L'épée
 
-<p class="sous-titre">Fil transversal · énigmes 1, 4, 7, 11, 12 · tracée, peinte et réelle ; les poses de la garde ; le pommeau ; la fissure</p>
+<p class="sous-titre">Fil transversal · énigmes 1, 4, 7, 11, 12 · tracée, peinte et réelle ; les poses de la garde ; le pommeau ; la fissure · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 
@@ -32,7 +32,7 @@ La lame ne bouge jamais ; la garde est posée trois fois, puis revient sur la la
 
 | Énigme | Ce que l'épée apporte | Confiance |
 |---|---|---|
-| 1 | La garde León → Montségur (604,9 km, cap 84,6°) et la lame Valence → Urquhart (2 006,4 km, cap 352,9°). Le pommeau est posé sur le *Santo Cáliz* de Valence, vénéré comme le Graal : « la dernière clé de la quête du Graal » est au bout de l'épée dès la première énigme. « Elle est encore dans son rocher » est une métaphore, sans rocher à trouver sur la carte (FAQ01-137) | 90 % |
+| 1 | La garde León → Montségur (604,9 km, cap 84,6°) et la lame Valence → Urquhart (2 006,4 km, cap 352,9°). Le pommeau est posé sur le *Santo Cáliz* de Valence, vénéré comme le Graal : « la dernière clé de la quête du Graal » est au bout de l'épée dès la première énigme. « Elle est encore dans son rocher » est une métaphore, sans rocher à trouver sur la carte (FAQ01-137) | 95 % |
 | 4 | Deuxième pose de la garde : les quillons sont déployés sur le chemin royal Tintagel → Silchester → Westminster ; ils croisent la lame au point X4, à 8,5 km de Glastonbury Tor. Le chemin royal mesure 340,1 km de Tintagel à la Tour de Londres, la distance des 4 C (fil « Les distances, les unités et les nombres réutilisés », `F06_distances_unites_nombres.md`) | lieux 90 % ; rôle 80 % |
 | 7 | Troisième pose : la nouvelle garde Sainte-Chapelle → Rennes → Lorient, « juste la garde » (FAQ03-260), parallèle sur la carte au chemin royal (0,3°) et non à la garde de l'énigme 1 (13°) ; elle croise la lame en X7 | 82 % |
 | 11 | La lame sert d'axe de contrôle : Saint-Palais, le départ, est à 0,2 km d'elle. L'ultime traversée a la longueur de la garde, 606,7 km pour 604,9, à 0,3 % près : la garde repart de la lame, à 56 km de son croisement d'origine. Le pommeau de l'épée réelle confirme la zone de l'angle : « N'oubliez pas l'épée dans tout cela » (FAQ05-101) ; une arête de son octogone tombe entre le nord-est et l'est, vers 64 à 67°. La créature blanche à trois têtes peinte au bout de la lame sur l'enluminure 1 revient sur l'enluminure 11 : un renvoi à la lame d'où part la traversée | Saint-Palais 50 % ; angle 55 % ; dragon 40 % |

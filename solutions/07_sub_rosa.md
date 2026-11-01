@@ -1,6 +1,12 @@
 # Énigme 7 — *Sub rosa* : la nouvelle garde
 
-<p class="sous-titre">Signe ♎ Balance · enluminure 6 · résultat : la nouvelle garde Sainte-Chapelle → Rennes → Brocéliande → Lorient · confiance 82 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_07.jpg" alt="Lettrine 7">
+<div>
+<p><b>Signe :</b> ♎ Balance, 7<sup>e</sup> signe du zodiaque · enluminure 6</p>
+<p><b>Lettrine :</b> <b>S</b> verte <span class="pastille" style="background:#3a9a7f"></span>, couleur de Vénus, planète maîtresse de la Balance</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_07_texte_sub_rosa.jpg" alt="Texte 7" style="width:46%; height:auto; margin:0;">
@@ -27,10 +33,8 @@
 | « à travers les bois qui mènent à la cité de l'Autre Monde » | texte | **Brocéliande**, la forêt de Merlin, identifiée à la forêt de Paimpont ; chez les Celtes, l'**Autre Monde** est le royaume des fées et des morts |
 | la tenture : « …TIT », la motte castrale, « HIC MILITES » | enluminure | la motte est peinte à la place exacte du mot REDNES sur la tapisserie : **Rennes** |
 | la tente, la tête de cerf, le lit vert | enluminure | le camp de Guillaume en Bretagne, motif de la tapisserie ; le lieu de l'action est à identifier (FAQ03-068) ; le couvre-lit est un clin d'œil au Puy du Fou (FAQ03-159) |
-| le roi couronné, en armure, à terre | enluminure | le roi blessé du texte |
 | la balance aux deux juments | transversal : zodiaque | ♎, septième signe : elle relie ce texte à l'enluminure 6 ; les juments sont voulues (FAQ07-191) : en latin *equa*, la jument, et *aequa*, l'égale, comme l'équinoxe (*aequa nox*) ; sans emploi établi |
 | la lettrine **S** verte à la rose rouge | transversal : lettrines | le vert de Vénus, planète maîtresse de la Balance ; la rose : *sub rosa*, « en secret » |
-| saint Jude au médaillon (le Mandylion), le livre noir sans chiffre | transversal : livres | un des personnages auréolés au livre de la planche |
 | le *Roman de la Rose* de Marteau | transversal : le livre | le même livre ouvre l'énigme 12 (vers 1524, chapitre XI) ; ses chapitres III et XI y sont lus comme les « troisième et onzième », le XIII, cité ici, comme le treizième qui « ne mènerait pas au bon endroit » |
 | les quillons déployés sur le chemin royal | transversal : énigme 4 | la direction de la nouvelle garde : sur la carte, elle est parallèle au chemin royal Tintagel → Westminster, déplacé de 341 km, la distance des 4 C (énigme 6) |
 | la garde de l'énigme 1 et Dol | transversal : le piège | la droite Sainte-Chapelle → Dol est presque parallèle à la première garde (85,1° contre 84,6°) : la fausse piste que l'énigme 4 permet d'éviter |

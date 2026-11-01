@@ -1,6 +1,12 @@
 # Énigme 11 — *Consummatum est* : l'ultime traversée vers Avalon
 
-<p class="sous-titre">Signe ♒ Verseau · enluminure 11 · résultat : de Saint-Palais, 193,1 km × π au cap 65°, la tour d'Avalon · confiance : Saint-Palais 50 %, π 80 %, angle 55 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_11.jpg" alt="Lettrine 11">
+<div>
+<p><b>Signe :</b> ♒ Verseau, 11<sup>e</sup> signe du zodiaque · enluminure 11</p>
+<p><b>Lettrine :</b> <b>C</b> noire <span class="pastille" style="background:#1b1b1b"></span>, couleur de Saturne, planète maîtresse du Verseau</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_11_texte_consummatum_est.jpg" alt="Texte 11" style="width:46%; height:auto; margin:0;">
@@ -34,7 +40,6 @@
 | le pommeau de l'épée réelle, octogonal, gravé N, E, S, O | transversal : l'épée | « N'oubliez pas l'épée » (FAQ05-101) : une arête de l'octogone tombe entre le nord-est et l'est, vers 64 à 67° |
 | le « lieu du dernier chevalier » | transversal : narrateur (énigme 9) | le **château Bayard**, maison natale du narrateur, « confirmateur de la méthode de décryptage de l'angle » (FAQ 8). Le dernier chevalier lui-même est « un mythe » (FAQ07-222), sans doute Ogier le Danois, valet de pique, emmené à Avalon par la fée Morgane |
 | « prépare l'obole pour ton ultime traversée » | texte | l'obole paie Charon, le passeur des morts : l'ultime traversée est le passage vers l'au-delà, comme celui d'Arthur vers Avalon (FAQ07-099). Elle ne change pas la distance (FAQ05-127) |
-| « La Table Ronde n'est plus » | texte | la fin du récit arthurien : la chasse arrive à Avalon |
 | le dragon blanc à trois têtes | enluminure | Cerbère, gardien des morts, sur la rive de l'ultime traversée ; la même créature est peinte au bout de la lame sur l'enluminure 1 : un renvoi de cette énigme à la lame (40 %) |
 | les trois croix sur la colline | enluminure | le Golgotha, où le Christ dit *Consummatum est* ; c'est ce qui associe l'image au texte |
 | la cascade qui verse ses eaux | transversal : zodiaque | ♒ Verseau, onzième signe : le numéro de l'énigme (lien faible) |

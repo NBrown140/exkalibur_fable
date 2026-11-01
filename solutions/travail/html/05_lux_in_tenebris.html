@@ -36,11 +36,25 @@ h3 + p, h3 + ul { page-break-before: avoid; }
 .solution { border: 2px solid #2e6b3a; background:#f2f7f0; padding: 6pt 12pt; margin: 10pt 0; page-break-inside: avoid; }
 .solution p { margin: 4pt 0; } .solution ul { margin: 4pt 0; padding-left: 16pt; }
 .solution table { background: white; }
-table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
+.fiche { display:flex; align-items:center; gap:10pt; margin: 4pt 0 12pt; padding: 5pt 8pt; border: 1px solid #e0d4ad; background:#faf6ea; page-break-inside: avoid; }
+.fiche img { width: 19mm; height: 19mm; margin: 0; border: 1px solid #c9b98a; }
+.fiche p { margin: 2pt 0; font-size: 10pt; color:#333; }
+.pastille { display:inline-block; width: 8pt; height: 8pt; border-radius: 50%; border: 1px solid #777; vertical-align: -0.5pt; margin: 0 1pt; }
+.legende-elements { font-size: 8.4pt; color:#555; margin: 4pt 0 -2pt; }
+.cle { display:inline-block; width: 11pt; height: 8pt; vertical-align: -0.5pt; margin-right: 3pt; }
+.cle.local { background:#fdf9ee; border-left: 3px solid #c9a227; } .cle.transversal { background:#edf2f8; border-left: 3px solid #6f8bb3; margin-left: 10pt; }
+table.elements tr.local td { background:#fdf9ee; } table.elements tr.local td:first-child { border-left: 3px solid #c9a227; }
+table.elements tr.transversal td { background:#edf2f8; } table.elements tr.transversal td:first-child { border-left: 3px solid #6f8bb3; }
 img[alt^="Carte sommaire"] { max-height: 215mm; }
 p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </style></head><body><h1>Énigme 5 — <em>Lux in tenebris</em> : Stonehenge et Carnac</h1>
-<p class="sous-titre">Signe ♌ Lion · enluminure 10 · résultat : STANENGES et CARNAC, le « royaume » Carnac → Stonehenge, et le nombre π · confiance 95 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_05.jpg" alt="Lettrine 5">
+<div>
+<p><b>Signe :</b> ♌︎ Lion, 5<sup>e</sup> signe du zodiaque · enluminure 10</p>
+<p><b>Lettrine :</b> <b>L</b> d'or <span class="pastille" style="background:#c9a227"></span>, couleur de le Soleil, planète maîtresse du Lion</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_05_texte_lux_in_tenebris.jpg" alt="Texte 5" style="width:46%; height:auto; margin:0;">
@@ -52,7 +66,7 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 <p><img alt="Enluminure 10" src="images/enluminures/enluminure_10_r5_droite_cheval_blanc_soleil_menhirs.jpg" /></p>
 <p><em>Enluminure 10. Un cavalier couronné, en armure d'or, sur un cheval blanc cabré, l'épée levée et l'écu de Winchester au bras ; le grand soleil à visage ; le mage, Merlin, devant le cercle de pierres dressées ; à droite, saint Barthélemy au couteau, qui tient un livre bleu marqué VI.</em></p>
 <h2>Éléments utilisables</h2>
-<table>
+<p class="legende-elements"><span class="cle local"></span>propre à l'énigme : texte, enluminure, indice <span class="cle transversal"></span>transversal : un fil qui relie plusieurs énigmes</p><table class="elements">
 <thead>
 <tr>
 <th>Élément</th>
@@ -61,90 +75,80 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="local">
 <td>« Ils étaient 24 », « une table en bois parfaitement ronde »</td>
 <td>texte</td>
 <td>la <strong>Table ronde de Winchester</strong> : un plateau de chêne de 5,5 m de diamètre, fabriqué vers 1290 et repeint en 1516 ou en 1522 (la date est discutée), avec Arthur en majesté et les noms de <strong>24 chevaliers</strong> autour de lui</td>
 </tr>
-<tr>
+<tr class="local">
 <td>6.4 - 2.9 - 1.2 - 5.4 - 23.7 - 14.9 - 1.1 - 24.6 - 9.7</td>
 <td>texte</td>
 <td>neuf paires « chevalier.lettre » à lire sur la Table de Winchester</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« à la décimale près » et ηὕρηκα (<em>eurêka</em>)</td>
 <td>texte</td>
 <td>le nombre <strong>π</strong> : le cri d'Archimède, qui a calculé ses premières décimales ; la table est ronde « à la décimale près »</td>
 </tr>
-<tr>
+<tr class="local">
 <td>9 - 1 - 7x9 - 1&amp;2 - 3 - C</td>
 <td>texte</td>
 <td>six groupes à lire dans les décimales de π ; le C final est donné en clair, comme vérification (FAQ06-121)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« les pierres dressées »</td>
 <td>texte</td>
 <td>des mégalithes : le premier code en nomme un</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« de l'Armorique à la Bretagne »</td>
 <td>texte</td>
 <td>au Moyen Âge, l'Armorique est la Bretagne continentale et la Bretagne la Grande-Bretagne : un tracé qui part du continent et finit outre-Manche</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« sur ces pierres, je bâtirai mon royaume »</td>
 <td>texte</td>
 <td>le <strong>royaume</strong> se bâtit sur les deux sites, et il est plus vaste qu'eux (FAQ06-219) ; les chiffres servent dans cette énigme (FAQ03-104)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>le cercle de pierres et le mage</td>
 <td>enluminure</td>
 <td><strong>Stonehenge</strong>, que Merlin fait venir d'Irlande chez Geoffroy de Monmouth</td>
 </tr>
-<tr>
+<tr class="local">
 <td>l'écu de gueules aux châteaux d'or et aux lions du cavalier</td>
 <td>enluminure</td>
 <td>les armes de <strong>Winchester</strong>, la ville de la Table ronde</td>
 </tr>
-<tr>
-<td>le cheval blanc cabré, le cavalier couronné</td>
-<td>enluminure</td>
-<td>le roi, « dernier arrivé », qui sort sa « large épée »</td>
-</tr>
-<tr>
+<tr class="transversal">
 <td>le grand soleil à visage</td>
 <td>transversal : zodiaque</td>
-<td>le Soleil « gouverne » le Lion, ♌, cinquième signe : il relie ce texte à l'enluminure 10</td>
+<td>le Soleil « gouverne » le Lion, ♌︎, cinquième signe : il relie ce texte à l'enluminure 10</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la lettrine <strong>L</strong> d'or aux menhirs</td>
 <td>transversal : lettrines</td>
 <td>l'or du Soleil, planète maîtresse du Lion ; les menhirs annoncent les pierres dressées</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le livre bleu VI de saint Barthélemy</td>
 <td>transversal : livres chiffrés</td>
 <td>un des livres chiffrés de la planche, lus comme des chapitres à l'énigme 8</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le titre <em>Lux in tenebris</em> (Jn 1,5)</td>
 <td>transversal : titres</td>
 <td>un des six titres tirés de l'Évangile de Jean</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la même Table ronde</td>
 <td>transversal : Winchester</td>
 <td>la Table « de <em>Consummatum est</em> » (FAQ05-108) : Lancelot y siège dans le quart nord-est, qui confirme la zone de l'angle de l'énigme 11 ; la date de sa peinture ouvre la fenêtre de rédaction du parchemin (énigme 9)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>π</td>
 <td>transversal : nombres</td>
 <td>« 1F fois très parfaitement » : le multiplicateur de l'ultime traversée (énigme 11)</td>
-</tr>
-<tr>
-<td>les 24 chevaliers et les 24 cases du plateau de l'énigme 6</td>
-<td>transversal : nombres</td>
-<td>aucun lien : 3 552 correspondances testées, rien au-dessus du hasard</td>
 </tr>
 </tbody>
 </table>

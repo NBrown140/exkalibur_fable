@@ -1,6 +1,6 @@
 # Fil 3 — Le carré SATOR et la croix PATERNOSTER
 
-<p class="sous-titre">Fil transversal · énigmes 3, 6, 11, 12 · TINTAGEL, le plateau CLAIRVAUX, la croix aux quatre R ; l'Alpha et l'Oméga</p>
+<p class="sous-titre">Fil transversal · énigmes 3, 6, 11, 12 · TINTAGEL, le plateau CLAIRVAUX, la croix aux quatre R ; l'Alpha et l'Oméga · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

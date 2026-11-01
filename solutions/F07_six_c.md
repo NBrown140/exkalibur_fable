@@ -1,6 +1,6 @@
 # Fil 7 — Les six C
 
-<p class="sous-titre">Fil transversal · énigmes 6, 9, 11 · Clermont, Cluny, Cîteaux, Clairvaux, Chartres, la Grande-Chartreuse</p>
+<p class="sous-titre">Fil transversal · énigmes 6, 9, 11 · Clermont, Cluny, Cîteaux, Clairvaux, Chartres, la Grande-Chartreuse · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

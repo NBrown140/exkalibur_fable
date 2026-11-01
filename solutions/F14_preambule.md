@@ -1,6 +1,6 @@
 # Fil 14 — Le préambule « Amis aventuriers »
 
-<p class="sous-titre">Fil transversal · énigmes 12 · l'énigme 12 racontée de l'autre côté</p>
+<p class="sous-titre">Fil transversal · énigmes 12 · l'énigme 12 racontée de l'autre côté · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

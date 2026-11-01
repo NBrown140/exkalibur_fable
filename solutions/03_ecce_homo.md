@@ -1,6 +1,12 @@
 # Énigme 3 — *Ecce homo* : Tintagel
 
-<p class="sous-titre">Signe ♊ Gémeaux · enluminure 3 · résultat : TINTAGEL, où Arthur fut conçu · confiance 95 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_03.jpg" alt="Lettrine 3">
+<div>
+<p><b>Signe :</b> ♊ Gémeaux, 3<sup>e</sup> signe du zodiaque · enluminure 3</p>
+<p><b>Lettrine :</b> <b>E</b> argent bleuté <span class="pastille" style="background:#a9bccf"></span>, couleur de Mercure, planète maîtresse des Gémeaux</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_03_texte_ecce_homo.jpg" alt="Texte 3" style="width:46%; height:auto; margin:0;">

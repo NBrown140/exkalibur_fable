@@ -1,6 +1,6 @@
 # Fil 10 — Les têtes casquées
 
-<p class="sous-titre">Fil transversal · énigmes 11 · les quatre valets : Lancelot, Hector, Ogier, La Hire</p>
+<p class="sous-titre">Fil transversal · énigmes 11 · les quatre valets : Lancelot, Hector, Ogier, La Hire · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

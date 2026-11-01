@@ -36,11 +36,25 @@ h3 + p, h3 + ul { page-break-before: avoid; }
 .solution { border: 2px solid #2e6b3a; background:#f2f7f0; padding: 6pt 12pt; margin: 10pt 0; page-break-inside: avoid; }
 .solution p { margin: 4pt 0; } .solution ul { margin: 4pt 0; padding-left: 16pt; }
 .solution table { background: white; }
-table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
+.fiche { display:flex; align-items:center; gap:10pt; margin: 4pt 0 12pt; padding: 5pt 8pt; border: 1px solid #e0d4ad; background:#faf6ea; page-break-inside: avoid; }
+.fiche img { width: 19mm; height: 19mm; margin: 0; border: 1px solid #c9b98a; }
+.fiche p { margin: 2pt 0; font-size: 10pt; color:#333; }
+.pastille { display:inline-block; width: 8pt; height: 8pt; border-radius: 50%; border: 1px solid #777; vertical-align: -0.5pt; margin: 0 1pt; }
+.legende-elements { font-size: 8.4pt; color:#555; margin: 4pt 0 -2pt; }
+.cle { display:inline-block; width: 11pt; height: 8pt; vertical-align: -0.5pt; margin-right: 3pt; }
+.cle.local { background:#fdf9ee; border-left: 3px solid #c9a227; } .cle.transversal { background:#edf2f8; border-left: 3px solid #6f8bb3; margin-left: 10pt; }
+table.elements tr.local td { background:#fdf9ee; } table.elements tr.local td:first-child { border-left: 3px solid #c9a227; }
+table.elements tr.transversal td { background:#edf2f8; } table.elements tr.transversal td:first-child { border-left: 3px solid #6f8bb3; }
 img[alt^="Carte sommaire"] { max-height: 215mm; }
 p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </style></head><body><h1>Énigme 12 — <em>Ad vitam aeternam</em> : de la tour au coffre</h1>
-<p class="sous-titre">Signe ♓ Poissons · enluminure 9 · résultat : de la porte Rachestia, dix stades vers le matin jusqu'au carrefour K7, puis la grande roche, la souche et huit pas vers l'est · confiance : zone 60-65 %, K7 30 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_12.jpg" alt="Lettrine 12">
+<div>
+<p><b>Signe :</b> ♓︎ Poissons, 12<sup>e</sup> signe du zodiaque · enluminure 9</p>
+<p><b>Lettrine :</b> <b>A</b> arc-en-ciel <span class="pastille" style="background:linear-gradient(90deg,#c0392b,#e67e22,#f1c40f,#27ae60,#2e86c1,#6c3483)"></span>, au lieu du bleu-violet de Jupiter, planète maîtresse des Poissons : la seule lettrine qui sort du code</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_12_texte_ad_vitam_aeternam.jpg" alt="Texte 12" style="width:46%; height:auto; margin:0;">
@@ -52,7 +66,7 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 <p><img alt="Enluminure 9" src="images/enluminures/enluminure_09_r5_gauche_source_graal_arc_en_ciel.jpg" /></p>
 <p><em>Enluminure 9. Au premier plan : le soldat romain, deux maillons d'or à la main, désigne un tronc coupé ; la grande roche fendue d'où tombe l'eau ; la coupe rayonnante ; le bassin où sautent deux poissons. Au second plan : un lac allongé où nagent deux cygnes, au pied d'une tour sur sa motte. À droite, le pommier aux pommes d'or. Dans le ciel, de gauche à droite : le loup et son glyphe, l'étoile, l'arc-en-ciel, l'émeraude sur la tête d'âne, le diamant sur l'ancre ; un croissant de lune est caché dans le feuillage.</em></p>
 <h2>Éléments utilisables</h2>
-<table>
+<p class="legende-elements"><span class="cle local"></span>propre à l'énigme : texte, enluminure, indice <span class="cle transversal"></span>transversal : un fil qui relie plusieurs énigmes</p><table class="elements">
 <thead>
 <tr>
 <th>Élément</th>
@@ -61,177 +75,177 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="local">
 <td>« Dieu sut se montrer favorable »</td>
 <td>texte</td>
 <td>le vers 1524 du chapitre XI du <em>Roman de la Rose</em> traduit par Marteau, où Dieu, « favorable » à Écho, fait revenir Narcisse « vers cette source […] sous le grand pin […] dès le matin » ; c'est aussi le sens du prénom Jean (<em>Yohanan</em>), et le « confirmateur crucial » de la zone, laissé en français dans la version anglaise (FAQ07-088)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« dix stades romains séparaient les troisième et onzième »</td>
 <td>texte</td>
 <td>1 850 m ± 1 % en ligne droite (FAQ05-172) entre deux points de même nature, à placer depuis le point de départ (FAQ07-120)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Le roi avait rejoint les fées »</td>
 <td>texte</td>
 <td>Avalon, fin des énigmes 9 et 11 ; le roi n'aide pas à trouver les troisième et onzième (FAQ05-094)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« laissé son épée aux portes d'Avalon »</td>
 <td>texte</td>
 <td>l'enceinte de 1266 avait deux portes, <strong>Rachestia</strong> à l'ouest et <strong>Dreytaz</strong> à l'est ; la dernière pose de l'épée finit à une porte</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« L'épée, évidemment. L'épée, depuis toujours ! Là était la dernière clé de la quête du Graal »</td>
 <td>texte</td>
 <td>l'épée sert jusqu'au bout, comme une idée et non comme un tracé (FAQ 8) : « une dernière intuition qui sera cruciale pour trouver la clairière » (L478-479)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être »</td>
 <td>texte</td>
 <td>les trois poses de la garde (énigmes 1, 4, 7), puis l'ultime traversée, de même longueur, qui repart de la lame (énigme 11)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Tout commence et tout s'achève »</td>
 <td>texte</td>
 <td><em>In principio</em> et <em>Ad vitam aeternam</em> ; l'Alpha et l'Oméga, lettres de reste du carré SATOR ; Avalon, où finit la vie d'Arthur et commence celle de saint Hugues</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« J'entends le chant retentir »</td>
 <td>texte</td>
 <td>le chant du cygne : le narrateur est seul à l'entendre (FAQ03-184) et écrit parce que son temps est compté (FAQ06-129) (40 %)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« J'ai fait une dernière veille au chemin de rempart »</td>
 <td>texte</td>
 <td>le point de départ : le chemin de rempart de la motte d'Avalon, arrivée de l'ultime traversée (FAQ05-195)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« l'endroit m'est apparu au matin, illuminé par l'astre glorieux qui magnifiait le ruisseau »</td>
 <td>texte</td>
 <td>le côté du levant, pas un degré (FAQ07-132) ; l'endroit est la clairière (FAQ05-165), sur un ruisseau, dans le champ de vision du rempart (FAQ05-155)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Dans la clairière, à la jonction des chemins »</td>
 <td>texte</td>
 <td>une jonction de chemins restée clairière (FAQ03-274), reconnaissable vue du ciel (FAQ07-078) : le onzième</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« j'ai suivi à senestre les eaux enchantées jusqu'à la grande roche »</td>
 <td>texte</td>
 <td>suivre le ruisseau à gauche jusqu'à une roche mouillée qui barre le lit comme un mur (FAQ06-195)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« puis fis dix pas au nord, autant à l'est »</td>
 <td>texte</td>
 <td>7,5 m puis 7,5 m avec un pas de 0,75 m ; une seule unité de pas pour tout le parcours (FAQ06-034)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Arrivé à la souche-majesté »</td>
 <td>texte</td>
 <td>une grosse souche sur laquelle on peut s'asseoir (FAQ07-167), d'où l'on ne voit plus la roche (FAQ06-167)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« je fis huit derniers pas, et ma boussole suivait le jour dernier »</td>
 <td>texte</td>
 <td>une direction de la rose des vents, donnée par un jour : « qui dit dernier jour dit aussi premier jour » (FAQ07-107)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« Là, tu trouveras la coupe du charpentier »</td>
 <td>texte</td>
 <td>le Graal, coupe du fils du charpentier : le coffre (FAQ07-005), à 40 cm (FAQ04-091), non détectable au détecteur de métaux (FAQ01-200)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>deux poissons dans un bassin</td>
 <td>enluminure</td>
-<td>♓, le signe de l'énigme 12 ; un bassin à poissons vivants est un <strong>vivier</strong></td>
+<td>♓︎, le signe de l'énigme 12 ; un bassin à poissons vivants est un <strong>vivier</strong></td>
 </tr>
-<tr>
+<tr class="local">
 <td>la grande roche fendue d'où tombe l'eau ; la coupe rayonnante devant elle</td>
 <td>enluminure</td>
 <td>la grande roche et le Graal ; la roche peinte est fendue</td>
 </tr>
-<tr>
+<tr class="local">
 <td>le soldat romain désigne un tronc coupé</td>
 <td>enluminure</td>
 <td>la souche-majesté</td>
 </tr>
-<tr>
+<tr class="local">
 <td>le lac allongé aux deux cygnes, au pied d'une tour sur sa motte</td>
 <td>enluminure</td>
 <td>l'<strong>étang d'Avalon</strong> (225 × 66 m), à 170 m au sud-est de la tour ; le cygne est l'emblème de saint Hugues</td>
 </tr>
-<tr>
+<tr class="local">
 <td>l'arbre, la roche et le vivier</td>
 <td>enluminure</td>
 <td>la parcelle communale B 1969, au bord de l'étang, porte au cadastre le lieu-dit <strong>« Le Chêne, la Roche et le Vivier »</strong></td>
 </tr>
-<tr>
+<tr class="local">
 <td>le pommier aux pommes d'or</td>
 <td>enluminure</td>
 <td>Avalon, « la pommeraie » ; l'arbre qu'il faut « traverser » avant le dernier symbole (FAQ06-226)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>le ciel : loup et glyphe, étoile, arc-en-ciel, émeraude et âne, diamant et ancre, croissant</td>
 <td>enluminure</td>
 <td>le côté du levant, pas un degré ; l'ancre est « l'avant-dernière étape » (FAQ06-181), la souche ; lu avec la table héraldique, la fin d'une semaine, samedi, dimanche, lundi (40 %)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la garde et la lame de l'épée</td>
 <td>transversal : l'épée</td>
 <td>la dernière pose de la garde, l'ultime traversée, arrive de l'ouest-sud-ouest et finit à la porte ouest : elle place le <strong>troisième</strong></td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le carré SATOR (enluminure 3) et la croix de pierres aux quatre R (enluminure 11)</td>
 <td>transversal : SATOR</td>
 <td>le carré se réordonne en PATERNOSTER écrit deux fois en croix, A et O de reste ; les R sont aux positions 5 et 11 du mot : les rangs 3 et 11 sont voulus</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le rocher « 3 » au pied du château, sur l'enluminure 11</td>
 <td>transversal : enluminure 11</td>
 <td>le troisième près du départ, au pied de la motte ; l'enluminure 11 aide à placer « une partie » des troisième et onzième (FAQ07-239)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le <em>Roman de la Rose</em> de Marteau</td>
 <td>transversal : livre</td>
 <td>l'énigme 7 cite le chapitre XIII, l'énigme 12 le chapitre XI ; le chapitre III est la porte du mur du verger, le chapitre XI la fontaine sous le pin</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>les titres <em>Ecce homo</em> (3) et <em>Consummatum est</em> (11) ; les lettrines 3 et 11</td>
 <td>transversal : titres, lettrines</td>
 <td>les deux seuls titres tirés de Jean 19 ; les deux seules lettrines à château</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le préambule « Amis aventuriers »</td>
 <td>transversal : préambule</td>
 <td>l'énigme 12 racontée de l'autre côté : « Quand tout t'apparaîtra », « je te céderai le siège » (la souche, 45 %), « croquer la pomme au bord de l'eau »</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le pommeau de l'épée réelle, gravé N, E, S, O ; la rose des vents de la carte, à chiffres romains, sous le doigt d'une femme</td>
 <td>transversal : épée, carte</td>
 <td>« ma boussole » et son « aide » (FAQ07-110) : la table qui traduit le jour dernier en direction (I nord, III est, V sud, VII ouest)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le zodiaque, des Poissons au Bélier</td>
 <td>transversal : zodiaque</td>
 <td>le dernier signe et le premier : l'équinoxe de printemps, où le soleil se lève plein est (III)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la lettrine <strong>A</strong> arc-en-ciel ; le code des lettrines</td>
 <td>transversal : lettrines</td>
 <td>chaque texte porte la couleur de la planète maîtresse de son signe : la table des planètes et des jours qui lit le ciel de l'enluminure 9</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le serpent couronné enroulé sur une souche (enluminure 4)</td>
 <td>transversal : enluminure 4</td>
 <td>il annonce la souche-majesté, « un mix entre un animal et une souche » (FAQ03-358)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le narrateur et son jour de gloire (énigme 9)</td>
 <td>transversal : narrateur</td>
 <td>Bayard, mort le 30 avril 1524 : la date du parchemin, ni un cap ni une quantité</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>les anneaux d'or, les quatre vagues et le disque pâle de la carte, le calice entre les dragons de l'épée</td>
 <td>transversal</td>
 <td>désignés « pour la fin » par l'auteur ; sans emploi trouvé</td>

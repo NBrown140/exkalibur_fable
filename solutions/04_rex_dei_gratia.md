@@ -1,6 +1,12 @@
 # Énigme 4 — *Rex Dei gratia* : le chemin royal
 
-<p class="sous-titre">Signe ♋ Cancer · enluminure 4 · résultat : Tintagel → Silchester → Westminster, la garde redéployée · confiance 90 % (lieux), 80 % (rôle dans la suite)</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_04.jpg" alt="Lettrine 4">
+<div>
+<p><b>Signe :</b> ♋ Cancer, 4<sup>e</sup> signe du zodiaque · enluminure 4</p>
+<p><b>Lettrine :</b> <b>R</b> blanche <span class="pastille" style="background:#ffffff"></span>, couleur de la Lune, planète maîtresse du Cancer</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_04_texte_rex_dei_gratia.jpg" alt="Texte 4" style="width:46%; height:auto; margin:0;">
@@ -30,7 +36,6 @@
 | le serpent couronné enroulé sur « un mix entre un animal et une souche » (FAQ03-358) | enluminure | la **« souche-majesté »** de l'énigme 12, peinte d'avance : une souche, en majesté (FAQ05-008) |
 | le crabe au pied du serpent | transversal : zodiaque | ♋ Cancer, quatrième signe : le numéro de l'énigme (lien fort) ; il se lit à part du serpent |
 | la lettrine **R** blanche, au jeune roi couronné | transversal : lettrines | le blanc de la Lune, planète maîtresse du Cancer |
-| le titre *Rex Dei gratia* | transversal : titres | une formule de chancellerie : « ça ne pouvait pas être autre chose » (FAQ02-018) |
 | les *milia* | transversal : unités romaines | la première des trois unités romaines de la chasse : le pied (énigme 8), puis le stade (énigme 12) |
 | deux maillons d'or à l'anneau du quillon, deux à la poignée de la porte | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
 | la garde redéployée | transversal : l'épée | la deuxième des trois poses de la garde (énigmes 1, 4, 7), avant son retour sur la lame pour l'ultime traversée (énigme 11) : « Tombée par trois fois » (énigme 12) |

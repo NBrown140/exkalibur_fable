@@ -1,6 +1,6 @@
 # Fil 9 — Les livres chiffrés et les personnages auréolés
 
-<p class="sous-titre">Fil transversal · énigmes 8, 9 · un personnage au livre par enluminure ; les livres I, II, III, VI</p>
+<p class="sous-titre">Fil transversal · énigmes 8, 9 · un personnage au livre par enluminure ; les livres I, II, III, VI · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 
@@ -27,6 +27,12 @@ Dans la marge, à gauche ou à droite, de chaque enluminure, sauf la 3 (la biche
 ![Les six livres chiffrés](images/fils/livres_chiffres.jpg)
 
 *Les six livres chiffrés : II (enluminure 2), III (enluminure 5), VI (enluminure 10), le sautoir de Judas (enluminure 8), les quatre II en sautoir de l'ermite (enluminure 11), I (enluminure 12). Les livres des enluminures 1, 4, 6 et 7 ne portent aucun chiffre lisible.*
+
+**Les deux Pierre.** Pierre est le seul porteur de livre peint deux fois, et les deux figures ne se ressemblent pas. Celle de l'enluminure 1 suit le type classique, celui du *Saint Pierre* du Greco à l'Escorial : cheveux blancs courts et bouclés, barbe courte, front dégarni, la clé pendue à un anneau, les pieds nus sur un rocher. Elle s'en écarte par les couleurs (manteau rouge sur robe verte, là où le Greco peint du jaune sur du bleu), par la clé unique (FAQ01-062) et par le livre. Le rocher sous ses pieds est l'attribut ordinaire du type (« Tu es Pierre, et sur cette pierre », Mt 16,18) : il n'a rien d'un ajout propre au jeu. Celle de l'enluminure 4 n'a de Pierre que la croix renversée, et le lien avec l'abbaye Saint-Pierre de Westminster : cheveux et barbe longs, visage proche de celui du Christ, robe mauve, pieds chaussés. Philippe, parfois crucifié lui aussi la tête en bas, reste possible. Sur son livre rouge, une tache claire en haut de la couverture est illisible : sans doute un flocon ou un fermoir, pas un chiffre.
+
+![Les deux Pierre et le Greco](images/fils/pierre_comparaison.jpg)
+
+*De gauche à droite : le vieillard à la clé de l'enluminure 1 ; le vieillard à la croix renversée de l'enluminure 4 ; le Greco, Saint Pierre, vers 1605-1610, monastère de l'Escorial (domaine public, Wikimedia Commons).*
 
 ## Ce qu'il donne
 
@@ -61,3 +67,4 @@ Les rangs dans une liste d'apôtres (Barthélemy sixième chez Matthieu, Marc et
 - *Le livre jaune de l'enluminure 7.* « Utile, mais pas dans un passage aléatoire » (FAQ06-091) : aucun rôle trouvé.
 - *Le soldat romain de l'enluminure 9.* Sans livre ; l'auteur dit utile de l'identifier ; aucune identité (Longin, Alban, Martin, le centurion) n'est établie.
 - *Les identités des porteurs de livres* (Pierre, Jacques, André, Jude, Matthieu, Barthélemy, Thomas, Simon) viennent des attributs ; l'auteur ne confirme ni apôtres ni saints.
+- *Pourquoi deux Pierre si différents ?* L'enlumineuse a pu suivre deux modèles, ou le vieillard de l'enluminure 4 n'est pas Pierre (Philippe ?). Aucun des deux livres ne porte de chiffre.

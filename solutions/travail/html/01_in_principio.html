@@ -36,11 +36,25 @@ h3 + p, h3 + ul { page-break-before: avoid; }
 .solution { border: 2px solid #2e6b3a; background:#f2f7f0; padding: 6pt 12pt; margin: 10pt 0; page-break-inside: avoid; }
 .solution p { margin: 4pt 0; } .solution ul { margin: 4pt 0; padding-left: 16pt; }
 .solution table { background: white; }
-table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
+.fiche { display:flex; align-items:center; gap:10pt; margin: 4pt 0 12pt; padding: 5pt 8pt; border: 1px solid #e0d4ad; background:#faf6ea; page-break-inside: avoid; }
+.fiche img { width: 19mm; height: 19mm; margin: 0; border: 1px solid #c9b98a; }
+.fiche p { margin: 2pt 0; font-size: 10pt; color:#333; }
+.pastille { display:inline-block; width: 8pt; height: 8pt; border-radius: 50%; border: 1px solid #777; vertical-align: -0.5pt; margin: 0 1pt; }
+.legende-elements { font-size: 8.4pt; color:#555; margin: 4pt 0 -2pt; }
+.cle { display:inline-block; width: 11pt; height: 8pt; vertical-align: -0.5pt; margin-right: 3pt; }
+.cle.local { background:#fdf9ee; border-left: 3px solid #c9a227; } .cle.transversal { background:#edf2f8; border-left: 3px solid #6f8bb3; margin-left: 10pt; }
+table.elements tr.local td { background:#fdf9ee; } table.elements tr.local td:first-child { border-left: 3px solid #c9a227; }
+table.elements tr.transversal td { background:#edf2f8; } table.elements tr.transversal td:first-child { border-left: 3px solid #6f8bb3; }
 img[alt^="Carte sommaire"] { max-height: 215mm; }
 p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </style></head><body><h1>Énigme 1 — <em>In principio</em> : l'épée posée sur l'Europe</h1>
-<p class="sous-titre">Signe ♈ Bélier · enluminure 1 · résultat : la garde León → Montségur et la lame Valence → Urquhart · confiance 90 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_01.jpg" alt="Lettrine 1">
+<div>
+<p><b>Signe :</b> ♈︎ Bélier, 1<sup>er</sup> signe du zodiaque · enluminure 1</p>
+<p><b>Lettrine :</b> <b>I</b> rouge <span class="pastille" style="background:#c0392b"></span>, couleur de Mars, planète maîtresse du Bélier</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_01_texte_in_principio.jpg" alt="Texte 1" style="width:46%; height:auto; margin:0;">
@@ -50,9 +64,9 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </div>
 
 <p><img alt="Enluminure 1" src="images/enluminures/enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg" /></p>
-<p><em>Enluminure 1. De gauche à droite : saint Pierre à la clé et au livre ; la Dame du Lac dans l'océan, l'épée levée ; la carte rouge de l'Europe, l'épée en pointillés blancs ; le soleil rouge ; Adam et Ève sous le pommier au serpent ; le lapin et le bélier ; en haut à droite, le cheval noir à la chaîne d'or du frontispice.</em></p>
+<p><em>Enluminure 1. De gauche à droite : saint Pierre à la clé et au livre, debout sur une pierre ; une femme dans l'océan, l'épée levée, sans doute la Dame du Lac ; la carte rouge de l'Europe, l'épée en pointillés blancs ; le soleil rouge ; Adam et Ève sous le pommier au serpent ; le pot, le lapin blanc et le bélier. Hors de l'enluminure, dans le cadre de la planche : en haut à gauche, la tête casquée et le rinceau à deux maillons d'or ; en haut à droite, le cheval noir à la chaîne d'or, qui appartient au frontispice et non à l'enluminure (FAQ02-090 ; voir F08).</em></p>
 <h2>Éléments utilisables</h2>
-<table>
+<p class="legende-elements"><span class="cle local"></span>propre à l'énigme : texte, enluminure, indice <span class="cle transversal"></span>transversal : un fil qui relie plusieurs énigmes</p><table class="elements">
 <thead>
 <tr>
 <th>Élément</th>
@@ -61,92 +75,97 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="local">
 <td>la Dame du Lac forge une épée « à même le continent »</td>
 <td>texte</td>
 <td>l'épée se trace sur la carte de l'Europe : une <strong>garde</strong> (la barre transversale, dont les deux bras sont les quillons), une poignée, un <strong>pommeau</strong>, une <strong>lame</strong></td>
 </tr>
-<tr>
+<tr class="local">
 <td>« la belle lionne » de Leon, flanc ouest de la garde</td>
 <td>texte</td>
 <td>la cathédrale de <strong>León</strong>, surnommée <em>Pulchra Leonina</em></td>
 </tr>
-<tr>
+<tr class="local">
 <td>le château « où brûle la mémoire du pays cathare », « près de 11 lieues vers le Couchant depuis Rennes-le-Château »</td>
 <td>texte</td>
 <td><strong>Montségur</strong>, où plus de 200 cathares furent brûlés en 1244 ; il est à 35,5 km à l'ouest de Rennes-le-Château, et 11 lieues de Paris font 35,7 km (FAQ01-002, 02-155)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« les terres du Cid, où le preux devint prince », « les chants maures oubliés », « le calice de la porte des Apôtres »</td>
 <td>texte</td>
 <td>la cathédrale de <strong>Valence</strong> : le Cid prend la ville en 1094, la cathédrale est bâtie sur la mosquée, elle garde le <em>Santo Cáliz</em>, vénéré comme le Graal, et la Porte des Apôtres</td>
 </tr>
-<tr>
+<tr class="local">
 <td>la ruine « bordant le Loch Nis, où Colomba arrêta la bête sortie des eaux »</td>
 <td>texte</td>
 <td>le château d'<strong>Urquhart</strong>, au bord du Loch Ness, où saint Colomba chassa le monstre vers 565 ; le lieu précis est demandé (FAQ01-020)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>« la lame, née dans le tombeau de Pyrène »</td>
 <td>texte</td>
 <td>un contrôle : la lame doit naître dans les <strong>Pyrénées</strong>, où la légende ensevelit la princesse Pyrène</td>
 </tr>
-<tr>
-<td>les régions que la lame traverse (Guyenne, Anjou, Bretagne, Cornouailles, pays de Galles, mur d'Hadrien)</td>
-<td>texte</td>
-<td>un second contrôle, dans leurs limites historiques (FAQ01-179)</td>
-</tr>
-<tr>
+<tr class="local">
 <td>« Elle est encore dans son rocher »</td>
 <td>texte</td>
 <td>une métaphore, pas un lieu (FAQ01-137) ; elle annonce la fin du jeu, « revenue là où elle n'avait jamais cessé d'être » (énigme 12)</td>
 </tr>
-<tr>
-<td>« Les Asturies dansaient avec les voiles »</td>
-<td>texte</td>
-<td>une ouverture poétique, qui ne ressert pas (FAQ03-296)</td>
-</tr>
-<tr>
+<tr class="local">
 <td>la carte rouge et l'épée en pointillés</td>
 <td>enluminure</td>
 <td>la même géométrie : pointe en Écosse, garde en travers des Pyrénées, pommeau au sud-est de l'Espagne (FAQ01-093)</td>
 </tr>
-<tr>
-<td>la Dame du Lac, l'épée levée hors de l'eau</td>
+<tr class="local">
+<td>la femme dans l'océan, l'épée levée</td>
 <td>enluminure</td>
-<td>le personnage du texte</td>
+<td>très probablement la Dame du Lac : l'auteur ne le confirme pas mais renvoie au texte (FAQ01-067), où elle seule lève l'épée (« La Dame prit la poignée, et la lame […] se dressa ») ; elle ne peut brandir qu'une épée (FAQ05-070). Elle est peinte au large de la côte cantabrique, là où le texte s'ouvre (« Les Asturies »). Elle revient dans l'énigme 4, où elle « déploya les quillons » sur le chemin royal ; elle n'est pas dans l'énigme 12 (FAQ07-034)</td>
 </tr>
-<tr>
+<tr class="local">
 <td>Adam et Ève, le pommier, le serpent</td>
 <td>enluminure</td>
 <td>« au commencement » : la Genèse, comme le titre</td>
 </tr>
-<tr>
+<tr class="local">
+<td>le pot au pied d'Adam</td>
+<td>enluminure</td>
+<td>non résolu : sa forme suit un cahier des charges précis (FAQ02-047, « Oui ») ; renvoie-t-il à une personne qui désigne un lieu ? pas de réponse (FAQ02-144)</td>
+</tr>
+<tr class="local">
+<td>le lapin blanc, sorti d'un terrier sous le pot</td>
+<td>enluminure</td>
+<td>un clin d'œil aux Monty Python : le lapin tueur de Caerbannog, dans <em>Sacré Graal !</em> (1975), un lapin blanc qui garde la grotte où est gravé le lieu du Graal. C'est un lapin, pas un lièvre : il sort d'un terrier. Sa couleur est imposée (FAQ03-325). À « un lapin et un bélier, ça peut des fois cacher quelque chose d'un peu plus dangereux », l'auteur répond « Oui, je vous le confirme » (FAQ03-291). Il a annoncé des clins d'œil aux Monty Python et recommande le film (FAQ01-234, 02-225), et ne répond pas sur ce lapin (FAQ02-240). Le lapin n'a pas la même origine que le sanglier rouge de l'enluminure 12 (FAQ03-310), qui n'est pas dans le film. Il ne donne ni lieu ni nombre (rapport A80)</td>
+</tr>
+<tr class="transversal">
 <td>le bélier couché sous l'arbre</td>
 <td>transversal : zodiaque</td>
-<td>♈, premier signe : le numéro de l'énigme ; il relie ce texte à cette image</td>
+<td>♈︎, premier signe : le numéro de l'énigme ; il relie ce texte à cette image</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la lettrine <strong>I</strong> rouge</td>
 <td>transversal : lettrines</td>
 <td>le rouge de Mars, planète maîtresse du Bélier</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>le titre <em>In principio</em> (Jn 1,1 ; Gn 1,1)</td>
 <td>transversal : titres</td>
 <td>le premier des six titres tirés de Jean ; il répond à « Tout commence et tout s'achève » (énigme 12)</td>
 </tr>
-<tr>
-<td>deux maillons d'or sous la clé de saint Pierre</td>
-<td>transversal : chaînes d'or</td>
-<td>une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11)</td>
+<tr class="transversal">
+<td>le vieillard à la clé et au livre</td>
+<td>transversal : livres</td>
+<td>Pierre, par ses attributs, ce que l'auteur ne confirme pas (FAQ01-079) ; une seule clé, il n'y en a pas de seconde à chercher (FAQ01-062). C'est le premier des dix porteurs de livre (F09) ; le sien est brun, fermé, sans chiffre : il ne donne rien à cette énigme</td>
 </tr>
-<tr>
+<tr class="transversal">
+<td>deux maillons d'or sous la clé de saint Pierre ; deux autres au rinceau du cadre, au-dessus, sous la tête casquée du coin</td>
+<td>transversal : chaînes d'or</td>
+<td>une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) ; le rinceau et la tête casquée appartiennent au cadre de la planche, pas à l'enluminure (F08, F10)</td>
+</tr>
+<tr class="transversal">
 <td>le pommeau posé sur le <em>Santo Cáliz</em></td>
 <td>transversal : l'épée</td>
 <td>le Graal est au bout de l'épée dès la première énigme : « L'épée, depuis toujours ! Là était la dernière clé de la quête du Graal » (énigme 12)</td>
 </tr>
-<tr>
+<tr class="transversal">
 <td>la bête blanche à trois têtes au bout de la lame, sur la carte rouge</td>
 <td>transversal : dragons</td>
 <td>la même créature est peinte sur l'enluminure 11 : un renvoi de l'énigme 11 à cette lame (40 %)</td>
@@ -158,7 +177,7 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 <ol>
 <li><strong>Les quatre lieux.</strong> León, Montségur, Valence et Urquhart se lisent dans les périphrases (tableau ci-dessus). Le seul calcul est celui de Montségur : « près de 11 lieues vers le Couchant depuis Rennes-le-Château » se vérifie avec la lieue de Paris (3,248 km), soit 35,7 km pour 35,5 mesurés.</li>
 <li><strong>Les deux tracés.</strong> La garde va de León (son « flanc ouest ») à Montségur (le bout de ses quillons, « à l'est ») ; la lame va du pommeau, à Valence, jusqu'à la pointe, à Urquhart.</li>
-<li><strong>Les contrôles.</strong> Les deux droites se croisent dans la vallée de Roncal, en Navarre, au cœur des Pyrénées : la lame « naît dans le tombeau de Pyrène », comme le dit le texte, sans qu'on l'ait cherché. Elle traverse ensuite, du sud au nord, les régions que le texte énumère. L'enluminure dessine la même épée, en pointillés, sur une Europe rouge.</li>
+<li><strong>Les contrôles.</strong> Les deux droites se croisent dans la vallée de Roncal, en Navarre, au cœur des Pyrénées : la lame « naît dans le tombeau de Pyrène », comme le dit le texte, sans qu'on l'ait cherché. L'enluminure dessine la même épée, en pointillés, sur une Europe rouge.</li>
 </ol>
 <h2>Solution</h2>
 <div class="solution">
@@ -207,5 +226,9 @@ p:has(> img) { break-after: avoid; page-break-after: avoid; }
 </div>
 <p><img alt="Carte sommaire de l'énigme 1" src="images/carte_sommaire_01.jpg" /></p>
 <p><em>Carte sommaire. La garde et la lame, leurs quatre lieux et leur croisement dans les Pyrénées ; en gris, ce que l'épée deviendra : Saint-Palais sur la lame, départ de l'ultime traversée (énigme 11).</em></p>
-<p><strong>Limites.</strong> Les tracés de l'enluminure sont « approximatifs mais proches » (FAQ01-093) : l'image confirme la forme, pas les lieux. L'unité de « 11 lieues » est à déterminer (FAQ01-002) : seule la lieue de Paris a été vérifiée, mais Montségur tient aussi par la périphrase cathare, indépendante du calcul.</p>
-<p><strong>Confiance : 90 %.</strong></p></body></html>
+<p><strong>Limites.</strong> Les tracés de l'enluminure sont « approximatifs mais proches » (FAQ01-093) : l'image confirme la forme, pas les lieux. L'unité de « 11 lieues » est à déterminer (FAQ01-002) : seule la lieue de Paris a été vérifiée, mais Montségur tient aussi par la périphrase cathare, indépendante du calcul. Le lapin, simple clin d'œil, et les éléments sans rôle établi (le pot, le livre) ne touchent pas aux lieux.</p>
+<p><strong>Confiance : 95 %.</strong></p>
+<h2>Questions ouvertes</h2>
+<ul>
+<li><strong>À quoi renvoie le pot ?</strong> C'est une aiguière, la seule de la planche ; sa forme est voulue (FAQ02-047), et la personne ou le lieu qu'elle désignerait n'est pas trouvé (FAQ02-144). Les lectures testées restent faibles : Ganymède, c'est-à-dire le Verseau, l'échanson nu à la cruche (15 %) ; l'aiguière du lavement des mains de Pilate, qui dit <em>Ecce homo</em> (12 %) ; le vase de Madeleine (8 %). Aucune ne donne de lieu ni de nombre (rapport A79).</li>
+</ul></body></html>

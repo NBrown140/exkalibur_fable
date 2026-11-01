@@ -1,6 +1,12 @@
 # Énigme 10 — *Omnia vincit amor* : l'Écosse et une distance
 
-<p class="sous-titre">Signe ♑ Capricorne · enluminure 5 · résultat : Eilean Donan → Machrie Moor, 193,1 km, et 65 pierres · confiance 80 % ; usage du « compte-les » 60 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_10.jpg" alt="Lettrine 10">
+<div>
+<p><b>Signe :</b> ♑ Capricorne, 10<sup>e</sup> signe du zodiaque · enluminure 5</p>
+<p><b>Lettrine :</b> <b>O</b> noire <span class="pastille" style="background:#1b1b1b"></span>, couleur de Saturne, planète maîtresse du Capricorne</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_10_texte_omnia_vincit_amor.jpg" alt="Texte 10" style="width:46%; height:auto; margin:0;">

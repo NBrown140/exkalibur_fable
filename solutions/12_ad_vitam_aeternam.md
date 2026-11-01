@@ -1,6 +1,12 @@
 # Énigme 12 — *Ad vitam aeternam* : de la tour au coffre
 
-<p class="sous-titre">Signe ♓ Poissons · enluminure 9 · résultat : de la porte Rachestia, dix stades vers le matin jusqu'au carrefour K7, puis la grande roche, la souche et huit pas vers l'est · confiance : zone 60-65 %, K7 30 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_12.jpg" alt="Lettrine 12">
+<div>
+<p><b>Signe :</b> ♓ Poissons, 12<sup>e</sup> signe du zodiaque · enluminure 9</p>
+<p><b>Lettrine :</b> <b>A</b> arc-en-ciel <span class="pastille" style="background:linear-gradient(90deg,#c0392b,#e67e22,#f1c40f,#27ae60,#2e86c1,#6c3483)"></span>, au lieu du bleu-violet de Jupiter, planète maîtresse des Poissons : la seule lettrine qui sort du code</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_12_texte_ad_vitam_aeternam.jpg" alt="Texte 12" style="width:46%; height:auto; margin:0;">

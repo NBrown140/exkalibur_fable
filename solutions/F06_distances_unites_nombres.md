@@ -1,6 +1,6 @@
 # Fil 6 — Les distances, les unités et les nombres réutilisés
 
-<p class="sous-titre">Fil transversal · énigmes 1, 4 à 12 · lieue, milles, pieds, stades ; 341 km, π, 193,1 km, 65</p>
+<p class="sous-titre">Fil transversal · énigmes 1, 4 à 12 · lieue, milles, pieds, stades ; 341 km, π, 193,1 km, 65 · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

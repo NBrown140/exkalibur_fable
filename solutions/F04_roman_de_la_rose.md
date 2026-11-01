@@ -1,6 +1,6 @@
 # Fil 4 — Le *Roman de la Rose* de Marteau
 
-<p class="sous-titre">Fil transversal · énigmes 7, 12 · le chapitre XIII cité dans l'énigme 7, le chapitre XI dans l'énigme 12 ; les troisième et onzième</p>
+<p class="sous-titre">Fil transversal · énigmes 7, 12 · le chapitre XIII cité dans l'énigme 7, le chapitre XI dans l'énigme 12 ; les troisième et onzième · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

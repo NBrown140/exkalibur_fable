@@ -1,6 +1,6 @@
 # Fil 8 — Les chaînes d'or et le frontispice
 
-<p class="sous-titre">Fil transversal · énigmes 11, 12 · 38 ou 39 maillons sur quatorze porteurs ; les armes de Navarre</p>
+<p class="sous-titre">Fil transversal · énigmes 11, 12 · 38 ou 39 maillons sur quatorze porteurs ; les armes de Navarre · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 

@@ -1,6 +1,6 @@
 # Fil 2 — Les planètes et les couleurs
 
-<p class="sous-titre">Fil transversal · énigmes 8, 9, 12 · l'héraldique du héraut Sicile et la couleur des lettrines ; les astres peints ; le ciel de l'enluminure 9</p>
+<p class="sous-titre">Fil transversal · énigmes 8, 9, 12 · l'héraldique du héraut Sicile et la couleur des lettrines ; les astres peints ; le ciel de l'enluminure 9 · <a href="00_Intro.md">retour à l'introduction</a></p>
 
 ## Ce que c'est
 
