@@ -69,7 +69,7 @@ L'énigme donne trois choses à assembler, un départ, une distance et un angle,
 
 **La croix de pierres sert plus loin.** Ses quatre R sont la croix PATERNOSTER du carré SATOR de l'énigme 3. Ce fil ne sert pas à l'angle ; il lie les rangs 3 et 11 pour l'énigme 12.
 
-Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométrie (le narrateur, saint Hugues) : voir `00_SOLUTION_FINALE.md`, partie II, « Pourquoi la tour d'Avalon ».
+Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométrie (le narrateur, saint Hugues) : voir `99_SOLUTION_FINALE.md`, partie II, « Pourquoi la tour d'Avalon ».
 
 ## Solution
 

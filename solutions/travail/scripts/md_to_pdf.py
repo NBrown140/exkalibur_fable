@@ -45,6 +45,7 @@ h3 + p, h3 + ul { page-break-before: avoid; }
 .solution table { background: white; }
 table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
 img[alt^="Carte sommaire"] { max-height: 215mm; }
+p:has(> img) { break-after: avoid; page-break-after: avoid; }
 """
 doc=f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><base href="{base}"><title>{title}</title><style>{css}</style></head><body>{html}</body></html>'
 htmlpath.parent.mkdir(parents=True,exist_ok=True); htmlpath.write_text(doc)
