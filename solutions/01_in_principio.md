@@ -17,7 +17,7 @@
 
 ![Enluminure 1](images/enluminures/enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg)
 
-*Enluminure 1. De gauche à droite : saint Pierre à la clé et au livre, debout sur une pierre ; la Dame du Lac dans l'océan, l'épée levée ; la carte rouge de l'Europe, l'épée en pointillés blancs ; le soleil rouge ; Adam et Ève sous le pommier au serpent ; le pot, le lapin blanc et le bélier. Hors de l'enluminure, dans le cadre de la planche : en haut à gauche, la tête casquée et le rinceau à deux maillons d'or ; en haut à droite, le cheval noir à la chaîne d'or, qui appartient au frontispice et non à l'enluminure (FAQ02-090 ; voir F08).*
+*Enluminure 1. De gauche à droite : saint Pierre à la clé et au livre, debout sur une pierre ; une femme dans l'océan, l'épée levée, sans doute la Dame du Lac ; la carte rouge de l'Europe, l'épée en pointillés blancs ; le soleil rouge ; Adam et Ève sous le pommier au serpent ; le pot, le lapin blanc et le bélier. Hors de l'enluminure, dans le cadre de la planche : en haut à gauche, la tête casquée et le rinceau à deux maillons d'or ; en haut à droite, le cheval noir à la chaîne d'or, qui appartient au frontispice et non à l'enluminure (FAQ02-090 ; voir F08).*
 
 ## Éléments utilisables
 
@@ -31,10 +31,10 @@
 | « la lame, née dans le tombeau de Pyrène » | texte | un contrôle : la lame doit naître dans les **Pyrénées**, où la légende ensevelit la princesse Pyrène |
 | « Elle est encore dans son rocher » | texte | une métaphore, pas un lieu (FAQ01-137) ; elle annonce la fin du jeu, « revenue là où elle n'avait jamais cessé d'être » (énigme 12) |
 | la carte rouge et l'épée en pointillés | enluminure | la même géométrie : pointe en Écosse, garde en travers des Pyrénées, pommeau au sud-est de l'Espagne (FAQ01-093) |
-| la femme dans l'océan, l'épée levée | enluminure | la Dame du Lac du texte, que le texte doit permettre d'identifier (FAQ01-067) ; elle ne peut brandir qu'une épée (FAQ05-070). Elle est peinte au large de la côte cantabrique, là où le texte s'ouvre (« Les Asturies »). Elle revient dans l'énigme 4, où elle « déploya les quillons » sur le chemin royal ; elle n'est pas dans l'énigme 12 (FAQ07-034) |
+| la femme dans l'océan, l'épée levée | enluminure | très probablement la Dame du Lac : l'auteur ne le confirme pas mais renvoie au texte (FAQ01-067), où elle seule lève l'épée (« La Dame prit la poignée, et la lame […] se dressa ») ; elle ne peut brandir qu'une épée (FAQ05-070). Elle est peinte au large de la côte cantabrique, là où le texte s'ouvre (« Les Asturies »). Elle revient dans l'énigme 4, où elle « déploya les quillons » sur le chemin royal ; elle n'est pas dans l'énigme 12 (FAQ07-034) |
 | Adam et Ève, le pommier, le serpent | enluminure | « au commencement » : la Genèse, comme le titre |
 | le pot au pied d'Adam | enluminure | non résolu : sa forme suit un cahier des charges précis (FAQ02-047, « Oui ») ; renvoie-t-il à une personne qui désigne un lieu ? pas de réponse (FAQ02-144) |
-| le lapin blanc, sous le pot, à côté du bélier | enluminure | non résolu. À « un lapin et un bélier, ça peut des fois cacher quelque chose d'un peu plus dangereux », l'auteur répond « Oui, je vous le confirme » (FAQ03-291) ; le lapin ne pouvait pas être d'une autre couleur (FAQ03-325) ; il n'a pas la même origine que le sanglier rouge de l'enluminure 12 (FAQ03-310) ; « référence aux Monty Python ? utile à la chasse ? » : pas de réponse (FAQ02-240). Pour les animaux, la signification compte plus que la couleur (FAQ01-031) |
+| le lapin blanc, sorti d'un terrier sous le pot | enluminure | un clin d'œil aux Monty Python : le lapin tueur de Caerbannog, dans *Sacré Graal !* (1975), un lapin blanc qui garde la grotte où est gravé le lieu du Graal. C'est un lapin, pas un lièvre : il sort d'un terrier. Sa couleur est imposée (FAQ03-325). À « un lapin et un bélier, ça peut des fois cacher quelque chose d'un peu plus dangereux », l'auteur répond « Oui, je vous le confirme » (FAQ03-291). Il a annoncé des clins d'œil aux Monty Python et recommande le film (FAQ01-234, 02-225), et ne répond pas sur ce lapin (FAQ02-240). Le lapin n'a pas la même origine que le sanglier rouge de l'enluminure 12 (FAQ03-310), qui n'est pas dans le film. Il ne donne ni lieu ni nombre (rapport A80) |
 | le bélier couché sous l'arbre | transversal : zodiaque | ♈, premier signe : le numéro de l'énigme ; il relie ce texte à cette image |
 | la lettrine **I** rouge | transversal : lettrines | le rouge de Mars, planète maîtresse du Bélier |
 | le titre *In principio* (Jn 1,1 ; Gn 1,1) | transversal : titres | le premier des six titres tirés de Jean ; il répond à « Tout commence et tout s'achève » (énigme 12) |
@@ -76,12 +76,10 @@ Le texte place chaque partie de l'épée sur un lieu réel par une périphrase, 
 
 *Carte sommaire. La garde et la lame, leurs quatre lieux et leur croisement dans les Pyrénées ; en gris, ce que l'épée deviendra : Saint-Palais sur la lame, départ de l'ultime traversée (énigme 11).*
 
-**Limites.** Les tracés de l'enluminure sont « approximatifs mais proches » (FAQ01-093) : l'image confirme la forme, pas les lieux. L'unité de « 11 lieues » est à déterminer (FAQ01-002) : seule la lieue de Paris a été vérifiée, mais Montségur tient aussi par la périphrase cathare, indépendante du calcul. Les éléments sans rôle établi (le lapin, le pot, le livre) ne touchent pas aux lieux.
+**Limites.** Les tracés de l'enluminure sont « approximatifs mais proches » (FAQ01-093) : l'image confirme la forme, pas les lieux. L'unité de « 11 lieues » est à déterminer (FAQ01-002) : seule la lieue de Paris a été vérifiée, mais Montségur tient aussi par la périphrase cathare, indépendante du calcul. Le lapin, simple clin d'œil, et les éléments sans rôle établi (le pot, le livre) ne touchent pas aux lieux.
 
-**Confiance : 90 %.**
+**Confiance : 95 %.**
 
 ## Questions ouvertes
 
-- **Que cache le lapin blanc ?** L'auteur confirme qu'avec le bélier il cache « quelque chose d'un peu plus dangereux » (FAQ03-291) et ne dément pas les Monty Python (FAQ02-240). Deux lectures dans *Sacré Graal !* : le lapin tueur de Caerbannog, blanc, qui garde la grotte où est gravé le lieu du Graal ; ou le « lapin de Troie », un lapin de bois qui cache des chevaliers, que le bélier, aussi engin de siège, rapprocherait de « cacher ». Aucune des deux ne donne de lieu ni de nombre.
-- **À quoi renvoie le pot ?** Sa forme est voulue (FAQ02-047) ; la personne ou le lieu qu'il désignerait n'est pas trouvé.
-- **Pierre et le rocher.** Pierre, dont le nom signifie « pierre », se tient sur une pierre, et le texte finit sur « Elle est encore dans son rocher ». Le rapprochement n'a aucun appui dans la FAQ, et la phrase reste une métaphore (FAQ01-137).
+- **À quoi renvoie le pot ?** C'est une aiguière, la seule de la planche ; sa forme est voulue (FAQ02-047), et la personne ou le lieu qu'elle désignerait n'est pas trouvé (FAQ02-144). Les lectures testées restent faibles : Ganymède, c'est-à-dire le Verseau, l'échanson nu à la cruche (15 %) ; l'aiguière du lavement des mains de Pilate, qui dit *Ecce homo* (12 %) ; le vase de Madeleine (8 %). Aucune ne donne de lieu ni de nombre (rapport A79).
