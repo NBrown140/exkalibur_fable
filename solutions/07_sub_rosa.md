@@ -1,48 +1,105 @@
-# Énigme 07 — Sub rosa
+# Énigme 7 — *Sub rosa* : la nouvelle garde
 
-Confiance (révisée le 15 oct. 2026, rapport `travail/A12_E7_alternatives.md`) : complétion de Bayeux **95 %** ; ancrage Rennes **80 %** ; Lorient = « l'Orient » **72 %** ; nouvelle garde Sainte-Chapelle → Rennes → Brocéliande → Lorient **≈ 78 %** (avant : 75 %).
+<p class="sous-titre">Signe ♎ Balance · enluminure 6 · résultat : la nouvelle garde Sainte-Chapelle → Rennes → Brocéliande → Lorient · confiance 82 %</p>
 
-## Texte (rappel)
+<div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
+<img src="images/textes/indice_07_texte_sub_rosa.jpg" alt="Texte 7" style="width:46%; height:auto; margin:0;">
+<blockquote style="flex:1; margin:0; font-size:9.5pt;">
+<p style="margin:0;">Bayeux Evad.Ecfv</p><p style="margin:4pt 0 0;">Parti au combat, et blessé d'un coup de lance, le roi la récupéra, non sans l'avoir essuyée, et l'offrit à sa dame après le combat. « Vous êtes blessé mon roi ? » Mais non, le trait qui l'a percé, goutte de sang n'avait versé. Depuis le lieu très saint, suis la déroute devant le Conquérant, et trace la nouvelle garde. Elle s'achève à l'Orient, à travers les bois qui mènent à la cité de l'Autre Monde.</p>
+</blockquote>
+</div>
 
-> Bayeux Evad.Ecfv
-> Parti au combat, et blessé d'un coup de lance, le roi la récupéra, non sans l'avoir essuyée, et l'offrit à sa dame après le combat. « Vous êtes blessé mon roi ? » Mais non, le trait qui l'a percé, goutte de sang n'avait versé.
-> Depuis le lieu très saint, suis la déroute devant le Conquérant, et trace la nouvelle garde. Elle s'achève à l'Orient, à travers les bois qui mènent à la cité de l'Autre Monde.
+![Enluminure 6](images/enluminures/enluminure_06_r3_droite_tente_cerf_balance.jpg)
 
-## Résolution
+*Enluminure 6. Une tente rouge et verte ; une tête de cerf ; une balance dont les deux plateaux portent chacun une jument ; un roi couronné, en armure, à terre ; un lit vert sous une tenture qui reproduit la tapisserie de Bayeux (« …TIT », une motte castrale, « HIC MILITES ») ; à droite, saint Jude au médaillon, un livre noir à la main.*
 
-1. **« Bayeux Evad.Ecfv »** : initiales de la légende de la scène 18 de la **tapisserie de Bayeux** : *ET VENERUNT AD DOL ET CONAN FUGA VERTIT* (« et ils vinrent à Dol, et Conan s'enfuit »), immédiatement suivie du mot **REDNES** (Rennes). La « complétion » demandée (FAQ03-256) donne donc **Rennes**. L'enluminure 6 (rangée 3 droite) reproduit la tapisserie : la motte castrale peinte entre « …TIT » et « HIC MILITES » est exactement à la place de REDNES ; la scène 19 montre les soldats de Guillaume devant Dinan.
-2. **« Depuis le lieu très saint »** = la Sainte-Chapelle (E6, même lieu, FAQ03-005).
-3. **« Suis la déroute devant le Conquérant »** : la fuite de Conan II de Bretagne devant Guillaume (1064), de Dol vers **Rennes**. **« Trace la nouvelle garde »** : la droite **Sainte-Chapelle (48.8554, 2.3450) → cathédrale de Rennes (48.1116, -1.6834)**, prolongée sans fin (FAQ04-026 : tracé en droite, on poursuit aussi longtemps qu'on veut). Son azimut (~256°) est quasi parallèle à la première garde León → Montségur (~85°, soit 265° en sens inverse) et quasi perpendiculaire à la lame Valence → Urquhart (angle ~81°) : c'est bien la garde déplacée de l'épée (FAQ03-260 : juste la garde, pas de lame ni de pommeau).
-4. **« Elle s'achève à l'Orient, à travers les bois qui mènent à la cité de l'Autre Monde »** : prolongée, la droite traverse la forêt de **Brocéliande** (Paimpont à 1,0 km, Val sans Retour à 1,5 km : les bois de l'Autre Monde arthurien), puis la forêt de Camors, et arrive à **Lorient** (« L'Orient », hôtel de ville à 0,35 km de la droite) avant de quitter la terre à Larmor. « À l'Orient » désigne la ville de Lorient (jeu de mots français ; FAQ03-039/03-210 refusent de dire si « est » suffit ; FAQ05-105 : la version anglaise est « équilibrée » autrement). La probabilité qu'une droite de ce type passe aussi près de Lorient par hasard est de 0,48 % (Monte-Carlo, 200 000 ancrages autour de Dol–Rennes–Dinan) ; au seuil honnête « traverse Lorient » (≤ 3 km), elle est de 3,5 % par ancrage et de 10 à 13 % en comptant les quatre ancrages essayés. Lorient seul n'est donc pas décisif ; c'est la combinaison motte de l'enluminure + Brocéliande + contrôle par E9 (Chartres à +0,04 %) qui ramène le hasard à environ 1 % ou moins.
+## Éléments utilisables
 
-**Nouvelle garde** : Sainte-Chapelle → Rennes → Paimpont (48.0213, -2.1712) → **Lorient (47.7515, -3.3674)**.
+| Élément | Source | Ce qu'il donne |
+|---|---|---|
+| « Bayeux Evad.Ecfv » | texte | les initiales de la légende d'une scène de la **tapisserie de Bayeux**, broderie du XIe siècle qui raconte la conquête de l'Angleterre : *Et venerunt ad Dol, et Conan fuga vertit*, « et ils vinrent à Dol, et Conan prit la fuite » ; la scène suivante porte le mot **REDNES**, Rennes. Il faut « compléter » (FAQ03-256) ; les lettres de « Bayeux » ne servent pas une à une (FAQ 8) |
+| le roi « blessé d'un coup de lance », qui l'essuie et l'offre à sa dame | texte | le contre-pied de la lance qui saigne du cortège du Graal, chez Chrétien de Troyes ; c'est le même roi qu'à l'énigme 4 (FAQ04-036) |
+| « le trait qui l'a percé, goutte de sang n'avait versé » | texte | les vers 1777-1778 du *Roman de la Rose* dans la traduction de Pierre Marteau, au chapitre XIII, où l'Amour perce l'Amant « près de la Rose » : *sub rosa* |
+| « Depuis le lieu très saint » | texte | la **Sainte-Chapelle**, résultat de l'énigme 6 (FAQ03-005) |
+| « suis la déroute devant le Conquérant » | texte | la fuite du duc **Conan II de Bretagne** devant Guillaume, futur Conquérant, en 1064, de Dol vers **Rennes** |
+| « trace la nouvelle garde » | texte | la garde de l'épée de l'énigme 1, déplacée seule, sans lame ni pommeau (FAQ03-260) ; une droite qu'on prolonge aussi loin qu'on veut (FAQ04-026) |
+| « Elle s'achève à l'Orient » | texte | **Lorient** : « vers l'orient », à l'énigme 4, était une direction ; « à l'Orient », ici, est un lieu |
+| « à travers les bois qui mènent à la cité de l'Autre Monde » | texte | **Brocéliande**, la forêt de Merlin, identifiée à la forêt de Paimpont ; chez les Celtes, l'**Autre Monde** est le royaume des fées et des morts |
+| la tenture : « …TIT », la motte castrale, « HIC MILITES » | enluminure | la motte est peinte à la place exacte du mot REDNES sur la tapisserie : **Rennes** |
+| la tente, la tête de cerf, le lit vert | enluminure | le camp de Guillaume en Bretagne, motif de la tapisserie ; le lieu de l'action est à identifier (FAQ03-068) ; le couvre-lit est un clin d'œil au Puy du Fou (FAQ03-159) |
+| le roi couronné, en armure, à terre | enluminure | le roi blessé du texte |
+| la balance aux deux juments | transversal : zodiaque | ♎, septième signe : elle relie ce texte à l'enluminure 6 ; les juments sont voulues (FAQ07-191) : en latin *equa*, la jument, et *aequa*, l'égale, comme l'équinoxe (*aequa nox*) ; sans emploi établi |
+| la lettrine **S** verte à la rose rouge | transversal : lettrines | le vert de Vénus, planète maîtresse de la Balance ; la rose : *sub rosa*, « en secret » |
+| saint Jude au médaillon (le Mandylion), le livre noir sans chiffre | transversal : livres | un des personnages auréolés au livre de la planche |
+| le *Roman de la Rose* de Marteau | transversal : le livre | le même livre ouvre l'énigme 12 (vers 1524, chapitre XI) ; ses chapitres III et XI y sont lus comme les « troisième et onzième », le XIII, cité ici, comme le treizième qui « ne mènerait pas au bon endroit » |
+| les quillons déployés sur le chemin royal | transversal : énigme 4 | la direction de la nouvelle garde : sur la carte, elle est parallèle au chemin royal Tintagel → Westminster, déplacé de 341 km, la distance des 4 C (énigme 6) |
+| la garde de l'énigme 1 et Dol | transversal : le piège | la droite Sainte-Chapelle → Dol est presque parallèle à la première garde (85,1° contre 84,6°) : la fausse piste que l'énigme 4 permet d'éviter |
 
-## Les autres éléments de l'énigme et de l'enluminure
+## Interprétation
 
-- **Le roi blessé sans sang, la lance essuyée offerte à sa dame** : contre-pied de la Lance qui saigne du cortège du Graal (Chrétien de Troyes) ; le « trait » est l'arme de la trahison/du coup ; même roi qu'en E4 (FAQ04-036). La blessure compte (FAQ03-192).
-- **Balance avec deux juments** (juments obligatoires, FAQ07-191) : jeu latin *equa* (jument) / *aequa* (égale) → *aequa libra* (équilibre) et **équinoxe** (*aequa nox*) : le jour où le soleil se lève plein est. Élément réservé pour la fin (direction, « jour dernier »), 50 %.
-- **Tête de cerf, tente, lit vert** : lieu de l'action à identifier (FAQ03-068) : le camp de Guillaume en Bretagne (1064), motif de la tapisserie. Le couvre-lit est un clin d'œil au Puy du Fou (FAQ03-159).
-- **Saint au médaillon** (Jude Thaddée, Mandylion) et livre noir : série des livres (voir E8).
-- Lettrine : rose rouge (« sub rosa » = en secret).
+1. **Rennes, par la tapisserie.** « Evad.Ecfv » renvoie à la scène de Dol ; la scène suivante nomme REDNES, et l'enluminure peint la motte de Rennes là où la tapisserie écrit son nom. « Suis la déroute devant le Conquérant » : Conan fuit de Dol vers Rennes.
+2. **Le départ.** « Le lieu très saint » est la Sainte-Chapelle de l'énigme 6.
+3. **La direction : la garde de l'énigme 4, déplacée.** À l'énigme 4, la Dame du Lac déploie les quillons sur le chemin royal Tintagel → Westminster : sur l'écran de Google Maps (projection de Mercator), cap 74,05°, longueur 340,1 km (Tintagel → Tour de Londres). La nouvelle garde est ce segment porté de Londres à Paris par la distance des 4 C : Tour de Londres → Sainte-Chapelle 341,6 km, Stonehenge → Rennes 341,2 km, Tintagel → Lorient 339,7 km. Tracée depuis la Sainte-Chapelle, elle est au cap 74,4° vers Rennes et 73,8° vers Lorient sur l'écran, à 0,3° du chemin royal, à 13° de la garde de l'énigme 1, et coupe la lame à 81°. Elle passe à moins de 2 km de Rennes, de Brocéliande et de Lorient, et laisse Dol à 50 km au nord.
+4. **Les bois et l'Orient.** Prolongée, la droite traverse Brocéliande (Paimpont à 1,0 km, le Val sans Retour à 1,5 km ; le Tombeau de Merlin est à 340,1 km de la Sainte-Chapelle), puis la forêt de Camors, et arrive à Lorient, dont l'hôtel de ville est à 0,35 km de la droite, avant de quitter la terre à Larmor.
+5. **Le piège.** *Sub rosa* est l'énigme qui envoie le plus souvent sur de fausses pistes (FAQ 8). Sans l'énigme 4, un joueur cherche une parallèle à la première garde, León → Montségur (84,6°), et trouve Dol, nommé dans la légende latine : la droite Sainte-Chapelle → Dol est à 85,1°. Elle passe près du Huelgoat et du Yeun Elez, la « porte de l'Enfer », mais ne rencontre aucun Orient, et l'énigme 9 n'y trouve aucun C à la bonne distance.
 
-## Réutilisations
+![Carte détail](images/carte_02_detail_manche_bretagne_paris.jpg)
 
-- La nouvelle garde est « la garde » de *Noli me tangere* : son intersection avec le « royaume » (droite Carnac–Stonehenge) tombe en forêt de Camors (47.8313, -3.0060), à 0,2-0,3 km de la forêt domaniale.
-- L'énigme est, selon l'auteur, celle qui envoie le plus souvent sur de fausses pistes (FAQ 8).
+*Entre Cornouailles, Bretagne et Paris : chemin royal (vert), royaume (cyan), Tour de Londres → Battle → Sainte-Chapelle (pointillés bleus), nouvelle garde (violet), île de la Cité → Payns (brun), croisée → Chartres (rose).*
 
-## Contre-vérification du 15 octobre 2026 (rapport A12)
+## Solution
 
-**Alternatives testées, toutes plus faibles :**
-- *Evad.Ecfv* : aucune autre légende de la tapisserie (ni *ET FUGA VERTERUNT ANGLI*, ni *VENERUNT AD MONTEM MICHAELIS*) ne donne ces initiales ; la FAQ 8 précise que les lettres de « Bayeux » ne servent pas une à une.
-- **Lieu très saint** : Notre-Dame comme départ ne change rien (Chartres reste à 0,00 % via E9) ; Saint-Denis et le Mont-Saint-Michel sont écartés (FAQ03-005, 03-070, 03-099).
-- **Variante Dol (≈ 12 %)**, seule alternative sérieuse : la droite Sainte-Chapelle → Dol passe par Huelgoat (1,7 km), le Yeun Elez (« porte de l'Enfer », ≈ 2 km), Landévennec (0,2 km) et Pen-Hir (0,9 km), mais ne rencontre aucun « Orient », et depuis son croisement avec le royaume Chartres est à −7 % de la distance des 4 C, sans autre C à moins de 1,4 %.
-- **Variante Dinan (≈ 4 %)** : passe à 0,9 km de Carhaix puis dans la baie de Douarnenez (Ys) ; même échec sur E9 (≈ 4 %). Hastings, le parallèle à la fuite Dol → Rennes et la direction est depuis Paris sont écartés.
-- **Garde d'E1** (León → Montségur) comme « garde » d'E9 : croise le royaume prolongé en Cantabrie ; aucun C à 341 km à l'est. Cela conforte la nouvelle garde comme celle d'E9.
+<div class="solution" markdown="1">
 
-**Arguments nouveaux pour Lorient :** contraste des prépositions, « vers l'orient » en E4 (une direction) et « à l'Orient » en E7 (un lieu) ; la FAQ 8 corrige FAQ03-191 : le texte dit bien « à travers les bois », la garde ne finit donc pas forcément en forêt.
+**La nouvelle garde : Sainte-Chapelle → Rennes → Brocéliande → Lorient.**
 
-**Réserves :**
-- Conan fuit *à* Dol ; Rennes ne vient que de la motte peinte et du mot suivant sur la tapisserie.
-- En anglais (« the East »), le jeu de mots sur Lorient disparaît, alors que les anglophones ne sont « pas lésés » (FAQ05-105). Lorient serait alors une confirmation et non une nécessité ; le tracé, fixé par la Sainte-Chapelle et Rennes, ne change pas.
-- La « cité de l'Autre Monde » n'est pas identifiée avec certitude (elle n'est pas nécessaire au tracé).
-- Selon la FAQ 8, Sub rosa est l'énigme qui envoie le plus sur de fausses pistes : risque résiduel ≈ 15 % que la piste retenue soit elle-même le piège.
+| Point | Rôle | Coordonnées | Écart à la droite |
+|---|---|---|---|
+| Sainte-Chapelle | « le lieu très saint », départ | 48.8554 N, 2.3450 E | — |
+| Rennes, la cathédrale | REDNES, la déroute de Conan | 48.1116 N, 1.6834 O | — |
+| Paimpont, forêt de Brocéliande | « les bois » | 48.0213 N, 2.1712 O | 1,0 km |
+| Lorient | « l'Orient », fin de la garde | 47.7515 N, 3.3674 O | 0,35 km (hôtel de ville) |
+
+- **Nouvelle garde** : Sainte-Chapelle → Rennes 308,2 km, → Lorient 439,9 km ; cap 256,0° au départ (74,4° sur l'écran, dans le sens Rennes → Paris).
+- **Contrôle** : depuis sa croisée avec le royaume, la distance des 4 C mène à Chartres à 0,2 % près (énigme 9).
+
+**Ce que l'énigme transmet.** La **nouvelle garde**, que l'énigme 9 croise avec le royaume de l'énigme 5 en forêt de Camors (47.8313 N, 3.0060 O). Le ***Roman de la Rose*** de Marteau, que l'énigme 12 cite à son tour.
+
+</div>
+
+![Carte sommaire de l'énigme 7](images/carte_sommaire_07.jpg)
+
+*Carte sommaire. La nouvelle garde, de la Sainte-Chapelle à Lorient par Rennes et Brocéliande ; en gris, les quillons de l'énigme 4 sur le chemin royal et leur déplacement de 341 km ; en rouge pointillé, le piège de Dol.*
+
+**Limites.** Le parallélisme est celui de l'écran (projection de Mercator) ; en géométrie stricte, l'écart avec le chemin royal est de 1,7°, et un accord aussi bon arrive par hasard dans 0,4 à 3 % des cas. Conan fuit *à* Dol : Rennes ne vient que de la motte peinte et du mot suivant de la tapisserie. En anglais (« the East »), le jeu de mots sur Lorient disparaît : Lorient confirme la garde plus qu'il ne la fixe, puisque la Sainte-Chapelle et Rennes suffisent à la tracer. La « cité de l'Autre Monde » n'est pas identifiée avec certitude ; elle n'est pas nécessaire au tracé. L'auteur dit que c'est l'énigme qui envoie le plus souvent sur de fausses pistes ; le contrôle par l'énigme 9 (Chartres à 0,2 %) rassure.
+
+**Confiance : 82 %** (ancrage à Rennes, et non à Dol, environ 88 %).
+
+<div class="pb"></div>
+
+## Annexe — mesures et contrôles
+
+**Le parallélogramme de 341 km.** La garde de l'énigme 4 et la nouvelle garde sont reliées par la distance des 4 C (341,1 km), mesurée de quatre côtés (sphère de 6 371 km).
+
+| Segment | Distance | Écart à 341,1 km |
+|---|---|---|
+| Longueur des quillons de l'énigme 4 : Tintagel → Tour de Londres | 340,1 km | −0,3 % |
+| Translation à l'est (énigme 6) : Tour de Londres → Sainte-Chapelle | 341,6 km | +0,1 % |
+| Glissement le long de la lame de l'énigme 1 : croisement de la lame avec le chemin royal → croisement avec la nouvelle garde | 339,3 km | −0,5 % |
+| Translation au centre : Stonehenge → Rennes | 341,2 km | 0,0 % |
+| Translation à l'ouest : Tintagel → la croisée de Camors | 340,1 km | −0,3 % |
+| Translation à l'ouest : Tintagel → Lorient | 339,7 km | −0,4 % |
+| Longueur de l'énigme 4 reportée sur la nouvelle garde : Sainte-Chapelle → Tombeau de Merlin | 340,1 km | −0,3 % |
+
+**Le hasard de Lorient.** Une droite de ce type passe aussi près de Lorient (0,35 km) par hasard dans 0,48 % des cas (200 000 ancrages tirés autour de Dol, Rennes et Dinan). Au seuil « traverse Lorient » (3 km au plus), c'est 3,5 % par ancrage, et 10 à 13 % en comptant les quatre ancrages essayés. Lorient seul n'est donc pas décisif ; la motte de l'enluminure, Brocéliande et le contrôle de l'énigme 9 ramènent le hasard à environ 1 % ou moins.
+
+**Les variantes écartées.**
+
+- **Les autres légendes de la tapisserie** (*Et fuga verterunt Angli*, *Venerunt ad Montem Michaelis*) ne donnent pas ces initiales.
+- **Le départ** : Notre-Dame au lieu de la Sainte-Chapelle ne change rien ; Saint-Denis et le Mont-Saint-Michel sont exclus (FAQ03-005, 03-070, 03-099).
+- **Dol (environ 12 %)**, seule variante sérieuse : la droite Sainte-Chapelle → Dol passe à 1,7 km du Huelgoat, à 2 km environ du Yeun Elez, à 0,2 km de Landévennec et à 0,9 km de la pointe de Pen-Hir, mais ne rencontre aucun Orient ; depuis sa croisée avec le royaume, Chartres est à −7 % de la distance des 4 C, et aucun autre C n'est à moins de 1,4 %.
+- **Dinan (environ 4 %)** : la droite passe à 0,9 km de Carhaix puis dans la baie de Douarnenez ; même échec à l'énigme 9.
+- **Hastings**, une parallèle à la fuite Dol → Rennes et la direction plein est depuis Paris ne donnent rien.
+- **La garde de l'énigme 1 comme « garde » de l'énigme 9** : elle croise le royaume prolongé en Cantabrie, et aucun C n'est à 341 km à l'est.
+
+Rapports A12, A54 et A59.

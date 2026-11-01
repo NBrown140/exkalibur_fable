@@ -1,43 +1,84 @@
-# Énigme 02 — Terra incognita
+# Énigme 2 — *Terra incognita* : la Tour de Londres
 
-Confiance globale : **92 %** (Londres / Tour de Londres). LAC : **60 %**.
+<p class="sous-titre">Signe ♉ Taureau · enluminure 2 · résultat : TROIA NOVA, Londres, et la Tour de Londres · confiance 92 %</p>
 
-## Texte (rappel)
+<div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
+<img src="images/textes/indice_02_texte_terra_incognita.jpg" alt="Texte 2" style="width:46%; height:auto; margin:0;">
+<blockquote style="flex:1; margin:0; font-size:9.5pt;">
+<p style="margin:0;">« Rome orpheline, fille d'Énée, toi le berceau du monde, où rêveront les enfants ! Mon premier pour Hélène perdit ses remparts. Mon second fut un Lion, au cœur rouge de gloire. Mon troisième est premier de l'Empire de Rome. Mon quatrième eut l'aile brûlée en plein vol. Mon cinquième, le Grand, prit Perse par le fer. Mon sixième mit l'Arche par-dessus les mers. Ma septième, épopée, conta l'Ithaque libre. Mon huitième, d'Auvergne, jeté dans le Tibre, plia devant César, qui mit en mon dernier, la couronne posthume aux feuilles de lauriers. Trouve mon tout, dit LAC. Au centre, dès Guillaume, la Tour-Krak boréale s'éleva, et les joyaux du trône. »</p>
+</blockquote>
+</div>
 
-> « Rome orpheline, fille d'Énée, toi le berceau du monde, où rêveront les enfants ! Mon premier pour Hélène perdit ses remparts. Mon second fut un Lion, au cœur rouge de gloire. Mon troisième est premier de l'Empire de Rome. Mon quatrième eut l'aile brûlée en plein vol. Mon cinquième, le Grand, prit Perse par le fer. Mon sixième mit l'Arche par-dessus les mers. Ma septième, épopée, conta l'Ithaque libre. Mon huitième, d'Auvergne, jeté dans le Tibre, plia devant César, qui mit en mon dernier, la couronne posthume aux feuilles de lauriers. Trouve mon tout, dit LAC. Au centre, dès Guillaume, la Tour-Krak boréale s'éleva, et les joyaux du trône. »
+![Enluminure 2](images/enluminures/enluminure_02_r1_droite_neuf_chevaliers_tour.jpg)
 
-## Résolution de la charade (initiales)
+*Enluminure 2. Au centre, la tour blanche à quatre tourelles, l'écu aux trois lions d'Angleterre et une statue sans bras sur le chemin de ronde ; à gauche, le taureau blanc et neuf hommes en armes ; à droite, un apôtre au bâton, au livre bleu marqué II. En haut, le lion à la boule verte et l'écu rouge du frontispice, et une tête casquée dans un médaillon.*
 
-| # | Indice | Réponse | Lettre |
-| --- | --- | --- | --- |
-| 1 | pour Hélène perdit ses remparts | **Troie** | T |
-| 2 | fut un Lion, au cœur rouge de gloire | **Richard** Cœur de Lion | R |
-| 3 | est premier de l'Empire de Rome (présent : personne morte, FAQ02-072) | **Octave** (premier empereur) | O |
-| 4 | eut l'aile brûlée en plein vol (fondue de son point de vue, brûlée du point de vue du soleil, FAQ01-028) | **Icare** | I |
-| 5 | le Grand, prit Perse par le fer | **Alexandre** | A |
-| 6 | mit l'Arche par-dessus les mers | **Noé** | N |
-| 7 | (féminin) épopée, conta l'Ithaque libre | l'**Odyssée** | O |
-| 8 | d'Auvergne, jeté dans le Tibre, plia devant César | **Vercingétorix** (étranglé au Tullianum, corps jeté au Tibre) | V |
-| 9 | « qui mit en mon dernier la couronne posthume aux feuilles de lauriers » | **Auguste** (Octave divinisa César et porta son nom ; même personne qu'au 3, « même solution finale, pas la même solution intermédiaire », FAQ01-076) | A |
+<div style="display:flex; gap:8pt; align-items:flex-end; justify-content:center; page-break-inside:avoid;">
+<img src="images/e2_tour_blanche_enluminure.jpg" alt="La tour peinte" style="height:60mm; width:auto; margin:0;">
+<img src="images/e2_tour_blanche_photo.jpg" alt="La Tour blanche aujourd'hui" style="height:60mm; width:auto; margin:0;">
+</div>
 
-**Mon tout = TROIA NOVA** (Troja Nova / Trinovantum), le nom que Brutus, descendant d'Énée, donna à la ville qu'il fonda sur la Tamise selon Geoffroy de Monmouth : **Londres**. D'où « Rome orpheline, fille d'Énée » (Londres = la nouvelle Troie, comme Rome) et le titre *Terra incognita* (une terre nouvelle à découvrir, FAQ02-005).
+*La tour de l'enluminure (à gauche) et la Tour blanche de la Tour de Londres aujourd'hui (à droite), vue sous le même angle : le donjon carré crénelé, la tourelle carrée à gauche, la tourelle ronde à coupole à droite, les fenêtres romanes en plein cintre. Photo : Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0.*
 
-« Au centre, dès Guillaume, la Tour-Krak boréale s'éleva, et les joyaux du trône » : au centre de « mon tout » (FAQ02-087), la **Tour de Londres** (White Tower, bâtie par Guillaume le Conquérant dès 1078 ; krak = forteresse ; elle abrite les **joyaux de la Couronne**, FAQ02-165). Point à retenir : **White Tower, 51.5081 N, -0.0759 E**.
+## Éléments utilisables
 
-Enluminure 2 (confirmée) : la tour blanche à quatre tourelles avec l'écu aux trois lions, la statue sur le chemin de ronde (FAQ02-139), le taureau, les neuf hommes en armes.
+| Élément | Source | Ce qu'il donne |
+|---|---|---|
+| « Rome orpheline, fille d'Énée, toi le berceau du monde » | texte | une ville fondée, comme Rome, par un descendant d'Énée : chez Geoffroy de Monmouth, **Brutus**, arrière-petit-fils d'Énée, fonde sur la Tamise une « Nouvelle Troie », *Troia Nova* ou *Trinovantum* : Londres |
+| « Mon premier … mon dernier » : neuf définitions | texte | une charade dont on garde l'initiale de chaque réponse (Interprétation) |
+| « Trouve mon tout, dit LAC » | texte | le tout est le nom de la ville. LAC énonce la charade, « c'est le LAC qu'on fait parler » (FAQ02-055) ; il n'est pas le narrateur (FAQ04-183) et n'est pas crucial (FAQ07-207). Lecture retenue : **Lucius Artorius Castus**, officier romain présenté comme « l'Arthur historique » (60 %) ; autre lecture : Lancelot du Lac |
+| « Au centre, dès Guillaume, la Tour-Krak boréale s'éleva » | texte | au centre de « mon tout » (FAQ02-087), la forteresse (le « krak », comme le krak des Chevaliers) que **Guillaume le Conquérant**, roi d'Angleterre en 1066, fait bâtir dès 1078 : la **Tour de Londres**, la White Tower |
+| « et les joyaux du trône » | texte | les joyaux de la Couronne, gardés à la Tour (FAQ02-165) |
+| le titre *Terra incognita* | texte | une terre à découvrir, celle des cartes anciennes : « cette énigme nous fait découvrir un lieu » (FAQ02-005) |
+| la tour blanche à quatre tourelles, l'écu aux trois lions | enluminure | la White Tower, en Angleterre |
+| la statue sans bras sur le chemin de ronde | enluminure | la **Vénus de Milo** (FAQ02-187), mère d'Énée : la lignée Énée → Brutus → Troia Nova. Elle confirme sans rien ajouter (« pas grande importance », FAQ02-139) et n'a de lien ni avec le rempart de l'énigme 12 (FAQ07-183), ni avec la sphère rouge (FAQ07-205) |
+| neuf hommes en armes devant la tour | enluminure | probablement les **Neuf Preux** (Hector, Alexandre, César, Josué, David, Judas Maccabée, Arthur, Charlemagne, Godefroy de Bouillon) ; ils n'ont pas à être identifiés un par un (FAQ03-091) et serviront « à un moment du jeu » (FAQ01-089) |
+| le taureau blanc | transversal : zodiaque | ♉, deuxième signe : le numéro de l'énigme, lien fort entre ce texte et cette image ; c'est aussi Zeus qui enlève Europe |
+| la lettrine **T** verte, au guerrier casqué | transversal : lettrines | le vert de Vénus, planète maîtresse du Taureau |
+| le livre bleu marqué II | transversal : livres chiffrés | l'un des livres I, II, III, VI tenus par les apôtres, lus comme des chapitres de Luc à l'énigme 8 (35 %) |
+| deux maillons d'or dans le rinceau du cadre, au-dessus de l'image | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
+| le lion à la boule verte et l'écu rouge | transversal : frontispice | avec le cheval noir à la chaîne d'or, les armes de Navarre (énigme 11) |
+| la tête casquée du médaillon | transversal : têtes casquées | l'un des quatre valets du jeu de cartes français (Lancelot, Hector, Ogier, La Hire), qui servent à l'énigme 11 |
+| Londres, où meurt saint Hugues | transversal : saint Hugues à rebours | **Hugues d'Avalon** meurt à Londres le 16 novembre 1200, à l'Old Temple, résidence des évêques de Lincoln : la première étape de sa vie parcourue à rebours, de sa mort à sa naissance à Avalon (`00_SOLUTION_FINALE.md`, partie II) |
 
-La statue, sans bras, est la **Vénus de Milo** (nom donné en FAQ02-187, non contredit ; « cahier des charges »). Vénus est la mère d'Énée : elle illustre « fille d'Énée » et la lignée Énée → Brutus → Troia Nova (et Énée → Iule → César → Auguste). Elle confirme E2 sans rien y ajouter : « pas grande importance » (FAQ02-139), aucun lien avec le rempart d'E12 (FAQ07-183) ni avec la sphère rouge (FAQ07-205). Le « casse du siècle à la Fantômette » (FAQ05-040) est probablement une plaisanterie sur le vol des joyaux du Louvre (octobre 2025), musée de la Vénus de Milo.
+## Interprétation
 
-## LAC
+**La charade.** Chaque définition désigne un nom ; on en garde l'initiale.
 
-- « C'est LAC qui dit “trouve mon tout” » (FAQ01-006), LAC énonce toute la charade et « ce n'est pas vraiment LAC qui parle, c'est le LAC qu'on fait parler » (FAQ02-055) ; « peut être des initiales, un nom propre, du latin » (FAQ01-096) ; n'est pas le narrateur, n'est pas contemporain du narrateur (FAQ04-183) ; LAC « agit un peu comme un prophète » (FAQ07-074) ; pas crucial (FAQ07-207).
-- Hypothèse principale : **L.A.C. = Lucius Artorius Castus**, officier romain du IIe siècle souvent présenté comme « l'Arthur historique » : un Romain qui « fait parler » la charade latine sur la Nouvelle Troie, et un prophète de l'Arthur à venir. Alternative : **Lancelot du Lac** (« dit du Lac », « quel LAC préférez-vous, celui avec la massue [Hercule/LAC ?] ou celui avec l'épée ? », FAQ02-174).
+| Rang | Définition | Réponse | Lettre |
+|---|---|---|---|
+| 1 | « pour Hélène perdit ses remparts » | **T**roie | T |
+| 2 | « fut un Lion, au cœur rouge de gloire » | **R**ichard Cœur de Lion | R |
+| 3 | « est premier de l'Empire de Rome » (au présent, pour une personne morte, FAQ02-072) | **O**ctave, premier empereur | O |
+| 4 | « eut l'aile brûlée en plein vol » (fondue de son point de vue, brûlée de celui du soleil, FAQ01-028) | **I**care | I |
+| 5 | « le Grand, prit Perse par le fer » | **A**lexandre le Grand | A |
+| 6 | « mit l'Arche par-dessus les mers » | **N**oé | N |
+| 7 | « Ma septième, épopée, conta l'Ithaque libre » (au féminin) | l'**O**dyssée | O |
+| 8 | « d'Auvergne, jeté dans le Tibre, plia devant César » | **V**ercingétorix, l'Arverne mort à Rome | V |
+| 9 | « César, qui mit en mon dernier la couronne posthume aux feuilles de lauriers » | **A**uguste, qui divinisa César et porta son nom ; même personne qu'au rang 3, « même solution finale, pas la même solution intermédiaire » (FAQ01-076) | A |
 
-## Les neuf chevaliers
+**Le tout.** TROIA NOVA, la Nouvelle Troie de Brutus : Londres. Le nom explique l'apostrophe : Londres, comme Rome, est « fille d'Énée ».
 
-Neuf hommes armés devant la tour : hypothèse **les Neuf Preux** (Hector, Alexandre, César, Josué, David, Judas Maccabée, Arthur, Charlemagne, Godefroy de Bouillon), motif médiéval par excellence, cohérent avec le mot « preux » répété dans les textes et avec les quatre rois de cartes françaises (David, Alexandre, César, Charles) utiles en E11 (FAQ07-100). Ils n'ont pas à être identifiés un par un (FAQ03-091) et serviront « à un moment du jeu » (FAQ01-089). Le taureau : enlèvement d'Europe par Zeus (« féconder la terre d'Europe », E1) ; FAQ02-104 ne dément pas.
+**Le lieu.** « Au centre » de la ville, la « Tour-Krak » de Guillaume, qui garde les joyaux du trône : la Tour de Londres. L'enluminure la peint en tour blanche à quatre tourelles, sous l'écu d'Angleterre.
 
-## Utilisation ultérieure
+## Solution
 
-- La Tour de Londres (« tour-Krak », même tour, FAQ04-010) est le point de départ du tracé d'E6.
-- Les joyaux : les pierres (émeraude, diamant) du ciel de l'enluminure 9 ?
+<div class="solution" markdown="1">
+
+**TROIA NOVA, Londres ; au centre, la Tour de Londres.**
+
+| Lieu | Coordonnées |
+|---|---|
+| la White Tower, Tour de Londres | 51.5081 N, 0.0759 O |
+
+**Ce que l'énigme transmet.** La « tour-Krak » est le point de départ du tracé de l'énigme 6 (« Depuis la tour-Krak », la même tour, FAQ04-010) : Tour de Londres → Battle → Sainte-Chapelle, 341,6 km. Londres donne aussi la longueur de la garde redéployée de l'énigme 4 : Tintagel → Tour de Londres fait 340,1 km, la distance des 4 C. Et Londres est la ville où meurt saint Hugues d'Avalon.
+
+</div>
+
+![Carte sommaire de l'énigme 2](images/carte_sommaire_02.jpg)
+
+*Carte sommaire. La Tour de Londres au centre de la ville ; en gris, Westminster, lieu final de l'énigme 4, et le départ du tracé de l'énigme 6, vers Battle et la Sainte-Chapelle.*
+
+**Limites.** L'identité de LAC (60 %) et le rôle des neuf hommes en armes ne sont pas établis ; ni l'un ni l'autre ne change le lieu.
+
+**Confiance : 92 %.**

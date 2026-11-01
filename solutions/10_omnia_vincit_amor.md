@@ -1,60 +1,104 @@
-# Énigme 10 — Omnia vincit amor
+# Énigme 10 — *Omnia vincit amor* : l'Écosse et une distance
 
-Confiance (révisée le 15 oct. 2026, rapport `travail/A15_E10_alternatives.md`) : nappe → SCOTLAND **85 %** ; château = Eilean Donan **80 %** (avant 70 %) ; 10e père = Châlons (C) **75 %** ; Dieu = IEH **65 %** ; ROMAMOR **60 %** ; lieu = Machrie Moor **75 %** (avant 65 %) ; distance ≈ 193 km **70 %** ; **chaîne complète ≈ 65 %** (avant ≈ 55 %).
+<p class="sous-titre">Signe ♑ Capricorne · enluminure 5 · résultat : Eilean Donan → Machrie Moor, 193,1 km, et 65 pierres · confiance 80 % ; usage du « compte-les » 60 %</p>
 
-## Texte (rappel)
+<div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
+<img src="images/textes/indice_10_texte_omnia_vincit_amor.jpg" alt="Texte 10" style="width:46%; height:auto; margin:0;">
+<blockquote style="flex:1; margin:0; font-size:9.5pt;">
+<p style="margin:0;">Le roi allait rejoindre en barque le château de la gardienne de lumière. Ils avaient tournoyé tous deux, tels des papillons de nuit, l'une autour de l'Amour, l'autre autour de Rome, deux flammes aussi brûlantes, jusqu'à se consumer par le feu, et revenir à la Terre. Rome et Amour. Nomme-les. Respecte la règle à la lettre, et prononce le nom de la Terre du 10ème père. (_) Prononce enfin le nom de Dieu. Garde ses trois premières lettres. (___) Sur l'île au sud, elles entouraient le roi, parmi ses fiers aïeux. Compte-les, et mesure la distance qui les sépare de la gardienne.</p>
+</blockquote>
+</div>
 
-> Le roi allait rejoindre en barque le château de la gardienne de lumière. Ils avaient tournoyé tous deux, tels des papillons de nuit, l'une autour de l'Amour, l'autre autour de Rome, deux flammes aussi brûlantes, jusqu'à se consumer par le feu, et revenir à la Terre. Rome et Amour. Nomme-les.
-> Respecte la règle à la lettre, et prononce le nom de la Terre du 10ème père. (_)
-> Prononce enfin le nom de Dieu. Garde ses trois premières lettres. (___)
-> Sur l'île au sud, elles entouraient le roi, parmi ses fiers aïeux. Compte-les, et mesure la distance qui les sépare de la gardienne.
+![Enluminure 5](images/enluminures/enluminure_05_r3_gauche_table_blasons_musicien.jpg)
 
-## 1. La nappe de l'enluminure 5 : SCOTLAND
+*Enluminure 5. À gauche, saint André portant sa croix et un livre marqué III ; une bannière verte FAC ET SPERA, au cimier d'une main tenant un cimeterre au-dessus d'une couronne ; au fond, par la fenêtre, une barque à la rame et, pendu dessous, un maillon d'or ouvert ; au premier plan, une table couverte d'une nappe bleue à médaillons, sabliers et étoiles ; à droite, un joueur de cornemuse en tartan.*
 
-La nappe reproduit le vitrail du Zodiaque et des travaux des mois de Chartres (baie 28a, XIIIe s.) : deux colonnes de neuf médaillons (mois à gauche, signes à droite) et cinq quadrilobes centraux (janvier/Verseau, mai/Gémeaux, juillet/Lion, octobre/Scorpion, Christ). Sur la nappe, certains médaillons sont remplacés par un **sablier** (mois manquants : **A**vril, **O**ctobre, **N**ovembre, **D**écembre) ou par une **étoile** (signes manquants : **T**aureau, **C**ancer, **L**ion, **S**agittaire). Les huit initiales donnent **SCOTLAND** (identique en français, latin et anglais, FAQ02-282). C'est la « réponse intermédiaire » de la nappe (FAQ07-213) : le pays où chercher (FAQ04-082).
+## Éléments utilisables
 
-## 2. Le château de la gardienne de lumière : Eilean Donan
+| Élément | Source | Ce qu'il donne |
+|---|---|---|
+| « Le roi allait rejoindre en barque le château de la gardienne de lumière » | texte | un château qu'on ne rejoignait qu'en bateau (FAQ07-083) ; la gardienne est « faite de lumière » (FAQ06-228), et ce château a un lien avec le Graal (FAQ07-112) |
+| « l'une autour de l'Amour, l'autre autour de Rome », « Rome et Amour. Nomme-les » | texte | **ROMA** et **AMOR**, palindromes l'un de l'autre ; lus d'un trait, avec demi-tour sur le A : **ROMAMOR**, sept lettres |
+| « Respecte la règle à la lettre, et prononce le nom de la Terre du 10ème père. (_) » | texte | la **Règle du Temple**, adoptée au concile de Troyes en 1129 pour Hugues de Payns (énigme 8) ; dans le texte français, la liste « Les nons des peres qui furent au concile » donne en dixième l'évêque de Chaalons : **Châlons**, une lettre, **C** |
+| « Prononce enfin le nom de Dieu. Garde ses trois premières lettres. (___) » | texte | le nom dans une autre langue (FAQ05-085), un dieu « familier dans le contexte de la chasse » (FAQ07-237) : *Iehova*, forme latine de l'époque, **IEH** |
+| « Sur l'île au sud, elles entouraient le roi, parmi ses fiers aïeux » | texte | l'île d'**Arran**, au sud d'Eilean Donan ; ses pierres dressées entourent le « siège de Fingal », roi légendaire, parmi des cairns funéraires |
+| « Compte-les » | texte | un premier résultat, intermédiaire, qui « va vous servir plus tard » (FAQ07-064, 07-151) |
+| « et mesure la distance qui les sépare de la gardienne » | texte | un second résultat, distinct du premier (FAQ07-147) : « la même distance » de l'énigme 11 |
+| la nappe bleue, ses médaillons, quatre sabliers et quatre étoiles | enluminure | la copie du **vitrail du Zodiaque de Chartres** (énigme 9) ; les huit médaillons remplacés donnent **SCOTLAND**, « réponse intermédiaire » de la nappe (FAQ07-213) |
+| la bannière FAC ET SPERA, la main au cimeterre sortant d'une couronne | enluminure | la devise et le cimier du clan **Matheson**, fondateur d'**Eilean Donan** |
+| la barque, vue par la fenêtre | enluminure | le roi rejoint le château en barque : « vous avez sur l'une des enluminures une barque » (FAQ07-083) |
+| le joueur de cornemuse en tartan ; saint André et sa croix en X | enluminure | l'Écosse, dont saint André est le patron |
+| la cornemuse en peau de chèvre | transversal : zodiaque | ♑ Capricorne : un lien faible ; l'association de ce texte à cette image tient par la nappe et la barque |
+| la lettrine **O** noire, à la femme couronnée sous un ciel étoilé | transversal : lettrines | le noir de Saturne, planète maîtresse du Capricorne |
+| le titre *Omnia vincit amor* (Virgile, *Bucoliques* X, 69) | transversal : titres | le seul titre païen ; il porte l'AMOR que ROMA renverse |
+| le livre de saint André, marqué III | transversal : livres chiffrés | l'un des six livres chiffrés de la planche (énigme 8) |
+| le maillon d'or ouvert sous la barque | transversal : chaînes d'or | un maillon de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
+| ROMA et AMOR | transversal : inversions | l'inversion revient dans tout le parchemin : l'Alpha et l'Oméga de la croix PATERNOSTER, la vie de saint Hugues parcourue à rebours ; le narrateur « a écrit des palindromes » (FAQ 8) |
+| les six cercles de Machrie Moor, numérotés 1 à 5 et 11 | transversal : enluminure 11 | les chiffres 1, 3, 5 et « ? » des pierres de l'enluminure 11 sont ces numéros : l'enluminure est une « carte rudimentaire » du site (FAQ 8), et le compte des pierres donne l'angle de l'énigme 11 |
 
-- La bannière **FAC·ET·SPERA** (main tenant un cimeterre sortant d'une couronne) est la devise et le cimier du **clan Matheson**, dont la légende fait le fondateur d'**Eilean Donan** (Loch Duich) ; un Matheson y fut connétable (tué en 1539). Le joueur de cornemuse en tartan et saint André confirment l'Écosse.
-- Eilean Donan est un **îlot** jadis accessible **seulement par bateau** (passerelle construite en 1912-1932 ; FAQ07-083). La barque qui s'éloigne par la fenêtre : le roi rejoint le château en barque (FAQ03-281). Clin d'œil geek : *Highlander* (FAQ06-105). *Eilean* est l'anagramme d'*Elaine* (« torche, lumière »), porteuse du Graal à Corbenic : une gardienne « faite de lumière » (FAQ06-228) et le lien Graal (FAQ07-112).
-- Point : **Eilean Donan, 57.2740 N, -5.5161 E**.
-- Alternative : Castle Stalker (château « Aaargh » des Monty Python, 20 %).
+## Interprétation
 
-## 3. Rome et Amour, la règle, le 10e père, Dieu
+Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et deux résultats sur « l'île au sud » : un compte et une distance. L'enluminure donne le pays et le château.
 
-- « Rome et Amour » : les deux papillons qui tournoient et « reviennent » = **ROMA / AMOR**, palindromes l'un de l'autre (FAQ06-119 : la clé est dans ce paragraphe ; FAQ8 : le narrateur « a écrit des palindromes »). Lus d'un trait, ROMA puis demi-tour sur le A, AMOR, ils forment le palindrome **ROMAMOR** (7 lettres : R, O, M, A, M, O, R ; FAQ07-275 : ce nombre est « trouvable » ; FAQ05-042 : « à vous d'en déterminer le nombre et le détail »).
-- « Respecte la règle à la lettre » : la **Règle du Temple**, rédigée au concile de Troyes (1129) pour Hugues de Payns (E8 ; FAQ05-078 : un élément trouvé avant met sur la piste de la règle). Dans l'édition Curzon (*La Règle du Temple*, 1886, §6, p. 16-17), la liste s'intitule littéralement « **Les nons des peres qui furent au concile** » (latin : *Nomina patrum residentium in consilio*) : le mot « pères » est dans le texte. Ordre du **texte français** : Mathe d'Albane, Reims, Sens, Soissons, Paris, Troyes, Orléans, Auxerre, Meaux, **10e : l'évêque de Chaalons** → « la Terre du 10e père » = **Châlons** (lieu de son « travail », FAQ05-011), première lettre **C** (FAQ04-080), quelle que soit la langue du nom (Chaalons, Catalaunum, Champagne).
-- « Prononce enfin le nom de Dieu » dans une autre langue (FAQ05-085) : **IEHOVA** (forme latine de l'époque) → **IEH**. (Autres candidats : ELI, DEU.)
-- Les 11 lettres **ROMAMOR + C + IEH**, « pas dans l'ordre mais rien ne manque » (FAQ06-173), forment exactement **MACHRIE MOOR** (A, C, E, H, I, M×2, O×2, R×2), anagramme parfaite avec la graphie officielle. Un solveur passé sur 93 554 toponymes (GeoNames GB/IE/IM et OSM), avec 24 noms de Dieu et les 26 lettres possibles, ne trouve **aucune autre** décomposition de ce type. Biais à signaler : ROMAMOR a été trouvé en partant de la cible ; l'argument reste fort parce que la décomposition est unique et qu'elle redonne C, obtenu indépendamment par la Règle.
-- *Correction* : l'ancienne lecture ROMA + AMOR (8 lettres) + C + IEH = « MACHAIRE MOOR » reposait sur une **graphie inexistante** (aucune occurrence en ligne ; le gaélique est *Sliabh Mhacharaidh*). Avec ROMA + AMOR, aucun toponyme réel ne passe avec C ; les seules sorties (Memorial Road sur Mull, Tom a' Mhoraire dans le Perthshire) sont des faux positifs.
+1. **La nappe donne SCOTLAND.** La nappe bleue copie le vitrail du Zodiaque de Chartres (baie 28a), avec ses colonnes couchées : une rangée de mois, une rangée de signes, des quadrilobes entre elles. Huit médaillons ont été remplacés. Des sabliers prennent la place d'**A**vril, d'**O**ctobre, de **N**ovembre et de **D**écembre ; des étoiles celle du **T**aureau, du **C**ancer, du **L**ion et du **S**agittaire. Les huit initiales forment l'anagramme exacte de **SCOTLAND**, identique en français, en latin et en anglais (FAQ02-282).
 
-## 4. L'île au sud et « celles qui entouraient le roi »
+![La nappe de l'enluminure 5, annotée](images/enluminure_05_nappe_annotee.jpg)
 
-- **Arran** est plein sud d'Eilean Donan (cap 176°, FAQ05-159, 06-144 : direction générale), île encore aujourd'hui, « peu d'îles candidates ».
-- **Machrie Moor** (55.5408 N, -5.3137 E) : six cercles de pierres (numérotés 1 à 5 et **11**), dont *Suidhe Coire Fhionn*, « le siège (chaudron) de **Fingal** », un roi légendaire, entouré de cairns funéraires (« parmi ses fiers aïeux » : on croise ses aïeux une fois mort, FAQ07-076). « Elles » = les pierres dressées (objets non vivants, visibles sur Maps, à proximité immédiate ; FAQ07-053, 05-056, FAQ 8).
-- « Compte-les » : **total des pierres des six cercles, 11 + 8 + 9 + 4 + 23 + 10 = 65**, qui donne l'angle de l'énigme 11 (rapport A65, mise à jour ci-dessous). Lectures envisagées auparavant : 6 cercles, ou les pierres du siège de Fingal (8 + 15 = 23), ou les cercles numérotés 1, 2, 3, 4, 5, 11. La numérotation des cercles de Machrie Moor (1 à 5 et 11) correspond aux chiffres **1, 3, 5 et « ? »** des pierres de l'enluminure 11 (FAQ 8 : « l'endroit sur l'île au sud peut aider à décoder l'enluminure 11 ») : le « ? » vaudrait **11**, et les « troisième et onzième » d'E12 renvoient à cette série (hypothèse, voir E12).
+![Le vitrail du Zodiaque de Chartres, annoté](images/vitrail_chartres_zodiaque_annote.jpg)
 
-## 5. La distance
+*En haut, la nappe : sabliers cerclés de rouge, étoiles cerclées de jaune. En bas, le vitrail couché vers la droite : les mêmes cercles marquent les mois et les signes que les intrus remplacent, lus sur les inscriptions latines. Photo du vitrail : Michelet-密是力, Wikimedia Commons, domaine public.*
 
-Eilean Donan → Machrie Moor (cercles) : **≈ 193,1 à 193,4 km** à vol d'oiseau (selon le cercle retenu). C'est « la même distance » de *Consummatum est* (FAQ03-224).
+2. **La bannière donne le château.** FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan**, sur un îlot du Loch Duich, accessible seulement en bateau jusqu'au pont du XXe siècle : « le château de la gardienne de lumière ».
+3. **Les lettres donnent les cercles.** **ROMAMOR** (« Rome et Amour, nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple en français) + **IEH** (les trois premières lettres d'*Iehova*) : ces onze lettres, « pas dans l'ordre mais rien ne manque » (FAQ06-173), forment l'anagramme exacte de **MACHRIE MOOR**, la seule de ce type parmi 93 554 noms de lieux britanniques et irlandais. Machrie Moor est un ensemble de six cercles de pierres néolithiques sur l'île d'Arran, plein sud d'Eilean Donan (cap 176°).
+4. **La distance.** Les cercles de Machrie Moor « entourent le roi » sur « l'île au sud ». Eilean Donan → Machrie Moor : **193,1 km**, la « même distance » de l'énigme 11 ; multipliée par π, elle tombe sur le château Bayard à 0,02 % près.
+5. **Le compte.** L'auteur annonce deux résultats différents : compter, puis mesurer (FAQ07-147). Le compte est « un résultat intermédiaire » qui « va vous servir plus tard » (FAQ07-064, 07-151), « autrement » que la distance (FAQ 8). Ce sont les pierres des six cercles, données par les notices en ligne (« vous trouverez toutes les informations dans vos recherches en ligne », FAQ05-021) :
 
-## Réserves
+| Cercle | Pierres | Ce que disent les notices | Sur l'enluminure 11 |
+|---|---|---|---|
+| 1 | 11 | six blocs de granite et cinq dalles de grès | pierre « 1 » |
+| 2 | 8 | « sept ou huit » dalles de grès | absent : à compléter |
+| 3 | 9 | neuf pierres à l'origine | pierre « 3 » |
+| 4 | 4 | quatre blocs de granite | absent : à compléter |
+| 5 | 23 | le siège de Fingal, deux anneaux de 8 et 15 pierres | pierre « 5 » |
+| 11 | 10 | dix pierres basses | pierre « ? » |
+| **total** | **65** | | l'angle de l'énigme 11 |
 
-- **Texte français ou latin de la Règle** (risque ≈ 20 %) : le texte latin insère l'évêque de Chartres (*Gaufridus Carnotensis*) en 4e position ; Curzon le signale en note (« le texte français omet ici l'évêque de Chartres, Geoffroi de Lèves »). Le 10e devient alors **Meaux** (*Meldensis*) → **M**, et le solveur ne trouve aucun toponyme avec M : la branche latine ne mène nulle part, ce qui plaide pour le texte français. Clin d'œil gênant : la nappe reproduit justement un vitrail de Chartres. Les autres listes de « pères » sont éliminées par la FAQ : patriarches/Noé (FAQ05-142, FAQ06-008), papes, abbés de Cîteaux, grands maîtres du Temple (FAQ06-050).
-- **IEH** comme Dieu « familier dans la chasse » (FAQ07-237) : aucune occurrence de Iehova trouvée dans les énigmes.
-- **Arran sur la carte du jeu** (FAQ07-054 : l'île y « apparaît bien ») : à vérifier visuellement sur `00_carte_generale_excalibur.jpg`.
-- L'agent indépendant (A6) avait retenu Iona (nécropole royale) et ELI : écarté car Iona n'est pas au sud (207°) et ne donne pas l'anagramme.
+## Solution
 
-## Contre-vérification du 15 octobre 2026 (rapport A15)
+<div class="solution" markdown="1">
 
-- **Château** : Eilean Donan reste le seul château Matheson rattaché au XXe siècle (accessible jadis uniquement par bateau). L'alternative la plus sérieuse est Lews Castle (Matheson aussi), mais il date du XIXe siècle et reste sur une île. Stalker, Kisimul, Tioram, Lochleven et Kilchurn sont écartés par la bannière FAC ET SPERA.
-- **Distance, test de faux positifs** : Eilean Donan → Machrie Moor = 193,38 à 193,49 km (WGS84) ; D × π s'écarte de Saint-Palais → château Bayard de 0,02 à 0,07 % (≈ 0,2 % pour la tour d'Avalon). Mais le test discrimine peu : 20 % des sites archéologiques d'Arran tombent à 0,1 % près ; 8 châteaux insulaires sur 12 ont un site dans la tolérance de 1 % ; Threave → Bryn Celli Ddu (Anglesey) donne 0,02 % ; un tirage au hasard (château, île, site) passe ≈ 10 % du temps à 1 % près et ≈ 1 % du temps à 0,05 % près. **La distance confirme le couple Eilean Donan / centre-ouest d'Arran ; c'est l'anagramme qui désigne Machrie Moor.**
-- **Couverture du solveur** : Overpass a échoué pour Islay, Jura, Iona, Man et Anglesey (couvertes seulement par GeoNames, moins de micro-toponymes) ; à relancer.
+**De l'Écosse à une distance et un nombre.**
 
-## Mise à jour du 20 octobre 2026 (rapport A65) : le « compte-les » donne l'angle de l'énigme 11
+| Élément | Lieu | Coordonnées |
+|---|---|---|
+| le château de la gardienne de lumière | Eilean Donan, Loch Duich | 57.2740 N, 5.5161 O |
+| les pierres qui entourent le roi, sur l'île au sud | cercles de Machrie Moor, île d'Arran | 55.5408 N, 5.3137 O |
 
-- **Deux résultats** : compter, puis mesurer (FAQ07-147). Le compte est « un résultat intermédiaire qui va vous permettre d'avancer » (FAQ07-064), « ça va vous servir plus tard » (FAQ07-151) ; il sert « autrement » que la distance, qui suffit seule à être multipliée par π (FAQ 8, l. 135 et 407). Les informations se trouvent « dans vos recherches en ligne » (FAQ05-021, 06-046).
-- **Le compte** : pierres des six cercles de Machrie Moor d'après les notices Wikipédia, Canmore et HES : cercle 1 = **11** (six blocs de granite, cinq dalles de grès) ; cercle 2 = **8** (« seven or eight » dalles) ; cercle 3 = **9** (neuf pierres à l'origine) ; cercle 4 = **4** ; cercle 5, siège de Fingal = **23** (8 + 15) ; cercle 11 = **10**. Total : **65**.
-- **Usage** : sur l'enluminure 11, carte rudimentaire de Machrie Moor (FAQ 8, l. 561 et 1001), les numéros 1, 3, 5 et « ? » (= 11) sont « à corriger, à compléter, à agréger » (FAQ06-150) : numéros remplacés par les nombres de pierres, cercles centraux 2 et 4 ajoutés, somme = **65°**, l'angle de l'énigme 11 (voir dossier 11).
-- **Limite** : le cercle 2 a « sept ou huit » dalles ; parmi neuf sommes naturelles (20 à 65), une tombe sur 65 par hasard dans 13 à 15 % des cas.
-- **Confiance** : usage du « compte-les » **60 %**.
+- **Mesure-les** : Eilean Donan → Machrie Moor = **193,1 km**, au cap 176,2°.
+- **Compte-les** : 11 + 8 + 9 + 4 + 23 + 10 = **65** pierres.
+
+**Ce que l'énigme transmet.** La **distance** de 193,1 km, que l'énigme 11 multiplie par π (606,7 km). Le **compte de 65**, qui donne l'angle de l'ultime traversée à travers la carte de Machrie Moor peinte sur l'enluminure 11.
+
+</div>
+
+![Carte sommaire de l'énigme 10](images/carte_sommaire_10.jpg)
+
+*Carte sommaire. D'Eilean Donan, le château de la gardienne, à l'île au sud : Machrie Moor, à 193,1 km ; en encart, les six cercles et leurs pierres, 65 au total. En gris, ce que l'énigme transmet à l'énigme 11.*
+
+**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse ; mais la décomposition est unique et redonne le C, obtenu indépendamment par la Règle. Le texte latin de la Règle insère l'évêque de Chartres en quatrième position, ce qui fait de Meaux le dixième père : avec M, rien ne fonctionne (environ 20 %). Aucune occurrence d'*Iehova* n'a été trouvée dans les énigmes. La distance discrimine peu : elle confirme le couple Eilean Donan / centre-ouest d'Arran, c'est l'anagramme qui désigne Machrie Moor. Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65. La gardienne elle-même n'est pas identifiée.
+
+**Confiance : 80 % ; usage du « compte-les » 60 %.**
+
+<div class="pb"></div>
+
+## Annexe — mesures et contrôles
+
+**L'anagramme.** ROMAMOR + C + IEH = A, C, E, H, I, M × 2, O × 2, R × 2 : MACHRIE MOOR, dans sa graphie officielle. Un solveur passé sur 93 554 toponymes (GeoNames pour la Grande-Bretagne, l'Irlande et l'île de Man, et OpenStreetMap), avec 24 noms de Dieu et les 26 lettres possibles à la place du C, ne trouve aucune autre décomposition de ce type. ROMA + AMOR (huit lettres) + C + IEH ne donne aucun toponyme réel. Avec le M de Meaux (texte latin), aucun toponyme ne passe. La couverture est moindre pour Islay, Jura, Iona, Man et Anglesey (GeoNames seul).
+
+**Les autres « pères ».** Les patriarches et Noé (FAQ05-142, 06-008), les papes, les abbés de Cîteaux et les grands maîtres du Temple (FAQ06-050) sont exclus par l'auteur. La liste française de Curzon (*La Règle du Temple*, 1886, § 6) porte le mot « peres » en titre : Mathieu d'Albano, puis les évêques de Reims, Sens, Soissons, Paris, Troyes, Orléans, Auxerre, Meaux et, dixième, Chaalons.
+
+**Le château.** Eilean Donan est le seul château Matheson rattaché à un îlot, jadis accessible seulement en bateau. Lews Castle, Matheson aussi, date du XIXe siècle ; Kisimul, Tioram, Lochleven et Kilchurn n'ont pas la bannière. *Eilean* est l'anagramme d'*Elaine* (« torche, lumière »), la porteuse du Graal à Corbenic : une gardienne « faite de lumière » (FAQ06-228) et un lien avec le Graal (FAQ07-112). Iona, nécropole royale, n'est pas au sud (cap 207°) et ne donne pas l'anagramme.
+
+**La distance.** Sur la sphère : 193,1 km ; sur l'ellipsoïde WGS84 : 193,4 à 193,5 km selon le cercle retenu. Multipliée par π, elle s'écarte de Saint-Palais → château Bayard de 0,02 à 0,07 %. Le test est peu discriminant : 20 % des sites archéologiques d'Arran tombent à 0,1 % près ; un triplet tiré au hasard (château, île, site) passe à 1 % près une fois sur dix, à 0,05 % près une fois sur cent.
+
+**Les sommes naturelles.** Selon qu'on compte les pierres d'origine, debout ou visibles, sur les quatre cercles peints ou sur les six, on obtient neuf sommes naturelles, de 20 à 65. Le cercle 2 donne 7 ou 8 pierres d'origine : 64 ou 65. L'île d'Arran apparaît sur la carte du jeu (FAQ07-054).

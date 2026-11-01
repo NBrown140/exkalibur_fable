@@ -1,112 +1,135 @@
-# Énigme 04 — Rex dei gratia
+# Énigme 4 — *Rex Dei gratia* : le chemin royal
 
-Confiance globale : **90 %** (lieux Tintagel → Silchester → Westminster : **90 %** ; réutilisation géométrique et structurelle dans les énigmes 6, 7, 8, 9 et 12 : **80 %**).
+<p class="sous-titre">Signe ♋ Cancer · enluminure 4 · résultat : Tintagel → Silchester → Westminster, la garde redéployée · confiance 90 % (lieux), 80 % (rôle dans la suite)</p>
 
-## Texte (rappel)
+<div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
+<img src="images/textes/indice_04_texte_rex_dei_gratia.jpg" alt="Texte 4" style="width:46%; height:auto; margin:0;">
+<blockquote style="flex:1; margin:0; font-size:9.5pt;">
+<p style="margin:0;">L'aurore, pleine de promesses, embrassait le royaume, et dans l'élan d'un seul cœur le peuple celte, dans sa grande humilité qui confinait à l'innocence, acclamait en ce jour béni le roi que Dieu leur avait donné. Le garçon, descendant de Rome, fit halte par deux fois. Il s'en alla d'abord quérir l'anneau du sacre, à 181 milia vers l'orient, puis fit bénir son règne à Thorn Ey. La Dame du Lac déploya les quillons sur ce chemin royal.</p>
+</blockquote>
+</div>
 
-> L'aurore, pleine de promesses, embrassait le royaume, et dans l'élan d'un seul cœur le peuple celte, dans sa grande humilité qui confinait à l'innocence, acclamait en ce jour béni le roi que Dieu leur avait donné. Le garçon, descendant de Rome, fit halte par deux fois. Il s'en alla d'abord quérir l'anneau du sacre, à 181 milia vers l'orient, puis fit bénir son règne à Thorn Ey. La Dame du Lac déploya les quillons sur ce chemin royal.
+![Enluminure 4](images/enluminures/enluminure_04_r2_droite_serpent_couronne_saint.jpg)
 
-## Résolution
+*Enluminure 4. L'abbaye de Westminster sous la neige ; à gauche, la poignée de l'épée peinte et une bague pendue à son quillon ; au centre, un serpent vert couronné enroulé sur une souche à figure de bête, un crabe à ses pieds ; à droite, un cheval blanc qui sort d'une porte verte, un bâtiment de brique à pignons, et saint Pierre à la croix renversée, au livre rouge.*
 
-1. **Point de départ** : le garçon conçu à **Tintagel** (`50.6682 N, -4.7585 E`, résultat d'E3, nécessaire : `FAQ03-219`). « Descendant de Rome » : Arthur descend de Brutus/Énée et de Constantin (`FAQ04-038` : filiation historique et légendaire avec Rome, pas un trajet partant de Rome).
-2. **Première halte — « quérir l'anneau du sacre, à 181 milia vers l'orient »** : 181 milles romains ($181 \times 1\,481{,}5\text{ m}$) = **`268,2 km`**. À l'est de Tintagel, à **`268,2 km` sur la sphère (`269,0 km` WGS84, écart `0,0 à 0,3 %`, azimut `72,0°`)**, se trouve **Silchester** (*Calleva Atrebatum*, `51.3585 N, -1.0845 E`), où Geoffroy de Monmouth fait couronner Arthur par l'archevêque Dubricius (*Historia regum Britanniae* IX, 1). L'« anneau du sacre » est l'**anneau de Silvianus** (ou de Senicianus), bague romaine en or du IVe siècle découverte à Silchester en 1785 et conservée au manoir Tudor de **The Vyne** (`51.3183 N, -1.0847 E`, à 4,5 km au sud), qui inspira l'Anneau unique de Tolkien (référence « geek », `FAQ01-150`). L'enluminure 4 montre cette bague gravée suspendue au quillon droit de l'épée par deux maillons d'or (`FAQ02-243` : motif à identifier, confirmation très importante ; `FAQ03-220/375` : appartient à l'enluminure 4).
-3. **Seconde halte et lieu final — « fit bénir son règne à Thorn Ey »** : *Thorney Island* (« l'île aux ronces » sur la Tamise), site de l'**abbaye de Westminster** (`51.4994 N, -0.1273 E`, église collégiale Saint-Pierre), lieu du sacre des rois d'Angleterre (`FAQ02-314` : un seul lieu final à trouver dans l'énigme ; `FAQ02-340` : des étapes avant d'y arriver). L'enluminure 4 montre l'abbaye sous la neige (`FAQ02-330`), saint Pierre à la croix inversée dans la marge droite, et un cheval blanc sortant d'une porte verte ouverte munie de deux chaînons dorés (`FAQ02-306`, `FAQ07-139`).
-4. **Chemin royal et déploiement des quillons** : `Tintagel → Silchester → Westminster`. Les trois points sont alignés (azimut géodésique `72,0°` puis `72,3°` au départ, `75,87°` à l'arrivée à Westminster ; cap sur la carte Mercator **`74,05°`**). La Dame du Lac déploie les quillons sur ce chemin royal (`FAQ02-220`, `FAQ04-063` : seule la garde est déplacée, sans déplacer la lame ni le pommeau d'E1). Sur le chemin, la droite passe à `4,3 km` au nord de Stonehenge et croise la lame d'E1 (`Valence → Urquhart`) au point **`X4` (`51.071 N, -2.663 E`)**, à `8,5 km` de Glastonbury Tor (`153,7 km` à l'est de Tintagel et `182,6 km` à l'ouest de Westminster).
+## Éléments utilisables
 
----
+| Élément | Source | Ce qu'il donne |
+|---|---|---|
+| « acclamait en ce jour béni le roi que Dieu leur avait donné » | texte | un sacre ; le titre le dit : *Rex Dei gratia*, « roi par la grâce de Dieu » |
+| « Le garçon, descendant de Rome » | texte | Arthur, conçu à **Tintagel** (énigme 3), point de départ nécessaire (FAQ03-219). « Descendant de Rome » est une filiation, par Brutus et Constantin, pas un trajet partant de Rome (FAQ04-038) |
+| « fit halte par deux fois » | texte | deux étapes ; la seconde est le seul lieu final de l'énigme (FAQ02-314, 02-340) |
+| « quérir l'anneau du sacre, à 181 milia vers l'orient » | texte | 181 milles romains (*milia passuum*, 1 481,5 m) font **268,2 km** vers l'est : **Silchester**, ville romaine où Geoffroy de Monmouth fait couronner Arthur (*Historia regum Britanniae*, IX, 1). On y a trouvé en 1785 l'**anneau de Silvianus**, bague romaine maudite qui aurait inspiré l'Anneau unique de Tolkien, gardée au manoir de The Vyne, 4,5 km au sud |
+| « puis fit bénir son règne à Thorn Ey » | texte | *Thorney Island*, « l'île aux ronces » sur la Tamise : l'abbaye de **Westminster**, lieu des sacres anglais |
+| « La Dame du Lac déploya les quillons sur ce chemin royal » | texte | la garde de l'épée (énigme 1) se pose sur Tintagel → Silchester → Westminster ; seule la garde se déplace, jamais la lame ni le pommeau (FAQ02-220, 04-063) |
+| la bague gravée pendue au quillon de l'épée peinte | enluminure | l'anneau du sacre, accroché à la garde : une confirmation « très importante » (FAQ02-243, 03-220, 03-375) |
+| l'abbaye sous la neige | enluminure | Westminster. La neige place l'aube en hiver (FAQ02-330) et rappelle le sacre de Guillaume le Conquérant à Westminster, à Noël 1066 |
+| saint Pierre à la croix renversée, au livre rouge | enluminure | le patron de l'abbaye Saint-Pierre de Westminster |
+| le cheval blanc, la porte verte aux deux chaînons d'or, le bâtiment de brique à pignons | enluminure | un bâtiment à identifier, « utile » (FAQ07-139, 02-306) : l'écurie royale, ou le manoir Tudor de The Vyne où est gardé l'anneau. L'auteur l'apparie à la ruine de l'enluminure 12, le palais épiscopal de saint Hugues à Lincoln (énigme 8) |
+| le serpent couronné enroulé sur « un mix entre un animal et une souche » (FAQ03-358) | enluminure | la **« souche-majesté »** de l'énigme 12, peinte d'avance : une souche, en majesté (FAQ05-008) |
+| le crabe au pied du serpent | transversal : zodiaque | ♋ Cancer, quatrième signe : le numéro de l'énigme (lien fort) ; il se lit à part du serpent |
+| la lettrine **R** blanche, au jeune roi couronné | transversal : lettrines | le blanc de la Lune, planète maîtresse du Cancer |
+| le titre *Rex Dei gratia* | transversal : titres | une formule de chancellerie : « ça ne pouvait pas être autre chose » (FAQ02-018) |
+| les *milia* | transversal : unités romaines | la première des trois unités romaines de la chasse : le pied (énigme 8), puis le stade (énigme 12) |
+| deux maillons d'or à l'anneau du quillon, deux à la poignée de la porte | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
+| la garde redéployée | transversal : l'épée | la deuxième des trois poses de la garde (énigmes 1, 4, 7), avant son retour sur la lame pour l'ultime traversée (énigme 11) : « Tombée par trois fois » (énigme 12) |
+| Westminster, sacre de saint Hugues en 1186 | transversal : saint Hugues à rebours | Hugues d'Avalon y est sacré évêque de Lincoln le 21 septembre 1186 : la deuxième étape de sa vie parcourue à rebours, après sa mort à Londres (énigme 2) |
+| le sacre d'Arthur | transversal : chronologie d'Arthur | le deuxième épisode de la vie du roi, après sa conception à Tintagel (énigme 3) |
 
-## Pourquoi l'énigme 4 n'est pas un cul-de-sac : les quatre liens avec la suite de la chasse
+## Interprétation
 
-À première vue, l'énigme 4 pouvait sembler isolée : si l'énigme 7 (*Sub rosa*) se traçait uniquement grâce à la Sainte-Chapelle (E6) et à Rennes (E7), toute la branche `E3 (Tintagel) → E4 (Silchester/Westminster)` — soit deux énigmes sur douze — ne produirait aucun résultat indispensable à la suite, en contradiction avec **`FAQ03-115`** (*« Il est très rare que des solutions finales ne soient pas réutilisées »*) et **`FAQ07-102`** (*« Il y a des résultats un peu en latence qui attendent d'être exploités »*).
+1. **Le départ.** Le « garçon » est Arthur, conçu à Tintagel : l'énigme part du résultat de l'énigme 3.
+2. **La première halte.** 181 milles romains font 268,2 km ; Silchester est exactement à 268,2 km à l'est de Tintagel, au cap 72,0°. C'est la ville du couronnement d'Arthur chez Geoffroy de Monmouth et celle de l'anneau de Silvianus, que l'enluminure pend à la garde.
+3. **Le lieu final.** Thorn Ey est Thorney Island, l'île de l'abbaye de Westminster, à 68,2 km de Silchester.
+4. **Le chemin royal.** Les trois points sont alignés : cap géodésique 72,0° au départ de Tintagel, 72,3° de Tintagel à Westminster, 75,9° à l'arrivée ; sur l'écran (projection de Mercator), une seule droite au cap 74,05°. La Dame du Lac y « déploie les quillons » : la garde de l'énigme 1 pivote et se pose sur ce chemin. Elle passe à 4,3 km au nord de Stonehenge et croise la lame de l'énigme 1 au point **X4** (51.071 N, 2.662 O), à 8,5 km de Glastonbury Tor.
+5. **Ce que la garde y gagne.** Une orientation, 74,05° sur l'écran (75,87° à Londres), et une longueur : Tintagel → Tour de Londres fait **340,1 km**, la **distance des 4 C** de l'énigme 6 (341,1 km), que l'auteur dit utile « à plusieurs reprises » hors des énigmes 6 et 9 (FAQ07-160). Deux questions sur la taille et l'écart des quillons ont reçu « beaucoup trop tôt pour vous répondre » et « trop précis » (FAQ02-200, 03-026).
 
-L'examen conjoint des calculs géodésiques et des refus de l'auteur dans les FAQ met en évidence **quatre liens complémentaires** qui intègrent pleinement l'énigme 4 dans la mécanique générale.
+Quatre liens intègrent cette énigme à la suite ; le détail des mesures est en annexe.
 
-### 1. Le parallélogramme de `341 km` (`E4 → E6 → E7 → E9`) et le déjouement du piège de Dol en E7
+- **La nouvelle garde de l'énigme 7 et le piège de Dol.** Translatée de 341 km vers le sud (Tour de Londres → Sainte-Chapelle, 341,6 km), la garde de l'énigme 4 devient la « nouvelle garde » de l'énigme 7 : depuis la Sainte-Chapelle, à la même orientation, elle passe à moins de 2 km de Rennes, de Brocéliande et de Lorient. Sans l'énigme 4, on chercherait une parallèle à la première garde (84,6°) et l'on viserait **Dol**, nommé dans la tapisserie de Bayeux (85,1°) : c'est le piège principal de l'énigme 7, celle qui égare le plus (FAQ 8).
+- **Le pont vers saint Hugues d'Avalon (énigme 8).** Westminster est l'abbaye où Hugues d'Avalon fut sacré évêque de Lincoln. Les deux seules marges d'enluminures dotées d'un bâtiment derrière l'apôtre au livre, l'écurie au cheval blanc ici et la ruine de l'enluminure 12, sont appariées par l'auteur (FAQ07-139) : la ruine est le palais épiscopal d'Hugues à Lincoln.
+- **Trois alignements à moins de 0,2 %.** La droite Eilean Donan → Machrie Moor (énigme 10) vise Tintagel ; la droite Tintagel → Carnac (énigme 5) vise Saint-Palais (énigme 11) ; Westminster est à 80 m de la droite Urquhart → Clermont (énigmes 1 et 6) et à 70 m de la droite Battle → Cluny.
+- **L'annonce de l'énigme 12.** Les unités romaines (milles, puis pieds, puis stades), la deuxième pose de la garde (« Tombée par trois fois »), l'aube d'hiver, et la souche-majesté sous le serpent couronné.
 
-Dans la **`FAQ 8`**, l'auteur indique que **l'énigme qui envoie le plus souvent les joueurs sur une fausse piste est l'énigme 7 (*Sub rosa*)**. La géométrie d'E4 explique à la fois pourquoi ce piège existe et comment on l'évite :
+## Solution
 
-1. **Pourquoi *Sub rosa* (E7) est un piège redoutable sans l'énigme 4 :**
-   - Dans E7, le décryptage de `Bayeux Evad.Ecfv` (*Et venerunt ad **Dol**, et Conan fuga vertit*) donne explicitement le nom de **Dol** dans la phrase latine (tandis que **Rennes / `REDNES`** est le mot suivant sur la tapisserie).
-   - Un joueur qui laisse E4 de côté et cherche à tracer depuis la Sainte-Chapelle une « nouvelle garde » parallèle à la **première garde d'E1 (`León → Montségur`, azimut géodésique `84,58°` au départ)** constate que la droite **`Sainte-Chapelle → Dol`** a un azimut géodésique inverse de **`85,10°`**, soit **à `0,52°` près la même direction que la garde d'E1** (et passe à `1,7 km` de Huelgoat et du Yeun Elez, « porte de l'Enfer »). C'est une fausse piste construite à dessein (`FAQ05-044`).
-2. **Comment le pivotement des quillons en E4 impose Rennes et Lorient :**
-   - En **E4**, la Dame du Lac fait pivoter la garde en déployant les quillons sur `Tintagel → Silchester → Westminster` : à Londres, la garde a désormais l'azimut géodésique **`75,87°`** (**`74,05°`** sur la carte Mercator).
-   - Lorsqu'on transporte cette garde de Londres à Paris (le long du trajet d'E6), la droite tracée depuis la Sainte-Chapelle avec cette même orientation (**`75,95°` en géodésique à Paris / `74,43°` vers Rennes et `73,80°` vers Lorient sur Mercator**) passe à moins de 2 km de **Rennes (`REDNES`)**, de **Brocéliande (Paimpont)** et de **Lorient**, tout en laissant **Dol à `50 km` au nord (`9,5°` d'écart)** (rapports A54 et A59).
-3. **La clé de la taille et de l'espacement des quillons (`FAQ02-200`, `FAQ03-026`, `FAQ07-160`) :**
-   - En FAQ 2 et 3, l'auteur a refusé de répondre à deux questions précises : *« Est-ce que les quillons doivent garder la même taille ou peuvent-ils être redimensionnés ? — **C'est une très bonne question et c'est beaucoup trop tôt pour vous répondre** »* (`FAQ02-200`), et *« Quand on déplace les quillons, doivent-ils avoir la même distance qu'avant entre eux ou bien cela peut-il changer ? — **Je ne peux pas répondre à cette question. Elle est trop précise** »* (`FAQ03-026`).
-   - Par ailleurs, en **`FAQ07-160`**, à la question *« Ai-je raison de m'intéresser à **la distance des 4 C [341,1 km] en dehors de Libera nos a malo [E6] et de Noli me tangere [E9]** ? »*, l'auteur répond : ***« Oui, vous avez raison de vous intéresser à cette distance, elle vous sera utile à plusieurs reprises. »***
-   - Or le calcul montre que la garde d'E4 et la nouvelle garde d'E7 forment sur la carte un **parallélogramme régulier dont tous les côtés et vecteurs de déplacement valent `~340–341 km` (la distance des 4 C)** :
+<div class="solution" markdown="1">
 
-| Segment reliant ou mesurant les gardes d'E4 et d'E7 | Sphère (`6 371 km`) | Ellipsoïde (`WGS84`) | Écart à la distance des 4 C (`341,1 / 341,4 km`) |
+**Le chemin royal Tintagel → Silchester → Westminster, sur lequel la garde est redéployée.**
+
+| Étape | Lieu | Coordonnées | Mesure |
+|---|---|---|---|
+| départ | château de Tintagel (énigme 3) | 50.6682 N, 4.7585 O | — |
+| 1re halte, l'anneau du sacre | Silchester (*Calleva Atrebatum*) | 51.3585 N, 1.0845 O | 268,2 km = 181 milia, cap 72,0° |
+| 2e halte, lieu final | abbaye de Westminster (*Thorn Ey*) | 51.4994 N, 0.1273 O | 68,2 km de Silchester ; 336,4 km de Tintagel |
+| croisement avec la lame | X4 | 51.071 N, 2.662 O | à 8,5 km de Glastonbury Tor |
+
+- **La garde redéployée** : cap 74,05° sur l'écran (75,87° à Londres), longueur 340,1 km (Tintagel → Tour de Londres), la distance des 4 C.
+
+**Ce que l'énigme transmet.** L'orientation et la longueur de la garde, que l'énigme 7 translate de 341 km vers la Sainte-Chapelle ; Westminster, lieu du sacre de saint Hugues, qui prépare « Hugues + Lincoln » (énigme 8) ; les unités romaines ; et la souche-majesté de l'énigme 12.
+
+</div>
+
+![Carte sommaire de l'énigme 4](images/carte_sommaire_04.jpg)
+
+*Carte sommaire. Le chemin royal et ses deux haltes ; en gris, la lame de l'énigme 1, et ce qui sort de la garde : sa translation de 341 km vers la nouvelle garde de l'énigme 7 (Sainte-Chapelle → Rennes → Lorient), et le piège de Dol.*
+
+**Limites.** Les lieux sont solides. Le rôle de la garde dans la suite l'est moins : le parallélisme avec la nouvelle garde de l'énigme 7 est celui de l'écran, et les nombreuses longueurs voisines de 341 km ont été relevées après coup. Le bâtiment au cheval blanc n'est pas identifié avec certitude.
+
+**Confiance : 90 % pour les lieux ; 80 % pour l'intégration géométrique et structurelle.**
+
+<div class="pb"></div>
+
+## Annexe — mesures et contrôles
+
+### Le parallélogramme de 341 km
+
+La garde de l'énigme 4 et la nouvelle garde de l'énigme 7 forment sur la carte un parallélogramme dont les côtés et les vecteurs de translation valent tous 340 à 341 km, la distance des 4 C.
+
+| Segment | Sphère | Ellipsoïde (WGS84) | Écart à la distance des 4 C (341,1 km) |
 |---|---:|---:|---:|
-| **Longueur de la garde britannique (E4)** : `Tintagel → Tour de Londres` *(Westminster à 3,7 km : `336,4 / 337,4 km`)* | `340,06 km` | **`341,06 km`** | **$-0,10\,\%$** |
-| **Translation Est (E6)** : `Tour de Londres → Battle → Sainte-Chapelle` *(depuis Westminster : `342,6 km`)* | **`341,60 km`** | `341,95 km` | **$+0,15\,\%$** |
-| **Glissement le long de la lame d'E1** : `X4 (Lame × Garde E4) → X7 (Lame × Garde E7)` | **`339,31 km`** | `339,40 km` | **$-0,53\,\%$** |
-| **Diagonale lame $\rightarrow$ bois** : `X4 (Lame × Garde E4) → Paimpont (Brocéliande)` | **`340,96 km`** | **`341,05 km`** | **$-0,04\,\%$** |
-| **Translation du Royaume (E5 $\rightarrow$ E7)** : `Stonehenge → Rennes` | **`341,22 km`** | **`341,31 km`** | **$-0,03\,\%$** |
-| **Translation Ouest (E4 $\rightarrow$ E9)** : `Tintagel → Camors (la croisée des chemins)` | **`340,11 km`** | `340,30 km` | **$-0,29\,\%$** |
-| **Translation Ouest (E4 $\rightarrow$ E7)** : `Tintagel → Lorient (extrémité de la nouvelle garde)` | **`339,68 km`** | `339,83 km` | **$-0,41\,\%$** |
-| **Report de la longueur d'E4 sur E7** : `Sainte-Chapelle → Tombeau de Merlin (Brocéliande)` | **`340,07 km`** | **`341,02 km`** | **$-0,11\,\%$** |
-| **Rappel E9** : `Camors (croisée) → Chartres (5e C)` | `340,35 km` | **`341,32 km`** | **$-0,02\,\%$** |
+| longueur de la garde (E4) : Tintagel → Tour de Londres | 340,1 km | 341,1 km | −0,31 % |
+| translation est (E6) : Tour de Londres → Battle → Sainte-Chapelle | 341,6 km | 342,0 km | +0,14 % |
+| glissement le long de la lame (E1) : X4 → X7 | 339,3 km | 339,4 km | −0,53 % |
+| diagonale : X4 → Paimpont (Brocéliande) | 341,0 km | 341,1 km | −0,05 % |
+| translation du royaume (E5 → E7) : Stonehenge → Rennes | 341,2 km | 341,3 km | +0,03 % |
+| translation ouest (E4 → E9) : Tintagel → Camors, la croisée des chemins | 340,1 km | 340,3 km | −0,30 % |
+| translation ouest (E4 → E7) : Tintagel → Lorient | 339,7 km | 339,8 km | −0,42 % |
+| report de la longueur sur E7 : Sainte-Chapelle → tombeau de Merlin | 340,1 km | 341,0 km | −0,31 % |
+| rappel (E9) : Camors → Chartres | 340,3 km | 341,3 km | −0,23 % |
 
-Ainsi :
-- En **E4**, les quillons prennent une longueur de **`340–341 km` (`Tintagel → Londres`)**, qui anticipe la distance des **4 C (`341,1 km`)** d'E6 (d'où le *« beaucoup trop tôt pour vous répondre »* de `FAQ02-200`) ;
-- En **E7**, la nouvelle garde est séparée des quillons d'E4 par cette même distance de **`340–341 km`** à l'est (`Londres → Sainte-Chapelle`), sur la lame (`X4 → X7`), au centre (`Stonehenge → Rennes`) et à l'ouest (`Tintagel → Camors / Lorient`) (d'où le refus *« trop précis »* de `FAQ03-026`) ;
-- Reportée depuis la Sainte-Chapelle sur la nouvelle garde, cette longueur de `340,1 km` mène en pleine forêt de **Brocéliande** (`Tombeau de Merlin = 340,1 km` ; et par décalque Mercator de `[Tintagel – Westminster]`, `355,4 km` = **Val sans Retour / Miroir aux fées** à `0,7 km` et **château de Trécesson** à `0,95 km`, rapport A59), avant que la droite prolongée (`FAQ04-026`) ne coupe le Royaume à **Camors** et ne s'achève à **Lorient**.
+X7 est le croisement de la nouvelle garde et de la lame (48.053 N, 1.969 O). Reportée depuis la Sainte-Chapelle sur la nouvelle garde, la longueur de 340,1 km mène en forêt de Brocéliande (tombeau de Merlin) ; la droite prolongée (FAQ04-026) coupe le royaume à Camors et finit à Lorient.
 
----
+### Le piège de Dol
 
-### 2. Le lien historique et visuel `Enluminure 4 ↔ Enluminure 12 (E8)` vers Saint Hugues d'Avalon (`FAQ07-139` et `FAQ07-019`)
+| Droite depuis la Sainte-Chapelle | Orientation | Ce qu'elle touche |
+|---|---|---|
+| parallèle à la première garde (E1, cap 84,6°) | vers Dol, 85,1° | Dol, nommé dans *Et venerunt ad Dol* ; Huelgoat et le Yeun Elez, « porte de l'Enfer », à 1,7 km |
+| parallèle à la garde de l'énigme 4 | 75,95° à Paris ; 74,4° vers Rennes et 73,8° vers Lorient sur l'écran | Rennes (REDNES), Brocéliande, Lorient, à moins de 2 km ; Dol à 50 km au nord |
 
-Dans **`FAQ07-139`**, l'auteur valide un rapprochement direct entre l'enluminure 4 et l'enluminure 12 (associée à l'énigme 8, *Ultima cena*) :
-> **Q :** *« Est-il utile d'identifier **le bâtiment dont sort le cheval blanc dans l'enluminure 4** ainsi que **la ruine du personnage debout qui tient un livre** ? »*
-> **R :** ***« Oui, vous pouvez identifier le bâtiment dont sort le cheval blanc. Et oui, vous pouvez identifier la ruine de l'enluminure douze et ces deux éléments vous seront utiles. »***
+### Trois alignements
 
-1. **Pourquoi ces deux bâtiments forment une paire unique sur la planche :**
-   Sur les dix personnages à livre peints dans les marges latérales des enluminures, **seuls deux** ont un édifice spécifique représenté juste derrière eux dans la marge :
-   - Dans la marge droite de l'**enluminure 4** (derrière saint Pierre à la croix renversée, patron de l'abbaye de Westminster) : le bâtiment de brique Tudor à pignons et haute cheminée (les **Royal Mews / écuries royales** de Windsor/Westminster, ou le manoir Tudor de **The Vyne** où est gardé l'anneau de Silchester, avec modernisme architectural assumé selon `FAQ03-181`), dont la porte verte ouverte aux **2 chaînons dorés** laisse sortir le cheval blanc (`FAQ02-306`) ;
-   - Dans la marge droite de l'**enluminure 12** (derrière saint Simon au livre `I` et à la scie) : une **tour carrée en ruine coiffée d'un buisson**, flanquée d'un corps de bâtiment à toit incliné devant des montagnes bleues.
-2. **La convergence sur Saint Hugues d'Avalon :**
-   - À **Lincoln** (dont la cathédrale aux deux yeux occupe la gauche de l'enluminure 12), juste au sud de la cathédrale, se dresse le **Lincoln Medieval Bishops' Palace**, le palais épiscopal en ruine bâti par **saint Hugues d'Avalon (Hugues de Lincoln)**, reconnaissable à sa tour carrée et à ses murs couronnés de végétation (*turf-capped ruins*) — tandis que le profil de la tour avec sa chapelle accolée devant des montagnes bleues évoque en miroir le **donjon d'Avalon (Saint-Maximin, Isère)** où naquit Hugues d'Avalon !
-   - Or, dans la biographie de **saint Hugues d'Avalon**, après avoir été prieur de la chartreuse de **Witham** (`51.168 N, -2.373 E`, située à quelques kilomètres du chemin royal d'E4), où fut-il **sacré évêque de Lincoln** le 21 septembre 1186 et où mourut-il le 16 novembre 1200 ? **À l'abbaye de Westminster (`Thorn Ey`), lieu final de l'énigme 4 !**
-   - Ainsi, le lieu final d'E4 (Westminster) et la ruine de la marge d'Enluminure 12 (le palais épiscopal d'Hugues d'Avalon à Lincoln / donjon d'Avalon) préparent et confirment la concaténation **`Hugues + Lincoln = Hugues d'Avalon`** (`FAQ07-019`). Quant aux **2 chaînons dorés** sur la poignée de la porte verte (`FAQ02-306`), ils s'intègrent au crypto transversal des 39 maillons d'or des armes de Navarre menant à **Saint-Palais** en E11 (rapport A27).
+| Droite | Point visé | Écart |
+|---|---|---|
+| Eilean Donan → Tintagel (736,9 km, cap 176,4°) | Machrie Moor (énigme 10), à 193,4 km | 1,3 km (0,18 %) |
+| Tintagel → Saint-Palais (863,4 km, cap 159,5°) | Carnac (énigme 5), à 363,2 km | 1,5 km (0,17 %) |
+| Urquhart → Clermont (1 384,6 km) | Westminster, à 705,9 km d'Urquhart | 80 m |
+| Westminster → Battle (78,0 km), prolongée | Cluny (2e C), à 663,1 km | 70 m |
 
----
+### Les quatre poses de la garde sur la lame
 
-### 3. Trois alignements géodésiques directs entre `E3/E4` et les énigmes `5, 6, 10 et 11`
+La lame Valence → Urquhart reste fixe ; la garde coulisse le long d'elle. Ses trois premières poses tombent aux énigmes 1, 4 et 7, de trois en trois, sur les trois signes cardinaux qui scandent la course du Soleil.
 
-Les deux extrémités du chemin royal (**Tintagel** et **Westminster**) s'alignent en outre avec une précision remarquable ($< 0{,}2\,\%$) sur les grands axes de la suite de la chasse :
-
-1. **`Eilean Donan (E10) → Machrie Moor (E10) → Tintagel (E3/E4)` à `0,18 %` près :**
-   La géodésique qui relie le château d'**Eilean Donan** (`57.2740 N, -5.5161 E`) à **Tintagel** (`50.6682 N, -4.7585 E`, `736,9 km`, cap `176,44°`) passe à **`1,31 km` (`0,18 %`)** des cercles de **Machrie Moor** (`55.5408 N, -5.3137 E`, à `193,4 km`, cap `176,30°`). En E10, chercher « sur l'île au sud » depuis Eilean Donan revient à viser **Tintagel**, lieu de naissance du roi Arthur.
-2. **`Tintagel (E3/E4) → Carnac (E5) → Saint-Palais (Montsalvage, E11)` à `0,17 %` près :**
-   La géodésique reliant **Tintagel** à **Saint-Palais** (`43.3292 N, -1.0325 E`, `863,4 km`, cap `159,46°`) passe à **`1,51 km` (`0,17 %`)** des alignements de **Carnac** (`47.5930 N, -3.0840 E`, à `363,2 km`, cap `159,70°`) et se poursuit jusqu'à la naissance de la lame `X1` dans les Pyrénées (`cap 160,10°`).
-3. **`Urquhart (E1) → Westminster (E4) → Clermont (1er C, E6)` à `80 m` près (`0,006 %`) et `Westminster (E4) → Battle (E6) → Cluny (2e C, E6)` à `70 m` près (`0,01 %`) :**
-   **Westminster** se trouve à **`80 mètres`** de la géodésique joignant la pointe de l'épée (**Urquhart**, E1) au premier C (**Clermont**, E6, `1 384,6 km`), presque en son milieu (`705,9 km` / `678,6 km`) ; et la droite **Westminster $\rightarrow$ Battle** (`78,0 km`, E6) prolongée atteint directement le deuxième C (**Cluny**, `663,1 km`) avec un écart latéral de seulement **`70 mètres` (`0,01 %`)**.
-
----
-
-### 4. L'anticipation de l'énigme 12 et la logique d'ensemble du mouvement de la garde (« aller-retour » sur la lame et signes cardinaux)
-
-Enfin, l'énigme 4 et l'enluminure 4 éclairent la mécanique globale de l'épée et préparent quatre éléments de la fin de chasse :
-
-1. **Pourquoi la garde se déplace ainsi — un aller-retour le long de la lame fixe d'E1, rythmé par les signes cardinaux (`E1 → E4 → E7 → E11`) :**
-   La lame de l'énigme 1 (`Valence → Urquhart`, `2 006,5 km`) reste immobile pendant toute la chasse (`FAQ04-063`), comme un rail méridien sur lequel coulisse la garde. Or les trois énigmes où l'on place la garde — **Énigme 1, Énigme 4, Énigme 7** (de 3 en 3) — correspondent exactement aux **trois signes cardinaux du zodiaque** qui scandent la montée puis la redescente du Soleil en latitude au cours de l'année :
-
-| Étape | Énigme et signe cardinal | Abscisse du croisement sur la lame (depuis Valence) | Latitude | Mouvement et sens dans le récit |
+| Pose | Énigme et signe | Croisement sur la lame (depuis Valence) | Latitude | Mouvement |
 |---|---|---:|---:|---|
-| **1. Départ** | **E1 (*In principio*)** — **♈ Bélier** (équinoxe de printemps) : `León → Montségur` (`606,5 km`) | **`375,8 km`** (`X1`, Pyrénées) | `42,83° N` | L'épée est forgée au Sud et plantée « dans son rocher » pyrénéen. |
-| **2. Montée au Nord** | **E4 (*Rex Dei gratia*)** — **♋ Cancer / Crabe** (solstice d'été, apogée boréal du Soleil) : `Tintagel → Westminster` (`337–341 km`) | **`1 301,5 km`** (`X4`, Angleterre) | `51,07° N` | **La garde s'éloigne de `+926 km` vers le Nord** : le jeune roi Arthur élève l'épée pour son sacre en Grande-Bretagne, à la latitude culminante du cycle. |
-| **3. Redescente (1)** | **E7 (*Sub rosa*)** — **♎ Balance** (équinoxe d'automne, redescente vers le Sud) : `Sainte-Chapelle → Rennes → Lorient` | **`962,2 km`** (`X7`, Bretagne) | `48,05° N` | **La garde redescend de `-339,3 km` vers le Sud** (la distance des 4 C), transférant la chasse de la Bretagne insulaire (Angleterre) à la Bretagne continentale et à la France. |
-| **4. Retour à la base** | **E11 (*Consummatum est*)** — fin du cycle : `Saint-Palais → Avalon` (`606,7 km`) | **`432,0 km`** (`Saint-Palais`, Pyrénées) | `43,33° N` | **La garde redescend encore de `-530,2 km` vers le Sud**, revient à `56 km` de son croisement initial `X1` avec **sa longueur exacte d'origine (`606,7 km` contre `606,5 km`, écart `0,02 %`)**, et pivote vers les portes d'Avalon. |
+| 1 | E1, ♈ Bélier (équinoxe de printemps) : León → Montségur, 604,9 km | X1, 375,8 km (Pyrénées) | 42,83° N | l'épée est forgée au sud |
+| 2 | E4, ♋ Cancer (solstice d'été) : Tintagel → Westminster | X4, 1 301 km (Angleterre) | 51,07° N | la garde monte de 926 km vers le nord : le sacre |
+| 3 | E7, ♎ Balance (équinoxe d'automne) : Sainte-Chapelle → Rennes → Lorient | X7, 962 km (Bretagne) | 48,05° N | elle redescend de 339 km, la distance des 4 C |
+| 4 | E11, l'ultime traversée : Saint-Palais → Avalon, 606,7 km | Saint-Palais, 432 km (Pyrénées) | 43,33° N | elle redescend de 530 km, revient à 56 km de X1 avec la longueur de la première garde (0,3 % près), et pivote vers Avalon |
 
-   Ce double mouvement — élévation de l'épée lors du sacre en Grande-Bretagne (E4), puis redescente en deux paliers (E7 en Bretagne, E11 aux Pyrénées) jusqu'à son point de départ sur la lame — donne son sens mécanique et astronomique exact à la formule de l'énigme 12 :
-   > *« Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être. Tout commence et tout s'achève. »*
+C'est un sens possible de « Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être. Tout commence et tout s'achève » (énigme 12).
 
-2. **Le fil biographique inversé de saint Hugues d'Avalon (`E4 → E8 → E9 → E11 → E12`) :**
-   Si la garde suit l'épopée d'Arthur et la course annuelle du Soleil, les étapes qui mènent de l'Angleterre à la cache remontent **à rebours la vie réelle de saint Hugues d'Avalon (1140–1200)** :
-   - Dans l'histoire, Hugues partit du château d'**Avalon** (Isère) $\rightarrow$ devint moine à la **Grande-Chartreuse** $\rightarrow$ prieur de **Witham** (Somerset) $\rightarrow$ fut sacré évêque à **Westminster** (1186) $\rightarrow$ bâtit la cathédrale et le palais épiscopal de **Lincoln** (et visita **Paris, Chartres et Cluny** en 1199–1200 avant de mourir à **Londres**).
-   - Dans la chasse, le joueur parcourt cette trajectoire en sens inverse, de son apogée anglais jusqu'à son berceau natal : **Westminster** (E4, son sacre) $\rightarrow$ **Lincoln** (E8, sa cathédrale et son palais en ruine) $\rightarrow$ **Cluny et Chartres** (E6/E9) $\rightarrow$ **la Grande-Chartreuse** (E11, 6e C) $\rightarrow$ **la Tour d'Avalon** (E11–E12, sa naissance).
-3. **Les unités romaines et la neige (`FAQ02-330`) :**
-   Les *milia* romains ($1\,481{,}5\text{ m}$) introduisent le système métrologique antique repris en E8 (pied romain, $0{,}2957\text{ m}$) et en E12 (stade romain, $185\text{ m}$). La neige de l'enluminure 4 relie le miracle de Noël de l'épée du rocher et le **sacre de Guillaume le Conquérant à Westminster à la Noël 1066** (fil conducteur d'E2 $\rightarrow$ E4 $\rightarrow$ E6 Hastings $\rightarrow$ E7 déroute devant le Conquérant), tout en plaçant l'aube en hiver, saison où le soleil se lève au sud-est (`~125°–135°`) dans l'axe du ravin du Rebouchet vu depuis la Tour d'Avalon (rapport A50).
-4. **Le crabe (`♋`), le serpent couronné et la « souche-majesté » (`FAQ02-329`, `FAQ02-326`, `FAQ03-358`, `FAQ07-012`) :**
-   Dans `FAQ02-326`, l'auteur refuse de dire si le serpent, l'arbre et le crabe s'interprètent ensemble ou séparément, et précise en `FAQ03-358` que le serpent couronné s'enroule autour d'***« un mix entre un animal et une souche »*** qui pousse un cri (`FAQ02-293`, à la manière d'une mandragore). En réalité, **le crabe** se lit séparément comme le 4e signe du zodiaque (**Cancer = énigme 4**, rapport A28), tandis que **la souche coiffée du serpent couronné (*en majesté*)** dessine par avance la **« souche-majesté »** de l'énigme 12 (`FAQ05-008`).
+### Saint Hugues à rebours
+
+Dans l'histoire, Hugues naît au château d'Avalon (Isère), devient moine à la Grande-Chartreuse, prieur de Witham (Somerset, à quelques kilomètres du chemin royal), évêque de Lincoln sacré à Westminster (1186) ; il bâtit la cathédrale et le palais épiscopal de Lincoln, fait en 1199-1200 un dernier voyage en France (Fontevraud, la Grande-Chartreuse et, selon certaines biographies, Cluny et Cîteaux) et meurt à Londres, à l'Old Temple, le 16 novembre 1200. La chasse parcourt cette vie à rebours : Londres (E2), Westminster (E4), Cluny et Cîteaux (E6), Lincoln (E8), la Grande-Chartreuse (E11), la tour d'Avalon (E12). L'ordre est inversé par grandes étapes, avec une entorse : le sacre de 1186 vient avant le voyage de 1200. L'histoire d'Arthur, elle, va dans l'ordre ; les deux chronologies se croisent à Avalon.

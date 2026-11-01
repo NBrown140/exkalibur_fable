@@ -1,64 +1,108 @@
-# Énigme 08 — Ultima cena
+# Énigme 8 — *Ultima cena* : Lincoln, Payns, et le premier nom d'Avalon
 
-Confiance (révisée le 15 oct. 2026, rapport `travail/A13_E8_alternatives.md`) : tour de Lincoln **90 %** (avant 95 %) ; 18 pétales **45 %** ; Tibère **50 %** ; pied romain + Cité → Payns **45 %** ; serviteur = Hugues de Payns **60 %** (avant 75 %) ; Hugues de Lincoln = Hugues d'Avalon **98 %** comme fait historique, 60 % comme mécanisme du jeu ; **E8 dans son ensemble ≈ 40 %** (avant : chaîne 65 %).
+<p class="sous-titre">Signe ♏ Scorpion · enluminure 12 · résultat : Hugues (de Payns) + Lincoln = saint Hugues d'Avalon · confiance : Lincoln 90 %, calcul 666 → Payns 40 %</p>
 
-## Texte (rappel)
+<div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
+<img src="images/textes/indice_08_texte_ultima_cena.jpg" alt="Texte 8" style="width:46%; height:auto; margin:0;">
+<blockquote style="flex:1; margin:0; font-size:9.5pt;">
+<p style="margin:0;">L'un d'eux l'avait trahi. À l'heure la plus grave, le roi convoqua les braves, mais deux manquaient à l'appel. Il leur demanda d'aller bâtir la plus haute tour jamais construite, et d'y accoler ses deux yeux. Ainsi, jamais plus, du nord au sud, de l'entrée du Styx aux grilles de Saint-Pierre, de cette frontière entre le ciel et la Terre, il ne se verrait trompé par l'un de ses frères.</p><p style="margin:4pt 0 0;">Compte les pétales de la fleur de Patmos, et l'an de grâce qui vit mourir le numéro 1. Multiplie-les au carré, car il y a deux monstres dans ton épopée, et depuis l'île sainte, en mesure de pèlerin, marche vers la Jérusalem terrestre. Tu trouveras l'humble serviteur du Graal.</p>
+</blockquote>
+</div>
 
-> L'un d'eux l'avait trahi. À l'heure la plus grave, le roi convoqua les braves, mais deux manquaient à l'appel. Il leur demanda d'aller bâtir la plus haute tour jamais construite, et d'y accoler ses deux yeux. Ainsi, jamais plus, du nord au sud, de l'entrée du Styx aux grilles de Saint-Pierre, de cette frontière entre le ciel et la Terre, il ne se verrait trompé par l'un de ses frères.
-> Compte les pétales de la fleur de Patmos, et l'an de grâce qui vit mourir le numéro 1.
-> Multiplie-les au carré, car il y a deux monstres dans ton épopée, et depuis l'île sainte, en mesure de pèlerin, marche vers la Jérusalem terrestre.
-> Tu trouveras l'humble serviteur du Graal.
+<p style="font-size:9pt; color:#444;"><b>Indice vidéo officiel</b> (31 octobre 2025) : « De l'un des deux absents, les chiffres bien classés iront aux eaux du fils te quérir le premier. Alors saisis la fleur et compte ses atours. Ces deux tours de pétales te murmurent : Amour. Va, pauvre chevalier. Pas un, pas deux, pas trois. Mais cinq jours et cinq nuits, fais un pas devant toi. Tu trouveras l'humble serviteur du Graal. »</p>
 
-## Indice officiel (vidéo du 31 octobre 2025, sous-titres)
+![Enluminure 12](images/enluminures/enluminure_12_r6_droite_tour_yeux_tombe_saint.jpg)
 
-> « De l'un des deux absents, les chiffres bien classés iront aux eaux du fils te quérir le premier. Alors saisis la fleur et compte ses atours. Ces deux tours de pétales te murmurent : Amour. Va, pauvre chevalier. Pas un, pas deux, pas trois. Mais cinq jours et cinq nuits, fais un pas devant toi. Tu trouveras l'humble serviteur du Graal. »
+*Enluminure 12. Une tour ronde en chantier, avec son échafaudage et son échelle, porte un œil rouge reptilien et un œil vert humain ; à gauche, un ciel rouge d'orage ; au centre, une porte gothique ouverte sur un ciel bleu rayonnant ; en bas, le Christ seul à une longue table ; à droite, saint Simon à la scie, un livre bleu marqué I à la main, devant une tour carrée en ruine.*
 
-## 1. La plus haute tour aux deux yeux : la cathédrale de Lincoln
+## Éléments utilisables
 
-- La flèche de la tour centrale de **Lincoln** (environ 160 m) fut le plus haut édifice du monde de 1311 à son effondrement en **1548** : « existe encore, mais pas en entier » (FAQ07-016), ce qui date aussi le parchemin (avant 1548, époque de Bayard).
-- Les deux rosaces de Lincoln s'appellent le **Dean's Eye** (nord) et le **Bishop's Eye** (sud) : « deux yeux » qui « portent un nom » (FAQ05-059), physiquement sur le bâtiment (FAQ06-107). La *Vie métrique de saint Hugues* associe le nord au diable et le sud au Saint-Esprit : « du nord au sud, de l'entrée du Styx aux grilles de Saint-Pierre » (un seul lieu, FAQ03-315).
-- Enluminure 12 (rangée 6 droite) : tour tronquée en construction (échafaudage), œil rouge reptilien (nord/enfer) et œil vert humain (sud/paradis), **cloche** accolée (le bourdon **Great Tom**), sanglier mâle (« tom »), Cène incomplète, Simon le Zélote à la scie.
-- Point : **tour centrale de Lincoln, 53.2343 N, -0.5361 E**. La tour n'est pas une étape du tracé (FAQ04-019), mais elle est « très très importante » (FAQ06-015) : voir la concaténation au § 6.
+| Élément | Source | Ce qu'il donne |
+|---|---|---|
+| « L'un d'eux l'avait trahi », « deux manquaient à l'appel » | texte | la Cène, où le Christ annonce la trahison de Judas ; les deux absents des Douze sont les évangélistes **Marc et Luc** |
+| « la plus haute tour jamais construite », « ses deux yeux » | texte | la tour centrale de la cathédrale de **Lincoln**, plus haut édifice du monde de 1311 à la chute de sa flèche en 1548 ; elle « existe encore, mais pas en entier » (FAQ07-016) ; ses deux rosaces portent un nom (FAQ05-059), le *Dean's Eye* au nord et le *Bishop's Eye* au sud |
+| « du nord au sud, de l'entrée du Styx aux grilles de Saint-Pierre » | texte | la *Vie métrique de saint Hugues* associe la rose nord au diable et la rose sud au Saint-Esprit ; un seul lieu (FAQ03-315) |
+| « la fleur de Patmos », « ces deux tours de pétales » | texte, indice vidéo | la rose de l'Apocalypse de la **Sainte-Chapelle** (saint Jean écrit l'Apocalypse à Patmos) : pas une fleur botanique (FAQ03-218), une fleur déjà rencontrée (FAQ04-009) ; 6 grands pétales autour du centre, puis 12 autour d'eux : **18** |
+| « l'an de grâce qui vit mourir le numéro 1 », « les chiffres bien classés de l'un des deux absents » | texte, indice vidéo | une référence chapitre-verset de Luc : Luc 3,1, qui s'ouvre sur « la quinzième année de **Tibère** César » et mène « aux eaux du fils » (le baptême, Lc 3,21-22) ; Tibère, premier nommé, meurt en **37** ; « numéro un colle tout à fait » (FAQ06-154) |
+| « Multiplie-les au carré, car il y a deux monstres » | texte | 18 × 37 = **666**, le nombre de la Bête ; les deux bêtes d'Apocalypse 13, de même nature (FAQ04-037) : 666² = 443 556 |
+| « depuis l'île sainte » | texte | l'**île de la Cité**, celle de la Sainte-Chapelle (énigme 6) : une île déjà identifiée (FAQ03-275, 04-012) |
+| « en mesure de pèlerin », « pas un, pas deux, pas trois, mais cinq » | texte, indice vidéo | le pèlerin marche, et le pas romain vaut cinq pieds : l'unité est le **pied romain** (0,2957 m), soit 131,2 km ; « cinq jours et cinq nuits » de marche |
+| « marche vers la Jérusalem terrestre » | texte | le cap de Jérusalem depuis Paris, 112,4° ; on s'arrête en chemin (FAQ03-153) |
+| « l'humble serviteur du Graal », « Va, pauvre chevalier » | texte, indice vidéo | **Hugues de Payns** (vers 1070-1136), fondateur des « pauvres chevaliers du Christ », les Templiers, qui gardent le Graal dans le *Parzival* de Wolfram ; un homme réel, nom et prénom (FAQ06-130) |
+| une chose dans l'énigme, une chose dans l'enluminure | indice de l'auteur | « en les concaténant, on obtient quelque chose de très précieux » (FAQ07-019) |
+| la tour ronde en chantier, l'œil rouge reptilien et l'œil vert humain | enluminure | la tour de Lincoln, inachevée, et ses deux roses, l'enfer et le ciel |
+| le ciel rouge d'orage, la porte ouverte sur le ciel bleu | enluminure | « de l'entrée du Styx aux grilles de Saint-Pierre » |
+| le Christ seul à une longue table | enluminure | la Cène incomplète : « deux manquaient à l'appel » |
+| le ciel rouge d'orage | transversal : zodiaque | Mars, maître du Scorpion (♏) : un lien faible ; l'association de ce texte à cette image tient par la tour aux deux yeux |
+| la lettrine **U** rouge, au dragon vert | transversal : lettrines | le rouge de Mars, planète maîtresse du Scorpion |
+| le livre bleu de saint Simon, marqué I | transversal : livres chiffrés | les livres I, II, III et VI des personnages auréolés sont « le même livre » ; lus comme des chapitres de Luc, ils mènent à Luc 3,1 et à Tibère (35 %) ; lus comme l'Apocalypse, ils confirment Patmos (30 %) |
+| la tour carrée en ruine derrière saint Simon | transversal : bâtiments des marges | appariée par l'auteur à l'écurie de l'enluminure 4 (FAQ07-139) : le palais épiscopal qu'Hugues d'Avalon fit bâtir à Lincoln, ou son donjon natal |
+| la flèche de Lincoln, tombée en 1548 | transversal : date du parchemin | la borne haute de la fenêtre de rédaction (1516 ou 1522 à 1548), qui sert à identifier le narrateur (énigme 9) |
+| Lincoln dans la vie de saint Hugues | transversal : Hugues à rebours | une étape de sa vie parcourue de la mort (Londres, énigme 2) à la naissance (Avalon) ; Lincoln y est la cathédrale qu'il a reconstruite |
+| *Ultima cena* (Jn 13) et la Bête d'Apocalypse 13 | transversal : titres | le « treizième » des séries de Jean et de l'Apocalypse, qui « ne mènerait pas au bon endroit » (FAQ06-133, énigme 12) |
+| Hugues de Payns, maître du Temple | transversal : Templiers | la Règle du Temple, dont la liste des « pères » sert à l'énigme 10 |
 
-## 2. Les deux absents et le numéro 1
+## Interprétation
 
-- Les dix livres portés par les personnages auréolés sont « le même livre » : **l'Apocalypse de Jean**, écrite à Patmos. Chiffres lus : II (enl. 2), III (enl. 5, André), VI (enl. 10, le cavalier couronné au cheval blanc = Ap 6,2), I (enl. 12, Ap 1 : Patmos, « le Premier et le Dernier »). Le personnage sans auréole à la gourde (enl. 8) est **Judas** (« l'un d'eux l'avait trahi »).
-- « Deux manquaient à l'appel » : les deux évangélistes absents des Douze, **Marc et Luc** ; « les chiffres bien classés de l'un des deux absents » = une référence de Luc : **Luc 3,1**, qui ouvre sur « la quinzième année de **Tibère** César » puis conduit « aux eaux du fils » (baptême de Jésus, Lc 3,21-22).
-- **Numéro 1 = Tibère**, *princeps* (« numéro un colle tout à fait à sa description », FAQ06-154), premier nommé en Lc 3,1 (il existe des numéros 2, 3, 4 : Pilate, Hérode, Philippe), empereur de la Passion, mort le 16 mars **37** sans controverse (FAQ04-067). On a écrit « numéro 1 » et non « le premier » parce que « premier de l'Empire de Rome » (Octave) existe déjà en E2 (FAQ06-202).
+L'auteur donne la clé : il faut identifier « une chose dans l'énigme et une chose dans l'enluminure, et en les concaténant, on obtient quelque chose de très précieux » (FAQ07-019). L'énigme a donc deux sorties, une par support, et c'est leur assemblage qui compte.
 
-- **Lecture complète des livres (15 oct. 2026, rapport `travail/A24_livres_et_ciel.md`)** : I (enl. 12, glyphe à empattement supérieur), II (enl. 2), **II répété quatre fois en sautoir autour d'un cercle** (enl. 11 ; variante XII si le sautoir vaut X), III (enl. 5), VI (enl. 10) ; le livre de Judas (enl. 8) porte un sautoir et un cercle (X ?), ce qui donne les six livres chiffrés de FAQ05-184 ; les livres des enl. 1, 4, 6 et 7 sont muets. Deux lectures : **(A) chapitres de Luc 1-2-3-6** (Lc 2,1 recensement d'Auguste, le « premier » déjà présent dans le jeu ; Lc 3,1 Tibère, Pilate, Hérode, Philippe = numéros 1 à 4 ; Lc 3,21-22 « les eaux du fils » ; Lc 6,13-16 « l'appel » des Douze), 35 %, qui donne enfin un rôle aux II et VI et soutient Tibère ; **(B) chapitres de l'Apocalypse** (VI = cavalier au cheval blanc de l'enl. 10, XII = dragon de l'enl. 11, I = Patmos), 30 %, qui confirme Patmos et les deux monstres sans désigner de numéro 1. Les numéros 1 alternatifs qu'elle suggérerait ne mènent nulle part avec 18 pétales et le pied romain (Christ 33 → Gélannes, Christ 30 → Chalautre-la-Grande, Pierre 64/67 → Jura suisse). Confiance de l'énigme inchangée.
+![Énigme 8 : de Lincoln et Payns à Hugues d'Avalon](images/schema_e8_hugues_avalon.png)
 
-## 3. La fleur de Patmos
+*Photo de la rose : Thomon, Wikimedia Commons, CC BY-SA 4.0.*
 
-Pas une fleur botanique (FAQ03-218), déjà rencontrée (FAQ04-009) : la **rose de l'Apocalypse** de la **Sainte-Chapelle** (le lieu très Sainte d'E6/E7 ; rose occidentale flamboyante, 1485-1498, illustrant l'Apocalypse de Jean de Patmos). « Ces deux tours de pétales » : deux couronnes de pétales, **6 + 12 = 18 pétales**. Vérifié le 15 oct. 2026 sur deux photos Wikimedia en pleine résolution (5152 et 4554 px) : un oculus entouré de 6 lobes, puis 6 grands fuseaux qui se dédoublent chacun en 2 (≈ 12 compartiments extérieurs). Le décompte 6 + 12 est **compatible** avec l'image, mais 12 (6 + 6) ou 36 (12 + 24) se défendent aussi : le 18 est surtout justifié à rebours, par 18 × 37 = 666. Avec les autres décomptes et Tibère, on arrive à Pécy, Marnay-sur-Marne, Sochaux ou dans le canton d'Uri : rien de pertinent.
+1. **L'image donne Lincoln.** Le premier paragraphe et l'enluminure décrivent la même tour : la plus haute jamais construite, inachevée aujourd'hui, avec deux « yeux » qui portent un nom. C'est la tour de la cathédrale de Lincoln, que l'enluminure peint en chantier, avec l'œil du Styx au nord et l'œil du ciel au sud. La tour n'est pas une étape du tracé (FAQ04-019), mais elle est « très très importante » (FAQ06-015).
+2. **Le texte donne deux nombres.** La fleur de Patmos est la rose de l'Apocalypse de la Sainte-Chapelle : deux tours de pétales, 6 puis 12, soit 18. Le numéro 1 est Tibère, premier nommé en Luc 3,1, le verset auquel conduit l'indice vidéo : il meurt en 37.
+3. **Le calcul donne Payns.** 18 × 37 = 666 ; au carré, pour les deux bêtes : 443 556 ; en pieds romains : 131,2 km. Depuis l'île de la Cité, au cap de Jérusalem (112,4°), on arrive en limite de **Payns** (Aube), à 1,4 km du musée Hugues-de-Payns. L'humble serviteur du Graal est Hugues de Payns.
+4. **La concaténation donne Avalon.** **Hugues** (le texte) + **Lincoln** (l'image) = saint Hugues de Lincoln, c'est-à-dire **Hugues d'Avalon** (vers 1140-1200), né au château d'Avalon, à Saint-Maximin (Isère), chartreux, évêque de Lincoln de 1186 à sa mort, qui y reconstruisit la cathédrale. Le prénom ne dépend pas de la précision du calcul : le fondateur des « pauvres chevaliers » s'appelle Hugues même si le point tombe un peu à côté.
 
-## 4. Le calcul
+## Solution
 
-- 18 × 37 = **666**, le nombre de la Bête (Ap 13,18) ; « au carré, car il y a deux monstres » = les deux bêtes d'Apocalypse 13 (FAQ04-037 : de même nature) → **666² = 443 556**.
-- **Mesure de pèlerin** : le pèlerin va à pied ; l'indice « pas un, pas deux, pas trois, mais cinq… fais un pas » rappelle qu'un *passus* vaut cinq pieds : l'unité est le **pied romain (0,2957 m)**, cohérent avec les *milia* (E4) et les stades romains (E12) → **131,16 km**.
-- **Île sainte** : identifiée dans une énigme précédente (FAQ03-275), toujours une île (FAQ04-012) : l'**île de la Cité** (Sainte-Chapelle). Thorney (E4) n'est plus une île.
-- Cap vers Jérusalem (31.7784, 35.2354) : 112,4° ; on s'arrête en chemin (FAQ03-153). Arrivée : **48.3939 N, 3.9853 E**, à 1,4 km de **Payns** (Aube). **Réserve** : ce point est dans la commune de **Villacerf**, à ≈ 150 m de la limite de Payns, et l'écart latéral du musée vaut **1,06 %** de la distance (1,24 % pour le centre du village), au-dessus du seuil « plus d'un pour cent est très mauvais signe » (FAQ02-277). En distance pure le contrôle est excellent ; l'erreur est latérale (tracé MyMaps visé à la main ?). Aucun départ testé (Cité, Sainte-Chapelle, Notre-Dame) ne descend sous 1,06 %. Contrôle inverse : Cité → centre de Payns = 131,15 km = 666,0² pieds romains. « Cinq jours et cinq nuits » ≈ 131 km à 26 km/jour.
+<div class="solution" markdown="1">
 
-## 5. L'humble serviteur du Graal : Hugues de Payns
+**Saint Hugues d'Avalon.** Hugues (de Payns, le serviteur du texte) + Lincoln (la tour de l'image) = saint Hugues de Lincoln, né dans le donjon d'Avalon, sur lequel les Chartreux ont relevé la tour actuelle en 1895.
 
-**Hugues de Payns** (v. 1070-1136), né à Payns, fondateur et premier maître des *Pauvres chevaliers du Christ* (Templiers : « Va, pauvre chevalier » ; E6 : « Nous autres, pauvres chevaliers »), gardiens du Sépulcre et, chez Wolfram, gardiens du Graal à Munsalvaesche (Montsalvage). Homme réel, nom et prénom (FAQ06-130), lié au lieu (musée Hugues-de-Payns, **48.3831 N, 3.9750 E**), « l'eau peut vous guider » (Payns est sur la Seine, en amont de la Cité), pas contemporain du narrateur, a « réparé » à sa manière l'injustice de la Passion/trahison. Il resservira (FAQ05-067) : la **Règle du Temple** et ses « pères » en E10.
+| Étape | Lieu | Coordonnées |
+|---|---|---|
+| la tour aux deux yeux | tour centrale de la cathédrale de Lincoln | 53.2343 N, 0.5361 O |
+| l'île sainte, départ | île de la Cité, Sainte-Chapelle | 48.8554 N, 2.3450 E |
+| arrivée : 131,2 km au cap 112,4° | limite de Payns (Aube) | 48.3918 N, 3.9891 E |
+| l'humble serviteur du Graal | musée Hugues-de-Payns, à 1,4 km | 48.3831 N, 3.9750 E |
+| le nom concaténé | tour d'Avalon, Saint-Maximin (Isère) | 45.4291 N, 6.0308 E |
 
-## 6. Concaténation E8 + enluminure 12 (FAQ07-019)
+**Ce que l'énigme transmet.** Le **deuxième chemin vers Avalon**, par un nom, indépendant de l'énigme 11 et du calcul 666. **Hugues de Payns** et sa Règle du Temple, dont les « pères » servent à l'énigme 10. La **date haute** du parchemin, avant la chute de la flèche de Lincoln en 1548.
 
-« Une chose à identifier dans chacun, en concaténant, quelque chose de très précieux » : **Hugues** (de Payns) + **Lincoln** (la tour) = **saint Hugues de Lincoln = Hugues d'Avalon**, né vers 1135-1140 dans le donjon d'**Avalon** (Saint-Maximin, Isère), dont subsiste la **tour d'Avalon** : « l'épée aux portes d'Avalon » d'E12. C'est le raccourci vers le chemin de rempart « sans passer par Montsalvage » (FAQ07-202). Alignement Lincoln – Payns – tour d'Avalon à ~1 % (FAQ07-028 : « plus ou moins alignés »).
+</div>
 
-## Alternatives écartées
+![Carte sommaire de l'énigme 8](images/carte_sommaire_08.jpg)
 
-- **Bernard de Clairvaux, rival sérieux.** Le même 666², compté en coudées romaines, tombe à 0,98 km de Clairvaux, soit **0,50 %** : un meilleur ajustement que Payns. Bernard rédige l'éloge de la *Militia Templi* et la *Queste* est cistercienne. Clairvaux n'est écarté que parce qu'il est un des 4 C d'E6, or E8 demande un nouveau lieu (FAQ03-036). **Si les 4 C d'E6 sont faux, Clairvaux redevient le premier candidat.** Contre lui : « cinq jours et cinq nuits » (Clairvaux à 197 km ferait 7 à 8 jours de marche).
-- Hugues de Champagne (Troyes, renonce à son comté pour devenir simple Templier) : Troyes est à 6,9 km de la droite (4,9 %) ; rejeté pour le tracé, mais il préserverait le prénom Hugues.
-- Chrétien de Troyes (pas de nom de famille, aucune unité simple ne tombe sur Troyes).
-- Pierre comme numéro 1 (date de mort controversée, FAQ04-067).
+*Carte sommaire. De la tour de Lincoln (l'image) et du pèlerinage de 131,2 km depuis l'île de la Cité vers Jérusalem (le texte), jusqu'à Payns ; la concaténation Hugues + Lincoln mène à la tour d'Avalon. En gris, la Sainte-Chapelle héritée de l'énigme 6.*
 
-## Contre-vérification du 15 octobre 2026 (rapport A13)
+**Limites.** Le compte de 18 pétales se justifie surtout à rebours, par 18 × 37 = 666 : 12 ou 36 se défendent sur la rose. Tibère n'est « numéro 1 » que dans Luc 3,1. Le musée est à 1,4 km de la droite, soit 1,07 % de la distance, à la limite du seuil que l'auteur juge « très mauvais signe » (FAQ02-277) ; l'erreur est latérale, la distance elle-même tombe juste. Compté en coudées, 666² tombe à 1 km de Clairvaux (0,50 %), mieux ajusté ; Clairvaux est écarté parce qu'il est déjà l'un des 4 C et que l'énigme demande un lieu nouveau (FAQ03-036) : si les 4 C de l'énigme 6 étaient faux, Clairvaux redeviendrait le premier candidat. La tour peinte est ronde, celle de Lincoln carrée.
 
-- **Grille systématique** : 61 750 chaînes (10 nombres de pétales × 25 « numéros 1 » × 19 unités × 13 îles). Au seuil de 1 %, 11 succès : 7 sur Clairvaux, 4 sur Tintagel → Boron, **aucun sur Payns** (1,06 %). Seule l'île de la Cité produit des résultats ; Iona, Lindisfarne, le Mont-Saint-Michel et Thorney ne donnent rien. Sur une grille large (pétales 4-36 × années 1-1500), ≈ 0,2 % des combinaisons tombent près d'une cible quelconque.
-- **Contrainte structurelle** : avec une unité de l'ordre du pied, le numéro 1 doit être mort dans l'Antiquité. Clovis, Arthur, Guillaume Ier ou Hugues de Payns comme numéro 1 sont impossibles. Tibère reste le meilleur candidat, mais il est le *deuxième* empereur et la lecture Luc 3,1 est une construction ; Pierre et Jésus sont exclus (date controversée, FAQ04-067) ; Auguste ne donne rien avec 18 pétales.
-- **Tour** : Beauvais (1569-1573), Stralsund, Saint-Olaf de Tallinn, Old St Paul's, Strasbourg et Babel échouent (époque, « existe encore mais pas en entier », deux « yeux » nommés). Lincoln tient. Objections secondaires : Great Tom date de 1610 (anachronique pour le narrateur, FAQ02-224) et la tour de l'enluminure est ronde, celle de Lincoln carrée.
-- **Hugues d'Avalon** : historiquement établi (né au château d'Avalon, Saint-Maximin ; chartreux ; évêque de Lincoln de 1186 à 1200 ; canonisé en 1220). La tour actuelle date de 1895 (Chartreux, sur les fondations du donjon). **Fait nouveau** : elle est à 1,15 km du château Bayard. Cette convergence, indépendante de la chaîne 666, rend très probable que Lincoln → Hugues → Avalon soit voulu. Elle confirme le prénom **Hugues** du serviteur, pas spécifiquement Payns.
-- **FAQ 8** : la tour n'est pas une étape de l'ultime traversée ; le bâtiment accolé à la tour est utile.
-- **À vérifier** : relevé du remplage de la rose (Corpus Vitrearum) ; tracé MyMaps réel pour voir si l'écart de 1,06 % est un artefact ; consolidation des 4 C d'E6 (dont dépend l'exclusion de Clairvaux).
+**Confiance : Lincoln 90 % ; Hugues d'Avalon 95 % comme fait historique ; calcul 666 → Payns 40 %.**
+
+<div class="pb"></div>
+
+## Annexe — mesures et contrôles
+
+**Le calcul.** 666² = 443 556 pieds romains de 0,2957 m = 131,16 km. Cap géodésique de l'île de la Cité vers Jérusalem (31.7784 N, 35.2354 E) : 112,4°. Le point d'arrivée est dans la commune de Villacerf, à environ 150 m de la limite de Payns. Aucun départ testé sur l'île (pointe ouest, Sainte-Chapelle, Notre-Dame) ne ramène l'écart latéral du musée sous 1,06 %. Le centre du village de Payns est à 131,15 km de la Cité, soit 666,0² pieds romains : l'accord en distance est exact. « Cinq jours et cinq nuits » : 131 km à 26 km par jour.
+
+**La grille des combinaisons.** 61 750 chaînes ont été calculées : 10 comptes de pétales × 25 « numéros 1 » × 19 unités de longueur × 13 îles. Au seuil de 1 %, onze tombent sur un lieu notable : sept sur Clairvaux, quatre sur Tintagel → Boron, aucune exactement sur Payns (1,06 %). Seule l'île de la Cité produit des résultats ; Iona, Lindisfarne, le Mont-Saint-Michel et Thorney ne donnent rien. Avec une unité de l'ordre du pied, le numéro 1 doit être mort dans l'Antiquité : Clovis, Arthur ou Guillaume Ier sont impossibles.
+
+| Variante | Ce qu'elle donne |
+|---|---|
+| 12 ou 36 pétales, avec Tibère | Pécy, Marnay-sur-Marne, Sochaux, le canton d'Uri : rien de pertinent |
+| le Christ (mort en 30 ou 33) comme numéro 1 | Chalautre-la-Grande, Gélannes : rien ; la date est controversée (FAQ04-067) |
+| saint Pierre (64 ou 67) | le Jura suisse ; date controversée (FAQ04-067) |
+| Auguste, avec 18 pétales | rien |
+| 666² en coudées romaines | à 0,98 km de Clairvaux (0,50 %) ; écarté, Clairvaux étant l'un des 4 C (FAQ03-036) ; il faudrait sept à huit jours de marche, pas cinq |
+| Hugues de Champagne (Troyes) comme serviteur | Troyes est à 6,9 km de la droite (4,9 %) |
+| Chrétien de Troyes | pas de nom de famille ; aucune unité simple ne mène à Troyes |
+
+**La tour.** Beauvais (flèche de 1569-1573), Stralsund, Saint-Olaf de Tallinn, Old St Paul's, Strasbourg et Babel échouent sur l'époque, sur « existe encore, mais pas en entier » ou sur les deux « yeux » nommés. Lincoln tient seule.
+
+**Les livres.** Le I de saint Simon (enluminure 12), le II (enluminure 2), le II quatre fois en sautoir autour d'un cercle (enluminure 11), le III (enluminure 5), le VI (enluminure 10) et le livre de Judas au sautoir (enluminure 8) sont les livres chiffrés. Lus comme des chapitres de Luc : Lc 2,1 (le recensement d'Auguste), Lc 3,1 (Tibère, Pilate, Hérode, Philippe, numéros 1 à 4), Lc 3,21-22 (les eaux du fils), Lc 6,13-16 (l'appel des Douze). Lus comme l'Apocalypse : VI, le cavalier au cheval blanc de l'enluminure 10 ; XII, le dragon de l'enluminure 11 ; I, Patmos.
+
+**L'alignement.** Depuis Lincoln, Payns est au cap 147,7° et la tour d'Avalon au cap 148,7° : les trois lieux sont presque alignés. L'auteur dit que ce n'était « pas intentionnel » (FAQ07-028).
+
+**Hugues d'Avalon.** Né vers 1140 au château d'Avalon (Saint-Maximin), moine à la Grande-Chartreuse, prieur de Witham, sacré évêque de Lincoln à Westminster le 21 septembre 1186, mort à Londres le 16 novembre 1200, canonisé en 1220. La tour actuelle, élevée en 1895 par les Chartreux sur les fondations du donjon, est à 1,1 km du château Bayard, maison natale du narrateur (énigme 9) : cette convergence, indépendante du calcul 666, confirme le prénom Hugues, pas spécifiquement Payns.

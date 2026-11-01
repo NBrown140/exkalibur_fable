@@ -9,7 +9,7 @@
 | **Accès** | public : la jonction est sur une voie non cadastrée ; 390 m de rive publique à moins de 150 m, 125 m de rive longée par un chemin public (`e12_lab/hypotheses/critere_public_voies/domaine.py`). Bâtiment le plus proche à 395 m |
 | **Statut** | à visiter |
 | **Confiance** | **30 %** que la clairière soit ici ; détail des branches au § 4 |
-| **Origine** | `e12_lab/hypotheses/lieu_du_troisieme_2026-10-31/` (la porte, l'anneau, le champ de vision) ; `e12_lab/hypotheses/ligne_tintagel_avalon_2026-10-28/` (la droite du roi) ; rapports A50 (lever de soleil), A51 (LiDAR) ; `00_SOLUTION_FINALE.md` § IV.4-IV.6 |
+| **Origine** | `e12_lab/hypotheses/lieu_du_troisieme_2026-10-31/` (la porte, l'anneau, le champ de vision) ; `e12_lab/hypotheses/ligne_tintagel_avalon_2026-10-28/` (la droite du roi) ; rapports A50 (lever de soleil), A51 (LiDAR) ; `12_ad_vitam_aeternam.md` (la porte, les troisième et onzième, l'astre glorieux) |
 
 ## 1. Pourquoi ce point
 

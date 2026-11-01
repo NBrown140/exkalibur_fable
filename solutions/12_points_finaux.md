@@ -1,6 +1,6 @@
 # Énigme 12 : les points finaux
 
-Ce fichier est l'index des points de fouille. Le dossier `00_SOLUTION_FINALE.md` porte l'interprétation et ne cite aucune coordonnée de fouille ; le laboratoire `../e12_lab/hypotheses/` porte les tests (prédiction écrite avant vérification) ; chaque point final a son fichier `12_point_final_ID.md`, qui porte le raisonnement, la grille, les branches et le protocole de terrain avec son journal.
+Ce fichier est l'index des points de fouille. Le fichier de l'énigme, `12_ad_vitam_aeternam.md`, porte l'interprétation et la chaîne qui mène au point retenu, sans protocole de terrain ; le laboratoire `../e12_lab/hypotheses/` porte les tests (prédiction écrite avant vérification) ; chaque point final a son fichier `12_point_final_ID.md`, qui porte le raisonnement, la grille, les branches et le protocole de terrain avec son journal.
 
 ## Règles
 

@@ -1,111 +1,133 @@
-# Énigme 11 — Consummatum est
+# Énigme 11 — *Consummatum est* : l'ultime traversée vers Avalon
 
-Confiance (révisée le 15 oct. 2026, rapports `travail/A16_E11_alternatives.md` et `travail/A18_angle_E11_derivation.md`) : Montsalvage = Saint-Palais **60 %** (avant 75 % ; Winchester 20 %) ; multiplicateur π **75 %** (16, 31, 1,6 et φ éliminés) ; arrivée château Bayard / tour d'Avalon **65 %** (avant 70 %) ; dérivation de l'angle **non établie** (< 10 %, environ 9 100 essais) ; **énigme dans son ensemble ≈ 58-60 %**. **Révisée le 20 oct. 2026 (rapport A65)** : angle de 65° dérivé de l'enluminure 11 et des pierres de Machrie Moor **55 %** ; arrivée à Avalon **65–70 %**.
+<p class="sous-titre">Signe ♒ Verseau · enluminure 11 · résultat : de Saint-Palais, 193,1 km × π au cap 65°, la tour d'Avalon · confiance : Saint-Palais 50 %, π 80 %, angle 55 %</p>
 
-## Texte (rappel)
+<div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
+<img src="images/textes/indice_11_texte_consummatum_est.jpg" alt="Texte 11" style="width:46%; height:auto; margin:0;">
+<blockquote style="flex:1; margin:0; font-size:9.5pt;">
+<p style="margin:0;">La Table Ronde n'est plus. Il est temps de suivre l'angle du dernier chevalier, et de jeter l'ancre, depuis Montsalvage, en laissant le palais s'éloigner à l'horizon. Monte à bord de la barque, parcours la même distance, 1F fois très parfaitement, et prépare l'obole pour ton ultime traversée.</p>
+</blockquote>
+</div>
 
-> La Table Ronde n'est plus. Il est temps de suivre l'angle du dernier chevalier, et de jeter [lever] l'ancre, depuis Montsalvage, en laissant le palais s'éloigner à l'horizon. Monte à bord de la barque, parcours la même distance, 1F' fois très parfaitement, et prépare l'obole pour ton ultime traversée.
+![Enluminure 11](images/enluminures/enluminure_11_r6_gauche_dragon_blanc_pierres_mage.jpg)
 
-## 1. Montsalvage = Saint-Palais (Pyrénées-Atlantiques)
+*Enluminure 11. À gauche, l'ermite auréolé à la lance et au livre rouge ; au fond, le château sur son rocher et le chiffre « 3 » ; le dragon blanc à trois têtes crache le feu, deux anneaux d'or à la griffe ; sur la colline, les trois croix ; au premier plan, le chemin de pierres en croix aux quatre R, les pierres à enseignes de cartes et les pierres chiffrées.*
 
-Indice officiel (FAQ 8) : « Montsalvage, l'ancienne capitale : son écu se dresse à dextre du cheval. »
+## Éléments utilisables
 
-- **« Le palais »** : « Le Palais et Montsalvage désignent le même lieu » (FAQ05-112) → **Saint-Palais** (Donapaleu), **ancienne capitale de la Basse-Navarre** (XVIe s., atelier monétaire des rois de Navarre).
-- **« Son écu »** : Saint-Palais porte les armes de Navarre : *de gueules aux chaînes d'or posées en orle, en croix et en sautoir, chargées en cœur d'une émeraude*. Sur le frontispice des enluminures, l'**écu rouge vide** (« non terminé », FAQ05-191) est à droite du **cheval noir qui porte une chaîne d'or au cou** ; l'**émeraude** figure dans le ciel de l'enluminure 9. Chaînes + émeraude sur le champ de gueules = Navarre = Saint-Palais.
-- **Cours d'eau** : Saint-Palais est au confluent de la **Bidouze** et de la **Joyeuse** : « l'un devrait vous mettre la puce à l'oreille » (FAQ07-032) — Joyeuse est l'épée de Charlemagne.
-- Lien avec Corbenic/Graal « avec une subtilité » (FAQ07-080) : Montsalvage renferme « le palais aventureux » (FAQ06-139) = Saint-**Palais** ; sa fonction n'était pas celle du château du Graal (FAQ05-161).
-- **Lecture de « à dextre du cheval »** (corrigée le 15 oct. 2026, rapport A16). Le parchemin a deux chevaux. Sur l'enluminure 10, le cheval blanc cabré (« dressé ») a la tête tournée vers la droite du spectateur : il montre son **flanc droit**, et l'écu de Winchester peint sur ce flanc est donc **à la dextre propre du cheval** (la version précédente de ce dossier disait l'inverse : erreur d'orientation). Sur le frontispice, le cheval noir fait face au spectateur et l'écu rouge vide est à sa **gauche propre**, donc à senestre selon la convention de l'animal comme selon la convention héraldique ; seule la lecture familière « à droite sur l'image » le met à dextre. **Prise littéralement, la phrase de l'indice s'applique mieux à l'écu de Winchester.** Saint-Palais reste retenu pour d'autres raisons : l'écu du frontispice est vide, mais ses deux voisins immédiats sont les autres meubles des armes de Navarre, la **chaîne d'or** au cou du cheval et la **pierre verte** (émeraude) sous l'écu ; l'écu rouge plain est aussi l'écu légendaire de la Navarre avant les chaînes ; la Joyeuse ; et surtout la seule concordance de distance exacte avec un « dernier chevalier » crédible (§ 3).
-- Point : **Saint-Palais, 43.3292 N, -1.0325 E**.
+| Élément | Source | Ce qu'il donne |
+|---|---|---|
+| « jeter l'ancre, depuis Montsalvage » | texte | le point de départ. Montsalvage est le château du Graal dans le *Parzival* de Wolfram von Eschenbach (vers 1210) ; « le Palais et Montsalvage désignent le même lieu » (FAQ05-112) |
+| « en laissant le palais s'éloigner à l'horizon » | texte | le palais : **Saint-Palais** (Donapaleu, Pyrénées-Atlantiques), ancienne capitale de la Basse-Navarre |
+| « Montsalvage, l'ancienne capitale : son écu se dresse à dextre du cheval » | indice officiel (FAQ 8) | renvoie au frontispice de la planche, où l'écu rouge est à droite du cheval noir |
+| le cheval noir à la chaîne d'or, l'écu rouge vide, le lion qui tient une boule verte | transversal : frontispice | les armes de **Navarre** recomposées : de gueules aux chaînes d'or, une émeraude au centre. Ce sont les armes de Saint-Palais |
+| les 38 ou 39 maillons d'or dispersés sur la planche, dont deux à la griffe du dragon | transversal : chaînes d'or | la même chaîne de Navarre, « l'autre chose qui transparaît dans tout le parchemin » |
+| « Monte à bord de la barque, parcours la même distance » | texte | la distance de l'énigme 10, où le roi rejoint en barque le château de la gardienne : **Eilean Donan → Machrie Moor, 193,1 km** |
+| « 1F fois très parfaitement » | texte | **π**. Le symbole se lit en numération grecque, ιϜʹ = 16, et la 16e lettre grecque est π ; « très parfaitement » veut dire « très exactement » (FAQ07-231, 07-279), une opération « au centre du cercle » (FAQ07-031) |
+| la table « parfaitement ronde, à la décimale près », « ηὕρηκα » | transversal : énigme 5 | le nombre π d'Archimède, que cette énigme utilise comme multiplicateur |
+| « suivre l'angle du dernier chevalier » | texte | un cap. L'angle se décrypte sur l'enluminure ; le lieu du dernier chevalier le confirme ensuite (FAQ 8) |
+| la croix de pierres aux quatre R | enluminure | découpe l'image en quatre quadrants (FAQ07-127). C'est la croix PATERNOSTER du carré SATOR de l'énigme 3 : ses R sont aux positions 5 et 11 du mot, écrit de gauche à droite et de haut en bas ; l'auteur parle d'« une action à faire » (FAQ07-098) |
+| quatre pierres à enseignes : ♥ D au nord-ouest, ♣ C au nord-est, ♦ au sud-est, ♠ au sud-ouest | enluminure | la **zone** de l'angle : le quadrant nord-est, qui réunit ♣ C et le « ? » (FAQ07-086) |
+| quatre pierres chiffrées : 3 au nord-ouest, « ? » au nord-est, 1 au sud-est, 5 au sud-ouest | enluminure | le **rayon** : ce sont des numéros de cercles de Machrie Moor, posés comme sur le plan du site, « carte rudimentaire » (FAQ 8), « à corriger, à compléter, à agréger » (FAQ06-150) |
+| les pierres des six cercles de Machrie Moor, « compte-les » | transversal : énigme 10 | 11 (cercle 1), 8 (cercle 2), 9 (cercle 3), 4 (cercle 4), 23 (cercle 5), 10 (cercle 11) : un total de **65** |
+| le valet de trèfle, Lancelot, assis dans le quart nord-est de la Table de Winchester | transversal : têtes casquées, Table ronde | « ? » = 11 = valet de trèfle : le quadrant nord-est est celui du chevalier ; les quatre têtes casquées de la planche sont les quatre valets du jeu français |
+| le pommeau de l'épée réelle, octogonal, gravé N, E, S, O | transversal : l'épée | « N'oubliez pas l'épée » (FAQ05-101) : une arête de l'octogone tombe entre le nord-est et l'est, vers 64 à 67° |
+| le « lieu du dernier chevalier » | transversal : narrateur (énigme 9) | le **château Bayard**, maison natale du narrateur, « confirmateur de la méthode de décryptage de l'angle » (FAQ 8). Le dernier chevalier lui-même est « un mythe » (FAQ07-222), sans doute Ogier le Danois, valet de pique, emmené à Avalon par la fée Morgane |
+| « prépare l'obole pour ton ultime traversée » | texte | l'obole paie Charon, le passeur des morts : l'ultime traversée est le passage vers l'au-delà, comme celui d'Arthur vers Avalon (FAQ07-099). Elle ne change pas la distance (FAQ05-127) |
+| « La Table Ronde n'est plus » | texte | la fin du récit arthurien : la chasse arrive à Avalon |
+| le dragon blanc à trois têtes | enluminure | Cerbère, gardien des morts, sur la rive de l'ultime traversée ; la même créature est peinte au bout de la lame sur l'enluminure 1 : un renvoi de cette énigme à la lame (40 %) |
+| les trois croix sur la colline | enluminure | le Golgotha, où le Christ dit *Consummatum est* ; c'est ce qui associe l'image au texte |
+| la cascade qui verse ses eaux | transversal : zodiaque | ♒ Verseau, onzième signe : le numéro de l'énigme (lien faible) |
+| la lettrine **C** noire, une tour-château à long rempart | transversal : lettrines | le noir de Saturne, planète maîtresse du Verseau ; avec la ruine d'*Ecce homo*, l'une des deux seules lettrines à château |
+| le titre *Consummatum est* (Jn 19,30) | transversal : titres | avec *Ecce homo* (Jn 19,5, énigme 3), l'un des deux titres tirés de Jean 19 : il lie les rangs 3 et 11 (énigme 12) |
+| le château sur son rocher et le « 3 » à son pied | enluminure | ici, le cercle 3 de Machrie Moor ; à l'énigme 12, le « 3 » posé au pied du château aide à placer le troisième (FAQ07-239) |
+| la lame de l'énigme 1 | transversal : l'épée | passe à 0,2 km de Saint-Palais : un contrôle du départ |
+| la Grande-Chartreuse | transversal : les six C | sixième et dernier C, sur lequel la traversée « passe » (FAQ06-252, 07-178) ; Hugues d'Avalon y fut moine |
 
-**Alternative : Winchester** (Great Hall, 51.0627 N, -1.3197 E) : l'écu du cavalier au cheval blanc cabré de l'enluminure 10 est exactement celui de Winchester (gueules, cinq châteaux en sautoir, deux lions d'or), ancienne capitale de l'Angleterre, Camelot de Malory, rivière Itchen (« itch »). Cette lecture est séduisante, et l'écu de Winchester est même, littéralement, « à dextre du cheval » (voir ci-dessus). Mais elle ne mène à aucune arrivée cohérente avec la distance d'E10 ni à aucun rempart crédible (Urquhart à 725 km exigerait D ≈ 231 km ; voir travail A7). Elle est retenue comme piste de secours.
+## Interprétation
 
-## 2. La distance : 193,1 km × π
+L'énigme donne trois choses à assembler, un départ, une distance et un angle, puis un lieu qui confirme le tout.
 
-- « La même distance » = Eilean Donan → Machrie Moor ≈ **193,1 km** (E10).
-- « 1F' fois très parfaitement » : « très parfaitement » = « très exactement » (FAQ07-231/279), une opération mathématique « au centre du cercle » (FAQ07-031). Lecture retenue : **π** (la Table « parfaitement ronde, à la décimale près » d'E5, même Table ronde, FAQ05-108 ; eurêka d'Archimède). Lectures alternatives, **toutes éliminées** (rapport A18) : ΙϜʹ = 16 (numération grecque) : 16 × 193,1 = 3 090 km dépasse la plus grande distance entre deux points des six pays visibles sur la carte (2 783 km, Tarifa → Shetland ; Canaries, Açores et Madère sont hors carte, FAQ02-227) ; 1F lu en hexadécimal = 31 : 5 987 km, même sort ; 1,6 et φ (≈ 310 km) tombent sur le causse de Rodez ou en mer du Nord ; D/16 = 12 km est absurde. Le parallèle avec Vitruve est réel et vérifié sur le latin (III.1.3 : homme au centre du cercle, centre au nombril ; III.1.7 : la drachme vaut six oboles ; III.1.8 : seize, *perfectissimum*), mais il impliquerait 16, géographiquement impossible ; au mieux un clin d'œil. π reste le seul multiplicateur compatible.
-- 193,1 × π = **606,7 km**.
+**Le départ : Montsalvage est Saint-Palais.** « Le palais » qu'on laisse « s'éloigner à l'horizon » est Saint-Palais. L'indice officiel renvoie au frontispice, le bandeau doré de la planche : un cheval noir à la chaîne d'or, un écu rouge vide et un lion qui tient une boule verte recomposent les armes de Navarre, celles de Saint-Palais. Les maillons d'or dispersés sur la planche sont la même chaîne, et la lame de l'énigme 1 passe à 0,2 km de la ville.
 
-## 3. L'angle du dernier chevalier → le château Bayard
+![Le frontispice : cheval noir, écu rouge, lion](images/frontispice_navarre.jpg)
 
-- Le **dernier chevalier** = **Bayard** (« le dernier des chevaliers »), le narrateur (FAQ07-222). Son « lieu » (pas un point précis, FAQ 8) = le **château Bayard** à Pontcharra, sa maison natale (45.4234 N, 6.0186 E).
-- **Saint-Palais → château Bayard : 606,6 km, azimut 64,99°** : égal à 193,1 × π à 0,02 % près. Le lieu du dernier chevalier « confirme la méthode de décryptage de l'angle » (FAQ 8). L'ultime traversée dépasse « très finement » le château (FAQ07-256) : prolongée de 1,07 km sur le même cap, la droite passe par la **tour d'Avalon** (Saint-Maximin, 45.4291 N, 6.0308 E), le « chemin de rempart » (« d'un mur ou d'une tour », FAQ 8).
-- **Dérivation de l'angle (65°) non établie, et circularité reconnue** : l'angle est mesuré sur l'arrivée au lieu d'être calculé. La FAQ 8 exclut les deux voies explorées jusqu'ici : « l'angle peut-il être déduit d'un nombre de sa bio ou de son lien avec la table ronde ? — Aucun des deux ». Sont donc exclus le siège sur la Table de Winchester et le lever du soleil du 30 avril 1524 (64,7°). Autres pistes testées sans succès : 2 × 360/11 = 65,45° (trop imprécis), angles relatifs aux droites de la chasse, rose des vents. L'auteur dit qu'il faut « un rapporteur » et « calculer un angle » avec « la bonne idée » ; que l'enluminure 11 aide à identifier le dernier chevalier et peut se lire comme une « carte rudimentaire » ; que l'emplacement du dernier chevalier ne fait que *confirmer* l'angle. **Piste restante : relevé au rapporteur sur une image haute définition de l'enluminure 11.** L'arrivée reste soutenue par trois voies partiellement indépendantes (D·π, Bayard, Hugues d'Avalon via E8) ; une étape entière de l'énigme reste néanmoins non résolue.
+**La distance : 193,1 km × π = 606,7 km.** « La même distance » est celle de l'énigme 10, Eilean Donan → Machrie Moor. « 1F fois très parfaitement » se lit ιϜʹ = 16, la seizième lettre grecque, π, qui rappelle la table « parfaitement ronde, à la décimale près » de l'énigme 5.
 
-## 4. Le dernier C
+![Énigme 11 : le calcul de l'ultime traversée](images/schema_e11_calcul.png)
 
-Sur la droite Saint-Palais → Avalon, on « passe dessus » le dernier C (FAQ06-252, 07-178). Une vingtaine de communes en C sont à ± 2 km de la droite : la géométrie seule ne désigne aucun C. Classement par le sens (rapport A16) : **la Chartreuse** (30 % : massif traversé entre 580 et 600 km, monastère de la Grande-Chartreuse à 6,9 km, Chalais à 2,6 km ; ordre monastique comme Cluny–Cîteaux–Clairvaux, chartreuse toujours active, la liqueur pour « boire un coup », Hugues d'Avalon était chartreux et la tour a été rebâtie par les Chartreux) ; Crozes-Hermitage (15 %, 1,3 à 2,3 km, appellation viticole) ; **Caussade** (15 %, meilleur point géométrique, 60 à 80 m) ; Caylus (5 %, 0,34 km) ; Cras, Crépol, Charmes-sur-l'Herbasse, Clairvaux-d'Aveyron, Castelsarrasin (< 5 % chacun). « Le dernier C est toujours un C aujourd'hui » (FAQ07-058). La phrase de la FAQ 8 sur un « avant-dernier C » à survoler pendant la traversée est très probablement un lapsus pour « dernier C » (rapport A19, voir dossier 09) : elle confirme seulement qu'il faut passer « tout proche, pas exactement peut-être » du 6e C.
+**L'angle : 65°, lu sur l'enluminure.** L'enluminure contient plusieurs cryptos distincts (FAQ07-190, 07-035) ; les enseignes et les chiffres sont « deux cryptos différentes » (FAQ 8). L'auteur décrit le mécanisme : une aide pour « confirmer que vous êtes dans la bonne zone de l'angle », puis « repréciser au sein de cette zone quel est le bon rayon » (FAQ07-086).
 
-## 5. L'obole
+- *La zone.* La croix de pierres découpe l'image en quatre quadrants, chacun avec une enseigne et un chiffre. Le quadrant nord-est, 0° à 90°, réunit ♣ C et le « ? ». Le « ? » vaut 11, et le 11 de trèfle est le valet, ou chevalier, de trèfle : Lancelot, qui siège dans le quart nord-est de la Table de Winchester. Le pommeau de l'épée réelle porte la rose N, E, S, O, et son octogone place une arête entre le nord-est et l'est, vers 64 à 67°.
+- *Le rayon.* Les chiffres 1, 3, 5 et « ? » sont les numéros de quatre cercles de Machrie Moor, disposés comme sur le plan du site. On les corrige en remplaçant chaque numéro par le nombre de pierres du cercle (11, 9, 23, 10) ; on complète avec les deux cercles centraux absents du dessin (8 et 4) ; on agrège : 11 + 8 + 9 + 4 + 23 + 10 = **65°**. L'auteur dit que les quatre chiffres « ne se suffisent pas à eux-mêmes » et laisse « compter par vous-même » (FAQ06-100, 07-294).
 
-Sens mythologique : l'obole à Charon pour l'ultime traversée vers l'Autre Monde (FAQ07-099) ; le dragon blanc à trois têtes de l'enluminure 11 = Cerbère ; les trois croix = Golgotha (*Consummatum est*, Jn 19,30). L'obole n'a pas d'impact sur la distance (FAQ05-127).
+![Enluminure 11 : les quatre quadrants, la zone et le rayon de l'angle](images/a65_enluminure11_quadrants.png)
 
-## Résultat
+**La confirmation : le dernier chevalier.** Depuis Saint-Palais, au cap 65°, la droite passe à 606,6 km du départ (cap 64,995°, écart 0,02 % avec 193,1 × π) au **château Bayard**, maison natale du narrateur, puis atteint 1,1 km plus loin la tour d'Avalon. L'auteur précise l'ordre : on arrive « au lieu qui a été découvert grâce au dernier chevalier », et le dernier chevalier, « par son emplacement », est « un confirmateur de la méthode de décryptage de l'angle » (FAQ 8). L'angle est décrypté d'abord ; Bayard le confirme ensuite.
 
-**Ultime traversée** : Saint-Palais (43.3292, -1.0325) → cap 65° → **tour d'Avalon (45.4291, 6.0308)**, point de départ d'*Ad vitam aeternam* (FAQ05-195).
+**En chemin, le dernier C.** La traversée passe à 0,3 km de la **Grande-Chartreuse**, sixième et dernier C, « toujours un C aujourd'hui » (FAQ07-058), où Hugues d'Avalon fut moine.
 
-## Contre-vérification du 15 octobre 2026 (rapport A16)
+**La croix de pierres sert plus loin.** Ses quatre R sont la croix PATERNOSTER du carré SATOR de l'énigme 3. Ce fil ne sert pas à l'angle ; il lie les rangs 3 et 11 pour l'énigme 12.
 
-- **Autres Montsalvage** : 62 « anciennes capitales » × 19 multiplicateurs (12 958 combinaisons). Saint-Palais est la seule qui tombe sur Bayard par π (château Bayard : 606,59 km pour 606,72 attendus, −0,02 %, cap 64,995° ; tour d'Avalon : +0,16 %, cap 64,97°). Winchester (20 %) ne mène à aucun rempart crédible ; Orthez × 3 tombe à +0,3 % d'Avalon, mais « 3 » ne se lit pas dans « 1F' » ; Olite × 6 tombe sur Innsbruck, hors des 6 pays.
-- **Maximilien Ier, « der letzte Ritter »** : rejeté (< 3 %) ; ni l'Autriche ni aucun de ses lieux ne sont sur la carte ou dans les 6 pays.
-- **Objection « visiter chaque pièce »** (FAQ 8 : « faire le tour de Montsalvage… mal aux pieds ? — oui ») : suppose un vrai palais, que Saint-Palais n'a pas. Prudence : la question était peut-être une plaisanterie, et le Great Hall de Winchester n'a qu'une salle.
-- **Faux positifs** : si Montsalvage, multiplicateur et chevalier sont choisis librement, on attend ≈ 3 coïncidences à moins de 0,05 % (la liste réelle en donne 2) : rien d'anormal. Si π (venu d'E5) et Bayard sont fixés à l'avance, le hasard ne l'explique qu'à ≈ 4 %. Ce qui protège vraiment contre la circularité, c'est qu'Avalon est désigné indépendamment par E8 (Hugues d'Avalon) et par le texte d'E12 (« aux portes d'Avalon »).
-- **Narrateur et dernier chevalier** : la FAQ 8 (« c'est le dernier que le narrateur a pu connaître… non, pas exactement ») suggère deux personnes distinctes. Sans gravité pour E11 (Bayard reste le dernier chevalier), mais à réexaminer pour E9 et pour le « jour dernier » d'E12.
-- **Indépendance douteuse** : la chaîne Saint-Palais → π → 606,6 km → 64,99° → Avalon est identique, chiffre pour chiffre, à celle du dépôt public guuigs, qui la tient du Discord. Nos rapports A2 et A7, faits séparément, aboutissaient à Winchester → Urquhart : **Saint-Palais a été importé, pas trouvé ici**. Le consensus communautaire (« plusieurs dizaines » ont trouvé Montsalvage, plus de vingt les remparts, FAQ 8) reste encourageant.
+Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométrie (le narrateur, saint Hugues) : voir `00_SOLUTION_FINALE.md`, partie II, « Pourquoi la tour d'Avalon ».
 
-## Tentative de dérivation de l'angle (15 octobre 2026, rapport A18)
+## Solution
 
-Environ 9 100 essais au total, sans dérivation naturelle de 65° ; l'angle reste mesuré sur l'arrivée.
-- **« Compte-les » d'E10 → angle : échec.** Comptes vérifiés (Wikipedia, Stone Pages, Canmore, HES) : 6 cercles ; siège de Fingal 8 + 15 = 23 ; MM1 11 ; MM2 3 debout (7 ou 8 à l'origine) ; MM3 9 à l'origine, 1 debout ; MM4 4 ; MM11 10, enfoui. 2 468 constructions (811 valeurs distinctes : 360/n, k × 360/n, n degrés, roses à 8/16/32 rumbs, tables à 24/25/26 secteurs, atan(a/b), combinaisons avec 1, 3, 5, « ? »). Deux seulement tombent à ± 0,1° de 65° (total des pierres d'origine des six cercles, qui dépend de MM2 et inclut MM11 invisible sur Maps, contre FAQ05-056 ; atan(15/7) avec « ? » = 7) pour 0,66 attendue par hasard : non significatif. Les autres angles naturels (60°, 45°, 24°, 15,65°, 67°…) ne mènent à aucun rempart depuis Saint-Palais ou Winchester. D'après la FAQ 8 (« le compte-les vous sert autrement » ; « l'endroit sur l'île aide à décoder l'enluminure 11 ») et FAQ07-294, le compte sert plus probablement à remplir le « ? » de l'enluminure 11 qu'à donner l'angle.
-- **Enluminure 11 au rapporteur : échec.** 24 éléments relevés (haut de l'image = nord, rotation corrigée de 0,6°). Les bras de la croix ne sont pas alignés (caps 18,2°, 117,3°, 213,2°, 261,9°) : ce n'est pas une croix plane vue en perspective. La disposition PATERNOSTER des R est confirmée. 10 directions entre 62 et 68° pour 9,2 attendues par hasard ; la plus jolie coïncidence (pierre 5 → centre de la croix, 64,6°) n'est pas retenue. Le calage de l'image sur Machrie Moor donne une rotation d'environ −14° et aucun cap réel entre cercles ne vaut 65°. Image annotée : `travail/A18_enluminure11_angles.png`.
-- **Pistes restantes** : angle entre deux droites de la chasse qui se coupent à Montsalvage, mesuré au rapporteur ; « rayon » du chevalier mesuré sur une photo de la vraie table de Winchester (une mesure, pas un nombre) ; photo haute définition, prise de face, de l'enluminure 11 pour lire le « ? ».
+<div class="solution" markdown="1">
 
-## Mise à jour du 18 octobre 2026 (rapports A27, A30, A33)
+**L'ultime traversée : de Saint-Palais, 606,7 km au cap 65°, jusqu'à la tour d'Avalon.**
 
-- **Saint-Palais par les chaînons** (`travail/A27_chainons.md`) : les 39 maillons d'or de la planche sont la chaîne d'or des armes de Navarre ; le frontispice assemble les trois meubles (cheval à la chaîne, écu rouge, lion à l'émeraude) : « l'autre chose qui transparaît dans tout le parchemin ». Montsalvage = Saint-Palais relevé à 75 %.
-- **Angle** (`travail/A30_angle_E11_table_cartes.md`) : 85 000 essais supplémentaires (Table de Winchester, π, cartes, vagues, six C) ; toujours pas de dérivation (< 10 %). Dernier chevalier : « un mythe » (FAQ07-222) → Ogier le Danois (valet de pique, Avalon) 25-60 % selon les rapports ; Lancelot, Hector de Maris, Bayard en lectures concurrentes.
-- **Dernier C** (`travail/A33_epee_calice_fissure_sixC.md`) : le monastère de la **Grande-Chartreuse** est à **0,42 km** de la géodésique Saint-Palais → tour d'Avalon (et non 6,9 km comme écrit au § 4) ; retenu à 60 %. Les cinq premiers C reliés forment un arc ouvert à l'ouest (un C renversé) ; les quatre C de Libera sont concycliques (rayon ≈ 175 km, centre dans le Sancerrois).
-- **Les quatre vagues** de la carte s'ajustent à la tête du Dragon (≈ 20 %) ; elles ne donnent pas l'angle (FAQ07-043).
+| Étape | Lieu | Coordonnées | Depuis Saint-Palais |
+|---|---|---|---|
+| départ (Montsalvage) | Saint-Palais | 43.3292 N, 1.0325 O | — |
+| en chemin (sixième C) | Grande-Chartreuse | 45.3647 N, 5.7930 E | 589 km, à 0,3 km de la droite |
+| confirmation (le dernier chevalier) | château Bayard, Pontcharra | 45.4234 N, 6.0186 E | 606,6 km, cap 64,995° |
+| arrivée (le chemin de rempart) | tour d'Avalon, Saint-Maximin | 45.4291 N, 6.0308 E | 607,7 km, cap 64,97° |
 
-## Points ouverts consignés le 19 octobre 2026 (rapports A36 à A42)
+- **Distance** : 193,1 km × π = 606,7 km ; le point à 606,7 km au cap 65° tombe à 0,14 km du château Bayard.
+- **Cap** : 65° depuis le nord = 11 + 8 + 9 + 4 + 23 + 10 pierres de Machrie Moor, dans le quadrant nord-est de l'enluminure 11.
 
-- **Montsalvage = Winchester ?** Trois résolutions aveugles (A36, A37, A38) lisent l'indice « son écu se dresse à dextre du cheval » comme l'écu de Winchester sur le cheval blanc cabré de l'enluminure 10 (ancienne capitale ; Great Hall et Table ronde = « palais aventureux » ; Itchen = « puce à l'oreille » ; Wayfarer's Dole = « aumône »). Aucune arrivée probante depuis Winchester (Okehampton × 1 au niveau du hasard, mur d'Antonin × 3, Roncevaux sans multiplicateur).
-- **« 1F' » = 16** (ιϚʹ, kéraia ; Vitruve : 16 = *perfectissimus*) : meilleure lecture du glyphe, incompatible comme multiplicateur (3 091 km) ; restent D/16 = 12 km ou 16 secteurs de 22,5°. π reste la lecture retenue faute de mieux.
-- **Lancelot** comme dernier chevalier (valet de trèfle, siège 2, ermite à la lance de l'enluminure 11) : siège 27,4-41,0° → Avallon (Yonne) à 38,1°, −0,96 % ; armes d'Avallon sur la carte du jeu (Burgondia) ; Crux-la-Ville à 1,1 km de la droite ; mais terrain d'E12 incompatible (A41, 5 %) et aucune orientation de la Table ne mène à l'Isère (A42).
-- La distance d'E10 (193,4 km) est confirmée à 90 % (A39).
+**Ce que l'énigme transmet.** La **tour d'Avalon**, « chemin de rempart » et point de départ de l'énigme 12 (FAQ05-195). La longueur de la traversée (606,7 km) est, à 0,3 % près, celle de la garde de l'énigme 1 (604,9 km) : la troisième garde « revient » sur l'épée restée en place, une lecture de « Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être » (énigme 12) ; elle arrive de l'ouest-sud-ouest, et le roi laisse son épée « aux portes d'Avalon ». La croix PATERNOSTER et le « 3 » au pied du château servent à l'énigme 12.
 
-## Le dragon blanc à trois têtes, aussi sur l'enluminure 1 (19 octobre 2026)
+</div>
 
-![Les deux créatures blanches à trois têtes](images/dragons_enl1_enl11.jpg)
+![Carte sommaire de l'énigme 11](images/carte_sommaire_11.jpg)
 
-**Constat.** Sur l'enluminure 1, au bout de la lame tracée en pointillés, une créature **blanche à trois cous et trois têtes** se dresse sur la pointe de l'Écosse, là où se trouve Urquhart (Loch Ness). Sur l'enluminure 11, le dragon du rivage est lui aussi **blanc, à trois têtes**, et crache le feu. Même couleur, même nombre de têtes : les deux seules créatures de ce type sur la planche.
+*Carte sommaire. En noir, l'ultime traversée et son cap de 65° au départ ; en gris, ce qui vient des énigmes précédentes : la lame de l'énigme 1, qui passe à 0,2 km de Saint-Palais, et, en encart, la distance et les pierres de l'énigme 10. Encart de droite : l'arrivée sur le plan IGN, le château Bayard puis la tour d'Avalon sur la même droite.*
 
-**Ce n'est pas un hasard de pinceau.** Les deux traits sont imposés :
-- FAQ01-086 : au Loch Ness, « il n'y en a qu'une. C'est un serpent de mer. Elle est représentée de façon différente, que ce soit sur l'enluminure ou sur la carte, mais pour des raisons qui font partie du cahier des charges ». Sur la carte du jeu, c'est une créature dorée à ondulations (rapport A8) ; sur l'enluminure 1, elle a été redessinée blanche et tricéphale, c'est-à-dire à l'image du dragon de l'enluminure 11.
-- FAQ 8 : « Est-il important que le dragon dans l'enluminure onze soit de couleur blanche et ait trois têtes ? — Oui, c'était précisé, en tout cas dans le cahier des charges. »
+**Limites.**
 
-**L'auteur refuse de relier les deux.** FAQ 8 : « Est-ce que le dragon à trois têtes sur la première enluminure située en Écosse est à mettre en lien avec le dragon à trois têtes de l'enluminure onze ? — Pareil, je ne pourrais pas répondre à cette question. » De même FAQ06-143 (« Le dragon de notre chasse a-t-il nécessairement trois têtes ? — C'est une très très bonne question et je ne pourrais pas y répondre »), FAQ02-287 (la créature de l'enluminure 1 garde-t-elle un lieu infernal ? pas de réponse), FAQ04-192 (le dragon représente-t-il une autre créature ? pas de réponse). Seule indication : c'est « un ennemi de taille » (FAQ05-130). Nuance : pour l'auteur, un dragon n'est pas un serpent (FAQ03-250) ; l'écho est donc graphique, pas une identité des deux bêtes.
+- **Le comptage de l'angle dépend des conventions.** Selon qu'on compte les pierres d'origine, les pierres debout ou les seuls cercles peints, on obtient neuf sommes naturelles (20, 26, 41, 48, 48, 53, 57, 64, 65) ; l'une d'elles tombe sur 65 par hasard dans 13 à 15 % des cas. Ce qui rend la lecture probante, c'est qu'elle explique à la fois le « compte-les », les quatre chiffres qui « ne se suffisent pas », et les trois verbes « corriger, compléter, agréger » (rapport A65).
+- **« À dextre » ne colle pas.** Sur le frontispice, l'écu est à la gauche propre du cheval (à senestre) ; seule la lecture « à droite sur l'image » fonctionne. Prise à la lettre, la phrase désigne mieux l'écu de **Winchester**, peint à la dextre du cheval blanc de l'enluminure 10, mais depuis Winchester aucun multiplicateur ne mène à un rempart crédible (annexe). Saint-Palais vient du dépôt communautaire guuigs.
+- **ιϜʹ = π** se justifie à rebours ; une coïncidence de ce genre arrive environ 4 fois sur 100.
+- **L'arrivée ne repose pas sur cette énigme seule.** Le compte de pierres qui donne 65° a été cherché en connaissant l'arrivée : il confirme la tour sans la prouver.
 
-**Lectures possibles.**
-1. **Renvoi de l'énigme 11 vers la lame de l'énigme 1 (lecture retenue, ≈ 40 %).** Saint-Palais, départ de l'ultime traversée, est à 0,2 km de la lame Valence → Urquhart (rapport A20), et la lame « n'a jamais cessé d'être » dans son rocher (FAQ06-210, rapport A55). Le dragon marquerait le bout de cette lame sur l'enluminure 1 et le terme du voyage sur l'enluminure 11 : il dit que l'énigme 11 se rattache à l'énigme 1. Compatible avec la chaîne, mais sans calcul nouveau.
-2. **Symbolique (≈ 20 %).** Le dragon blanc est l'envahisseur saxon de la prophétie de Merlin (Geoffroy de Monmouth, les dragons rouge et blanc sous Vortigern) : sur l'enluminure 1, la bête blanche se dresse sur une Bretagne peinte en rouge ; « ennemi de taille » ; Cerbère à trois têtes pour l'ultime traversée (§ 5).
-3. **Retour en Écosse (≈ 15 %).** Le dragon dirait que l'ultime traversée finit au Loch Ness, comme le proposaient les rapports A2 et A7 (Winchester → Urquhart). Ce serait contraire à notre arrivée à Avalon ; cette lecture n'a rien donné pour l'énigme 12 et ne s'accorde ni avec π ni avec le texte « aux portes d'Avalon ».
-4. **Simple signature de l'enlumineuse, sans fonction (≈ 25 %).**
+**Confiance : Saint-Palais 50 %, π 80 %, angle de 65° 55 %.**
 
-**Ce que cela change.** Rien au calcul : le dragon ne donne ni l'angle de 65° ni une distance. Il reste un point à surveiller, parce que l'auteur l'a rendu volontaire et refuse d'en parler.
+<div class="pb"></div>
 
-## Mise à jour du 20 octobre 2026 (rapport A65) : l'angle de 65° est dérivé
+## Annexe — mesures et contrôles
 
-**L'enluminure 11 contient trois cryptos distincts** (FAQ07-190 : « plusieurs éléments à trouver » ; FAQ07-035 : la croix et les pierres périphériques « vous servent différemment » ; FAQ 8, l. 186 : chiffres et enseignes sont « deux cryptos différentes ») :
+**Saint-Palais, les autres appuis.** Saint-Palais est au confluent de la Bidouze et de la Joyeuse : « l'un devrait vous mettre la puce à l'oreille » (FAQ07-032), et Joyeuse est l'épée de Charlemagne. Montsalvage renferme « le palais aventureux » (FAQ06-139) ; le lien avec le Graal existe « avec une subtilité » (FAQ07-080), mais la fonction du lieu n'était pas celle du château du Graal (FAQ05-161). L'écu du frontispice est « non terminé » (FAQ05-191) : l'écu rouge plain est aussi l'écu légendaire de la Navarre avant les chaînes. Une émeraude brille aussi dans le ciel de l'enluminure 9.
 
-1. **La croix aux quatre R** (anagramme PATERNOSTER, FAQ07-098) découpe l'image en **quatre quadrants** (FAQ07-127), chacun avec une pierre à enseigne et une pierre chiffrée ; seule l'appartenance au quadrant compte (FAQ 8, l. 139-147).
-2. **Les enseignes** (♥ D au nord-ouest, ♣ C au nord-est, ♦ au sud-est, ♠ au sud-ouest) **confirment la zone de l'angle** (FAQ07-086) : le **quadrant nord-est, 0° à 90°**, qui réunit ♣ C et le « ? ». Le « ? » vaut 11, et le 11 de trèfle est le valet, ou chevalier, de trèfle : Lancelot, assis dans le quart nord-est de la Table de Winchester (FAQ05-108 : « la même table ronde »). « N'oubliez pas l'épée » (FAQ05-101) : le pommeau de l'épée réelle porte N, E, S, O ; sur l'octogone peint, l'arête entre nord-est et est tombe vers 63,7° (67,5° en théorie).
-3. **Les chiffres** (3 au nord-ouest, ? au nord-est, 1 au sud-est, 5 au sud-ouest) **reprécisent le rayon** : ils reproduisent le plan de Machrie Moor (FAQ 8, l. 561 et 1001), et sont « à corriger, à compléter, à agréger » (FAQ06-150 ; FAQ07-215, sur « leur compte 1, 3, 5 peut-il être erroné ? » : « je vois que certains d'entre vous avancent »).
-   - corriger : numéros remplacés par les nombres de pierres, cercle 1 = 11, cercle 3 = 9, cercle 5 = 23 ;
-   - compléter : « ? » = cercle 11 = 10, plus les cercles centraux absents du dessin, cercle 2 = 8 et cercle 4 = 4 (les quatre chiffres « ne se suffisent pas à eux-mêmes », FAQ06-100 ; « je vous laisse compter par vous-même », FAQ07-294) ;
-   - agréger : 11 + 8 + 9 + 4 + 23 + 10 = **65°**.
+**Les autres Montsalvage (rapport A16).** 62 « anciennes capitales » croisées avec 19 multiplicateurs, soit 12 958 combinaisons : Saint-Palais est la seule qui tombe sur le château Bayard par π. Orthez × 3 tombe à 0,3 % d'Avalon, mais « 3 » ne se lit pas dans « 1F » ; Olite × 6 tombe sur Innsbruck, hors des six pays du jeu.
 
-**Plus de circularité.** La FAQ 8 (l. 524-527) corrige une réponse antérieure : « Vous arriviez au lieu qui a été découvert grâce au dernier chevalier. C'est comme ça que je l'entendais dans ma réponse. » Et (l. 255) le dernier chevalier, « par son emplacement », est bien « un confirmateur de la méthode de décryptage de l'angle ». L'angle est donc décrypté sur l'enluminure, puis confirmé par le château Bayard : Saint-Palais → 65° → 193,1 × π = 606,7 km passe à 606,59 km (azimut 64,995°, écart 0,02 %) au château Bayard, puis à 607,70 km (azimut 64,970°) à la tour d'Avalon.
+**Winchester, la lecture de secours.** L'écu du cavalier au cheval blanc cabré de l'enluminure 10 est celui de Winchester (gueules, cinq châteaux en sautoir, deux lions d'or) ; la ville est l'ancienne capitale de l'Angleterre, le Camelot de Malory, et son Great Hall garde la Table ronde ; la rivière Itchen ferait la « puce à l'oreille ». Mais aucune arrivée ne tient : Urquhart, à 725 km, exigerait une distance de départ de 231 km environ ; Okehampton × 1 est au niveau du hasard, le mur d'Antonin × 3 et Roncevaux ne mènent à aucun rempart (rapports A7, A36 à A38). La FAQ 8 confirme qu'on aurait « mal aux pieds » à visiter chaque pièce de Montsalvage, ce qui suppose un vrai palais ; Saint-Palais n'en a pas, mais le Great Hall n'a qu'une salle.
 
-**Limite.** Neuf sommes naturelles possibles selon la manière de compter (20, 26, 41, 48, 48, 53, 57, 64, 65) ; une somme tombe sur 65 dans un intervalle d'angles plausibles dans 13 à 15 % des cas. La force de la lecture tient à ce qu'elle explique en même temps le « compte-les », FAQ06-100, FAQ06-150 et FAQ07-215.
+**Les autres multiplicateurs (rapport A18).** « 1F » lu 16 donne 3 090 km, plus que la plus grande distance entre deux points des six pays de la carte (2 783 km, de Tarifa aux Shetland) ; lu en hexadécimal, 31, il donne 5 987 km ; 1,6 et φ (environ 310 km) tombent sur le causse de Rodez ou en mer du Nord ; 193,1 / 16 = 12 km n'a pas de sens. Vitruve fait de seize le nombre *perfectissimus* (III, 1, 8) et place l'homme au centre du cercle (III, 1, 3) : au mieux un clin d'œil, puisque 16 est géographiquement impossible. π est le seul multiplicateur compatible.
 
-**Confiance** : angle de 65° **55 %** ; arrivée à Avalon par cette énigme **65–70 %**. Figure : `travail/A65_enluminure11_et_triangle_avalon.png`.
+**La distance de l'énigme 10.** Eilean Donan → Machrie Moor : 193,1 km sur la sphère, la mesure de Google Maps et de MyMaps ; 193,4 km sur l'ellipsoïde.
+
+**L'angle : ce qui ne marche pas.** Avant la lecture de l'enluminure, environ 9 100 constructions (rapport A18) puis 85 000 essais (rapport A30 : Table de Winchester, π, cartes, vagues de la carte, six C) n'ont donné aucune autre dérivation de 65°. Relevée au rapporteur, l'enluminure 11 ne donne pas d'angle direct : les bras de la croix ne sont pas alignés (caps 18,2°, 117,3°, 213,2° et 261,9°), et dix directions tombent entre 62 et 68° pour 9,2 attendues par hasard. 2 × 360 / 11 = 65,45° est trop imprécis. Le lever du soleil du 30 avril 1524 à Saint-Palais (64,7°) donne le même angle, mais l'auteur dit que l'angle ne se déduit « ni d'un nombre de sa bio, ni de son lien avec la Table ronde » (L930-932) : ce lever reste au mieux la « voie directe » qui double la voie savante (FAQ06-160). Les quatre vagues de la carte ne donnent pas l'angle (FAQ07-043).
+
+**Le hasard.** Si le départ, le multiplicateur et le chevalier sont choisis librement, on attend environ trois coïncidences à moins de 0,05 % ; si π (venu de l'énigme 5) et Bayard (venu de l'énigme 9) sont fixés à l'avance, le hasard n'explique l'accord de 0,02 % qu'environ 4 fois sur 100. Ce qui protège vraiment contre la circularité, c'est qu'Avalon est désigné par ailleurs : par le narrateur (énigme 9), par saint Hugues (énigme 8) et par le texte de l'énigme 12.
+
+**Le dernier C.** Une vingtaine de communes en C sont à moins de 2 km de la droite (Caussade à 60-80 m, Caylus à 0,34 km, Crozes-Hermitage à 1,3-2,3 km…) : la géométrie seule ne désigne aucun C. La Grande-Chartreuse est retenue par le sens (60 %) : un ordre monastique, comme Cluny, Cîteaux et Clairvaux ; une chartreuse toujours active ; Hugues d'Avalon y fut moine, et les Chartreux ont relevé la tour d'Avalon en 1895. La phrase de la FAQ 8 sur un « avant-dernier C » à survoler pendant la traversée est très probablement un lapsus pour « dernier C » (rapport A19).
+
+**Le dernier chevalier.** Ogier le Danois, valet de pique, emmené à Avalon par Morgane, est la lecture la plus probable du « mythe » (FAQ07-222). Lancelot, valet de trèfle, conduit par son siège de la Table de Winchester (27,4 à 41,0°) vers Avallon, dans l'Yonne (38,1°, à 0,96 % de la distance), dont les armes sont peintes sur la carte du jeu ; mais le terrain d'Avallon ne convient pas à l'énigme 12 (rapport A41, 5 %) et aucune orientation de la Table ne mène à l'Isère (rapport A42). Maximilien Ier, *der letzte Ritter*, est écarté (moins de 3 %) : ni l'Autriche ni aucun de ses lieux ne sont dans les six pays. La FAQ 8 laisse entendre que le narrateur et le dernier chevalier pourraient être deux personnes ; cela ne change pas l'énigme 11, où le château Bayard n'est qu'un confirmateur.
+
+**Le dragon blanc à trois têtes.** Les deux seules créatures blanches à trois têtes de la planche sont au bout de la lame, sur l'enluminure 1, et sur la rive de l'enluminure 11. Les deux traits sont voulus : au Loch Ness, la bête est « représentée de façon différente » sur l'enluminure et sur la carte « pour des raisons qui font partie du cahier des charges » (FAQ01-086) ; la couleur blanche et les trois têtes du dragon de l'enluminure 11 étaient « précisées dans le cahier des charges » (FAQ 8). L'auteur refuse de relier les deux (FAQ 8, FAQ06-143) et le dit seulement « un ennemi de taille » (FAQ05-130). Lectures : un renvoi de l'énigme 11 à la lame de l'énigme 1, d'où part la traversée (40 %) ; le dragon blanc saxon de la prophétie de Merlin et Cerbère pour la traversée des morts (20 %) ; un retour en Écosse, contraire à π et à « aux portes d'Avalon » (15 %) ; une simple signature de l'enlumineuse (25 %). Le dragon ne donne ni angle ni distance.
+
+![Les deux créatures blanches à trois têtes : enluminure 1 (gauche) et enluminure 11 (droite)](images/dragons_enl1_enl11.jpg)
+
+Rapports : A16, A18, A19, A27, A30, A33, A36 à A42, A58 et A65 (dans `travail/`).

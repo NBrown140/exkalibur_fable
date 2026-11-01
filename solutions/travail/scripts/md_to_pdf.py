@@ -1,8 +1,9 @@
 import markdown, os, re, sys, subprocess, pathlib
 src=pathlib.Path(sys.argv[1]).resolve(); out=pathlib.Path(sys.argv[2]).resolve()
+htmlpath=pathlib.Path(sys.argv[3]).resolve() if len(sys.argv)>3 else out.with_suffix('.html')
 md=src.read_text()
 m=re.search(r'^# (.+)$',md,re.M); title=m.group(1).strip() if m else src.stem
-html=markdown.markdown(md,extensions=['tables','fenced_code'])
+html=markdown.markdown(md,extensions=['tables','fenced_code','md_in_html'])
 base=src.parent.as_uri()+'/'
 css="""
 @page { size: A4; margin: 16mm 14mm 18mm; @bottom-center { content: counter(page) " / " counter(pages); font-family: Helvetica, Arial, sans-serif; font-size: 8.5pt; color: #777; } }
@@ -38,9 +39,15 @@ img[alt^="La rose des vents"] { max-height: 70mm; }
 img[alt^="Les lettrines"] { max-height: 120mm; }
 img[alt^="La garde de l'épée"] { max-height: 60mm; }
 h3 + p, h3 + ul { page-break-before: avoid; }
+.sous-titre { font-size: 11pt; color:#444; margin-top:-6pt; }
+.solution { border: 2px solid #2e6b3a; background:#f2f7f0; padding: 6pt 12pt; margin: 10pt 0; page-break-inside: avoid; }
+.solution p { margin: 4pt 0; } .solution ul { margin: 4pt 0; padding-left: 16pt; }
+.solution table { background: white; }
+table.elements td:nth-child(2), table.elements th:nth-child(2) { white-space: nowrap; }
+img[alt^="Carte sommaire"] { max-height: 215mm; }
 """
 doc=f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><base href="{base}"><title>{title}</title><style>{css}</style></head><body>{html}</body></html>'
-htmlpath=out.with_suffix('.html'); htmlpath.write_text(doc)
+htmlpath.parent.mkdir(parents=True,exist_ok=True); htmlpath.write_text(doc)
 chrome='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 r=subprocess.run([chrome,'--headless=new','--disable-gpu','--no-pdf-header-footer','--run-all-compositor-stages-before-draw','--virtual-time-budget=20000',f'--print-to-pdf={out}',htmlpath.as_uri()],capture_output=True,text=True,timeout=180)
 print(r.returncode, r.stderr[-600:]); print(out, out.stat().st_size if out.exists() else 'NO PDF')
