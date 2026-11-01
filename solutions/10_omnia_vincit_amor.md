@@ -34,6 +34,7 @@
 | le livre de saint André, marqué III | transversal : livres chiffrés | l'un des six livres chiffrés de la planche (énigme 8) |
 | le maillon d'or ouvert sous la barque | transversal : chaînes d'or | un maillon de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
 | ROMA et AMOR | transversal : inversions | l'inversion revient dans tout le parchemin : l'Alpha et l'Oméga de la croix PATERNOSTER, la vie de saint Hugues parcourue à rebours ; le narrateur « a écrit des palindromes » (FAQ 8) |
+| l'épreuve du « nom de Dieu » d'*Indiana Jones et la Dernière Croisade* (1989) | transversal : références geek | Indy marche sur les dalles I-E-H-O-V-A, car « *in the Latin alphabet, Jehovah begins with an I* » : la forme *Iehova* retenue ici. Sans doute le « clin d'œil » de l'énigme (FAQ06-105) ; l'énigme 12 reprend la « coupe du charpentier » du même film (FAQ08-L445-447) |
 | les six cercles de Machrie Moor, numérotés 1 à 5 et 11 | transversal : enluminure 11 | les chiffres 1, 3, 5 et « ? » des pierres de l'enluminure 11 sont ces numéros : l'enluminure est une « carte rudimentaire » du site (FAQ 8), et le compte des pierres donne l'angle de l'énigme 11 |
 
 ## Interprétation
@@ -85,7 +86,7 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 
 *Carte sommaire. D'Eilean Donan, le château de la gardienne, à l'île au sud : Machrie Moor, à 193,1 km ; en encart, les six cercles et leurs pierres, 65 au total. En gris, ce que l'énigme transmet à l'énigme 11.*
 
-**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse ; mais la décomposition est unique et redonne le C, obtenu indépendamment par la Règle. Le texte latin de la Règle insère l'évêque de Chartres en quatrième position, ce qui fait de Meaux le dixième père : avec M, rien ne fonctionne (environ 20 %). Aucune occurrence d'*Iehova* n'a été trouvée dans les énigmes. La distance discrimine peu : elle confirme le couple Eilean Donan / centre-ouest d'Arran, c'est l'anagramme qui désigne Machrie Moor. Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65.
+**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse ; mais la décomposition est unique et redonne le C, obtenu indépendamment par la Règle. Le texte latin de la Règle insère l'évêque de Chartres en quatrième position, ce qui fait de Meaux le dixième père : avec M, rien ne fonctionne (environ 20 %). *Iehova* ne figure dans aucune énigme : sa source est probablement *Indiana Jones et la Dernière Croisade* (environ 70 %) ; *Highlander*, tourné à Eilean Donan, reste un clin d'œil possible, sans rôle dans la résolution. La distance discrimine peu : elle confirme le couple Eilean Donan / centre-ouest d'Arran, c'est l'anagramme qui désigne Machrie Moor. Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65.
 
 **Confiance : 80 % ; usage du « compte-les » 60 %.**
 
