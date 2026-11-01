@@ -1,6 +1,12 @@
 # Énigme 1 — *In principio* : l'épée posée sur l'Europe
 
-<p class="sous-titre">Signe ♈ Bélier · enluminure 1 · résultat : la garde León → Montségur et la lame Valence → Urquhart · confiance 90 %</p>
+<div class="fiche">
+<img src="images/lettrines/lettrine_01.jpg" alt="Lettrine 1">
+<div>
+<p><b>Signe :</b> ♈ Bélier, 1<sup>er</sup> signe du zodiaque · enluminure 1</p>
+<p><b>Lettrine :</b> <b>I</b> rouge <span class="pastille" style="background:#c0392b"></span>, couleur de Mars, planète maîtresse du Bélier</p>
+</div>
+</div>
 
 <div style="display:flex; gap:10pt; align-items:flex-start; page-break-inside:avoid;">
 <img src="images/textes/indice_01_texte_in_principio.jpg" alt="Texte 1" style="width:46%; height:auto; margin:0;">
@@ -11,7 +17,7 @@
 
 ![Enluminure 1](images/enluminures/enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg)
 
-*Enluminure 1. De gauche à droite : saint Pierre à la clé et au livre ; la Dame du Lac dans l'océan, l'épée levée ; la carte rouge de l'Europe, l'épée en pointillés blancs ; le soleil rouge ; Adam et Ève sous le pommier au serpent ; le lapin et le bélier ; en haut à droite, le cheval noir à la chaîne d'or du frontispice.*
+*Enluminure 1. De gauche à droite : saint Pierre à la clé et au livre, debout sur une pierre ; la Dame du Lac dans l'océan, l'épée levée ; la carte rouge de l'Europe, l'épée en pointillés blancs ; le soleil rouge ; Adam et Ève sous le pommier au serpent ; le pot, le lapin blanc et le bélier. Hors de l'enluminure, dans le cadre de la planche : en haut à gauche, la tête casquée et le rinceau à deux maillons d'or ; en haut à droite, le cheval noir à la chaîne d'or, qui appartient au frontispice et non à l'enluminure (FAQ02-090 ; voir F08).*
 
 ## Éléments utilisables
 
@@ -23,16 +29,17 @@
 | « les terres du Cid, où le preux devint prince », « les chants maures oubliés », « le calice de la porte des Apôtres » | texte | la cathédrale de **Valence** : le Cid prend la ville en 1094, la cathédrale est bâtie sur la mosquée, elle garde le *Santo Cáliz*, vénéré comme le Graal, et la Porte des Apôtres |
 | la ruine « bordant le Loch Nis, où Colomba arrêta la bête sortie des eaux » | texte | le château d'**Urquhart**, au bord du Loch Ness, où saint Colomba chassa le monstre vers 565 ; le lieu précis est demandé (FAQ01-020) |
 | « la lame, née dans le tombeau de Pyrène » | texte | un contrôle : la lame doit naître dans les **Pyrénées**, où la légende ensevelit la princesse Pyrène |
-| les régions que la lame traverse (Guyenne, Anjou, Bretagne, Cornouailles, pays de Galles, mur d'Hadrien) | texte | un second contrôle, dans leurs limites historiques (FAQ01-179) |
 | « Elle est encore dans son rocher » | texte | une métaphore, pas un lieu (FAQ01-137) ; elle annonce la fin du jeu, « revenue là où elle n'avait jamais cessé d'être » (énigme 12) |
-| « Les Asturies dansaient avec les voiles » | texte | une ouverture poétique, qui ne ressert pas (FAQ03-296) |
 | la carte rouge et l'épée en pointillés | enluminure | la même géométrie : pointe en Écosse, garde en travers des Pyrénées, pommeau au sud-est de l'Espagne (FAQ01-093) |
-| la Dame du Lac, l'épée levée hors de l'eau | enluminure | le personnage du texte |
+| la femme dans l'océan, l'épée levée | enluminure | la Dame du Lac du texte, que le texte doit permettre d'identifier (FAQ01-067) ; elle ne peut brandir qu'une épée (FAQ05-070). Elle est peinte au large de la côte cantabrique, là où le texte s'ouvre (« Les Asturies »). Elle revient dans l'énigme 4, où elle « déploya les quillons » sur le chemin royal ; elle n'est pas dans l'énigme 12 (FAQ07-034) |
 | Adam et Ève, le pommier, le serpent | enluminure | « au commencement » : la Genèse, comme le titre |
+| le pot au pied d'Adam | enluminure | non résolu : sa forme suit un cahier des charges précis (FAQ02-047, « Oui ») ; renvoie-t-il à une personne qui désigne un lieu ? pas de réponse (FAQ02-144) |
+| le lapin blanc, sous le pot, à côté du bélier | enluminure | non résolu. À « un lapin et un bélier, ça peut des fois cacher quelque chose d'un peu plus dangereux », l'auteur répond « Oui, je vous le confirme » (FAQ03-291) ; le lapin ne pouvait pas être d'une autre couleur (FAQ03-325) ; il n'a pas la même origine que le sanglier rouge de l'enluminure 12 (FAQ03-310) ; « référence aux Monty Python ? utile à la chasse ? » : pas de réponse (FAQ02-240). Pour les animaux, la signification compte plus que la couleur (FAQ01-031) |
 | le bélier couché sous l'arbre | transversal : zodiaque | ♈, premier signe : le numéro de l'énigme ; il relie ce texte à cette image |
 | la lettrine **I** rouge | transversal : lettrines | le rouge de Mars, planète maîtresse du Bélier |
 | le titre *In principio* (Jn 1,1 ; Gn 1,1) | transversal : titres | le premier des six titres tirés de Jean ; il répond à « Tout commence et tout s'achève » (énigme 12) |
-| deux maillons d'or sous la clé de saint Pierre | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
+| le vieillard à la clé et au livre | transversal : livres | Pierre, par ses attributs, ce que l'auteur ne confirme pas (FAQ01-079) ; une seule clé, il n'y en a pas de seconde à chercher (FAQ01-062). C'est le premier des dix porteurs de livre (F09) ; le sien est brun, fermé, sans chiffre : il ne donne rien à cette énigme |
+| deux maillons d'or sous la clé de saint Pierre ; deux autres au rinceau du cadre, au-dessus, sous la tête casquée du coin | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) ; le rinceau et la tête casquée appartiennent au cadre de la planche, pas à l'enluminure (F08, F10) |
 | le pommeau posé sur le *Santo Cáliz* | transversal : l'épée | le Graal est au bout de l'épée dès la première énigme : « L'épée, depuis toujours ! Là était la dernière clé de la quête du Graal » (énigme 12) |
 | la bête blanche à trois têtes au bout de la lame, sur la carte rouge | transversal : dragons | la même créature est peinte sur l'enluminure 11 : un renvoi de l'énigme 11 à cette lame (40 %) |
 
@@ -42,7 +49,7 @@ Le texte place chaque partie de l'épée sur un lieu réel par une périphrase, 
 
 1. **Les quatre lieux.** León, Montségur, Valence et Urquhart se lisent dans les périphrases (tableau ci-dessus). Le seul calcul est celui de Montségur : « près de 11 lieues vers le Couchant depuis Rennes-le-Château » se vérifie avec la lieue de Paris (3,248 km), soit 35,7 km pour 35,5 mesurés.
 2. **Les deux tracés.** La garde va de León (son « flanc ouest ») à Montségur (le bout de ses quillons, « à l'est ») ; la lame va du pommeau, à Valence, jusqu'à la pointe, à Urquhart.
-3. **Les contrôles.** Les deux droites se croisent dans la vallée de Roncal, en Navarre, au cœur des Pyrénées : la lame « naît dans le tombeau de Pyrène », comme le dit le texte, sans qu'on l'ait cherché. Elle traverse ensuite, du sud au nord, les régions que le texte énumère. L'enluminure dessine la même épée, en pointillés, sur une Europe rouge.
+3. **Les contrôles.** Les deux droites se croisent dans la vallée de Roncal, en Navarre, au cœur des Pyrénées : la lame « naît dans le tombeau de Pyrène », comme le dit le texte, sans qu'on l'ait cherché. L'enluminure dessine la même épée, en pointillés, sur une Europe rouge.
 
 ## Solution
 
@@ -69,6 +76,12 @@ Le texte place chaque partie de l'épée sur un lieu réel par une périphrase, 
 
 *Carte sommaire. La garde et la lame, leurs quatre lieux et leur croisement dans les Pyrénées ; en gris, ce que l'épée deviendra : Saint-Palais sur la lame, départ de l'ultime traversée (énigme 11).*
 
-**Limites.** Les tracés de l'enluminure sont « approximatifs mais proches » (FAQ01-093) : l'image confirme la forme, pas les lieux. L'unité de « 11 lieues » est à déterminer (FAQ01-002) : seule la lieue de Paris a été vérifiée, mais Montségur tient aussi par la périphrase cathare, indépendante du calcul.
+**Limites.** Les tracés de l'enluminure sont « approximatifs mais proches » (FAQ01-093) : l'image confirme la forme, pas les lieux. L'unité de « 11 lieues » est à déterminer (FAQ01-002) : seule la lieue de Paris a été vérifiée, mais Montségur tient aussi par la périphrase cathare, indépendante du calcul. Les éléments sans rôle établi (le lapin, le pot, le livre) ne touchent pas aux lieux.
 
 **Confiance : 90 %.**
+
+## Questions ouvertes
+
+- **Que cache le lapin blanc ?** L'auteur confirme qu'avec le bélier il cache « quelque chose d'un peu plus dangereux » (FAQ03-291) et ne dément pas les Monty Python (FAQ02-240). Deux lectures dans *Sacré Graal !* : le lapin tueur de Caerbannog, blanc, qui garde la grotte où est gravé le lieu du Graal ; ou le « lapin de Troie », un lapin de bois qui cache des chevaliers, que le bélier, aussi engin de siège, rapprocherait de « cacher ». Aucune des deux ne donne de lieu ni de nombre.
+- **À quoi renvoie le pot ?** Sa forme est voulue (FAQ02-047) ; la personne ou le lieu qu'il désignerait n'est pas trouvé.
+- **Pierre et le rocher.** Pierre, dont le nom signifie « pierre », se tient sur une pierre, et le texte finit sur « Elle est encore dans son rocher ». Le rapprochement n'a aucun appui dans la FAQ, et la phrase reste une métaphore (FAQ01-137).
