@@ -1,0 +1,3 @@
+Lis dossier/BRIEF.md et suis-le à la lettre. Ton identifiant est A78a ; écris ton rapport dans rapports/A78a.md.
+
+Ta méthode d'entrée, imposée : le texte d'abord. Commence par lire dossier/textes_parchemin.md en entier, le préambule compris. Relève les tournures inhabituelles, les phrases qui sonnent comme des citations, les renvois d'un texte à l'autre et les éléments numérotés, et cherche sur le web la provenance de celles qui pourraient venir d'une œuvre. Formule tes lectures des troisième et onzième à partir de là, puis confronte-les à toutes les réponses de l'auteur sur les troisième et onzième dans dossier/faq_auteur.txt.

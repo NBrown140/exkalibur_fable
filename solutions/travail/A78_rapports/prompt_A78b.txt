@@ -1,0 +1,3 @@
+Lis dossier/BRIEF.md et suis-le à la lettre. Ton identifiant est A78b ; écris ton rapport dans rapports/A78b.md.
+
+Ta méthode d'entrée, imposée : les FAQ d'abord. Commence par relever dans dossier/faq_auteur.txt toutes les réponses de l'auteur qui portent sur les troisième et onzième, sur la douzième énigme et sur les sources de la chasse, et dresse la table des contraintes avant de penser à une lecture. Classe-les en contraintes dures (un « non » ou un fait net) et indices souples. Ensuite seulement, bâtis un vivier d'au moins 15 lectures et note chacune contre toute la table, en vérifiant sur le web ce dont tu n'es pas sûr. Lis les textes du parchemin pour départager.
