@@ -5,15 +5,17 @@
 | **Identifiant** | K7 (jonction BD TOPO, rapport A50) |
 | **Coordonnées** | **45.41856 N, 6.04873 E**, altitude 660 m |
 | **Ce que c'est** | carrefour de trois voies (deux routes empierrées, un sentier) sur la rive ouest du ruisseau de Rebouchet (« Rechouchet » sur Google Maps), à 39 m au nord-ouest de la fourche de ses deux bras ; une plate-forme de sol nu d'environ 12 × 8 m, visible du ciel, au bout de la piste qui descend du nord |
-| **Depuis le rempart** | tour (400 m) : 1 825 m, cap 129,8° ; rue du Rempart (394 m) : 1 852 m, cap 132,2° ; porte Rachestia : 1 831 m. Dénivelé + 260 m |
+| **Depuis le rempart** | porte Rachestia (cadastre de 1838, 45.42928, 6.03071) : 1 844 m, cap 130,3° ; tour (400 m) : 1 825 m, cap 129,8° ; rue du Rempart (394 m) : 1 852 m, cap 132,2°. Dénivelé + 260 m |
 | **Accès** | public : la jonction est sur une voie non cadastrée ; 390 m de rive publique à moins de 150 m, 125 m de rive longée par un chemin public (`e12_lab/hypotheses/critere_public_voies/domaine.py`). Bâtiment le plus proche à 395 m |
 | **Statut** | à visiter |
-| **Confiance** | **25 %** que la clairière soit ici ; détail des branches au § 4 |
-| **Origine** | `e12_lab/hypotheses/ligne_tintagel_avalon_2026-10-28/` (prédiction, vérification) ; rapports A50 (lever de soleil), A51 (LiDAR) ; `00_SOLUTION_FINALE.md` § IV.5-IV.6 |
+| **Confiance** | **30 %** que la clairière soit ici ; détail des branches au § 4 |
+| **Origine** | `e12_lab/hypotheses/lieu_du_troisieme_2026-10-31/` (la porte, l'anneau, le champ de vision) ; `e12_lab/hypotheses/ligne_tintagel_avalon_2026-10-28/` (la droite du roi) ; rapports A50 (lever de soleil), A51 (LiDAR) ; `00_SOLUTION_FINALE.md` § IV.4-IV.6 |
 
 ## 1. Pourquoi ce point
 
-1. **La droite du roi.** Les troisième et onzième de l'énigme 12 sont lus comme les lieux des énigmes 3 et 11, Tintagel et la tour d'Avalon, deux places fortes (les deux lettrines à château, les deux titres de Jean 19). « Comment les positionner par rapport à un point de départ » (FAQ07-120) : le troisième au pied de la motte, le onzième à dix stades (1 850 m) dans la direction de la droite Tintagel → Avalon, la vie du roi prolongée au-delà d'Avalon (« Tout commence et tout s'achève »). La géodésique arrive à Avalon à 129,8° ; à 1 850 m de la tour dans cette direction, le point 45.41843, 6.04895 est à **22 m de K7**, sur la fourche du ruisseau.
+**La porte et les dix stades.** Les troisième et onzième sont les chapitres III et XI du *Roman de la Rose* de Marteau, la porte du mur et la fontaine sous le pin ; l'épée place le troisième à la porte où finit sa dernière pose, la porte ouest de l'enceinte, Rachestia, située sur le cadastre de 1838 (45.42928, 6.03071, ± 15 m). De cette porte, l'anneau de 1 850 m ± 1 % ne coupe, du côté du matin (59-149°), qu'une jonction de chemins posée sur un ruisseau : K7, à 1 844 m (− 0,35 %), ouverte. Aucun azimut n'intervient. Les raisons suivantes s'ajoutent.
+
+1. **La droite du roi, seconde voie.** Les troisième et onzième de l'énigme 12 sont lus comme les lieux des énigmes 3 et 11, Tintagel et la tour d'Avalon, deux places fortes (les deux lettrines à château, les deux titres de Jean 19). « Comment les positionner par rapport à un point de départ » (FAQ07-120) : le troisième au pied de la motte, le onzième à dix stades (1 850 m) dans la direction de la droite Tintagel → Avalon, la vie du roi prolongée au-delà d'Avalon (« Tout commence et tout s'achève »). La géodésique arrive à Avalon à 129,8° ; à 1 850 m de la tour dans cette direction, le point 45.41843, 6.04895 est à **22 m de K7**, sur la fourche du ruisseau.
 2. **L'anneau de dix stades.** Depuis le pied de la motte, l'anneau de 1 831-1 869 m ne coupe que deux ruisseaux dans le secteur du matin : le Tapon vers 92° (futaie fermée, rive privée) et le Rebouchet ici. Sur tout ce tronçon, K7 est la seule ouverture visible du ciel.
 3. **Le lever du soleil.** Sur cette crête, le premier rayon se lève à 129,8° les 3 novembre (07 h 57 UTC, 08 h 57 heure de Paris) et 8 février (08 h 27 UTC) ; à 132,2° les 7 novembre et 3 février. « L'endroit m'est apparu au matin, illuminé par l'astre glorieux » : la droite du roi et le soleil de la Toussaint tombent au même endroit à un degré près.
 4. **La signature du texte.** Une jonction de chemins, une clairière (la plate-forme), un ruisseau à 4 m, des marches rocheuses sur les deux bras et en aval, pas de maison à moins de 150 m, accès public.
@@ -21,7 +23,7 @@
 
 ## 2. Ce qui tient contre, et ce qui tuerait le point
 
-- **Le champ de vision.** « Étant moi-même monté sur ce chemin de rempart, je peux confirmer que l'endroit est dans le champ de vision » (FAQ05-155). Au LiDAR sol (A51), K7 est caché du rempart : marge −1,5° depuis la rue, −1,8° depuis la motte, −1,6° depuis le sommet de la tour ; l'obstacle est la croupe boisée à 1,3 km (45.4217, 6.0438, 620-632 m), qui dépasse la visée de 36 à 44 m. Le sol visible le plus proche est à 71 m de K7 ; 23 à 25 % du disque de 350 m est visible (le versant nord du bras est) ; avec les arbres, rien. **Le point ne tient que si « l'endroit » désigne le haut du vallon, pas le carrefour.** Si l'auteur confirme un jour qu'il a vu la jonction elle-même, K7 tombe.
+- **Le champ de vision.** « Étant moi-même monté sur ce chemin de rempart, je peux confirmer que l'endroit est dans le champ de vision » (FAQ05-155). Au LiDAR sol (A51), K7 est caché du rempart : marge −1,5° depuis la rue, −1,8° depuis la motte, −1,6° depuis le sommet de la tour ; l'obstacle est la croupe boisée à 1,3 km (45.4217, 6.0438, 620-632 m), qui dépasse la visée de 36 à 44 m. Le sol visible le plus proche est à 71 m de K7 ; 23 à 25 % du disque de 350 m est visible (le versant nord du bras est) ; avec les arbres, rien. Mais aucune clairière de la zone n'a son sol visible du rempart : sur les 1 654 jonctions et les 1 720 points de ruisseau du secteur du matin, les endroits visibles sont sous futaie fermée, dans des hameaux ou au bord des prés (`e12_lab/hypotheses/lieu_du_troisieme_2026-10-31/`). « Dans le champ de vision » se lit donc comme le panorama vu du rempart, et l'objection vaut contre tous les candidats, pas contre K7 seul.
 - **La projection.** Seule la géodésique (ce que trace Google Earth, et MyMaps pour une ligne longue) arrive à 129,8° ; une droite sur écran de Mercator arrive à 126,0° et tombe 110 m plus au nord-est, en futaie, sans jonction.
 - **La souche.** Aucun objet de la taille d'une souche n'est détecté au LiDAR à dix pas au nord et dix à l'est des ressauts ; mais les cibles sont sur des berges de 31 à 49° sous résineux, avec 0 à 1,6 point sol par m² : le LiDAR n'y voit pas. Près des ruisseaux, le taux de base est de 51 objets de cette taille par hectare : une souche trouvée ne vaut pas preuve à elle seule.
 - **Les trois équipes à moins de 150 m.** Compatible : qui prend la mauvaise marche du même ruisseau tombe à 100 à 250 m du vrai point.
@@ -37,8 +39,8 @@
 | le ruisseau et la grande roche qui « bloque le passage » (05-121, 06-195) | ✓ à vérifier sur place (§ 4) |
 | loin de tout bâtiment (05-107) | ✓ 395 m |
 | terrain public, accessible à tout public (03-098, 01-235) | ✓ voie non cadastrée, rive publique |
-| dix stades du troisième au onzième à 1 % (05-172) | ✓ depuis la rue (+ 0,1 %) et Rachestia (− 1,0 %) ; − 1,4 % depuis le pin de la tour |
-| l'endroit dans le champ de vision (05-155) | **✗ ou ~** (§ 2) |
+| dix stades du troisième au onzième à 1 % (05-172) | ✓ depuis la porte Rachestia du cadastre de 1838 (− 0,35 %) et la rue (+ 0,1 %) ; − 1,4 % depuis le pin de la tour |
+| l'endroit dans le champ de vision (05-155) | ~ caché au sol, dans le panorama ; aucune clairière de la zone ne fait mieux (§ 2) |
 | le coffre à 30-40 cm, non détectable, sans détecteur (04-091, 01-200) | règle de fouille |
 | de la souche on ne voit plus la roche (06-167) ; on peut s'asseoir sur la souche (07-167) ; « traverser l'arbre » (06-226, 03-027) ; pas d'aller-retour ; une seule unité de pas | règles de la fin du parcours |
 

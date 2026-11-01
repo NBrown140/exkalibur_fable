@@ -18,7 +18,7 @@ En-tête (identifiant, coordonnées, ce que c'est, distance et cap depuis le rem
 
 | Id | Lieu | Coordonnées | D'où il vient | Confiance | Statut | Soumis | Prochaine action |
 |---|---|---|---|---|---|---|---|
-| **K7** | carrefour de la fourche du Rebouchet, plate-forme au bout de la piste, 1 825-1 852 m du rempart au cap 130-132° | 45.41856, 6.04873 | la droite du roi (Tintagel → Avalon, 129,8°) ; l'anneau de dix stades ; le lever du soleil de début novembre | **25 %** | à visiter | à décider | visite sans fouille : plate-forme, fourche, marches A à D, souche (`12_point_final_K7.md`) |
+| **K7** | carrefour de la fourche du Rebouchet, plate-forme au bout de la piste, 1 844 m de la porte Rachestia au cap 130° | 45.41856, 6.04873 | la porte Rachestia et l'anneau de dix stades (seule jonction sur ruisseau, ouverte, côté matin) ; la droite du roi (Tintagel → Avalon, 129,8°) ; le lever du soleil de début novembre | **30 %** | à visiter | à décider | visite sans fouille : plate-forme, fourche, marches A à D, souche (`12_point_final_K7.md`) |
 | K1 | carrefour en lisière du couloir de la ligne électrique, ravin aval du Rebouchet, 1 060 m au cap 128° ; roches M2 (3,8 m) et M4 (2,8 m) | 45.42337, 6.04166 | visible du rempart, seule trouée ; ancien triangle plein est depuis le château Bayard (− 2,6 %) | < 10 % | en réserve | non | aucune : ses roches sont à 0,9-1,3 km du pied de la motte, pas à dix stades ; bois privé en indivision |
 | Tapon | jonction sur le ruisseau de Tapon, plein est de la porte Dreytaz (1 826 m, 93°) | 45.42907, 6.05576 | *Roman de la Rose* (matin de mai) ; anneau de dix stades depuis Dreytaz | < 5 % | en réserve | non | aucune : futaie fermée, rive privée, hameau Le Crêt à 250 m |
 | K4 | carrefour à 2 100 m au cap 132°, forêt communale ; la cascade de 14,7 m | 45.41707, 6.05150 | ancien repli public ; sa cascade est la branche C de K7 | couvert par K7 | absorbé | non | traité dans `12_point_final_K7.md`, branche C |
@@ -30,6 +30,6 @@ En-tête (identifiant, coordonnées, ce que c'est, distance et cap depuis le rem
 
 ## Ce qui ferait naître un nouveau point
 
-- une lecture de « champ de vision » qui exclut K7 et ramène au point de départ ;
+- une clairière à une jonction, au sol visible du rempart, qui aurait échappé aux données du secteur du matin (aucune n'y figure : `../e12_lab/hypotheses/lieu_du_troisieme_2026-10-31/`) ;
 - une autre règle sans paramètre libre, issue du parchemin, qui tombe sur une jonction de ruisseau (le laboratoire la teste d'abord) ;
 - la Roche du lieu-dit « Le Chêne, la Roche et le Vivier » située, si elle déplace l'origine de l'anneau.
