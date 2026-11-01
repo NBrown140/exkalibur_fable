@@ -82,4 +82,4 @@ Le texte place chaque partie de l'épée sur un lieu réel par une périphrase, 
 
 ## Questions ouvertes
 
-- **À quoi renvoie le pot ?** C'est une aiguière, la seule de la planche ; sa forme est voulue (FAQ02-047), et la personne ou le lieu qu'elle désignerait n'est pas trouvé (FAQ02-144). Les lectures testées restent faibles : Ganymède, c'est-à-dire le Verseau, l'échanson nu à la cruche (15 %) ; l'aiguière du lavement des mains de Pilate, qui dit *Ecce homo* (12 %) ; le vase de Madeleine (8 %). Aucune ne donne de lieu ni de nombre (rapport A79).
+- **À quoi renvoie le pot ?** C'est une aiguière, la seule de la planche ; sa forme est voulue (FAQ02-047), et la personne ou le lieu qu'elle désignerait n'est pas trouvé (FAQ02-144). Les lectures testées restent faibles : Ganymède, c'est-à-dire le Verseau, l'échanson nu à la cruche (15 %) ; l'aiguière du lavement des mains de Pilate, qui dit *Ecce homo* (12 %) ; le vase de Madeleine (8 %). Aucune ne donne de lieu ni de nombre (rapport A79), et la recherche d'image inversée ne trouve aucun objet réel dont l'aiguière serait copiée (rapport A82). Nous pensons que le pot n'est pas un indice important.
