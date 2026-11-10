@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.332827+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296253969890410516",
+    "name": "⌞consummatum‧est⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296253969890410516"
+  },
+  "scope": {
+    "topic": "E11, Montsalvage et rôle du dernier C ; prudence sur les validations alléguées",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 154,
+    "reviewed_oldest_date_utc": "2026-09-07T20:16:15.501Z",
+    "reviewed_newest_date_utc": "2026-11-09T22:08:20.733Z",
+    "retained_messages": 15,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1549709515597811763",
+      "date_utc": "2026-09-16T09:12:20.729Z",
+      "author_display_name": "Giro",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ04-059 : angle géométrique par rapport à un cercle.",
+      "content_text": "FAQ04-059 - #CONSUMMATUMEST\n*Question: Dans l'énigme Consummatum est, nous devons suivre l'angle du dernier chevalier. Cet angle est-il une mesure en degrés tel un angle géométrique?\nRéponse: Oui, c'est un angle, en effet, par rapport à un cercle.*",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1549709515597811763",
+      "faq_references": [
+        "FAQ04-059"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ04-059"
+      ],
+      "reply_preview": "@Coconut FourV du Mont gâté\nEst ce que les FAQ confirment que l'on cherche un angle en ° ? (edited)\nWednesday, September 16, 2026 at 11:00 AM"
+    },
+    {
+      "id": "1553076586234781881",
+      "date_utc": "2026-09-25T16:11:52.926Z",
+      "author_display_name": "MaximeJN",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Disposition de 25 pierres et rôle des quatre R.",
+      "content_text": "L'enlu 11 est pour moi la disposition religieuse des 25 pierres (déjà utilisées en enigme 3 et enigme 6). Les 4 R sont un confirmateur car ils sont à la bonne place. Du coup j'utilise les symboles de cartes à jouer des 4 pierres et je les associe entre elles (en diagonale) (edited)\nFriday, September 25, 2026 at 7:57 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1553076586234781881"
+    },
+    {
+      "id": "1553077907566497886",
+      "date_utc": "2026-09-25T16:17:07.956Z",
+      "author_display_name": "Anthony",
+      "source_type": "objection_joueur",
+      "selection_reason": "Demande de justification de l’association en diagonale.",
+      "content_text": "Mais pourquoi les associer ? Et pourquoi en diagonale ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1553077907566497886",
+      "reply_preview": "@MaximeJN\nL'enlu 11 est pour moi la disposition religieuse des 25 pierres (déjà utilisées en enigme 3 et enigme 6). Les 4 R sont un confirmateur car ils sont à la bonne place. Du coup j'utilise les symboles de cartes à jouer des 4 pierres et je les associe entre elles (en diagonale) (edited)\nFriday, September 25, 2026 at 7:57 PM"
+    },
+    {
+      "id": "1553102324862427250",
+      "date_utc": "2026-09-25T17:54:09.493Z",
+      "author_display_name": "MaximeJN",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Justification proposée des diagonales et des paires de couleurs.",
+      "content_text": "Je les associe par paires en diagonale pour deux raisons, 1 la disposition religieuse des 25 pierres et 2 la couleur des symboles dans le jeu de cartes rouge et noir. \nSans forcément remplir toutes les pierres avec une lettre je m'intéresse uniquement aux quatre pierres réparties dans les angles, elles correspondent à deux lettres grecques (edited)\nFriday, September 25, 2026 at 8:01 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1553102324862427250",
+      "reply_preview": "@Anthony\nMais pourquoi les associer ? Et pourquoi en diagonale ?"
+    },
+    {
+      "id": "1553434678470377475",
+      "date_utc": "2026-09-26T15:54:48.768Z",
+      "author_display_name": "MaximeJN",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Méthode détaillée de report d’angle et réorientation par l’épée.",
+      "content_text": "Ma 1ère étape :  j'associe les 25 pierres à des lettres, comme la disposition religieuse, (les 4R me confirment la disposition). Ensuite 2ème étape, les pierres dans les angles avec les symboles du jeu de cartes vont par paire, à la fois par leur lettre associée en étape 1 et par la couleur du symbole du jeu de cartes. Je vais relier ces pierres en diagonale. Mon ultime traversée ( la mort) correspond à la droite 5->?. \nEnfin 3eme étape j'utilise mon énigme précédente pour associer les chiffres des pierres à des points réels sur l'île au sud. Je place un rapporteur sur ma carte pour mesurer l'angle entre le Nord réel et la droite MM5 et MM?. Cet angle est reporté sur ma carte avec le nord de l'épée (il faut se réorienter selon notre boussole), j'ai l'angle de mon ultime traversée. Je ne sais pas avec certitude si c'est la méthode exacte pour avoir le bon angle, mais je suis tombé sur ma zone finale au degré près avec un dernier chevalier",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1553434678470377475",
+      "reply_preview": "@Duguesclin\nCe sont les chiffres du visuel qui t'orientent sur ces droites ?"
+    },
+    {
+      "id": "1553494268377829441",
+      "date_utc": "2026-09-26T19:51:36.109Z",
+      "author_display_name": "MaximeJN",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Lien proposé entre les énigmes 10 et 11 et le comptage des cartes.",
+      "content_text": "Je considère pour ma part les énigmes 10 et 11 comme un tout. \nJ'utilise les symboles pour plusieurs choses : \n-À utiliser le \"compte les\" de l'énigme précédente, pour en déduire quel numéro j'attribue au ?. (J'associe chaque pierre compte pour une carte).\n-A associer les symboles dans les angles par couleur (donc en croix) . \n-Confirmateur de mon dernier chevalier, représenté en valet de trèfle  (edited)\nSaturday, September 26, 2026 at 9:52 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1553494268377829441"
+    },
+    {
+      "id": "1557287160980176907",
+      "date_utc": "2026-10-07T07:03:12.174Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ05-067 : réemploi de l’humble serviteur du Graal.",
+      "content_text": "Ok, mais on en fait quoi, de l'autre ?\n\nFAQ05-067 : Une fois que j'ai trouvé l'humble serviteur du Graal, il me reste encore 4 énigmes. Est-ce qu'il me sert pour une des 4 énigmes suivantes ou pour les 4 suivantes ?\n\nIl va naturellement vous servir, oui. Et plusieurs fois.\n,",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1557287160980176907",
+      "faq_references": [
+        "FAQ05-067"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ05-067"
+      ],
+      "reply_preview": "@brahma\nDernier C au milieu de ta traversée environ, pour ce qui est d'un des Hugues c'est un confirmateur de la ZF, entre autres."
+    },
+    {
+      "id": "1564904217666125827",
+      "date_utc": "2026-10-28T07:30:40.006Z",
+      "author_display_name": "Bidule_bartendresse",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E11, Montsalvage et rôle du dernier C ; prudence sur les validations alléguées",
+      "content_text": "Mais le Montsalvage de la communauté est validé en FAQ  je crois",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1564904217666125827",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1564906191266783254",
+      "date_utc": "2026-10-28T07:38:30.549Z",
+      "author_display_name": "Hugo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E11, Montsalvage et rôle du dernier C ; prudence sur les validations alléguées",
+      "content_text": "Pourtant j'ai recherché Montsalvage sur l'outil FAQ et j'ai pas l'impression qu'un lieu a été validé.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1564906191266783254",
+      "reply_preview": "@Bidule_bartendresse\nMais le Montsalvage de la communauté est validé en FAQ  je crois"
+    },
+    {
+      "id": "1564907488833314970",
+      "date_utc": "2026-10-28T07:43:39.913Z",
+      "author_display_name": "Hugo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E11, Montsalvage et rôle du dernier C ; prudence sur les validations alléguées",
+      "content_text": "Si c'est Pontcharra peut être mais je suis pas totalement convaincu",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1564907488833314970"
+    },
+    {
+      "id": "1565691274747453592",
+      "date_utc": "2026-10-30T11:38:09.037Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ06-252 : on passe sur le sixième et dernier C.",
+      "content_text": "FAQ06-252 : Vous avez dit que le sixième et dernier C est un point de passage. Nous arrêtons-nous sur ce C ou bien nous passons dessus ? \n\nVous passez dessus.\n,",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1565691274747453592",
+      "faq_references": [
+        "FAQ06-252"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-252"
+      ]
+    },
+    {
+      "id": "1565716909746298984",
+      "date_utc": "2026-10-30T13:20:00.897Z",
+      "author_display_name": "Sar17&P",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ06-071 : le dernier C confirme le chemin et permet de compléter quelque chose.",
+      "content_text": "FAQ06-071 #DERNIERC\nQuestion: Le dernier C, sert-il à nous orienter ? C'est un point de passage.\nRéponse: Oui. Il vous indique que vous êtes sur le bon chemin, sans compter ce qu’il vous permet de compléter.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1565716909746298984",
+      "faq_references": [
+        "FAQ06-071"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-071"
+      ]
+    },
+    {
+      "id": "1565717579295760536",
+      "date_utc": "2026-10-30T13:22:40.530Z",
+      "author_display_name": "Sar17&P",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E11, Montsalvage et rôle du dernier C ; prudence sur les validations alléguées",
+      "content_text": "Donc d'après la FAQ le dernier C donne deux indications : le bon chemin et il permet de compléter (quelque chose amha)",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1565717579295760536",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1565728131468501123",
+      "date_utc": "2026-10-30T14:04:36.364Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E11, Montsalvage et rôle du dernier C ; prudence sur les validations alléguées",
+      "content_text": "Différents derniers C : Conques, Clairvaux d’Aveyron, Cartusia Major ( La grande chartreuse).",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1565728131468501123",
+      "reply_preview": "@Sar17&P\n> FAQ06-071 #DERNIERC > Question: Le dernier C, sert-il à nous orienter ? C'est un point de passage. > Réponse: Oui. Il vous indique que vous êtes sur le bon chemin, sans compter ce qu’il vous permet de compléter."
+    },
+    {
+      "id": "1565774526195834968",
+      "date_utc": "2026-10-30T17:08:57.729Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ07-280 : possibilité de boire aux C, sauf les deux derniers visés par l’exception de la question.",
+      "content_text": "FAQ07-280 - #C\nQuestion: À l'exception du dernier et avant-dernier C, à chaque fois que je passe sur un C, puis-je croquer une pomme, qu'elle soit rouge, grise ou jaune ?\nRéponse: Non, mais vous pouvez sûrement boire à chaque fois.\n\nsi ça t’aide, bravo !",
+      "url": "https://discord.com/channels/1296156473784664126/1296253969890410516/1565774526195834968",
+      "faq_references": [
+        "FAQ07-280"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ07-280"
+      ]
+    }
+  ]
+}

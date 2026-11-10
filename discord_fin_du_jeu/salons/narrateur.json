@@ -1,0 +1,239 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.356883+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1380620877133250581",
+    "name": "⌞narrateur⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1380620877133250581"
+  },
+  "scope": {
+    "topic": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 154,
+    "reviewed_oldest_date_utc": "2026-10-12T13:58:26.855Z",
+    "reviewed_newest_date_utc": "2026-11-08T19:32:15.231Z",
+    "retained_messages": 18,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1559203600054489099",
+      "date_utc": "2026-10-12T13:58:26.855Z",
+      "author_display_name": "jfr fam",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Comment expliquer que le narrateur ait eu plusieurs métiers mais davantage connu pour l'un d'entre eux. B ne colle pas pleinement ?",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559203600054489099"
+    },
+    {
+      "id": "1559245453294309427",
+      "date_utc": "2026-10-12T16:44:45.445Z",
+      "author_display_name": "Capt Pedro la bouche",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "FAQ04-081 - #NARRATEUR\n\nQuestion: Concernant l'identité du narrateur, celui-ci est-il à déterminer uniquement par association d'idées, ou aurait-il pu nous laisser un crypto sur son identité?\n\nRéponse: C'est une très bonne question et il y a tout ce qu'il faut en effet dans le parchemin pour trouver sans se tromper et sans hésiter le bon narrateur.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559245453294309427",
+      "faq_references": [
+        "FAQ04-081"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ04-081"
+      ]
+    },
+    {
+      "id": "1559266855775117317",
+      "date_utc": "2026-10-12T18:09:48.194Z",
+      "author_display_name": "Dao",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "FAQ06-051 #NARRATEUR\nQuestion: Est-ce que le métier du narrateur se pratique toujours largement aujourd'hui ?\nRéponse: Oui, et de façon, je dirais, modernisée.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559266855775117317",
+      "faq_references": [
+        "FAQ06-051"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-051"
+      ],
+      "reply_preview": "@Anktinosia\nAvec la totalité des FAQ sur le narrateur, j’en viens à la conclusion qu’il s’agit bel et bien de Bayard. C’est quand même le meilleur candidat et de loin. Maintenant, comment on exploite pleinement cette information !"
+    },
+    {
+      "id": "1559267444910985308",
+      "date_utc": "2026-10-12T18:12:08.655Z",
+      "author_display_name": "Dao",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "00:30:34,576 --> 00:30:43,376 [Speaker 0]\nBonsoir Étienne, le narrateur a-t-il plusieurs métiers ? Si oui, est-il connu surtout pour l'un d'entre eux ? Il est en effet surtout connu pour l'un d'entre eux.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559267444910985308",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1559462027196371066",
+      "date_utc": "2026-10-13T07:05:20.687Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "non, comme souvent dans les réponses d’Et.tu peux comprendre tout ET son contraire. \nÀ première écoute, on penserait en effet que ce dernier chevalier est réel, mais à la réflexion je peux arriver à la conclusion inverse. \n\nPourquoi met il autant de temps à répondre, à cette question : “ Le dernier chevalier est il à interpréter comme le dernier chevalier de l’époque du narrateur ?”\n\nIn ze tête d’Étienne ….\nDe quel dernier chevalier me parle t il : du dernier chevalier historique, le mythe Bayard ou bien du dernier chevalier du jeu de cartes qui me permet d’arriver jusqu’à Bayard ? \n( ça vaut bien 10 secondes de réflexion pour déterminer duquel il est question ET donc à propos duquel il va répondre)\nEt pour moi, il comprend qu’il s’agit bien du jeu de cartes et il répond donc à propos du jeu de cartes : le dernier valet de trèfle qu’a connu le narrateur. \n\nLa réponse d’Et appliquée à un dernier chevalier reel n’a en effet que peu de sens : Bayard, dernier chevalier connu du narrateur ?? le narrateur, mort après Bayard ( ou en même temps ), a normalement  connu d’autres chevaliers que B -et comme a répondu une fois Et. dans une autre FAQ : le dernier chevalier c’est un mythe ( une récréation post mort de Bayard).\n\nEt voilà pourquoi, Bayard n’est pas LE dernier chevalier dans la tête d’Et. ( et peut donc être narrateur). Amha, comme il se doit. (edited)\nTuesday, October 13, 2026 at 9:08 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559462027196371066",
+      "reply_preview": "@JoD\nClick to see attachment"
+    },
+    {
+      "id": "1559791832064466985",
+      "date_utc": "2026-10-14T04:55:52.295Z",
+      "author_display_name": "Provençal le Benedictus",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Non, la transcription est trompeuse, la question était :  « #FAQ 8 \nBonjour étienne\nLe dernier chevalier est il à interpréter comme le dernier chevalier de l'époque du narrateur (cest le dernier que le narrateur a pu connaitre ?) »",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559791832064466985"
+    },
+    {
+      "id": "1559853253825663009",
+      "date_utc": "2026-10-14T08:59:56.384Z",
+      "author_display_name": "Florent",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "FAQ06-023 \"Dans cette quête, le narrateur peut-il parler de lui à la troisième personne ou utilise-t-il exclusivement \"je\" ? - Il utilise uniquement la première personne du singulier.\" A priori, il utiliserait \" Lancelot plutôt que lui-même en tant que dernier chevalier\" ce qui lui permettrait de parler de lui-même à la première personne tout en donnant l'impression qu'il parle du dernier chevalier à la troisième personne car il parlerait de Lancelot qui serait en fait lui-même. Je ne suis pas sûr d'avoir bien compris le concept, mais à priori, ce serait la version communément admise.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559853253825663009",
+      "faq_references": [
+        "FAQ06-023"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-023"
+      ]
+    },
+    {
+      "id": "1559976679387168860",
+      "date_utc": "2026-10-14T17:10:23.331Z",
+      "author_display_name": "Capt Pedro la bouche",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Malgré tout, dans le cas de B, j'ai beaucoup de mal a trouver un jour de honte. le seul que je vois c'est sa mort elle-même qui a tendance a clairement (par le fait, et par les FAQ) le disqualifié comme narrateur. Et pourtant confirmer son importance. Casse-tête... (edited)\nWednesday, October 14, 2026 at 7:10 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559976679387168860"
+    },
+    {
+      "id": "1559987274538557461",
+      "date_utc": "2026-10-14T17:52:29.412Z",
+      "author_display_name": "Cyril MTT",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Prends la date de DC de B et ensuite cherche les événements qui sont racontés à travers les énigmes. Si mon analyse est bonne Sub Rosa se déroule après 1530.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1559987274538557461"
+    },
+    {
+      "id": "1561024967888343101",
+      "date_utc": "2026-10-17T14:35:54.786Z",
+      "author_display_name": "Capt Pedro la bouche",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Salut la table ronde. Pour s'éloigner (mais pas trop finalement) de B, y a t il des pro-Ronsard? Plus je regarde plus je le trouve intéressant aussi. Il coche pas mal de cases, tant sur les dates que certains éléments de la chasse et des FAQ. Mais par contre je n'arrive pas à vraiment l'utiliser sur la fin...",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1561024967888343101"
+    },
+    {
+      "id": "1561312089149284382",
+      "date_utc": "2026-10-18T09:36:49.829Z",
+      "author_display_name": "Major2AIG2",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "FAQ06-087 - #NARRATEUR\n\nQuestion: Pour conjurer le sort de la trahison et transformer son jour de honte en jour de gloire, votre narrateur a-t-il dû s'épuiser dans une dernière longue bataille, entre guillemets, pour racheter ses fautes ?\n\nRéponse: Oui, et c'est une excellente question, soit dit en passant.\nComment interpreter cette FAQ?, il est dit son jour de honte et pas le jour de honte puis racheter ses fautes S.E.S, donc les siennes.... a laquelle Etienne répond oui.... ce qui invaliderai bayard qui est \"parafit\"",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1561312089149284382",
+      "faq_references": [
+        "FAQ06-087"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-087"
+      ],
+      "reply_preview": "@woot\nMais je n'arrive pas à voir de point commun entre HdP notre humble serviteur et Bayard à part le mythe de la chevalerie idéale - HdP c'est quand même lié fortement à la terre sainte"
+    },
+    {
+      "id": "1561319020601286819",
+      "date_utc": "2026-10-18T10:04:22.416Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "\"Son\" jour de honte, ça peut se comprendre comment étant ce que lui (Bayard) considère comme un jour de honte, mais qui éventuellement ne l'est pas pour d'autres.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1561319020601286819",
+      "reply_preview": "@Major2AIG2\nFAQ06-087 - #NARRATEUR  Question: Pour conjurer le sort de la trahison et transformer son jour de honte en jour de gloire, votre narrateur a-t-il dû s'épuiser dans une dernière longue bataille, entre guillemets, pour racheter ses fautes ?  Réponse: Oui, et c'est une excellente question, soit dit en passant. Comment interpreter cette FAQ?, il est dit son jour de honte et pas le jour de honte puis racheter ses fautes S.E.S, donc les siennes.... a laquelle Etienne répond oui.... ce qui invaliderai bayard qui est \"parafit\""
+    },
+    {
+      "id": "1561330844898164829",
+      "date_utc": "2026-10-18T10:51:21.548Z",
+      "author_display_name": "Capt Pedro la bouche",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "FAQ06-037 - #ULTIMACENA\n\nQuestion: Notre humble serviteur d'Ultima Cena a-t-il également essayé, à sa manière, de réparer l'injustice caractérisant le jour de honte ?\n\nRéponse: Oui, tout à fait",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1561330844898164829",
+      "faq_references": [
+        "FAQ06-037"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-037"
+      ]
+    },
+    {
+      "id": "1561335361588695102",
+      "date_utc": "2026-10-18T11:09:18.411Z",
+      "author_display_name": "Capt Pedro la bouche",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Alors là nos avis divergent. je pense que le jour de honte est fondamental pour trouver le coffre. Et je pense que, s'il y a bel et bien plusieurs jours de trahison, on va dire, le \"jour de honte\" est un évènement unique et particulier, central dans notre chasse. D'où l'importance de trouver le narrateur pour que toute cette histoire prenne corps. Pour avoir potassé des cartes, arpenté nombre de chemins pelle sur le dos et fais milles pas à partir de milles roches (exagération quand tu nous tiens lol), je pense que trouver la bonne clairière passe d'abord par une bonne compréhension de l'histoire qui nous est contée. Et dont je ne comprends toujours pas le prologue... (edited)\nSunday, October 18, 2026 at 1:10 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1561335361588695102",
+      "reply_preview": "@Geoffroy de Monmouth\nAmha, il y a deux jours de honte ( et sans doute une infinité vu que ceci porte sur les trahisons)  jour de honte, baiser de l’apôtre Judas -et toute la mythologie chrétienne / catholique (Payns) jour de honte, Mordred traitre à son roi et père -et toute la mythologie arthurienne / chevalerie  Les deux se mêlant depuis l’interprétation chrétienne du graal de Robert de Boron.  Bayard réunit les deux : épée qui devient croix le jour de sa mort.  Mais, il vaut mieux potasser les clairières sur les cartes IGN que perdre du temps dans tout ce fatras. (edited)\nSunday, October 18, 2026 at 1:03 PM"
+    },
+    {
+      "id": "1561338835814715453",
+      "date_utc": "2026-10-18T11:23:06.731Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "S’il y a plusieurs lectures, il y a plusieurs jours de honte. \nLà, tu évoques seulement celui du narrateur, oui bien sûr il a son jour de honte. \nPour une personne époque Renaissance, c’est donc ( si je comprend bien) un évènement datant du VI ème siècle. \nEn ce qui concerne Bayard, c’est me semble t il assez clair : Mordred tue Arthur, son roi et père, honte de la chevalerie par excellence. Toute sa vie, Bayard veillera à donner à la chevalerie ses lettres de noblesse (au combat, courtoisie, justice et foi chrétienne). C’est le profil idéal pour être gardien du Graal. Sa mort -ses circonstances -respect de tous ennemis compris est la naissance du jour de gloire qui effacera la souillure de la bataille de Camlann. Le mythe Bayard est toujours vivant. Blabla.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1561338835814715453",
+      "reply_preview": "@Capt Pedro la bouche\nAlors là nos avis divergent. je pense que le jour de honte est fondamental pour trouver le coffre. Et je pense que, s'il y a bel et bien plusieurs jours de trahison, on va dire, le \"jour de honte\" est un évènement unique et particulier, central dans notre chasse. D'où l'importance de trouver le narrateur pour que toute cette histoire prenne corps. Pour avoir potassé des cartes, arpenté nombre de chemins pelle sur le dos et fais milles pas à partir de milles roches (exagération quand tu nous tiens lol), je pense que trouver la bonne clairière passe d'abord par une bonne compréhension de l'histoire qui nous est contée. Et dont je ne comprends toujours pas le prologue... (edited)\nSunday, October 18, 2026 at 1:10 PM"
+    },
+    {
+      "id": "1564237379609301073",
+      "date_utc": "2026-10-26T11:20:53.424Z",
+      "author_display_name": "noelim.",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Bonjour à tous, je désespère de trouver le narrateur  ou de lire la solution de la chasse .\nAucun de mes candidats (qui semblent tous avoir déjà été explorés par vous...) ne coche tous les critères de la FAQ. Bayard n'a rien écrit. Cervantès se moque de la chevalerie. More n'a pas de lien arthurien. Loyola n'a pas de descendance. Milton écrit trop tard pour le millénaire et n'est pas vraiment une âme pure.\nJ'ai l'impression de passer à côté d'une évidence... Est-ce que je lis mal un critère ?",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1564237379609301073"
+    },
+    {
+      "id": "1564314747472580749",
+      "date_utc": "2026-10-26T16:28:19.360Z",
+      "author_display_name": "Sacha",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "Je répondrai que ça reste une fiction, et donc, pas besoin que ça colle à 100% avec des éléments biographiques. Si Bayard n'a rien écrit, peut-être, mais on peut lui créditer ce qu'on veut dans le cadre d'une fiction.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1564314747472580749",
+      "reply_preview": "@noelim.\nBonjour à tous, je désespère de trouver le narrateur  ou de lire la solution de la chasse . Aucun de mes candidats (qui semblent tous avoir déjà été explorés par vous...) ne coche tous les critères de la FAQ. Bayard n'a rien écrit. Cervantès se moque de la chevalerie. More n'a pas de lien arthurien. Loyola n'a pas de descendance. Milton écrit trop tard pour le millénaire et n'est pas vraiment une âme pure. J'ai l'impression de passer à côté d'une évidence... Est-ce que je lis mal un critère ? "
+    },
+    {
+      "id": "1565295964841840820",
+      "date_utc": "2026-10-29T09:27:19.811Z",
+      "author_display_name": "Mallo23",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Narrateur, Bayard et candidats concurrents, objections chronologiques et portée exacte des FAQ",
+      "content_text": "FAQ07-013 - #ANACHRONISMES\n\nQuestion: La Vénus de Milo a été découverte en 1820. Cette découverte est-elle anachronique du vivant du narrateur ?\n\nRéponse: Oui, il s'agit d'un anachronisme.",
+      "url": "https://discord.com/channels/1296156473784664126/1380620877133250581/1565295964841840820",
+      "faq_references": [
+        "FAQ07-013"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ07-013"
+      ],
+      "reply_preview": "@DOZ\nPour ma part j’ai retenu 1839 et la machine de Daguerre comme limite haute pour le décès du narrateur. Qu’en pensez-vous ?"
+    }
+  ]
+}

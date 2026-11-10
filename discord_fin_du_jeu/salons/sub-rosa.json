@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.316537+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296253926902988905",
+    "name": "⌞sub‧rosa⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296253926902988905"
+  },
+  "scope": {
+    "topic": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 182,
+    "reviewed_oldest_date_utc": "2026-06-11T08:19:04.073Z",
+    "reviewed_newest_date_utc": "2026-10-16T20:50:35.509Z",
+    "retained_messages": 11,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1514606322396561488",
+      "date_utc": "2026-06-11T12:24:47.284Z",
+      "author_display_name": "Major2AIG2",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "sub rosa, je dirai la légende du roi pelles, roi pêcheur blessé par la sainte lance, pour la légende, et encore Guillaume pour le roi historique qui nous permet de tracer la garde",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1514606322396561488"
+    },
+    {
+      "id": "1514618919141380216",
+      "date_utc": "2026-06-11T13:14:50.582Z",
+      "author_display_name": "Major2AIG2",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "FAQ03-256 - #SUBROSA\nQuestion: Dans Sub rosa y a-t-il une traduction à faire avec EVAD.ECFV?\nRéponse: Une traduction, non. Une complétion, oui.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1514618919141380216",
+      "faq_references": [
+        "FAQ03-256"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ03-256"
+      ]
+    },
+    {
+      "id": "1515721654125330524",
+      "date_utc": "2026-06-14T14:16:43.090Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "FAQ03-260 :\nQuestion: Dans Sub Rosa, la lame et le pommeau de l'épée sont-ils également à tracer?\nRéponse: Non. Juste la garde.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1515721654125330524",
+      "faq_references": [
+        "FAQ03-260"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ03-260"
+      ],
+      "reply_preview": "@Hugo\nJe suis le seul à avoir déplacé deux fois la garde de l'épée sans jamais avoir déplacé la lame ?"
+    },
+    {
+      "id": "1517071733490716762",
+      "date_utc": "2026-06-18T07:41:27.094Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Je ne sais pas si c’est un hasard. J’ai de nouveau cherché le EVAD.ECFV et j’ai trouvé quelque chose de curieux. \nLa complétion se fait avec la scène 18 confirmé par la tapisserie entre scene 18 et 19.\nNous reste le point entre EVAD et ECFV. Nous avons transformé les lettres en chiffres et nous obtenons 32.36\nJ’utilise à présent la technique UC ou je viens chercher dans l’évangile de saint Jean. Ne trouvant rien de probant au chapitre 18 je décide de regarder chapitre 19 verset de 32 à 36. On y parle de la sainte Lance perçant le flanc de Jesus, et que du sang et de l’eau ont jailli. Nous avions déjà remarqué que Lancelot sur l’image est blessé par un trait et que de l’eau sort de sa blessure. Lancelot n’est pas roi, mais il y a la lecture Arthurienne pour le roi pêcheur et peut être à Jesus le roi des juifs.\n\nJe ne sais pas quoi en tirer, c’est sûrement un hasard. En plus dans le verset 30, juste avant, Jesus prononce consummatum est. (edited)\nThursday, June 18, 2026 at 9:43 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1517071733490716762",
+      "links": [
+        {
+          "text": "",
+          "url": "https://cdn.discordapp.com/attachments/1296253926902988905/1517071733071417485/IMG_0838.png?ex=6af41c26&is=6af2caa6&hm=7f17df813d067fd8478c3e5e32e82a73409c43ed0de0cc0a2e8f4b76b8437733&"
+        }
+      ]
+    },
+    {
+      "id": "1530070757412176055",
+      "date_utc": "2026-07-24T04:34:55.907Z",
+      "author_display_name": "Euro",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Et la Chapelle-Saint-Sépulcre se trouve à l'azimut 90° (plein est) de Rennes, et la distance entre les deux villes est identique à celle de Tintagel/Thorn Ey.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1530070757412176055",
+      "reply_preview": "@Ecuyer Xavier de Coletum\nBon, comme tout cela est beaucoup trop simple, j'y vais de ma petite théorie.. Fantaisiste au possible   Sub rosa (le titre) : sous la Rose.... des Vents  Direction la Carte Générale, et là, O miracle, il y a 4 Vagues ! Dont les formes, identiques, rappellent la lettre \"C\" qu'on retrouve donc... 4 fois.  Les 4 \"C\" disposés en carrés, un peu comme les 4 cloches. Un peu car en fait, elles représentent plutôt la disposition des étoiles de la Grande Ourse (Ours ?).  Qaund on prends les distances ABCD en choisissant un repére le creu de la vague et, qu'à l'aide d'autres points connus (par exemple St Jacques de C et Cavaillon) dont on connaît la distance on déduit, via une règle de Troie.. euh.. de Trois la distance ABCD en KM on tombe sur 442 KM (avec marge d'erreur puisque je n'ai pas encore la carte officielle).  Sur l'axe Krak / Bataille  à 440 km environ il y a la petite vile de \"La Chapelle St Sépulcre\" qu'on pourrait asimilée à \"Très Sainte\" puisque créée par St Louis et.. rien que le nom m'amuse...  https://fr.wikipedia.org/wiki/La_Chapelle-Saint-Sépulcre  Bon, évidemment, je ne me sers pas du moulin, mais vous, savez, depuis Don Quichotte, les moulins... je m'en méfie "
+    },
+    {
+      "id": "1541781315819540560",
+      "date_utc": "2026-08-25T12:08:30.603Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Peut être un indice pour s’intéresser à l’orthographe d’origine de certains noms notamment pour la ville de L’orient / Lorient (edited)\nTuesday, August 25, 2026 at 2:08 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1541781315819540560",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1541784146047672391",
+      "date_utc": "2026-08-25T12:19:45.382Z",
+      "author_display_name": "Dame Anne 🗡",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Pour l’écriture de Lorient je ne sais pas mais pour moi ça indique peut-être deux chemins différents, deux possibilités. Les deux côtés parallèles sur les enluminures. Les deux juments sur la balance qui font le même poids...",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1541784146047672391",
+      "reply_preview": "@Magicien\nDu coup, vous pensez que ça se tient, que la balance avec Caball et llamerei est un indice pour l’ancienne écriture de Lorient"
+    },
+    {
+      "id": "1541834841513926727",
+      "date_utc": "2026-08-25T15:41:12.123Z",
+      "author_display_name": "ToF",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Dans la FAQ il est dit que c'était deux juments : \nFAQ04-149    Enluminure 6, voit-on des chevaux ou des juments sur la balance?    Il s'agit de juments.    #ENLUMINURE6",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1541834841513926727",
+      "faq_references": [
+        "FAQ04-149"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ04-149"
+      ]
+    },
+    {
+      "id": "1550128358140940410",
+      "date_utc": "2026-09-17T12:56:40.573Z",
+      "author_display_name": "Cœur Vaillant",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "S'il est exact que la nouvelle garde va de Paris à Lorient laquelle des deux extrémités évoque pour vous Montsalvage ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1550128358140940410"
+    },
+    {
+      "id": "1550166779353895055",
+      "date_utc": "2026-09-17T15:29:20.904Z",
+      "author_display_name": "Cerulean",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Montsalvage est une construction de l'Autre Monde, si tu devrais choisir un prisme pour te guider, je te conseille Lorient",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1550166779353895055",
+      "reply_preview": "@Cœur Vaillant\nS'il est exact que la nouvelle garde va de Paris à Lorient laquelle des deux extrémités évoque pour vous Montsalvage ?"
+    },
+    {
+      "id": "1551269255717195937",
+      "date_utc": "2026-09-20T16:30:11.752Z",
+      "author_display_name": "Florent",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E7, nouvelle garde, Rennes ou autres étapes, indices littéraires",
+      "content_text": "Je l’ai vu en effet. j’ai même lu le livre pour tout te dire. Dans ce passage le narrateur raconte qu’il s’est pris une flèche de Cupidon. Pendant longtemps j’ai pensé qu’il s’agissait d’un indice pour le dieu d’Omnia. Il me semble qu’il y a quelque chose à faire de ce passage, comme dans le Naga, mais je ne vois pas (edited)\nSunday, September 20, 2026 at 6:31 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253926902988905/1551269255717195937",
+      "reply_preview": "@Zolo42\nVoilà ta réponse à ta question "
+    }
+  ]
+}

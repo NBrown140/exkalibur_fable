@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.286355+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296166126904016936",
+    "name": "⌞in‧principio⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296166126904016936"
+  },
+  "scope": {
+    "topic": "E1, tracés de l’épée, alternatives et datation proposée",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 98,
+    "reviewed_oldest_date_utc": "2026-05-31T16:49:15.918Z",
+    "reviewed_newest_date_utc": "2026-10-24T07:59:18.611Z",
+    "retained_messages": 8,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1532775175169380453",
+      "date_utc": "2026-07-31T15:41:19.346Z",
+      "author_display_name": "PtitNours",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "Pour ma part les 4 points sont cathédrale pulcra leon à léon en espagne, cathédrale de Valence en espagne, ruines d'urquhart en écosse et golfe du lion en France en passant par l'abbaye de san galgano.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1532775175169380453",
+      "reply_preview": "@Nath23\nAvez vous une idée des 4pts et du tracé à réaliser, car moi j'ai asturies, burgos mur d'hadrien et montségur ?"
+    },
+    {
+      "id": "1535348662186545272",
+      "date_utc": "2026-08-07T18:07:26.464Z",
+      "author_display_name": "smiley24419",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "pourquoi le golfe du lion en passant par l'abbaye de san galgano ???\nmoi j'aurais plutôt dit : Chateau de montségur  (c'est là que brûle la mémoire du pays cathare) (edited)\nSunday, August 9, 2026 at 12:28 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1535348662186545272",
+      "reply_preview": "@PtitNours\nPour ma part les 4 points sont cathédrale pulcra leon à léon en espagne, cathédrale de Valence en espagne, ruines d'urquhart en écosse et golfe du lion en France en passant par l'abbaye de san galgano."
+    },
+    {
+      "id": "1536001657836544050",
+      "date_utc": "2026-08-09T13:22:12.759Z",
+      "author_display_name": "PtitNours",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "Tu as Montségur, tu traces ta garde en rejoignant la cathédrale puchra léonima tu constates que ta garde n'est pas perpendiculaire \"fais tes tracés et vois l'épée\" avec san galgano tu rectifies ta perpendiculaire reste à équilibrer tes distances.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1536001657836544050",
+      "reply_preview": "@smiley24419\npourquoi le golfe du lion en passant par l'abbaye de san galgano ??? moi j'aurais plutôt dit : Chateau de montségur  (c'est là que brûle la mémoire du pays cathare) (edited)\nSunday, August 9, 2026 at 12:28 PM"
+    },
+    {
+      "id": "1540636977466970154",
+      "date_utc": "2026-08-22T08:21:19.079Z",
+      "author_display_name": "Anthony",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "Pour cette phrase \"épuisées de chaleur et noyées d'espace\" ça me faisait penser à un désert et on a en Asturie ce qui avait été appelé le Désert du Douro, un \"désert\" stratégique mis en place par le roi Alfonse Ier qu'on voit tout en haut à droite des enluminures. C'était dans le cadre de la reconquête de ses terres face aux musulmans, un peu en écho à la reconquête du st sépulcre contre les sarrasins, que l'on voit dans une énigme plus tard. C'est ma seule explication à cette phrase.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1540636977466970154"
+    },
+    {
+      "id": "1556218219654807593",
+      "date_utc": "2026-10-04T08:15:36.702Z",
+      "author_display_name": "Dédale",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "Ce sont des mécanismes qui peuvent exister tu as raison. Le mot krak en fait déjà un cependant, je ne suis pas sûr qu’il faille en rajouter.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1556218219654807593",
+      "reply_preview": "@Last_Knight\nC’est-à-dire qu’il faudrait peut-être y chercher une sorte de miroir de la « Tour Krak », placée au centre. Rien ne dit, en effet, que cette tour corresponde nécessairement à la White Tower, autrement dit à la Tour de Londres.  Je m’explique : ceux qui ont étudié les solutions du Naga connaissent sans doute le parallèle avec la « tour Bakan ». Celle-ci était communément associée au temple d’Angkor, alors qu’en réalité elle invitait à rechercher un relief bien précis situé à plusieurs dizaines de kilomètres, voire davantage.  La « Tour Krak » pourrait donc fonctionner de la même manière : non comme une localisation littérale, mais comme un indice renvoyant à un autre lieu présentant une correspondance géographique ou symbolique."
+    },
+    {
+      "id": "1563445414940905544",
+      "date_utc": "2026-10-24T06:53:54.333Z",
+      "author_display_name": "A",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "Vous aviez ca?\n\nEntre Rome et Athènes-> chiffres romains et grecs \nLéon + Valence + Montségur = l + v + m = 1055\nUrquat = u = 400\n\n1455 = invention de l'imprimerie par la b42Entre Rome et Athènes-> chiffres romains et grecs \nLéon + Valence + Montségur = l + v + m = 1055\nUrquat = u = 400\n\n1455 = invention de l'imprimerie par la b42 (edited)\nSaturday, October 24, 2026 at 8:55 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1563445414940905544"
+    },
+    {
+      "id": "1563451851649716458",
+      "date_utc": "2026-10-24T07:19:28.964Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "ingénieux, mais 400 = CD, si nous restons sur Rome ss.\nLe U = 400 est quand même un peu sujet à caution, non ?\n\nça te conduit qq part ?.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1563451851649716458",
+      "reply_preview": "@A\nVous aviez ca?  Entre Rome et Athènes-> chiffres romains et grecs  Léon + Valence + Montségur = l + v + m = 1055 Urquat = u = 400  1455 = invention de l'imprimerie par la b42Entre Rome et Athènes-> chiffres romains et grecs  Léon + Valence + Montségur = l + v + m = 1055 Urquat = u = 400  1455 = invention de l'imprimerie par la b42 (edited)\nSaturday, October 24, 2026 at 8:55 AM"
+    },
+    {
+      "id": "1563454292411809843",
+      "date_utc": "2026-10-24T07:29:10.887Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E1, tracés de l’épée, alternatives et datation proposée",
+      "content_text": "et ça nous conduit où ? à dire que cette Bible est LE livre important pour la période  ? (edited)\nSaturday, October 24, 2026 at 9:41 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166126904016936/1563454292411809843"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.321509+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296253948151201822",
+    "name": "⌞noli‧me‧tangere⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296253948151201822"
+  },
+  "scope": {
+    "topic": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 238,
+    "reviewed_oldest_date_utc": "2026-05-13T12:44:25.779Z",
+    "reviewed_newest_date_utc": "2026-11-05T20:23:01.598Z",
+    "retained_messages": 13,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1507447764064403496",
+      "date_utc": "2026-05-22T18:19:13.978Z",
+      "author_display_name": "Giro",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Le dernier C est entre ces deux réponses de la FAQ7 :\nBonsoir Étienne, avons-nous le dernier C lorsque nous cherchons le nom de Dieu ? Non, vous ne l'avez pas encore. \nPouvez-vous nous dire si le dernier C peut nous aider pour Consummatum est ? Euh, oui, il va vous aider.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1507447764064403496",
+      "reply_preview": "@PtitNours\nEffectivement rien ne l'interdit mais j'ose penser qu'il n'y aurait que 6 C,  mais où serait le sixième..."
+    },
+    {
+      "id": "1508479271461716138",
+      "date_utc": "2026-05-25T14:38:04.506Z",
+      "author_display_name": "Merlin",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "FAQ04-036 #REXDEIGRATIA\nQuestion: Le roi évoqué sur l'énigme Rex dei gratia, est-il le même que celui évoqué dans Sub Rosa?\nRéponse: Oui.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1508479271461716138",
+      "faq_references": [
+        "FAQ04-036"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ04-036"
+      ]
+    },
+    {
+      "id": "1508522904818684034",
+      "date_utc": "2026-05-25T17:31:27.509Z",
+      "author_display_name": "Merlin",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Je garde les deux possibilités, mais oui pour l'or :\nLe PRIX de la trahison et sa COULEUR\nPrix = 30, couleur = jaune\nQu'est ce qui colle avec prix + jaune : l'or, donc je le garde au cas où (surtout que c'est épaulé par la FAQ)\nDonc : 30 et argent OU 30 et OR + 1535 environ + la trahison + roi ou chevalier...",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1508522904818684034"
+    },
+    {
+      "id": "1511743751221936198",
+      "date_utc": "2026-06-03T14:49:57.132Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "On voit Jupiter sur l’enluminure et pour Jupiter il n’y a aucun doute par rapport aux autres planètes. Jupiter correspond à jeudi donc si on doit chercher un jour de honte, j’ai cherché un jeudi bien précis, et je tombe sur le jeudi saint. On commémore la Cène, le dernier repas avec le vin, le pain, le calice, la trahison \n\nPeut être que le jour de gloire est lui aussi associé à un jeudi \n\nPour ce qui est de la couleur et trahison j’étais parti sur l’or mais je suis tombé sur la monnaie de Tibère qui est la monnaie associé aux 30 pièces de Judas (argent et 30)\n\nJudas est selon moi sur l’enluminure avec le panier de pain et peut être une gourde de vin pour le pain et le vin (edited)\nThursday, June 4, 2026 at 12:29 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1511743751221936198",
+      "links": [
+        {
+          "text": "",
+          "url": "https://cdn.discordapp.com/attachments/1296253948151201822/1511743750378881064/IMG_9979.png?ex=6af3d7d4&is=6af28654&hm=77bc4cf4896c6841a31f9070f1bae513b4d27cf9437056120e19c772000c6444&"
+        },
+        {
+          "text": "",
+          "url": "https://cdn.discordapp.com/attachments/1296253948151201822/1511743750974734568/IMG_9980.png?ex=6af3d7d5&is=6af28655&hm=55330f723a5bb9a2babc05546367a8c0bfe21db96d5509ad6b690251fb6ff309&"
+        }
+      ],
+      "media": [
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296253948151201822/1511743750378881064/IMG_9979.png?ex=6af3d7d4&is=6af28654&hm=77bc4cf4896c6841a31f9070f1bae513b4d27cf9437056120e19c772000c6444&=&format=webp&quality=lossless&width=320&height=320"
+        },
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296253948151201822/1511743750974734568/IMG_9980.png?ex=6af3d7d5&is=6af28655&hm=55330f723a5bb9a2babc05546367a8c0bfe21db96d5509ad6b690251fb6ff309&=&format=webp&quality=lossless&width=320&height=320"
+        }
+      ]
+    },
+    {
+      "id": "1511856465864953886",
+      "date_utc": "2026-06-03T22:17:50.397Z",
+      "author_display_name": "VIDA🍀🦜",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "En ce qui concerne mon Narrateur, j'ai deux possibilités : la première, comme c'est un écrivain n'étant pas très pointu sur la chronologie,\ndans l'un de ces écrits, il fait vivre à certains de ses personnages un jour de honte et de gloire ( clairement indiqués tels quels dans ses écrits). Et, ce qui est paradoxal et pas du tout historique, c'est qu'il place ces deux jours ( gloire et honte) le même jour.\nIl jouait avec les anachronismes.\nNéanmoins,dans sa vie, sa famille a vécu des moments de \" honte\" qu'il a pu transformer en jour de gloire par son ascension sociale, des années après.\nDonc, c'est pas très clair. Mais par contre avec des dates bien précises dans les deux cas.\nMais rien de lié avec Jésus, Judas, etc. (edited)\nThursday, June 4, 2026 at 12:24 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1511856465864953886"
+    },
+    {
+      "id": "1517552762379046972",
+      "date_utc": "2026-06-19T15:32:53.318Z",
+      "author_display_name": "Dame Anne 🗡",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Merci  Je viens de retrouver la question si jamais \n\nFAQ07-022 Le prix de la trahison a-t-il une valeur numérique ou est-ce un prix en nature ?\nRéponse : Non, ce prix a bien une valeur numérique et il a même une couleur associée, couleur métallique.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1517552762379046972",
+      "faq_references": [
+        "FAQ07-022"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ07-022"
+      ],
+      "reply_preview": "@Giro\nOui, argent ou or."
+    },
+    {
+      "id": "1518536564156796958",
+      "date_utc": "2026-06-22T08:42:09.940Z",
+      "author_display_name": "Complètement_paumé",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Bonjour à tous, la plupart des gens connaissent le détail de la trahison de Jésus par Judas. Alors pourquoi le narrateur ne se souvient-il QUE du prix et de la couleur de la trahison ? N'est-ce pas une information codée qui renverrait par exemple sur Matthieu 26.15 qui nous permettrait ensuite d'obtenir une donnée à transformer ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1518536564156796958"
+    },
+    {
+      "id": "1526359406302728342",
+      "date_utc": "2026-07-13T22:47:20.849Z",
+      "author_display_name": "Sieur Eric",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Du point de vue christique, Jésus meurt mais n'est pas encore glorifié. Du point de vue légendaire Arthur meurt mais n'est pas encore dans l'autre monde. D'un point de vue historique, le narrateur est sur le point d'atteindre son but et de garder la couronne.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1526359406302728342"
+    },
+    {
+      "id": "1544159727896760471",
+      "date_utc": "2026-09-01T01:39:28.231Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "A mon très humble avis tu n'utilisera pas le prix de la trahison et sa couleur dans Noli me tangere ni même Omnia Vincit Amor, mais encore un tout petit peu plus tard. Garde tes deniers pour un moment où l'on te demandera vraiment de payer quelqu'un  (edited)\nTuesday, September 1, 2026 at 3:41 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1544159727896760471",
+      "reply_preview": "@Firebyuser\nCe qui me chifonne c'est que je ne me sers de rien d'autre que de la couleur, de la croisée des chemins et des distances pour arriver a l'avant dernier C...et pas de doute sur ce C"
+    },
+    {
+      "id": "1548826178943459410",
+      "date_utc": "2026-09-13T22:42:16.859Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Si tu as la ville avec le Labyrinthe, tu as fini l'enigme. Garde juste avec toi le prix de la trahison et sa couleur pour t'en reservir plus tard, quand le moment sera venu;",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1548826178943459410",
+      "reply_preview": "@Corgh\nOK donc tu me conseilles de continuer les quêtes et j'aurais ma confirmation plus tard. Right?"
+    },
+    {
+      "id": "1549680110263738409",
+      "date_utc": "2026-09-16T07:15:29.951Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "Moi j'ai éventuellement Camlann (le roi tué par un de ses chevaliers), puis, 1000 ans plus tard (\"on n'est pas à une vache près\", a dit le Grand Maître), Marignan (le roi armé chevalier par un de ses chevaliers, Bayard himself). (edited)\nWednesday, September 16, 2026 at 9:15 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1549680110263738409",
+      "reply_preview": "@Nanotox\nQuestion : est-ce que la trahison a eu lieu obligatoirement,  selon Étienne,  1000 ans avant le jour de gloire ? J'ai cherché un jour de gloire en lien avec le chevalier B.  sans p. et sans r."
+    },
+    {
+      "id": "1549680334293962773",
+      "date_utc": "2026-09-16T07:16:23.364Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "La couleur est métallique donc pas jaune mais plutôt argent e référence aux 30 pièces d’argent de Judas. En niveau de lecture biblique pour le jour de honte c’est le jeudi saint car nous avons une représentation de Judas  et la planète Jupiter qui signifie jeudi. Nous avons la référence à la Cène dans l’énigme précédente. Pour la lecture arthurienne il s’agit de la trahison de Lancelot. Pour la lecture historique elle est sûrement liée au narrateur. Du coup nous avons le prix « 30 » et la couleur « argent » mais je ne sais pas quoi en faire j’ai testé des multitudes de solutions mais sans succès (edited)\nWednesday, September 16, 2026 at 9:18 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1549680334293962773",
+      "reply_preview": "Original message was deleted"
+    },
+    {
+      "id": "1549681839243927645",
+      "date_utc": "2026-09-16T07:22:22.172Z",
+      "author_display_name": "Nanotox",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E9, prix et couleur de la trahison, jours de honte et de gloire",
+      "content_text": "De mon côté j'avais trouvé la bataille de Vezeronce en Isère où le roi franc Clodomir,  est tué au prix d'une trahison ( les ennemis les burgondes s'habillent de bleu, couleur des francs) c'est en 524 en Isère. Puis en 1521 , Bayard a son jour de gloire au siège de Mézières,  il empêche Charles Quint d'envahir la France. 1000 ans d'écart.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253948151201822/1549681839243927645"
+    }
+  ]
+}

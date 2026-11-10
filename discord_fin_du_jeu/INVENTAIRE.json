@@ -1,0 +1,163 @@
+{
+  "schema_version": 2,
+  "topic": "Comparaison Discord et recherches E12",
+  "channels": 17,
+  "messages_retained": 183,
+  "messages_collected_before_selection": 2687,
+  "json_bytes": 204223,
+  "exports": [
+    {
+      "file": "salons/in-principio.json",
+      "channel_id": "1296166126904016936",
+      "messages_retained": 8,
+      "messages_collected": 98,
+      "coverage_from": "2026-05-31T16:49:15.918Z",
+      "coverage_to": "2026-10-24T07:59:18.611Z",
+      "bytes": 8854
+    },
+    {
+      "file": "salons/terra-incognita.json",
+      "channel_id": "1296166193811558472",
+      "messages_retained": 5,
+      "messages_collected": 126,
+      "coverage_from": "2026-05-16T12:41:22.494Z",
+      "coverage_to": "2026-10-28T17:45:44.891Z",
+      "bytes": 5745
+    },
+    {
+      "file": "salons/ecce-homo.json",
+      "channel_id": "1296166318466138212",
+      "messages_retained": 12,
+      "messages_collected": 154,
+      "coverage_from": "2025-09-02T20:07:33.327Z",
+      "coverage_to": "2026-09-17T07:57:12.609Z",
+      "bytes": 11661
+    },
+    {
+      "file": "salons/rex-dei-gratia.json",
+      "channel_id": "1296166373269180527",
+      "messages_retained": 7,
+      "messages_collected": 98,
+      "coverage_from": "2026-08-03T14:02:17.374Z",
+      "coverage_to": "2026-10-22T11:06:09.644Z",
+      "bytes": 10535
+    },
+    {
+      "file": "salons/lux-in-tenebris.json",
+      "channel_id": "1296166431582322790",
+      "messages_retained": 6,
+      "messages_collected": 154,
+      "coverage_from": "2026-03-20T14:35:30.189Z",
+      "coverage_to": "2026-11-09T23:09:00.778Z",
+      "bytes": 7010
+    },
+    {
+      "file": "salons/libera-nos-a-malo.json",
+      "channel_id": "1296166499290972160",
+      "messages_retained": 12,
+      "messages_collected": 126,
+      "coverage_from": "2026-06-04T21:06:11.261Z",
+      "coverage_to": "2026-11-01T11:07:37.324Z",
+      "bytes": 10170
+    },
+    {
+      "file": "salons/sub-rosa.json",
+      "channel_id": "1296253926902988905",
+      "messages_retained": 11,
+      "messages_collected": 182,
+      "coverage_from": "2026-06-11T08:19:04.073Z",
+      "coverage_to": "2026-10-16T20:50:35.509Z",
+      "bytes": 11642
+    },
+    {
+      "file": "salons/ultima-cena.json",
+      "channel_id": "1296253937841602600",
+      "messages_retained": 13,
+      "messages_collected": 182,
+      "coverage_from": "2026-07-29T19:05:44.295Z",
+      "coverage_to": "2026-11-08T12:56:49.589Z",
+      "bytes": 15978
+    },
+    {
+      "file": "salons/noli-me-tangere.json",
+      "channel_id": "1296253948151201822",
+      "messages_retained": 13,
+      "messages_collected": 238,
+      "coverage_from": "2026-05-13T12:44:25.779Z",
+      "coverage_to": "2026-11-05T20:23:01.598Z",
+      "bytes": 14289
+    },
+    {
+      "file": "salons/omnia-vincit-amor.json",
+      "channel_id": "1296253957957619833",
+      "messages_retained": 17,
+      "messages_collected": 182,
+      "coverage_from": "2026-09-01T14:01:15.241Z",
+      "coverage_to": "2026-11-04T17:38:23.132Z",
+      "bytes": 24932
+    },
+    {
+      "file": "salons/consummatum-est.json",
+      "channel_id": "1296253969890410516",
+      "messages_retained": 15,
+      "messages_collected": 154,
+      "coverage_from": "2026-09-07T20:16:15.501Z",
+      "coverage_to": "2026-11-09T22:08:20.733Z",
+      "bytes": 13739
+    },
+    {
+      "file": "salons/ad-vitam-aeternam.json",
+      "channel_id": "1296253990152966184",
+      "messages_retained": 19,
+      "messages_collected": 238,
+      "coverage_from": "2026-09-30T20:34:07.066Z",
+      "coverage_to": "2026-11-08T12:07:51.943Z",
+      "bytes": 15293
+    },
+    {
+      "file": "salons/fin-du-jeu.json",
+      "channel_id": "1468006147486126292",
+      "messages_retained": 9,
+      "messages_collected": 238,
+      "coverage_from": "2026-11-06T23:01:42.603Z",
+      "coverage_to": "2026-11-10T09:23:34.090Z",
+      "bytes": 7516
+    },
+    {
+      "file": "salons/coup-de-pouce.json",
+      "channel_id": "1512204751100580043",
+      "messages_retained": 7,
+      "messages_collected": 254,
+      "coverage_from": "2026-06-04T21:22:44.615Z",
+      "coverage_to": "2026-10-13T11:39:12.431Z",
+      "bytes": 8388
+    },
+    {
+      "file": "salons/narrateur.json",
+      "channel_id": "1380620877133250581",
+      "messages_retained": 18,
+      "messages_collected": 154,
+      "coverage_from": "2026-10-12T13:58:26.855Z",
+      "coverage_to": "2026-11-08T19:32:15.231Z",
+      "bytes": 21242
+    },
+    {
+      "file": "salons/livres.json",
+      "channel_id": "1423308805856296990",
+      "messages_retained": 10,
+      "messages_collected": 98,
+      "coverage_from": "2026-05-04T09:30:44.368Z",
+      "coverage_to": "2026-11-07T15:39:39.242Z",
+      "bytes": 10744
+    },
+    {
+      "file": "salons/questions-frequentes.json",
+      "channel_id": "1302604899829153865",
+      "messages_retained": 1,
+      "messages_collected": 11,
+      "coverage_from": "2024-11-03T13:19:44.844Z",
+      "coverage_to": "2025-01-12T10:29:44.916Z",
+      "bytes": 6485
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.306690+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296166431582322790",
+    "name": "⌞lux‧in‧tenebris⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296166431582322790"
+  },
+  "scope": {
+    "topic": "E5, décryptage de la table et des décimales de pi",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 154,
+    "reviewed_oldest_date_utc": "2026-03-20T14:35:30.189Z",
+    "reviewed_newest_date_utc": "2026-11-09T23:09:00.778Z",
+    "retained_messages": 6,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1499362605452623993",
+      "date_utc": "2026-04-30T10:51:41.950Z",
+      "author_display_name": "PtitNours",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E5, décryptage de la table et des décimales de pi",
+      "content_text": "Tu as PI 3.14159265359, pour le 9 compte 9 chiffres après la virgule c'est le chiffre 3 dans l'alphabet c'est la lettre C, pour le 1 premier chiffre après la virgule c'est le 1 dans l'alphabet c'est la lettre A etc... pour le 7x9 petite subtilité 7x9=63, 6x3=18 c'est le R dans l'alphabet...pour & (concaténuation) 1et 2 soit 14 dans l'alphabet le N",
+      "url": "https://discord.com/channels/1296156473784664126/1296166431582322790/1499362605452623993",
+      "reply_preview": "@Sir Rwany\nRebonjour à tous, voilà une semaine que je bute sur 9-1- 7x9 - 1&2-3, Je ne parviens pas à trouver le calcul de \"A\" qui correspond, je pense que mon ancien professeur de mathematique va demander une injonction contre moi si ça continue "
+    },
+    {
+      "id": "1508454290623037520",
+      "date_utc": "2026-05-25T12:58:48.610Z",
+      "author_display_name": "Cerulean",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E5, décryptage de la table et des décimales de pi",
+      "content_text": "Hey there\nYou can go to the next one (Libera nos a Malo) without being held back by Lux in Tenebris but you will eventualy need to solve it",
+      "url": "https://discord.com/channels/1296156473784664126/1296166431582322790/1508454290623037520",
+      "reply_preview": "@baleriondreadful\nHey folks - been on the quest for a week or so and really love it! I managed to solve riddles 1-4, but I got really stuck on the riddle 5, cipher and the tablecloth.  Quick Q: Is solving riddle 5 mandatory for progressing further, or I can start working on the the next riddles and come back to 5 later? or Riddle 5 is crucial for the riddles 6,7,8 etc.  Thanks!  P.S. Sorry for the english, I'm a noob at french (although I had it as a subject in high school, but I know no more than saying Je suis Ugi  )"
+    },
+    {
+      "id": "1508454623919214663",
+      "date_utc": "2026-05-25T13:00:08.074Z",
+      "author_display_name": "HawkNest",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E5, décryptage de la table et des décimales de pi",
+      "content_text": "Hey there. Written riddles are in order but not the illuminations. You are using the wrong illumination for Lux in tenebris",
+      "url": "https://discord.com/channels/1296156473784664126/1296166431582322790/1508454623919214663",
+      "reply_preview": "@baleriondreadful\nHey folks - been on the quest for a week or so and really love it! I managed to solve riddles 1-4, but I got really stuck on the riddle 5, cipher and the tablecloth.  Quick Q: Is solving riddle 5 mandatory for progressing further, or I can start working on the the next riddles and come back to 5 later? or Riddle 5 is crucial for the riddles 6,7,8 etc.  Thanks!  P.S. Sorry for the english, I'm a noob at french (although I had it as a subject in high school, but I know no more than saying Je suis Ugi  )"
+    },
+    {
+      "id": "1514739764279119975",
+      "date_utc": "2026-06-11T21:15:02.308Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E5, décryptage de la table et des décimales de pi",
+      "content_text": "Salut; lorsque vous parlez de la Table de Winchester et de π, est-ce que la structure générale est bien « chevalier → décimale de π → lettre », ou est-ce que les décimales interviennent autrement ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296166431582322790/1514739764279119975"
+    },
+    {
+      "id": "1514770850711077136",
+      "date_utc": "2026-06-11T23:18:33.891Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E5, décryptage de la table et des décimales de pi",
+      "content_text": "Merci beaucoup, Lux tenebris pour la 2e ligne je pense que c'est CARNAC mais selon la methode j'ai soit CARND, soit C-A-R-I-D mais je trouve nulle part que ces noms signifient CARNAC. Vous avez trouvé quoi ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296166431582322790/1514770850711077136",
+      "reply_preview": "@JC 🦆 du malentendu\necusson -> table -> chevalier -> lettre pi -> decimale -> lettre"
+    },
+    {
+      "id": "1514933535683641437",
+      "date_utc": "2026-06-12T10:05:01.011Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E5, décryptage de la table et des décimales de pi",
+      "content_text": "La dernière lettre t'est donnée dans l'énigme, quand même ! A moins que tu ne les prennes pas dans l'ordre... (edited)\nFriday, June 12, 2026 at 12:06 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166431582322790/1514933535683641437",
+      "reply_preview": "@Inspecteur Leo\nMerci beaucoup, Lux tenebris pour la 2e ligne je pense que c'est CARNAC mais selon la methode j'ai soit CARND, soit C-A-R-I-D mais je trouve nulle part que ces noms signifient CARNAC. Vous avez trouvé quoi ?"
+    }
+  ]
+}

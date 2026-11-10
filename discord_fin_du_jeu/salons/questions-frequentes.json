@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.360994+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1302604899829153865",
+    "name": "⌞les‧questions‧fréquentes⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1302604899829153865"
+  },
+  "scope": {
+    "topic": "Modalités officielles de résolution et validation",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 11,
+    "reviewed_oldest_date_utc": "2024-11-03T13:19:44.844Z",
+    "reviewed_newest_date_utc": "2025-01-12T10:29:44.916Z",
+    "retained_messages": 1,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1310925506199425034",
+      "date_utc": "2024-11-26T11:09:56.496Z",
+      "author_display_name": "Rαʋҽɳ",
+      "source_type": "information_administration",
+      "selection_reason": "Coffre et méthodologie, validation globale à distance, rôle des modérateurs.",
+      "content_text": "LES SOLUTIONS / LES ÉNIGMES\n﻿\n\nPeut-on être déclaré gagnant si on trouve le coffre sans avoir les bonnes réponses aux énigmes ?\n,\nNon, ça ne sera pas suffisant. Il faut être en possession du coffre ET avoir la bonne méthodologie de résolution des énigmes\n,\n﻿\n\nEst-ce que je devrais me déplacer à certains endroits pour résoudre les énigmes ?\n,\nNon, tout est faisable depuis chez vous avec une connexion internet. Il ne sera pas utile de se déplacer pour résoudre les énigmes, seulement pour déterrer le coffre\n,\n﻿\n\nComment faire valider mes solutions ?\n,\nUn système de validation des solutions facultatif permettra de faire vérifier ses solutions complètes à distance (emplacement du coffre + cheminement) par l'auteur. La vérification ne pourra pas se faire par énigme. Seulement sur la totalité de la chasse . Tous les détails sont disponibles ici : https://unsolvedhunts.com/pages/validation\n,\n﻿\n\nQuelle carte utiliser pour faire mes tracés ?\"\n,\nPour les tracés cartographiques, l'auteur recommande l'outil gratuit MyMaps ou tout autre logiciel intégrant Google Maps\n,\n﻿\n\nJe ne suis pas habitué aux énigmes qu'on peut rencontrer sur une chasse aux trésor, comment avoir une idée de ce qu'on peut me demander ?\n,\nLa lecture de solutions de chasses au trésor résolues peut vous aider à vous familiariser avec le concept. Le site Puzzle en recense plusieurs centaines\n,\nVous pouvez également consulter le guide rédigé par ChocoCervo.fr afin de vous familiariser avec certaines techniques\n,\n\n\nLE DISCORD\n\n\nA quoi sert ce Discord ?\n,\nCe Discord est avant tout un lien entre les chasseurs et l'auteur des énigmes. C'est également un espace communautaire qui permet les échanges et l'entraide sur les énigmes d'Exkalibur. Il facilite la mise en relation des joueurs et la constitution d'équipes\n,\n\n\nEst-il possible de poser des questions à l'auteur des énigmes ?\n,\nOui c'est possible au travers des FAQs mensuelles. Les questions sont à déposer dans le salon ⁠⌞questions‧🅕🅐🅠⌝. Il y répondra en direct lors des FAQ mensuelles\n,\nLa transcription des anciennes FAQs est maintenue à jour. Tous les liens et les outils de recherche sont disponibles dans le salon ⁠⌞transcriptions‧🅕🅐🅠⌝\n,\n\n\nQuelle est l'utilité de iArthur pour la chasse ?\n,\nIl n'a aucune utilité prévue dans la chasse. Il est totalement indépendant des énigmes d'Exkalibur\n,\n\n\nLes administrateurs et modérateurs sont-ils au courant des solutions ?\n,\nNon, les administrateurs et modérateurs du serveur Discord ne sont informés d'aucun élément du jeu. Que ce soit l'emplacement du coffre, la nature du contenu du coffre, les énigmes ou les solutions des énigmes\n,\n\n\nComment choisir ma région ?\n,\nIl faut utiliser la commande \"/choixregion\" (sans les guillemets mais avec le slash) depuis le salon ⁠⌞général⌝. Un menu déroulant apparaîtra alors\n,\nUn tutoriel vidéo est disponible ici : ⁠⌞les‧annonces⌝⁠\n\n\nPourquoi ce rôle de Chevaliers Bienfaiteurs ?\n,\nPour remercier les membres qui apportent leur soutien au serveur Discord en le boostant. Les boosts de serveur permettent d'améliorer l'expérience des utilisateurs en offrant une meilleure qualité audio et vidéo pendant les FAQs Live et une plus grande capacité d'audience pendant les conférences\n,\n\n\nComment revenir au tout début des conversations des salons ?\n,\nUn message épinglé dans les salons énigmes permet de revenir au premier message de chaque salon\n,\n (edited)\nTuesday, June 30, 2026 at 12:41 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1302604899829153865/1310925506199425034",
+      "links": [
+        {
+          "text": "https://unsolvedhunts.com/pages/validation",
+          "url": "https://unsolvedhunts.com/pages/validation"
+        },
+        {
+          "text": "MyMaps",
+          "url": "https://mymaps.google.com/"
+        },
+        {
+          "text": "Puzzle",
+          "url": "https://puzzle.smart-handson.com/"
+        },
+        {
+          "text": "ChocoCervo.fr",
+          "url": "https://chococervo.fr/guide/"
+        },
+        {
+          "text": "iArthur",
+          "url": "https://discord.com/channels/1296156473784664126/1296165948277133312"
+        },
+        {
+          "text": "boostant",
+          "url": "https://support.discord.com/hc/fr/articles/360028038352-FAQ-Boost-de-Serveur"
+        }
+      ]
+    }
+  ]
+}

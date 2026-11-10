@@ -1,0 +1,246 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.326883+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296253957957619833",
+    "name": "⌞omnia‧vincit‧amor⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296253957957619833"
+  },
+  "scope": {
+    "topic": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 182,
+    "reviewed_oldest_date_utc": "2026-09-01T14:01:15.241Z",
+    "reviewed_newest_date_utc": "2026-11-04T17:38:23.132Z",
+    "retained_messages": 17,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1544346403826962463",
+      "date_utc": "2026-09-01T14:01:15.241Z",
+      "author_display_name": "Clément",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "C’est pour ça que je trouve que compter les pierres uniquement de MM5 ou la y a pas de doute sur le nombre et ça permet d’avoir une distance précise en partant du château de la gardienne . Et ce que je propose est assez simple, peut être trop simple ? Ou on cherche toujours à compliquer les choses (edited)\nTuesday, September 1, 2026 at 4:03 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1544346403826962463",
+      "reply_preview": "@Geoffroy de Monmouth\nClairement, on a des pierres (elles) à compter. Moins clairement, lesquelles. ( perso je compte celles de MM5 entourant le roi). Encore moins clairement, qu’est ce qu’on en fait. Possiblement un angle pour l’énigme suivante. Quant à savoir comment l’utiliser, chacun y va de ses repères et calculs plus ou moins abscons (mais très ingénieux), trop souvent employés, amha, pour justifier un choix de dernière traversée déjà pré-établi.  Je ne sais si d’autres pensent ainsi ou moi seul. (edited)\nTuesday, September 1, 2026 at 2:02 PM"
+    },
+    {
+      "id": "1544618775041548409",
+      "date_utc": "2026-09-02T08:03:33.599Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Je pars du même présupposé : compter les 23 pierres entourant Fingal (MM5). Mais ensuite, qu’en faire ? \nTu multiplies par Pi. Ok, mais pourquoi? nulle part ceci n’est dit -sauf à faire de ces 23 une distance, mais tu l’interprètes comme un angle  - ce serait plutôt mon intuition aussi. Mais bon ! Enfin tu considères que le repère est l’épée tracée en 1, pourquoi pas, mais pourquoi ? D’autres, prennent la ligne CDC -SP, mêmes remarques. \nQu’est ce qui nous autorise à traduire ce nombre de pierres en degrés -sans autre médiation indiquée dans l’énigme ou l’enluminure ? Rien, sinon le fait de vouloir à tout prix justifier un choix antérieur P trouvé par un autre biais ( fort pertinent). \n\nDonc tout ceci est hautement empirique ( mais à le grand mérite d’exister ! je n’ai pas de vraie contreproposition.) et moyennement convaincant. Et ce ne sont pas les réponses (?!?!) d’Et. en FAQ qui nous y aident beaucoup. (edited)\nWednesday, September 2, 2026 at 10:04 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1544618775041548409",
+      "reply_preview": "@Clément\nC’est pour ça que je trouve que compter les pierres uniquement de MM5 ou la y a pas de doute sur le nombre et ça permet d’avoir une distance précise en partant du château de la gardienne . Et ce que je propose est assez simple, peut être trop simple ? Ou on cherche toujours à compliquer les choses (edited)\nTuesday, September 1, 2026 at 4:03 PM"
+    },
+    {
+      "id": "1544629277486612580",
+      "date_utc": "2026-09-02T08:45:17.577Z",
+      "author_display_name": "Dédale",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Une énième tentative. Elle comporte sa part de défaut comme toutes les autres   : il s'agit d'abord de comprendre qu'on cherche les lettres D et C à gauche et à droite (peut être pour Destre et Cenestre par rapport à St Thomas qui descend le chemin de pierre). 1=César, 3=juDith, 5=daviD, ?=4=lanCelot. (Cenestre semble une forme attestée en français moyen-ageux et en anglo-normand). Après les 23 pierres de MM5 pour 23 chevaliers organisé comme à Winchester sur un cercle. Chaque rayon est séparé de 15,7°. Le 4e chevalier donne ainsi un angle de 62.8° pas si loin de l'azimut de 65°.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1544629277486612580",
+      "links": [
+        {
+          "text": "",
+          "url": "https://cdn.discordapp.com/attachments/1296253957957619833/1544629277142814800/carte.png?ex=6af42b1d&is=6af2d99d&hm=a63459fb4b1df0554703ca61c08450208176ba6b45edc382224b8316faff82ba&"
+        }
+      ]
+    },
+    {
+      "id": "1544632304499171349",
+      "date_utc": "2026-09-02T08:57:19.273Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Utiliser un rayon sur un cercle pour définir un angle EST précisément la façon de raisonner d’Et. explicitement donnée en FAQ.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1544632304499171349",
+      "reply_preview": "@Dédale\nEt du coup @ydbcdb, pas utile d'utiliser des degrés (juste un rayon sur un cercle)"
+    },
+    {
+      "id": "1545532727833534534",
+      "date_utc": "2026-09-04T20:35:16.925Z",
+      "author_display_name": "Clément",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Pour moi,  la disposition des pierres et le fait de devoir compter va t’amener progressivement à l’énigme suivante où tout du moins la mécanique de résolution de l’énigme suivante.  Pour ce qui est de MM5 si tu fouilles un peu le Discord tu vas vite trouver, ce qui est important  à mon sens c’est la distance et pas forcément le nombre de pierres  mais personne n’a la solution officielle ^^ (edited)\nFriday, September 4, 2026 at 10:40 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1545532727833534534",
+      "reply_preview": "@Y Ddraig Goch\nBsr, quelqu'un peut-il m'aider sur le pourquoi compter les pierres de MM5 et pourquoi celles-ci ?"
+    },
+    {
+      "id": "1545600023499382894",
+      "date_utc": "2026-09-05T01:02:41.462Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Parce qu'Eudes de L a ses fesses dessus regarde bien ! (Et d'ailleurs on ne voit que les 8 pierres du premier cercle, pas les pierre du second cercle... hum!) (edited)\nSaturday, September 5, 2026 at 3:06 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1545600023499382894",
+      "reply_preview": "@Y Ddraig Goch\nBsr, quelqu'un peut-il m'aider sur le pourquoi compter les pierres de MM5 et pourquoi celles-ci ?"
+    },
+    {
+      "id": "1548993304622796827",
+      "date_utc": "2026-09-14T09:46:22.726Z",
+      "author_display_name": "Florent",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Je n'écris pas tout. Donc passons au 10è père. Le Palais des Papes compte officiellement neuf papes ayant résidé à Avignon : sept papes reconnus par l’Église — Clément V, Jean XXII, Benoît XII, Clément VI, Innocent VI, Urbain V et Grégoire XI — puis, pendant le Grand Schisme, deux papes de l’obédience d’Avignon aujourd’hui considérés comme antipapes : Clément VII et Benoît XIII. Le « dixième » serait donc Clément VIII, de son vrai nom Gil Sánchez Muñoz. Sa terre est Avignon",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1548993304622796827",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1548994235963805747",
+      "date_utc": "2026-09-14T09:50:04.775Z",
+      "author_display_name": "Giro",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "FAQ06-050 - #OMNIAVINCITAMOR\nQuestion: Dans Omnia, la terre lieu de travail du dixième père est-elle la même pour les neuf pères précédents ?\nRéponse: Non, elles sont toutes différentes entre elles.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1548994235963805747",
+      "faq_references": [
+        "FAQ06-050"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-050"
+      ],
+      "reply_preview": "@Florent\nJe n'écris pas tout. Donc passons au 10è père. Le Palais des Papes compte officiellement neuf papes ayant résidé à Avignon : sept papes reconnus par l’Église — Clément V, Jean XXII, Benoît XII, Clément VI, Innocent VI, Urbain V et Grégoire XI — puis, pendant le Grand Schisme, deux papes de l’obédience d’Avignon aujourd’hui considérés comme antipapes : Clément VII et Benoît XIII. Le « dixième » serait donc Clément VIII, de son vrai nom Gil Sánchez Muñoz. Sa terre est Avignon"
+    },
+    {
+      "id": "1549029653488992367",
+      "date_utc": "2026-09-14T12:10:48.971Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Salut Florent, \nbravo pour ton travail ! Même si je ne partage pas tes conclusions. \nTu as parfaitement le droit d’exprimer tes convictions -comme chacun d’entre-nous. Et c’est plutôt sympa et convivial de le faire. \n\nJ’aime bien ton anagramme et surtout tes quatre îles : AMOR. C’est un sacré hasard selon moi, et je comprends que ça puisse tournebouler la tête. \n\nComme je l’écris parfois ici, nous les humains avons une extrême habileté à créer des rapprochements entre des éléments disparates, toutes les sciences, dures ou molles, se sont bâties la-dessus. Avec forcément, tout au long de l’histoire de belles et grandes fausses-pistes. \n\nJe crois que ton explication entre - avec perfection et élégance - dans cette catégorie précise.\n\nPréambule : non,  Donan Castle et MM ne sont par parfaitement écrits dans nos propres déchiffrages, c’est doublement vrai. Oui, Et.a dit en FAQ, que c’était l’énigme la plus difficile -pas sûr que DC, LE château des Highlands par excellence pour tout tour operator, cadre bien avec ce commentaire. \nQuid par contre du clan représenté dans l’enluminure ? Quid du joueur de cornemuse ? \nMais à ceci, tu peux toujours répondre que ce peut être une belle fausse-piste et que le cornemuseux de Dürer ne porte pas de tartan et n’a rien d’écossais.\n\nCeci posé : pas besoin du langage des oiseaux pour palindromer ROMA et AMOR, le quadrilobe illustre juste ces quatre lettres, pas forcément 4 îles. Ton anagramme n’est pas celle communément admise en termes de lettres, donc tout ce qui s’ensuit nous apparaît très sujet à caution (malgré le hasard des 4 îles bien nommées).\n\nMais c’est la suite surtout qui bloque : où vas-tu ? À priori nulle part, ton hypothèse des papes est fausse -cf FAQ.h (edited)\nMonday, September 14, 2026 at 2:13 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1549029653488992367",
+      "reply_preview": "@Florent\nVous ne voulez pas vous rendre compte que vous faites fausse route avec Donan Castl, Bayard et Poncharra. J'essaie de vous donner quelques éléments."
+    },
+    {
+      "id": "1549031661583343647",
+      "date_utc": "2026-09-14T12:18:47.738Z",
+      "author_display_name": "Florent",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Merci pour ton commentaire. Je revois ma théorie sur les papes, et donc je reviens à Noé (mon précédent 10èpère), qui fait sens aussi avec d'autres éléments (arc-en-ciel, Adam, etc). Je n'écarte pas Dürer dont la date de décès figure dans Lux in Tenebris aux côtés d'autres illustres peintres. Pour la suite, l'ile d'O. est l'ile aux cent moulins (jeu du moulin) => CL  Je ne peux pas en dire plus ; le reste est encore \"romain\" (edited)\nMonday, September 14, 2026 at 2:19 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1549031661583343647",
+      "reply_preview": "@Geoffroy de Monmouth\nSalut Florent,  bravo pour ton travail ! Même si je ne partage pas tes conclusions.  Tu as parfaitement le droit d’exprimer tes convictions -comme chacun d’entre-nous. Et c’est plutôt sympa et convivial de le faire.   J’aime bien ton anagramme et surtout tes quatre îles : AMOR. C’est un sacré hasard selon moi, et je comprends que ça puisse tournebouler la tête.   Comme je l’écris parfois ici, nous les humains avons une extrême habileté à créer des rapprochements entre des éléments disparates, toutes les sciences, dures ou molles, se sont bâties la-dessus. Avec forcément, tout au long de l’histoire de belles et grandes fausses-pistes.   Je crois que ton explication entre - avec perfection et élégance - dans cette catégorie précise.  Préambule : non,  Donan Castle et MM ne sont par parfaitement écrits dans nos propres déchiffrages, c’est doublement vrai. Oui, Et.a dit en FAQ, que c’était l’énigme la plus difficile -pas sûr que DC, LE château des Highlands par excellence pour tout tour operator, cadre bien avec ce commentaire.  Quid par contre du clan représenté dans l’enluminure ? Quid du joueur de cornemuse ?  Mais à ceci, tu peux toujours répondre que ce peut être une belle fausse-piste et que le cornemuseux de Dürer ne porte pas de tartan et n’a rien d’écossais.  Ceci posé : pas besoin du langage des oiseaux pour palindromer ROMA et AMOR, le quadrilobe illustre juste ces quatre lettres, pas forcément 4 îles. Ton anagramme n’est pas celle communément admise en termes de lettres, donc tout ce qui s’ensuit nous apparaît très sujet à caution (malgré le hasard des 4 îles bien nommées).  Mais c’est la suite surtout qui bloque : où vas-tu ? À priori nulle part, ton hypothèse des papes est fausse -cf FAQ.h (edited)\nMonday, September 14, 2026 at 2:13 PM"
+    },
+    {
+      "id": "1549047212330455111",
+      "date_utc": "2026-09-14T13:20:35.325Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Le problème du 10ème Père, c'est qu'il n'a pas vécu plus de cinq siècles (FAQ05-142), contrairement à Noé, qui a squatté l'EHPAD jusqu'à 950 ans.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1549047212330455111",
+      "faq_references": [
+        "FAQ05-142"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ05-142"
+      ],
+      "reply_preview": "@Florent\nMerci pour ton commentaire. Je revois ma théorie sur les papes, et donc je reviens à Noé (mon précédent 10èpère), qui fait sens aussi avec d'autres éléments (arc-en-ciel, Adam, etc). Je n'écarte pas Dürer dont la date de décès figure dans Lux in Tenebris aux côtés d'autres illustres peintres. Pour la suite, l'ile d'O. est l'ile aux cent moulins (jeu du moulin) => CL  Je ne peux pas en dire plus ; le reste est encore \"romain\" (edited)\nMonday, September 14, 2026 at 2:19 PM"
+    },
+    {
+      "id": "1549124869730603059",
+      "date_utc": "2026-09-14T18:29:10.292Z",
+      "author_display_name": "F",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "FAQ02-157 - #ENLUMINURE1\nQuestion: Dans la première enluminure, la couleur de la pierre sous le personnage à gauche fait-elle partie du cahier des charges?\nRéponse: Non, ça n'a pas d'importance.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1549124869730603059",
+      "faq_references": [
+        "FAQ02-157"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ02-157"
+      ],
+      "reply_preview": "@👑 Fée Lody 👑\nSympa, mais il me semble qu'une faq dit que la pierre sous Pierre n'est pas importante ou sa couleur, qqch comme ça"
+    },
+    {
+      "id": "1549761212122791992",
+      "date_utc": "2026-09-16T12:37:46.141Z",
+      "author_display_name": "Florent",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Je vous donne une nouvelle théorie pour le 10ème père, avec plein de AMHA. Et je n'affirme pas que j'y crois, oulala, ne venez pas me tirez dessus à vue ; c'est juste une idée : je pars du principe que les indices pour trouver le père sont \"terre\" et \"dixième\" ; Or 10. C’est la lettre X. Ça rappelle quand même fortement le jeu du moulin avec la lettre X au milieu et les neuf preux. \"Commencera le père finirons les cieux\". Père et preux, ça sonne un peu pareil. Or, Robert Ier roi d'Ecosse, et Comte de Carrick, est le 10ème preux dans la tradition écossaise. Le Balletis des Neuf Nobles dit ceci : Il devint également courant d'ajouter un dixième Digne aux neuf traditionnels, le plus souvent un héros national illustre, et en Écosse, ce héros fut Robert Ier (1274-1379), également connu sous le nom de Robert Bruce.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1549761212122791992"
+    },
+    {
+      "id": "1550048294699532358",
+      "date_utc": "2026-09-17T07:38:31.961Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Avec du recul il y avait tellement d’indices pour pointer l’ecosse :\n\n-On nous dit que le roi est en barque et de trouver l’île au sud. La barque est en ecosse sur la carte\n \n-Croix de saint André sur l’enluminure (le drapeau de l’ecosse est la croix de saint André)\n\n-Un ecossais joue de la cornemuse\n\n-Le cornemusier porte un tartan\n\n-Crest écossais des matheson\n\n-Le dragon blanc a 3 tête sur l’enluminure et 3 têtes de dragons blanches sur l’enluminure 1 en ecosse a Urquart (edited)\nThursday, September 17, 2026 at 9:39 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1550048294699532358",
+      "media": [
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296253957957619833/1550048293835505714/IMG_2579.png?ex=6af41b77&is=6af2c9f7&hm=a695753e78ddace0fd07a9a66d8b74d7f41adc0954b304cfe7ebe0ce1a14ffae&=&format=webp&quality=lossless&width=384&height=369"
+        },
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296253957957619833/1550048294187700295/IMG_2578.png?ex=6af41b77&is=6af2c9f7&hm=9bd278784a5d01d17e72a172d5ddd3eff85ba3d61ec12fca0e5438a5d3c62f16&=&format=webp&quality=lossless&width=192&height=183"
+        },
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296253957957619833/1550048294481305650/IMG_2576.png?ex=6af41b77&is=6af2c9f7&hm=66495b72ccbcc1aaa9543f9c0cb7b56c55fcafd9369141afc352d98d4c3e00cf&=&format=webp&quality=lossless&width=192&height=183"
+        }
+      ]
+    },
+    {
+      "id": "1567508126440362135",
+      "date_utc": "2026-11-04T11:57:40.236Z",
+      "author_display_name": "PounaJ",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Après avoir arpenté plusieurs théories et ce qu'a dit Étienne concernant sa résolution via les précédentes énigmes, on peut identifier clairement un 10è père en lien avec nos précédentes énigmes, le tout en s'appuyant sur des sources fiables. Le 10e père évoqué 10e évêque listé présent lors du concile ne semble pas fiable. À moins que certains aient eux accès aux documents originaux et non à des sites de passionnés... (edited)\nWednesday, November 4, 2026 at 12:57 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1567508126440362135"
+    },
+    {
+      "id": "1567564924731793488",
+      "date_utc": "2026-11-04T15:43:22.004Z",
+      "author_display_name": "F",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "Oui  mais la version vieux francais omet un eveque celui de chartres.\nCidessous la version latine copie du 12ieme siecle.\nCe qui met un doute sur le 10ieme pere (edited)\nWednesday, November 4, 2026 at 4:54 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1567564924731793488",
+      "reply_preview": "@Plaåtart\nhttps://gallica.bnf.fr/ark:/12148/bpt6k6575634r/f72.double",
+      "media": [
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296253957957619833/1567564924056633435/image.png?ex=6af3e459&is=6af292d9&hm=ce4763c67074503b204f3ab480a178d9a1c58e5813431668ceef4b47a5c2702f&=&format=webp&quality=lossless&width=512&height=397"
+        }
+      ]
+    },
+    {
+      "id": "1567574537556721704",
+      "date_utc": "2026-11-04T16:21:33.880Z",
+      "author_display_name": "F",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E10, comptage, île, gardienne et dixième père ; propositions et réfutations",
+      "content_text": "en fait la Règle latine a été « redécouverte » en 1610.\nEn plus il y a une phrase qui dit:\nIste liber est Sancti Victoris Parisiensis. Quicumque eum furatus fuerit vel celaverit vel titulum istum deleverit, anathema sit. (suivi d'un mot ou d'une signature peu lisible)\n« Ce livre appartient à Saint-Victor de Paris. Quiconque l'aura volé, ou caché, ou aura effacé cette inscription, qu'il soit anathème. »\n Avant cette date, le texte n'était donc pas connu par le narrateur, n'aurait pu voir la liste dans ce manuscrit.\nDu coup il faut plutot prendre en compte ce document qui omet l'eveque de chartres (edited)\nWednesday, November 4, 2026 at 5:38 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253957957619833/1567574537556721704",
+      "reply_preview": "@PounaJ\nAs t'ont la version vieux français ?"
+    }
+  ]
+}

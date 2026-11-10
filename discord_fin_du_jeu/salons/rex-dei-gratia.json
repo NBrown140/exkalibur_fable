@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.304789+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296166373269180527",
+    "name": "⌞rex‧dei‧gratia⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296166373269180527"
+  },
+  "scope": {
+    "topic": "E4, chemin royal, garde et objections aux superpositions",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 98,
+    "reviewed_oldest_date_utc": "2026-08-03T14:02:17.374Z",
+    "reviewed_newest_date_utc": "2026-10-22T11:06:09.644Z",
+    "retained_messages": 7,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1533955325441474703",
+      "date_utc": "2026-08-03T21:50:49.097Z",
+      "author_display_name": "Major2AIG2",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "Pour moi l’enluminure 6 avec les juments à l’équilibre serait plus un confirmateur de la direction à prendre, pour trouver l’orient = Lorient en passant par la forêt de Paimpont. \nLa colonne centrale de l’enluminure représenterait la lame de l’épée qu’on a tracé, le symétrique de Renne par rapport à la lame c’est la forêt de Paimpont qui abrite la plus importante population de cerf élaphe de bretagne qu’on retrouve dessiner sur l’enluminure au-dessus de la balance.\nEt pour les écuries de Windsor se serait simplement la continuité du lignage depuis Arthur, avec comme interprétation du chemin royal : Tintagel, naissance Arthur, Silchester couronnement d’Arthur (page 203 de l’histoire des rois de bretagne de Monmouth), Abbaye de Westminster, couronnement Guillaume le Conquérant pour la maison de Normandie et des suivantes… Plantagenet, Tudors etc… jusqu’à nos jours avec la maison de Windsor représenté par l’écurie sur l’enluminure. \nBonus mais c’est mon interprétation : le serpent couronné représenterait les saxons qui opprimaient le peuple breton avant le couronnement de GLC, et le crabe le prétendant au trône d’aujourd’hui = William prince de Galle (William=Guillaume en français) dont le signe astro est le cancer…",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1533955325441474703",
+      "reply_preview": "@Dédale\nJe crois plutôt que les deux haltes sont Silchester et l’écurie de Windsor (c’est anachronique mais Westminster aussi). La raison est la présence de la jument dans l’écurie. Elle indique une distance particulière parcourue par le roi de Tintagel à Windsor (304km). Or on retrouve cette même distance entre la Sainte Chapelle et Rennes. La balance avec les deux juments symbolise cette équité des distances avec une jument tournée vers la droite (trajet Tintagel / Windsor) et l’autre tournée vers la gauche (trajet Ste Chapelle / Rennes). (edited)\nMonday, August 3, 2026 at 5:08 PM"
+    },
+    {
+      "id": "1543635381839470643",
+      "date_utc": "2026-08-30T14:55:54.389Z",
+      "author_display_name": "margi59",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "hello!! déso le message d'au dessus est juste un test! Je viens de lire la quasi totalité des messages depuis mi-mai, et plusieurs petites choses m'ont interpelée. En particulier, je ne comprends pas comment on est censé trouver le lieu d'arrivée. Si on part de Tintagel en point de départ, ce que je pense être la bonne réponse, et qu'on fait halte par deux fois, la première fois pour quérir l'anneau, et la deuxième fois à Thorn Ey (ce que je pense être Westminster), alors il nous reste quand même le point final à trouver, mais l'énigme ne donne pas d'infos dessus. Ou alors la deuxième halte (donc Westminster) est en fait le point d'arrivée? Je vois mal comment on peut déterminer le point d'arrivée comme étant La tour de Londres, comme certains l'ont suggéré, juste comme ça.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1543635381839470643",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1543689659912028250",
+      "date_utc": "2026-08-30T18:31:35.290Z",
+      "author_display_name": "Milie1311",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "FAQ02-340 #REXDEIGRATIA\nQuestion: \"Fit halte par 2 fois\" signifie qu'il est passé 2 fois au même endroit ou y a-t-il deux étapes?\nRéponse: Cela signifie qu'y a des étapes avant d'arriver au lieu final.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1543689659912028250",
+      "faq_references": [
+        "FAQ02-340"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ02-340"
+      ]
+    },
+    {
+      "id": "1550504019351445544",
+      "date_utc": "2026-09-18T13:49:25.185Z",
+      "author_display_name": "F",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "Intéressant aussi \nSi tu calques la longueur de l’épée avec la croix le majeur indique saint palais (edited)\nFriday, September 18, 2026 at 3:52 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1550504019351445544",
+      "reply_preview": "@Magicien\nFranchement j’avais jamais fait attention qu’on a un confirmateur visuel du tracé final",
+      "media": [
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296166373269180527/1550504017271201964/04302D0D-2FDF-43D1-94D8-96AAB50AE331.jpg?ex=6af3c9a4&is=6af27824&hm=6dde6495c7022dc9ae758e32c575844b1a8abb4653ecb59334cf867165d898c1&=&format=webp&width=320&height=320"
+        },
+        {
+          "alt": "Image",
+          "type": "img",
+          "url": "https://media.discordapp.net/attachments/1296166373269180527/1550504018504323082/80D6CC1D-0047-4BDC-A05C-3AA967A2E83C.jpg?ex=6af3c9a4&is=6af27824&hm=4e9b1685b17881dc93bf97dee55840eadc791e3964352ddea53f41319453605e&=&format=webp&width=320&height=320"
+        }
+      ]
+    },
+    {
+      "id": "1550852812353703952",
+      "date_utc": "2026-09-19T12:55:23.917Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "Certes, mais tu vois c'est toi même qui reduit le dessin de la croix pour le faire correspondre, et c'est toi même qui choisis que tel détail (ici le transept par exemple) n'a en fait pas d'importance. Tu arranges les choses pour quelles correspondent, je crains que tu ne sois deçu quoi.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1550852812353703952",
+      "reply_preview": "@F\nLes ratio ne change pas donc si tu mesures bas de la croix haut du transep et bas de la croix haut de la croix tu dois avoir le même ratio valence st palais / valence lochness (edited)\nSaturday, September 19, 2026 at 2:53 PM"
+    },
+    {
+      "id": "1550902694267457647",
+      "date_utc": "2026-09-19T16:13:36.692Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "Je pense qu’elle est représentative du tracé tout comme le premier tracé était légèrement différent du visuel. Je ne pense pas qu’il serve ensuite à être mesuré pour trouver SP ou autre mais simplement représentatif du tracé même si j’avoue que la croix originale est très proche de celle ci, voir identique. Je pense quand même que c’est une aide visuel et pour tracer ce chemin il s’est appuyé sur le modèle de la croix de saint pierre (le chemin de croix)",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1550902694267457647",
+      "reply_preview": "@Inspecteur Leo\nOui mais... le ratio devrait etre le même dans ce cas là, hors ta partie haute est bien trop longue par rapport à la croix St Philippe dessinée sur l'enlu 4"
+    },
+    {
+      "id": "1557865211862720523",
+      "date_utc": "2026-10-08T21:20:10.244Z",
+      "author_display_name": "Silar",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E4, chemin royal, garde et objections aux superpositions",
+      "content_text": "Et du coup en E1 on nous présente une épée avec des proportions bien à elles.\nAu fur et à mesure des énigmes on trace de nouvelles gardes. Forcément 3 gardes \"les bonnes\" vont ouvrir sur la suite. Mais si on applique les bonnes proportions. MyMaps c’est Google aussi ??\n\nVous avez remarqué que \"seul Google\" a été fichu d’inverser MM1 avec MM11 ?? Leurs cartes présentent cette erreur en tous cas. Ca ne gêne pas dans les énigmes ok mais quand même…\n\nSur Wikipédia et d’autres outils de cartographie comme OpenStreetMap ils sont à leur \"vrai\" position. (edited)\nThursday, October 8, 2026 at 11:24 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166373269180527/1557865211862720523",
+      "author_inferred_from_preceding_message": true
+    }
+  ]
+}

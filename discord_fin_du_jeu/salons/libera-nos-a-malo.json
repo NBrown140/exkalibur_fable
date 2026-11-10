@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.309764+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296166499290972160",
+    "name": "⌞libera‧nos‧a‧malo⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296166499290972160"
+  },
+  "scope": {
+    "topic": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 126,
+    "reviewed_oldest_date_utc": "2026-06-04T21:06:11.261Z",
+    "reviewed_newest_date_utc": "2026-11-01T11:07:37.324Z",
+    "retained_messages": 12,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1513203605803368549",
+      "date_utc": "2026-06-07T15:30:53.587Z",
+      "author_display_name": "Meliodas",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Cependant je peux relier les C dans n'importe quel ordre je n'ai jamais une distance égale à celle de la tour Krak - lieu très sainte",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1513203605803368549",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1513227554478227556",
+      "date_utc": "2026-06-07T17:06:03.396Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Salut !\nSi tu as la tour krak, \"autant de C que possible\" (c'est-à-dire combien ?), le lieu très sainte, mais pas la bonne distance, c'est qu'il y a un problème quelque part !\nTu peux m'envoyer un MP, si tu veux, qu'on vérifie tout ça.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1513227554478227556",
+      "reply_preview": "@Meliodas\nCependant je peux relier les C dans n'importe quel ordre je n'ai jamais une distance égale à celle de la tour Krak - lieu très sainte"
+    },
+    {
+      "id": "1524040089142034612",
+      "date_utc": "2026-07-07T13:11:12.547Z",
+      "author_display_name": "Cyrcel",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "cc encore une question basique : quand il dit de relier les 4C, faut-il tracer un quadrilatère (qui relie tous les C) ou simplement une ligne brisée ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1524040089142034612"
+    },
+    {
+      "id": "1528297566330949683",
+      "date_utc": "2026-07-19T07:08:54.209Z",
+      "author_display_name": "Mircé",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Coucou  tu peux faire « le jeu du moulin » de l’enluminure 7, en t’aidant d’un indice trouvé enluminure 3 et du bâtiment en haut a gauche sur le visuel; courage  (edited)\nSunday, July 26, 2026 at 7:48 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1528297566330949683"
+    },
+    {
+      "id": "1533029087185080451",
+      "date_utc": "2026-08-01T08:30:16.688Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Et pour répondre à ta question, effectivement ce n'est pas une erreur grammaticale, mais plutôt une reprise du mot \"officiel\" ! Y'a la majuscule, aussi, pour aider... (edited)\nSaturday, August 1, 2026 at 10:31 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1533029087185080451",
+      "reply_preview": "@Gwendolyne\nQuelqu'un sait si l'utilisation du mot Sainte dans l'énigme, est une erreur grammaticale, car en principe ce mot aurait du être conjugué avec Lieu. Sauf, que dans la version anglaise, il n'y a pas de référence a une Sainte... bref, j'ai relu les FAQ et je n'ai rien trouvé a ce sujet"
+    },
+    {
+      "id": "1535415576317661354",
+      "date_utc": "2026-08-07T22:33:20.036Z",
+      "author_display_name": "Altaica",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Bonjour, alors je ne comprends pas du tout comment vous pouvez être aussi sûrs de vous pour les 4 C communemment admis alors que ça ne respecte pas le tracé des cloches sur l'enluminure...il y a vraiment un truc qui m'échappe avec ce jeu... (edited)\nSaturday, August 8, 2026 at 12:33 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1535415576317661354"
+    },
+    {
+      "id": "1535531752439808020",
+      "date_utc": "2026-08-08T06:14:58.582Z",
+      "author_display_name": "RB25",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Fais un petit quart de tour \nIl ne va pas non plus donner les tracés dans toutes les énigmes, la première c'est pour mettre les nouveaux joueurs en confiance",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1535531752439808020",
+      "reply_preview": "@Altaica\nBonjour, alors je ne comprends pas du tout comment vous pouvez être aussi sûrs de vous pour les 4 C communemment admis alors que ça ne respecte pas le tracé des cloches sur l'enluminure...il y a vraiment un truc qui m'échappe avec ce jeu... (edited)\nSaturday, August 8, 2026 at 12:33 AM"
+    },
+    {
+      "id": "1543643231844048896",
+      "date_utc": "2026-08-30T15:27:05.976Z",
+      "author_display_name": "Gwendolyne",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Je prendrais bien le message aussi car malgré tous les C trouvé,  rien ne me permet d'obtenir a la fois le tracé des cloches, même a angle, et a la fois la bonne distance qui me conduirait a ce lieu très Sainte dont tout le monde parle. En plus, quelques chose comme tracé qui m'apparaissait cohérent me donne pile 500 km....",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1543643231844048896"
+    },
+    {
+      "id": "1550373017253711934",
+      "date_utc": "2026-09-18T05:08:51.851Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Oui en latin car commencera le « père » alors qu’en français on commence par « notre » (edited)\nFriday, September 18, 2026 at 7:09 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1550373017253711934"
+    },
+    {
+      "id": "1555289711520776346",
+      "date_utc": "2026-10-01T18:46:03.112Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Je reprend juste la chasse après 1 an et demi de pause. J’aime bien les 4C Cluny - Clermont - Carcassonne - Cavaillon. Je tombe ainsi pile poil sur la distance Londres - Cluny. Cette piste a été abandonnée par le plus grand nombre, c’est ça ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1555289711520776346"
+    },
+    {
+      "id": "1555290677724586186",
+      "date_utc": "2026-10-01T18:49:53.473Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Intellectuellement, inclure Cluny pour trouver Cluny est peu satisfaisant. On conclut que c’est une fausse piste donc ? Assez facilement intégrée en ajoutant deux blasons sur la carte.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1555290677724586186",
+      "reply_preview": "@Messire de Loire\nC'est ça !"
+    },
+    {
+      "id": "1555467200830120039",
+      "date_utc": "2026-10-02T06:31:19.861Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E6, identification des quatre C, ordre du tracé et lieu très saint",
+      "content_text": "Effectivement, avec les 4C plus couramment admis, je tombe ensuite trivialement sur l’avant-dernier C. Merci pour l’aide !\nMe reste à me pencher sur le serviteur du Graal d’UC, je ne l’ai pas encore.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166499290972160/1555467200830120039"
+    }
+  ]
+}

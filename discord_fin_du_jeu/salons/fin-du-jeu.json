@@ -1,0 +1,130 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.345279+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1468006147486126292",
+    "name": "⌞fin‧du‧jeu⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1468006147486126292"
+  },
+  "scope": {
+    "topic": "Finale, incertitude sur le jour dernier et les derniers pas",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 238,
+    "reviewed_oldest_date_utc": "2026-11-06T23:01:42.603Z",
+    "reviewed_newest_date_utc": "2026-11-10T09:23:34.090Z",
+    "retained_messages": 9,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1568549524274683977",
+      "date_utc": "2026-11-07T08:55:48.828Z",
+      "author_display_name": "Magicien",
+      "source_type": "temoignage_joueur",
+      "selection_reason": "Repères revendiqués sur le terrain, sans validation.",
+      "content_text": "J’ai trouvé la fontaine de narcisse, les eaux enchantées la grande roche qui barre complètement la route puis 10 pas au nord autant à l’est je tombe sur la souche identique",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1568549524274683977"
+    },
+    {
+      "id": "1568766792766202139",
+      "date_utc": "2026-11-07T23:19:09.673Z",
+      "author_display_name": "Magicien",
+      "source_type": "temoignage_joueur",
+      "selection_reason": "Échec de la recherche : contrepoids au témoignage précédent.",
+      "content_text": "Désolé à tous. Je n’avais plus de batterie et le portable ne prenait plus la charge du coup je ne parvenais pas à rallumer mon téléphone. J’ai lu vos messages entre temps et franchement ça m’a fait super plaisir donc un énorme merci à tous.\n\nJ’étais sur le spot final et je n’ai rien trouvé pourtant j’ai bien creusé j’ai essayé pas mal de choses. Ça fait 2 jours que j’y suis et j’y serai encore demain je lâche rien mais j’avoue que le terrain est complexe",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1568766792766202139"
+    },
+    {
+      "id": "1569043524379480136",
+      "date_utc": "2026-11-08T17:38:47.631Z",
+      "author_display_name": "Magicien",
+      "source_type": "reserve_du_joueur",
+      "selection_reason": "Le joueur précise lui-même que sa lecture peut être fausse.",
+      "content_text": "Attention ça reste ma vision \nPeut être je fais fausse route mais bon de mon point de vue je ne pense pas me tromper",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569043524379480136",
+      "reply_preview": "@Sacha\nJ’ai toujours pensé que c’était un confirmateur de ZF. Mais s’il y a vraiment une fontaine de narcisse sur place, c’est beau"
+    },
+    {
+      "id": "1569271398910918779",
+      "date_utc": "2026-11-09T08:44:17.153Z",
+      "author_display_name": "Bidule_bartendresse",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Finale, incertitude sur le jour dernier et les derniers pas",
+      "content_text": "Si je me rappelle dans une FAQ je crois qu’Etienne disait qu’on a une indication des 8 derniers pas dans les énigmes. \nUne idée ?",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569271398910918779"
+    },
+    {
+      "id": "1569271791665422347",
+      "date_utc": "2026-11-09T08:45:50.793Z",
+      "author_display_name": "Sunraku01",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Finale, incertitude sur le jour dernier et les derniers pas",
+      "content_text": "Dans le parchemin il a dis",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569271791665422347"
+    },
+    {
+      "id": "1569271884397289473",
+      "date_utc": "2026-11-09T08:46:12.902Z",
+      "author_display_name": "Sunraku01",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Finale, incertitude sur le jour dernier et les derniers pas",
+      "content_text": "Je pense qu'il s'agit de l'e 9",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569271884397289473",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1569272096901562369",
+      "date_utc": "2026-11-09T08:47:03.567Z",
+      "author_display_name": "Adrien Trez",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Finale, incertitude sur le jour dernier et les derniers pas",
+      "content_text": "Possible. Ou alors le prix de la trahison? Magicien a la bonne direction mais il doit faire quelques pas de plus dans cette direction?",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569272096901562369"
+    },
+    {
+      "id": "1569272613740744734",
+      "date_utc": "2026-11-09T08:49:06.791Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ03-014 et FAQ06-204 : calibration et unité des pas.",
+      "content_text": "Des réponses claires, non ? \n\nFAQ03-014 - #ADVITAMAETERNAM\nQuestion: Les dix pas au nord puis dix pas à l'est servent-ils à calibrer les huit derniers pas dans l'énigme Ad Vitam?\nRéponse: Non.\n\nFAQ06-204 - #ADVITAMAETERNAM\nQuestion: Est-ce que les dix pas au nord, à l'est et huit derniers pas sont de la même longueur ?\nRéponse: Oui.",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569272613740744734",
+      "faq_references": [
+        "FAQ03-014",
+        "FAQ06-204"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ03-014",
+        "FAQ06-204"
+      ]
+    },
+    {
+      "id": "1569273425460072469",
+      "date_utc": "2026-11-09T08:52:20.320Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ07-239 : rôle partiel de l’enluminure 11 pour placer les troisième et onzième.",
+      "content_text": "FAQ07-239 - #ADVITAMAETERNAM\nQuestion: L'enluminure 11 nous aide-t-elle à placer le troisième et onzième ?\nRéponse: Une partie. Oui.",
+      "url": "https://discord.com/channels/1296156473784664126/1468006147486126292/1569273425460072469",
+      "faq_references": [
+        "FAQ07-239"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ07-239"
+      ],
+      "reply_preview": "@Sunraku01\nDans le parchemin il a dis"
+    }
+  ]
+}

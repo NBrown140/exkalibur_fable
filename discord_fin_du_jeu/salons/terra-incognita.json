@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.289632+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296166193811558472",
+    "name": "⌞terra‧incognita⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296166193811558472"
+  },
+  "scope": {
+    "topic": "E2, charade, localisation et portée de LAC",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 126,
+    "reviewed_oldest_date_utc": "2026-05-16T12:41:22.494Z",
+    "reviewed_newest_date_utc": "2026-10-28T17:45:44.891Z",
+    "retained_messages": 5,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1512145678309130421",
+      "date_utc": "2026-06-04T17:27:04.017Z",
+      "author_display_name": "Last_Knight",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E2, charade, localisation et portée de LAC",
+      "content_text": "La Terra Incognita, je suis quasiment certain qu'elle n'est pas londonienne bien qu'elle renvoie à Londres via la charade... En quelques sortes, un point de départ",
+      "url": "https://discord.com/channels/1296156473784664126/1296166193811558472/1512145678309130421"
+    },
+    {
+      "id": "1514672716727320678",
+      "date_utc": "2026-06-11T16:48:36.926Z",
+      "author_display_name": "Last_Knight",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E2, charade, localisation et portée de LAC",
+      "content_text": "Troie tombe pour Hélène.\nRome naît d’Énée.\nBrutus transporte Troie vers Albion.\nTroia Nova devient Londres.\nGuillaume y dresse la Tour.\nLes joyaux du trône y reposent.\nWestminster reçoit le siège.\nCaxton y imprime Arthur.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166193811558472/1514672716727320678"
+    },
+    {
+      "id": "1539304535854682273",
+      "date_utc": "2026-08-18T16:06:40.243Z",
+      "author_display_name": "Dam",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E2, charade, localisation et portée de LAC",
+      "content_text": "Bonjour, je suis nouveau dans la chasse, j'ai trouver pour la charade:\n1- Troie\n2- Richard \n3- Auguste\n4- Icare\n5- Alexandre\n6- Noé\n7- Odyssée \n8- Vercingétorix \n9- Jupiter \nEst ce que quelqu'un peut confirmer ou infirmer ces réponses avant que je cherche comment les utiliser.\nMerci.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166193811558472/1539304535854682273"
+    },
+    {
+      "id": "1542520748546195489",
+      "date_utc": "2026-08-27T13:06:45.103Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E2, charade, localisation et portée de LAC",
+      "content_text": "Mouais... je me demande si t'as pas compris de travers. A mon avis personnel c'est pas \"un personnage de la légende\" mais plutot quelqu'un dont l'existence est peut etre la source d'inspiration de la légende et ici ce serait ses initiales je dirais, genre L. A. C. Sinon pour le 3 - t'es pas loin, c'est cette personne mais avant de s'appeler comme ça elle portait un autre non et... pour le 9 c'est le même mais justement c'est l'inverse. (edited)\nThursday, August 27, 2026 at 3:07 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166193811558472/1542520748546195489",
+      "reply_preview": "@Dam\nAu passage, j'ai trouvé cette info: le roi LAC est un personnage de la mythologie arturienne"
+    },
+    {
+      "id": "1564685425099145390",
+      "date_utc": "2026-10-27T17:01:15.793Z",
+      "author_display_name": "Giro",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E2, charade, localisation et portée de LAC",
+      "content_text": "FAQ07-207 - #LAC\nQuestion: Nous voilà un an de cette superbe chasse et malgré mon avancement, je buche toujours sur LAC. Aurais-tu un conseil pour progresser à ce sujet ? Un indice peut-être par le nom d'une personne, d'un lieu ou que sais-je ?\nRéponse: Je vous conseille de ne pas trop vous bloquer dessus. Cela n'a pas une importance cruciale dans le jeu. Je vous conseille de continuer à avancer sur le reste des énigmes plutôt que de bloquer sur ce point-là.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166193811558472/1564685425099145390",
+      "faq_references": [
+        "FAQ07-207"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ07-207"
+      ],
+      "reply_preview": "@MonsieurTic\nOooooh merci à vous deux ! Comme LAC n'a pas l'air très utile pour le moment, je ne le cherche pas encore mais je garde ça de côté (edited)\nTuesday, October 27, 2026 at 12:36 PM"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.319191+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296253937841602600",
+    "name": "⌞ultima‧cena⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296253937841602600"
+  },
+  "scope": {
+    "topic": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 182,
+    "reviewed_oldest_date_utc": "2026-07-29T19:05:44.295Z",
+    "reviewed_newest_date_utc": "2026-11-08T12:56:49.589Z",
+    "retained_messages": 13,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1535707082165321889",
+      "date_utc": "2026-08-08T17:51:40.446Z",
+      "author_display_name": "Giro",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "FAQ06-015 - #ULTIMACENA\nQuestion: Dans Ultima Cena, comment trouver l'utilité de la tour la plus haute ? Elle ne me semble pas importante pour cette énigme ni pour les suivantes.\nRéponse: Cette tour est pourtant très très importante dans le jeu. Pour le coup, je m'inscris en faux [contre] votre propos.\nQuelqu'un a-t-il trouvé une utilité à cette tour pour la fin de chasse ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1535707082165321889",
+      "faq_references": [
+        "FAQ06-015"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-015"
+      ]
+    },
+    {
+      "id": "1538119197530398730",
+      "date_utc": "2026-08-15T09:36:33.564Z",
+      "author_display_name": "Juju",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Bonjour à tous, je galère depuis quelques temps sur Ultima Cena, j'ai bien compris ce qu'est l'ile Ste, la notion de Jérusalem terrestre, je ne sais pas si on parle de la vrai ou pas, j'ai essayé pas mal de solutions mais rien n'est vraiment concrêt. Pour la distance, ce que je comprends de l'indice, c'est que le numéro 1 est un des 2 apôtres qu'il manque et la fleur est le vitrail dont je ne dirais pas le nom donc certainement 18 pétales mais pareil, je n'arrive pas trop à concrêtiser. Quelqu'un pourrait il m'aiguiller svp ? Merci d'avance",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1538119197530398730"
+    },
+    {
+      "id": "1538169966229196892",
+      "date_utc": "2026-08-15T12:58:17.765Z",
+      "author_display_name": "Olivier95780",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "hello, je bloc la dessus : FAQ05-114 dit que la mesure de pèlerin n'est pas le pas d'Ad Vitam. Le calcul qui mène à Mergey utilise pourtant le pas commun de 0,812 m. Quelqu'un a-t-il repris le calcul avec le stade, vu l'acrostiche STADIVM de l'Indice 1 ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1538169966229196892",
+      "faq_references": [
+        "FAQ05-114"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ05-114"
+      ]
+    },
+    {
+      "id": "1546598051337207968",
+      "date_utc": "2026-09-07T19:08:29.841Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Déjà il y a ce 10e père et c'est pas mal. Mais n'oublions pas aussi qu'il sert à comprendre le fil rouge et la thematique de la chasse. et aussi que ce narrateur semble avoir un but, et Hugues de Payns est certainement cité dans ce but. Le narrateur semble nous enseigner quelque chose tout au long de ce parcours. (edited)\nTuesday, September 8, 2026 at 1:08 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1546598051337207968",
+      "reply_preview": "@Lizzy Brynn ☕\nJ'espère parce que si c'est juste pour identifier le 10ème père ça fait léger"
+    },
+    {
+      "id": "1555630402482339913",
+      "date_utc": "2026-10-02T17:19:50.167Z",
+      "author_display_name": "Silar",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Bonsoir, je reviens un peu dans la chasse après des mois de retraite, pour tenter de comprendre un peu… Concernant cet humble serviteur, et pour tomber sur un pile poile à la fameuse distance communément admise. Si lieu très sainte = île sainte, on est d’accord que la \"Jérusalem terrestre\" n’est pas en Palestine mais un lieu précis de l’énigme 6 ?!   (edited)\nFriday, October 2, 2026 at 7:27 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1555630402482339913"
+    },
+    {
+      "id": "1557696856438603818",
+      "date_utc": "2026-10-08T10:11:11.183Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Quelle est l’unité de pèlerin ? Par laquelle tu multiplieras le carré du nombre de la Bête. \n\nIl y a tellement d’unités possibles que c’est difficile de choisir la bonne sans autre référence. \nOr nous avons avec l’indice une référence, le trajet depuis la SC en direction de la Jérusalem terrestre s’effectue en 5 jours. La distance moyenne parcourue par un pèlerin en terrain plat ( ce qui est le cas ici) est de l’ordre de 25 kms. Donc la distance est d’environ 125 kms, peut être plus si la foi nous porte, peut être moins si on baguenaude. \n\nSi je divise 125 000 mètres par le carré de la Bête, on trouve une unité de l’ordre de 28 cm. \nOr une unité de pas, le pied romain. de notre numéro 1 mesure 29,6 cm, mesure très voisine. \n\nJe reprends le calcul sur cette base 0, 296 m x bête au carré : 131 km et des poussières. Oups, je tombe sur le fondateur de l’ordre des Templiers. \n\nAprès, je ne sais comment utiliser pour la 12 ce brave homme, mais des personnes ici le savent. Peut être t’en diront-elles plus ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1557696856438603818",
+      "reply_preview": "@Snakeblau\nJe refais le tour de mes énigmes pour voir si je n'ai rien oublié car je suis bloqué et sur celle là je m'aperçois que j'ai peut être fait fausse route. Il me semble avoir trouvé le numéro 1 et son année de mort. Pour les pétales je vois où chercher mais je ne vois pas trop comment choisir où sont les pétales du reste.Ma piste.... Le chiffre de la bête.  Par contre pour la mesure de pèlerin.... Rien ne fonctionne. Une âme charitable pour m'aiguiller? (edited)\nThursday, October 8, 2026 at 10:26 AM"
+    },
+    {
+      "id": "1557741326412284008",
+      "date_utc": "2026-10-08T13:07:53.651Z",
+      "author_display_name": "PounaJ",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Il nous éloigne du point qu'il semble admis de trouver. 4km de différence ce n'est pas négligeable sur une si petite distance. \nPour le raccourci, je ne vous suis plus",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1557741326412284008",
+      "reply_preview": "@Geoffroy de Monmouth\npourquoi ne serait ce pas pertinent ? sinon l’intérêt de la tour est de prendre le raccourci vers P (edited)\nThursday, October 8, 2026 at 3:01 PM"
+    },
+    {
+      "id": "1557789446089216074",
+      "date_utc": "2026-10-08T16:19:06.276Z",
+      "author_display_name": "PounaJ",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Si l'on parle de pieds clunysien, les largeurs etaient référencées sur un module de 10, 20, 40 et 80 pieds et les longueurs par  7  pieds...\nLe pied romain de 29.5cm a servi de base.\nIl semble en revanche que pour la tour lincoln, ils se soient basés sur un pied anglais. (edited)\nThursday, October 8, 2026 at 6:22 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1557789446089216074",
+      "reply_preview": "@Florent\n Elle mesure 147.5 m de long par 82.6m. On a : en pieds anglais : 484 par 271.  En pieds clunisiens : 500 par 280. On ne concevait pas des longueurs almbiquées, donc 500 par 280 (et non pas 484 par 271). (edited)\nThursday, October 8, 2026 at 5:45 PM"
+    },
+    {
+      "id": "1559222642873999472",
+      "date_utc": "2026-10-12T15:14:07.017Z",
+      "author_display_name": "👑 Fée Lody 👑",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Dans la série des certitudes qui se sont effondrées, je rappelle les \"pétales\" d'UC ...\nEtienne n'est pas un expert en tout domaine.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1559222642873999472",
+      "reply_preview": "@Florent\nErmite, tu ne peux pas tout remettre en question. Bien sûr qu’on a des certitudes et des doutes. Et je suis certain que toi aussi tu as des certitudes sur certaines choses, tout en étant ouvert sur d’autres. D’ailleurs, comme Pouna, si vous n’étiez pas sur de la valeur de votre pied, vous demanderiez à des tailleurs de pierre ou des archis du patrimoine ce qu’ils en pensent, puisque ça ne coûte rien de demander."
+    },
+    {
+      "id": "1559254420255019009",
+      "date_utc": "2026-10-12T17:20:23.335Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Parfait tout cela, @Florent, mais quelle est la conclusion à laquelle tu parviens concernant l’humble serviteur ? Qq’un d’autre que Payns ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1559254420255019009",
+      "reply_preview": "@Florent\nj'ai récupéré deux plans de deux sources différentes que j'ai replacés dans Autocad. J'ai fait des recherches sur différents sites. On a différentes valeurs de mesures de Lincoln, la plupart datant du XIXè donc de la seconde construction (en noir ; celle en rouge étant plus ancienne) : Kendrick, White's Directory, et ancienne source wikipedia. Etant donné qu'un des plans est fourni avec une échelle en pieds anglais (car mesuré par un anglais), on peut retrouver les dimensions, et les plus précises seraient (au conditionnel, AMHA, etc) celles du White's Directory et de M. Espin de Louth. Le pied du maçon ne serait pas celui de Cluny du coup. Il faut savoir que le maçon qui implante n'a pas une calculatrice ; il dispose d'une pige (un baton) sur lequel figurent les valeurs de la paume, de la palme, de l'empan, du pied et de la coudée. L'origine de ces mesures dépendait du lieu où le maitre maçon avait fait son apprentissage. Il est tout à fait normal que les mesures qui figurent dans les livres nous soient transmises en pieds anglais puisqu'elles ont été mesurées à posteriori par des anglais. Pour finir, il y a une bataille de clochers sur le nom du maître maçon qui a construit la seconde église. Pour certains il s'agirait de Geoffrey de Noiers, mais sa nationalité française n'est pas établie (prouvée). Certains comme Edouard Corroyer prétendent que l'exécution est française, tandis que les anglais prétendent le contraire. A la lecture des mesures on pourrait penser qu'il est d'ailleurs"
+    },
+    {
+      "id": "1567564504349417523",
+      "date_utc": "2026-11-04T15:41:41.777Z",
+      "author_display_name": "Geoffroy de Monmouth",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "J’ai un gros souci pour les versets censés nous donner Tibériade ! ok pour le 6.23 à gauche du Christ, mais à droite je ne justifie pas le 6.1 ou 21.1, perso c’est le 6.11 -et le point commun est “pain” pas Tibériade.\n\nVous faites comment, vous ? (edited)\nWednesday, November 4, 2026 at 4:53 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1567564504349417523"
+    },
+    {
+      "id": "1568967028251959446",
+      "date_utc": "2026-11-08T12:34:49.533Z",
+      "author_display_name": "Estratega",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Pour le numéro 1, j'avais André (premier apôtre de Jésus) mort en l'an 60, et pour les pétales, il y a La fleur de primevère rouge qui possède 5 pétales (présente sur le visuel...). Si on les multiplies au carré (entre eux), on obtient 5*60=300 mesures.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1568967028251959446",
+      "reply_preview": "@p_titlu\nEn calculant à ma manière :  Numéro 1 : auguste mort en 14 Pétales 3 (lys) Pas : 0,294 Du mont saint Michel à compostelle",
+      "links": [
+        {
+          "text": "",
+          "url": "https://cdn.discordapp.com/attachments/1296253937841602600/1568967027643650238/image.png?ex=6af3b829&is=6af266a9&hm=026c508448ac68be364cff979aa13bd553946629ebad81e6db9c87d6bc1ac691&"
+        }
+      ]
+    },
+    {
+      "id": "1568970304636715048",
+      "date_utc": "2026-11-08T12:47:50.684Z",
+      "author_display_name": "Estratega",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E8, tour, numéro un, unité du pèlerin et fragilité de Payns",
+      "content_text": "Pour la mesure, j'ai pensé à la valeur d'un pas \"double\" car lorsque l'on regarde la table, elle dispose de 3 pieds doublés. À intervalles réguliers ! Et c'est cette mesure qui donnera plus tard le \"mille\" romain (mille passus), qui correspondait à 1 000 pas doubles, soit environ 1 482 mètres. (edited)\nSunday, November 8, 2026 at 1:50 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253937841602600/1568970304636715048",
+      "links": [
+        {
+          "text": "",
+          "url": "https://cdn.discordapp.com/attachments/1296253937841602600/1568970304150179983/image.png?ex=6af3bb36&is=6af269b6&hm=e4c3537278d43a5305c277a5e58b0b518895cb9ab2d0d4f0aa53f88c6b5046a9&"
+        }
+      ]
+    }
+  ]
+}

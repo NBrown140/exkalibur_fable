@@ -1,0 +1,236 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.338326+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296253990152966184",
+    "name": "⌞ad‧vitam‧aeternam⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296253990152966184"
+  },
+  "scope": {
+    "topic": "E12, réemplois transversaux et limites des témoignages",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 238,
+    "reviewed_oldest_date_utc": "2026-09-30T20:34:07.066Z",
+    "reviewed_newest_date_utc": "2026-11-08T12:07:51.943Z",
+    "retained_messages": 19,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1559521960583626766",
+      "date_utc": "2026-10-13T11:03:29.920Z",
+      "author_display_name": "Giro",
+      "source_type": "question_joueur",
+      "selection_reason": "Incertitude sur le Nord et sur la mesure du pas.",
+      "content_text": "Etant donné que la grande roche et la souche-majesté ne sont pas visibles depuis Google Maps, comment être sûr de prendre le bon Nord (Nord géographique, Nord donné par l'épée ou autre) et le bon pas (passus, gradus ou autre), sans se déplacer ? (edited)\nTuesday, October 13, 2026 at 1:07 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1559521960583626766"
+    },
+    {
+      "id": "1559523605077823539",
+      "date_utc": "2026-10-13T11:10:01.998Z",
+      "author_display_name": "Giro",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Utiliser le Nord donné par l’épée.",
+      "content_text": "L'épée étant la dernière clé de la quête, le Nord donné par l'épée pourrait être le bon. (edited)\nTuesday, October 13, 2026 at 1:34 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1559523605077823539",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1559586391585853492",
+      "date_utc": "2026-10-13T15:19:31.468Z",
+      "author_display_name": "Giro",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E12, réemplois transversaux et limites des témoignages",
+      "content_text": "Je ne comprends pas trop. Tu veux mettre le Nord au pommeau et le Sud à la pointe de l'épée ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1559586391585853492",
+      "reply_preview": "@Sir Vinz, Pope de l'Alphabêtisme\nsi on va du bas en haut oui, mais on ne devrait pas plutôt faire l'inverse ? parce que le pommeau est plutôt fixé au niveau de la cathédrale de Valence "
+    },
+    {
+      "id": "1559586582707830836",
+      "date_utc": "2026-10-13T15:20:17.035Z",
+      "author_display_name": "Sir Vinz, Pope de l'Alphabêtisme",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Lecture du Nord au pommeau et du Sud vers la lame.",
+      "content_text": "le nord est vraiment à l'extrémité du pommeau, et le sud pointe en direction de la lame",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1559586582707830836",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1559587521057267807",
+      "date_utc": "2026-10-13T15:24:00.755Z",
+      "author_display_name": "Giro",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Proposition de contrôler le Nord et le pas par les repères du terrain.",
+      "content_text": "Oui, tu as raison.\nSur le terrain, si on a la grande roche et la souche-majesté, le Nord à utiliser sera automatiquement confirmé, ainsi que le bon pas.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1559587521057267807",
+      "reply_preview": "@Sir Vinz, Pope de l'Alphabêtisme\nle nord est vraiment à l'extrémité du pommeau, et le sud pointe en direction de la lame"
+    },
+    {
+      "id": "1560631725355302946",
+      "date_utc": "2026-10-16T12:33:18.460Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Ponts ou passerelles comme troisième et onzième ; difficultés concrètes citées.",
+      "content_text": "Je pensais à des ponts/passerelles enjambant un cours d’eau pour les troisième et onzième. Mais que ce soit sur la Breda ou le Coisetan, rien ne semble convenir. Du coup :\n\nfaut continuer et un trouver un autre cours d’eau\n,\nc’est pas des ponts\n,",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1560631725355302946"
+    },
+    {
+      "id": "1560636992272736348",
+      "date_utc": "2026-10-16T12:54:14.191Z",
+      "author_display_name": "ydbcdb",
+      "source_type": "objection_joueur",
+      "selection_reason": "Fragilité historique de la piste des ponts.",
+      "content_text": "C'est tentant et j'avais regardé cette hypothèse (aussi dans mes précédentes ZF), mais il faut être honnête, autant un ruisseau ne bouge pas en 500 ans, autant des ponts...",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1560636992272736348",
+      "reply_preview": "@Anktinosia\nJe pensais à des ponts/passerelles enjambant un cours d’eau pour les troisième et onzième. Mais que ce soit sur la Breda ou le Coisetan, rien ne semble convenir. Du coup : faut continuer et un trouver un autre cours d’eau\n,\nc’est pas des ponts\n,"
+    },
+    {
+      "id": "1560679454978867241",
+      "date_utc": "2026-10-16T15:42:58.089Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E12, réemplois transversaux et limites des témoignages",
+      "content_text": "Je m’interroge aussi sur tombée par trois fois. On la retrace en Rex Dei Gratia et en Sub Rosa. Mais où est la troisième chute ? Est-il sous-entendu, comme le dernier C dont on ne parle pas explicitement ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1560679454978867241"
+    },
+    {
+      "id": "1560742408466079867",
+      "date_utc": "2026-10-16T19:53:07.370Z",
+      "author_display_name": "Sir bibbob",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E12, réemplois transversaux et limites des témoignages",
+      "content_text": "Tombé par trois fois est peut-être aussi une allusion à autre chose que l'épée...",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1560742408466079867"
+    },
+    {
+      "id": "1562053705417621546",
+      "date_utc": "2026-10-20T10:43:44.926Z",
+      "author_display_name": "Mej maki",
+      "source_type": "faq_relayee_et_interpretations",
+      "selection_reason": "FAQ06-167 : visibilité de la roche depuis la souche ; interprétations séparables.",
+      "content_text": "FAQ06-167 - #ADVITAMAETERNAM\n\nQuestion: FAQ six, de la souche, vois-je la roche de mes yeux ou en vois-je plutôt une autre ?\n\nRéponse: Non, vous ne la voyez plus de vos yeux à ce moment-là. C'est une bonne question. Je viens de m'en rendre compte après vous avoir répondu.\n\n\nBonjour tout le monde, que comprenez vous de cette faq? \n\nComme la souche est à 10 pas nord, 10 pas est, en fonction de la longueur du pas choisi on est à 10/20m 30m grand max. \n\nEst ce que vous pensez qu'il dit \n1) vous êtes de dos à la roche donc vous ne la voyez plus de vos yeux quand vous êtes à la souche\n\n2) que la roche n'est vraiment plus visible depuis la souche . Cachée ?\n\n3) autre idée ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1562053705417621546",
+      "faq_references": [
+        "FAQ06-167"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-167"
+      ]
+    },
+    {
+      "id": "1562135724927615147",
+      "date_utc": "2026-10-20T16:09:39.901Z",
+      "author_display_name": "Dao",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ06-195 : suivre les eaux enchantées jusqu’à la roche qui bloque le passage.",
+      "content_text": "FAQ06-195 #ADVITAMAETERNAM\nQuestion: Dans Ad Vitam Aeternam, pour trouver la grande roche, faut-il suivre un cours d'eau ou est-ce imaginaire ?\nRéponse: Non, vous devez bien suivre les eaux enchantées pour trouver cette grande roche. Elle vous bloquera le passage dans tous les cas. Vous ne pourrez plus vraiment poursuivre votre chemin.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1562135724927615147",
+      "faq_references": [
+        "FAQ06-195"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ06-195"
+      ],
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1562135823414067321",
+      "date_utc": "2026-10-20T16:10:03.382Z",
+      "author_display_name": "Dao",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ03-211 : roche difficile à manquer.",
+      "content_text": "FAQ03-211 #ADVITAMAETERNAM\nQuestion: Dans Ad vitam aeternam, au sujet de la grande roche, est-ce une roche toute seule ou ça peut être un ensemble de rochers?\nRéponse: Il s'agit d'une roche très difficile à manquer.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1562135823414067321",
+      "faq_references": [
+        "FAQ03-211"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ03-211"
+      ],
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1564289520453816363",
+      "date_utc": "2026-10-26T14:48:04.770Z",
+      "author_display_name": "Florian",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E12, réemplois transversaux et limites des témoignages",
+      "content_text": "Bonjour. Pour ceux et celles qui ont trouvé Mont Salvage, l'angle et la distance : est-ce que la 11 est suffisante, ou est-ce que le début de la 12 nous aide ? Je suis complètement paumé avec ce Mont Salvage et aucune idée d'un confirmateur quelconque..",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1564289520453816363"
+    },
+    {
+      "id": "1564289756152594473",
+      "date_utc": "2026-10-26T14:49:00.965Z",
+      "author_display_name": "Milie1311",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E12, réemplois transversaux et limites des témoignages",
+      "content_text": "Etienne a donné un indice lors de la dernière FAQ. La 12 ne sert pas.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1564289756152594473"
+    },
+    {
+      "id": "1564330441505374270",
+      "date_utc": "2026-10-26T17:30:41.109Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Superposition de la constellation du Dragon ; ancrage non résolu.",
+      "content_text": "Je suis partie sur la piste de la constellation du dragon que je positionne sur la tour d’Avalon. Mais je ne vois pas du tout comment la caler. Les trois et onze permettent de la mettre à l’échelle, mais qui (Khi) va où ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1564330441505374270"
+    },
+    {
+      "id": "1564946748516859925",
+      "date_utc": "2026-10-28T10:19:40.151Z",
+      "author_display_name": "Anktinosia",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Mise à l’échelle entre les troisième et onzième ; orientation incertaine.",
+      "content_text": "Même avis : c'est très précis avec le redimensionnement entre 3 et 11 à dix stades. L'orientation, je ne suis pas sûr, car ça ne me mène nulle part. Le point central, j'ai tenté alpha comme Avalon ou Khi car c'est l'étoile la plus proche quand on met le dragon sur carte. Et le point d'arrivée...",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1564946748516859925",
+      "reply_preview": "@Coconut FourV du Mont gâté\nau contraire je trouve que c'est assez précis. Justement car on calibre avec la distance entre 3 et 11..."
+    },
+    {
+      "id": "1564951010634629232",
+      "date_utc": "2026-10-28T10:36:36.319Z",
+      "author_display_name": "👑 Fée Lody 👑",
+      "source_type": "objection_joueur",
+      "selection_reason": "Deux points ne suffisent pas à convaincre l’intervenante de la superposition.",
+      "content_text": "On aurait 4 ou 5 point d'accroche ok mais avec seulement 2, un décalage est vite arrivé. Sans compter la difficulté technique (ou alors je suis vraiment nulle avec un pc)",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1564951010634629232"
+    },
+    {
+      "id": "1565086337323900929",
+      "date_utc": "2026-10-28T19:34:20.716Z",
+      "author_display_name": "LACUS",
+      "source_type": "hypothese_joueur",
+      "selection_reason": "Lire le jour dernier comme un emplacement géographique.",
+      "content_text": "Oui, c'est vrai. Donc ont pourrait bien ouvrir une petite parenthèse et c'est demander si le jeu ne nous demande pas d'essayer de comprendre si dans l'énigme, où l'énigme précédente, ont ne devrait pas le considérer tel que un jour=emplacement=point géographique précis ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1565086337323900929",
+      "reply_preview": "@La Blanche Hermine\n@LACUS is back  Manque un petit \"ieri\", avec bienveillance "
+    },
+    {
+      "id": "1565410697347727582",
+      "date_utc": "2026-10-29T17:03:14.172Z",
+      "author_display_name": "Mamina",
+      "source_type": "faq_relayee",
+      "selection_reason": "FAQ03-327 : coffre entre petit et moyen, enfoui vers 40 cm.",
+      "content_text": "FAQ03-327 - #COFFRE\n\nQuestion: Quelle taille a le coffre et quelle profondeur?\n\nRéponse: C'est un petit moyen coffre, entre petit et moyen, et il est enterré peu profond. Il est environ à quarante centimètres de profondeur.",
+      "url": "https://discord.com/channels/1296156473784664126/1296253990152966184/1565410697347727582",
+      "faq_references": [
+        "FAQ03-327"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ03-327"
+      ]
+    }
+  ]
+}

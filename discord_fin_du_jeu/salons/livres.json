@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.359404+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1423308805856296990",
+    "name": "⌞livres⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1423308805856296990"
+  },
+  "scope": {
+    "topic": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 98,
+    "reviewed_oldest_date_utc": "2026-05-04T09:30:44.368Z",
+    "reviewed_newest_date_utc": "2026-11-07T15:39:39.242Z",
+    "retained_messages": 10,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1513567838541975642",
+      "date_utc": "2026-06-08T15:38:13.439Z",
+      "author_display_name": "Sieur Eric",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "Il a été dit en FAQ que les dessins sur les livres étaient une liberté de l'enlumineuse. Ce qui laisse à penser qu'il n'y a pas de crypto à y trouver. Mais vous êtes libres d'en chercher et même peut être d'en trouver.",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1513567838541975642",
+      "reply_preview": "@Dame Anne 🗡\nC’est à dire ?  Tu veux dire que les livres sont sans importance ? Où que ça n’indique pas \"une carte\" ?"
+    },
+    {
+      "id": "1513603478511943821",
+      "date_utc": "2026-06-08T17:59:50.670Z",
+      "author_display_name": "F",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "FAQ03-189 - #ENLUMINURE8\nQuestion: Sur l'enluminure huit, le personnage à droite, habillé de jaune et bleu tient un livre bleu. Sur ce livre, on distingue en quelque sorte une croix avec un cercle à son croisement. Dans ce cercle doit-on y reconnaître un indice, information?\nRéponse: Ce n'est pas utile. \nC'est simplement un élément décoratif.\n\nBon c’est un livre mais on peut extrapoler pour les autres (ceux avec des chiffres romain sont important) (edited)\nMonday, June 8, 2026 at 8:01 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1513603478511943821",
+      "faq_references": [
+        "FAQ03-189"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ03-189"
+      ],
+      "reply_preview": "@Messire de Loire\n  Mais dans quelle FAQ ??"
+    },
+    {
+      "id": "1513873636274999476",
+      "date_utc": "2026-06-09T11:53:21.300Z",
+      "author_display_name": "Dame Anne 🗡",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "J’ai refais les FAQ, ETN a dit que c’était le même livre, que le contenu des livres était important, ainsi que les chiffres. Je n’ai pas trouvé de réponse qui dit explicitement que les dessins sont inutiles. À part celle que @F a mentionné et qui porte sur un détail bien précis du dessin sur le livre. Tu as trouvé une FAQ qui dit le contraire ? Peut-être ai-je mal regardé",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1513873636274999476",
+      "reply_preview": "@Messire de Loire\nMais oui, Étienne s'est sûrement trompé..."
+    },
+    {
+      "id": "1513897190416711791",
+      "date_utc": "2026-06-09T13:26:57.045Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "Effectivement tous les livres sont le même livre. Les livres sont en fait la bible, plus particulièrement l’évangile de saint Jean",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1513897190416711791",
+      "reply_preview": "@Dame Anne 🗡\nJ’ai refais les FAQ, ETN a dit que c’était le même livre, que le contenu des livres était important, ainsi que les chiffres. Je n’ai pas trouvé de réponse qui dit explicitement que les dessins sont inutiles. À part celle que @F a mentionné et qui porte sur un détail bien précis du dessin sur le livre. Tu as trouvé une FAQ qui dit le contraire ? Peut-être ai-je mal regardé "
+    },
+    {
+      "id": "1517461782955032638",
+      "date_utc": "2026-06-19T09:31:22.133Z",
+      "author_display_name": "Vic",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "Étienne dit qu'il y a eu une exigence particulière sur une couleur de livre (en partant du principe que le singulier/pluriel a bien été reproduit de l'oral à l'écrit, dans ce cas il y aurait plusieurs couleurs vraiment importantes). Est-ce que vous avez déjà envisagé que cette couleur soit liée à celle du jour de honte ?",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1517461782955032638"
+    },
+    {
+      "id": "1546197499067240529",
+      "date_utc": "2026-09-06T16:36:50.738Z",
+      "author_display_name": "Plaåtart",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "FAQ05-140 #ENLUMINURES\nQuestion: à propos des livres de couleur tenus par les personnages, tu as répondu en FAQ4 qu'il fallait imaginer ce qu'il pouvait y avoir sous les couvertures, donc à l'intérieur des livres. Est-ce que je dois trouver quelque chose a l'intérieur de chaque livre ou bien l'intérieur de certains ne me sera pas utile ?\nRéponse: C'est le même livre.",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1546197499067240529",
+      "faq_references": [
+        "FAQ05-140"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ05-140"
+      ],
+      "reply_preview": "@G_ame.M_aster\nLe livre est unique ? J'en ai trouvé un très intéressant qui me donne montsalvage (edited)\nSunday, September 6, 2026 at 6:36 PM"
+    },
+    {
+      "id": "1546894968596074527",
+      "date_utc": "2026-09-08T14:48:20.432Z",
+      "author_display_name": "Tibo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "Il a dit que le symbole au milieu du livre de Noli n'était pas important, ce qui ne veut pas dire que les représentations en couverture ne sont pas importantes amha",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1546894968596074527",
+      "reply_preview": "@Joss\nJe crois qu'Etienne dit qu'il s'agit du même livre pour tous. D'autre part il me semble qu'il dit aussi que ça n'a pas une importance majeure (edited)\nTuesday, September 8, 2026 at 4:36 PM"
+    },
+    {
+      "id": "1548618553073078343",
+      "date_utc": "2026-09-13T08:57:14.994Z",
+      "author_display_name": "Florent",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "la fleur de Patmos a 18 pétales et Judas est le 13è convive ; la Bible t'indique : Apocalypse 13, verset 18 : \"C’est ici la sagesse. Que celui qui a de l’intelligence calcule le nombre de la bête. Car c’est un nombre d’homme, et son nombre est six cent soixante-six.\"",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1548618553073078343",
+      "reply_preview": "@Gg\nvous vous en servez dans UC? comment?"
+    },
+    {
+      "id": "1552232607213948990",
+      "date_utc": "2026-09-23T08:18:12.647Z",
+      "author_display_name": "Giro",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "13 --> traitre Judas, 13ème apôtre.\n18 --> pétales fleur de Patmos,\nenlu.12 --> Apocalypse, \nJean --> un des 2 manquants\n==> **Livre de l'Apocalypse (Jean - chapitre 13, verset 18)**",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1552232607213948990",
+      "reply_preview": "@Florent\nla fleur de Patmos a 18 pétales et Judas est le 13è convive ; la Bible t'indique : Apocalypse 13, verset 18 : \"C’est ici la sagesse. Que celui qui a de l’intelligence calcule le nombre de la bête. Car c’est un nombre d’homme, et son nombre est six cent soixante-six.\" "
+    },
+    {
+      "id": "1568265675921694882",
+      "date_utc": "2026-11-06T14:07:54.107Z",
+      "author_display_name": "Aegon Ier le conquérant",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Livres, références bibliques et limites des généralisations à partir des FAQ",
+      "content_text": "Judas c'est pas 13e apôtre, que 12 apôtres dans testament. et Judas présent à dernier repas parmi les 12. (edited)\nFriday, November 6, 2026 at 3:11 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1423308805856296990/1568265675921694882",
+      "reply_preview": "@Giro\n13 --> traitre Judas, 13ème apôtre. 18 --> pétales fleur de Patmos, enlu.12 --> Apocalypse,  Jean --> un des 2 manquants ==> **Livre de l'Apocalypse (Jean - chapitre 13, verset 18)** "
+    }
+  ]
+}

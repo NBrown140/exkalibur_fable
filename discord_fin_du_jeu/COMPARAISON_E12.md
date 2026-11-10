@@ -1,0 +1,63 @@
+# Discord et crédibilité des pistes E12
+
+Comparaison du 10 novembre 2026. **183 messages conservés dans 17 salons**, après une collecte de 2 687 messages dans des fenêtres partielles. Les douze énigmes sont couvertes, ainsi que les salons du narrateur, des livres, du coup de pouce, de la finale et des questions fréquentes. Les 32 messages du premier export sont conservés. Les dates et les effectifs par salon figurent dans [INVENTAIRE.json](INVENTAIRE.json).
+
+**La collecte élargie ne fournit pas de nouvelle solution démontrée à E12.** Elle aide surtout à séparer les résultats réutilisables des choix encore fragiles. Avalon reste une zone de travail plausible ; ni K7, ni l'identification des troisième et onzième, ni la direction des huit derniers pas n'obtiennent de validation supplémentaire.
+
+## Les résultats des autres énigmes
+
+| Maillon | Comparaison avec nos recherches | Ce que cela change pour E12 |
+| --- | --- | --- |
+| **E1 à E3 : épée, Londres, Tintagel** | Les discussions recoupent les solutions principales et les lettres de TINTAGEL. Des alternatives existent, mais la piste San Galgano proposée pour rendre l'épée perpendiculaire doit encore expliquer la mention explicite du château cathare. | Garder ces résultats comme base de travail. Ne pas modifier la géométrie uniquement pour obtenir une forme plus régulière. [Discussion E1](https://discord.com/channels/1296156473784664126/1296166126904016936/1536001657836544050), [décryptage E3](https://discord.com/channels/1296156473784664126/1296166318466138212/1505498001127378944). |
+| **E4 et E7 : chemin royal et nouvelle garde** | Le Discord discute le point final, la symétrie et les proportions. Notre rapport [A54](../solutions/travail/A54_garde_E7_chemin_royal_E4.md) est déjà plus précis : parallélisme sur la carte entre les gardes d'E4 et E7, plutôt qu'avec celle d'E1. Il apporte une réutilisation d'E4 et un argument pour Rennes plutôt que Dol. | Ce lien reste crédible. L'ancien diagnostic de cul-de-sac d'A49 ne doit pas être repris sans la correction A54. Il ne donne toutefois ni 65° ni une clairière. Les calques ajustés après coup ne sont pas des confirmations indépendantes. [Objection du Discord](https://discord.com/channels/1296156473784664126/1296166373269180527/1550852812353703952). |
+| **E5 et E6 : royaume, quatre C et lieu très saint** | Les mécanismes avec la table, les décimales de π et le Pater Noster sont recoupés. Des joueurs exposent aussi des variantes de quatre C et leurs difficultés de distance. | Conserver les décryptages explicites ; une distance qui tombe juste ne suffit pas à choisir quatre lieux. Aucun remplacement complet et mieux justifié de notre chaîne ne ressort des messages retenus. [Décodage E5](https://discord.com/channels/1296156473784664126/1296166431582322790/1499362605452623993), [variante E6 puis révision](https://discord.com/channels/1296156473784664126/1296166499290972160/1555467200830120039). |
+| **E8 : Lincoln et Payns** | Le raisonnement « cinq jours ≈ 125 km → unité proche du pied romain → Payns » est exposé. Les difficultés de pétales, de numéro un et de versets restent discutées. Notre [E8](../solutions/08_ultima_cena.md) et [A13](../solutions/travail/A13_E8_alternatives.md) les avaient déjà relevées, notamment l'écart latéral vers le musée. | Lincoln reste mieux étayé que le calcul vers Payns. Le fait historique Hugues de Lincoln = Hugues d'Avalon ne prouve pas que le jeu demande d'assembler ces noms. [Calcul proposé](https://discord.com/channels/1296156473784664126/1296253937841602600/1557696856438603818), [objection sur les versets](https://discord.com/channels/1296156473784664126/1296253937841602600/1567564504349417523). |
+| **E9 : narrateur, honte et gloire** | Bayard est discuté, pas confirmé. Les joueurs divergent entre argent et or, plusieurs trahisons et plusieurs jours de gloire. Nos rapports A74 à A77 ont déjà traité ces difficultés plus largement. | Garder Bayard en tête de travail, sans en faire une prémisse certaine pour placer le coffre. La gardienne de lumière et la couleur commune restent ouvertes dans [A77](../solutions/travail/A77_bayard_liens_suite_synthese.md). [Discussion du narrateur](https://discord.com/channels/1296156473784664126/1380620877133250581/1564237379609301073). |
+| **E10 : Machrie Moor et dixième père** | Les pierres de MM5 seules, les six cercles et plusieurs conventions de comptage sont discutés. L'objection sur la liste française ou latine du concile est déjà dans notre [E10](../solutions/10_omnia_vincit_amor.md). | L'Écosse et Machrie Moor restent des pistes fortes à conserver ; le nombre exact à transmettre à E11 et la règle qui le transforme en angle restent à justifier. [Objection sur le comptage](https://discord.com/channels/1296156473784664126/1296253957957619833/1544618775041548409), [liste latine](https://discord.com/channels/1296156473784664126/1296253957957619833/1567564924731793488). |
+| **E11 : Saint-Palais, angle et dernier C** | Le Discord propose plusieurs constructions et conteste les validations alléguées. Le texte original du coup de pouce est bien retrouvé, mais ne nomme pas Saint-Palais. Nos [E11](../solutions/11_consummatum_est.md), [A45](../solutions/travail/A45_recherche_externe_angle.md) et A65 connaissent déjà l'essentiel de ces pistes. | Saint-Palais et 65° restent des hypothèses conditionnelles. Reproduire une arrivée connue n'est pas dériver l'angle indépendamment. Le calcul de notre fiche tombe d'abord près du château Bayard ; le passage au chemin de rempart d'Avalon doit aussi être expliqué. |
+
+## Ce qui apporte du nouveau
+
+### Des sources vérifiables plutôt que des confirmations supplémentaires
+
+Le coup de pouce est désormais rattaché à un [message précis de Rαʋҽɳ, le 4 juin 2026](https://discord.com/channels/1296156473784664126/1512204751100580043/1512204988275753101). C'est un gain de provenance : sa formulation était déjà connue. Le débat sur les deux chevaux et la dextre est également conservé. Il ne résout pas l'objection admise dans E11 : l'écu du frontispice est à droite de l'image, mais à gauche du cheval. Winchester reste donc une réserve de lecture du coup de pouce, sans devenir une solution géométrique validée. [Discussion](https://discord.com/channels/1296156473784664126/1512204751100580043/1516016753640083516).
+
+Deux propositions documentaires supplémentaires sont archivées, mais ne justifient pas de changer de solution : le codage romain/grec donnant 1455 en E1, et l'argument selon lequel une « redécouverte » de la Règle latine en 1610 la rendrait inaccessible au narrateur. La première n'impose pas encore sa règle de lecture ; la seconde demanderait une source et ne découle pas de la seule date de redécouverte. [1455 et objection](https://discord.com/channels/1296156473784664126/1296166126904016936/1563451851649716458), [argument 1610](https://discord.com/channels/1296156473784664126/1296253957957619833/1567574537556721704).
+
+### Une révision interne à répercuter dans notre lecture
+
+La différence la plus importante vient de la confrontation de nos propres dossiers :
+
+- [E12](../solutions/12_ad_vitam_aeternam.md) et [99 Solution finale](../solutions/99_SOLUTION_FINALE.md) donnent encore **45 %** à « troisième et onzième = chapitres III et XI de Marteau ».
+- Le rapport [A78 du 31 octobre](../solutions/travail/A78_troisieme_onzieme_aveugle_synthese.md) recommande explicitement **45 % → 30 %**, selon son protocole. Deux lecteurs retrouvent la source de Narcisse, mais aucun des trois ne propose cette série dans son classement principal.
+
+**La source littéraire et la série numérotée sont deux résultats distincts.** Le rapprochement avec la fontaine de Narcisse reste utile ; il ne démontre ni les rangs III et XI, ni leur transformation en porte et clairière. Les pourcentages cités sont les évaluations du projet, pas des probabilités mesurées par cette collecte.
+
+## Les pistes E12 qui restent crédibles
+
+| Piste | État après comparaison | Condition pour progresser |
+| --- | --- | --- |
+| **Bayard puis Avalon** | Plausible et prioritaire. Le lien biographique documenté dans A77 est plus solide que les affirmations du Discord. La prémisse « Bayard est le narrateur » reste ouverte. | Résoudre les liens narratifs manquants sans utiliser la proximité d'Avalon comme preuve d'identité. Ne pas confondre narrateur, gardien et dernier chevalier. |
+| **Roman de la Rose comme source de la scène** | Crédible. Le projet a identifié les passages ; les discussions sur Narcisse sont cohérentes avec cette lecture. | Distinguer ce qui décrit l'eau au matin de ce qui fournit réellement une série et une règle de placement. |
+| **Chapitres III et XI puis porte Rachestia** | Possible mais fragile. A78 demande de diminuer la confiance dans la série. La chaîne vers la porte n'est pas rendue indépendante par le Discord. | Définir la règle qui choisit ces chapitres et cette porte avant d'utiliser K7 pour la confirmer. |
+| **Chemin de croix** | Bonne piste thématique rivale dans A78, sans placement démontré. | Une règle issue du parchemin, ou un parcours matériel attesté, doit placer les deux points. Les calques et stations à pas égal déjà testés ne suffisent pas. |
+| **K7** | Candidat à vérifier, sans nouvel appui indépendant. Nos recherches le connaissaient avant le choix définitif de la porte. Roche et souche restent non identifiées. | Vérifier le départ, la visibilité, la roche et la souche. Conserver une issue négative possible pour la zone entière. |
+| **Huit pas vers l'est** | Hypothèse encore ouverte. Le corpus recoupe l'unité commune des pas, pas une direction certaine. | Déduire le jour dernier et sa lecture sur la boussole sans choisir d'abord la direction qui arrange le terrain. |
+
+**La visibilité demeure une objection réelle contre K7.** Notre fiche E12 constate qu'il est caché par le relief, puis interprète « dans le champ de vision » comme un panorama. Cette lecture est une hypothèse de sauvetage possible, pas une conséquence démontrée de l'absence d'autre candidat. Si la clairière doit être directement visible, il faut rouvrir le départ ou la zone, comme le prévoit aussi la section IV.2 de la solution finale.
+
+Le témoignage de Magicien ne permet pas d'identifier son site à K7 : il revendique des repères, précise pouvoir se tromper, puis rapporte une recherche infructueuse. Il ne fournit pas de validation indépendante de notre zone dans les messages retenus. [Témoignage et réserve](https://discord.com/channels/1296156473784664126/1468006147486126292/1569043524379480136).
+
+## Les pistes à ne pas rouvrir sur cette seule base
+
+Les ponts, les superpositions de constellations et les rotations d'épée ne gagnent aucun placement précis nouveau. Le laboratoire a déjà testé de nombreuses constructions comparables. Une nouvelle mention sur Discord ne suffit pas à rouvrir ces résultats négatifs. De même, les variantes « papes d'Avignon » et Noé pour le dixième père rencontrent des réponses de FAQ citées dans la discussion elle-même ; elles ne constituent pas des remplacements complets de la lecture retenue.
+
+Deux erreurs de lecture méritent d'être évitées : la réponse sur **un détail décoratif d'un livre** n'exclut pas toutes les couvertures ; la question sur « le dernier chevalier que le narrateur a pu connaître » ne permet pas à elle seule de fixer leur identité ou leur chronologie. Ces limites apparaissent dans les échanges et dans les transcriptions locales. [Livres](https://discord.com/channels/1296156473784664126/1423308805856296990/1513873636274999476), [question originale signalée](https://discord.com/channels/1296156473784664126/1380620877133250581/1559791832064466985).
+
+## Priorités de recherche
+
+1. **Reprendre E8 puis E10–E11 sans imposer Avalon à l'arrivée.** Fixer la source des nombres, l'unité, la version de la Règle, le comptage et le mécanisme d'angle avant de mesurer le résultat. C'est le contrôle le plus utile de la chaîne amont.
+2. **Séparer les quatre affirmations Rose, série, porte et K7.** Chacune doit avoir un appui propre ; la qualité d'une citation littéraire ne se transmet pas automatiquement aux coordonnées finales.
+3. **Faire de la visibilité et du couple roche–souche des tests qui peuvent échouer.** Le même pas pour 10 + 10 + 8 est recoupé ; sa longueur et la direction des huit derniers ne doivent pas devenir des réglages libres.
+
+Les fichiers de recherche existants n'ont pas été modifiés. Les exports sont sélectifs, avec leurs fenêtres de dates ; les images et pièces jointes n'ont pas été analysées. Les citations de FAQ ont été confrontées ponctuellement aux transcriptions locales, sans nouvelle vérification des enregistrements.

@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.350689+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1512204751100580043",
+    "name": "⌞coup‧de‧pouce⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1512204751100580043"
+  },
+  "scope": {
+    "topic": "Montsalvage, texte original et divergence sur le cheval et la dextre",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 254,
+    "reviewed_oldest_date_utc": "2026-06-04T21:22:44.615Z",
+    "reviewed_newest_date_utc": "2026-10-13T11:39:12.431Z",
+    "retained_messages": 7,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1512204988275753101",
+      "date_utc": "2026-06-04T21:22:44.615Z",
+      "author_display_name": "Rαʋҽɳ",
+      "source_type": "indice_relaye_administration",
+      "selection_reason": "Formulation originale du coup de pouce Montsalvage.",
+      "content_text": "« Montsalvage, l’ancienne capitale : son écu se dresse à dextre du cheval. »\n,",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1512204988275753101"
+    },
+    {
+      "id": "1514935039723442207",
+      "date_utc": "2026-06-12T10:10:59.602Z",
+      "author_display_name": "AlfredO 17.3",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Montsalvage, texte original et divergence sur le cheval et la dextre",
+      "content_text": "Bonjour à tous,                                                                                                                                                                                           \" l'écu à dextre du cheval \" = l'écu de gueule en haut des enluminures.                                                                                On le complète avec les attributs du cheval et du lion = chaines et pierre verte.                                                              On se retrouve avec l'écu d'une région d'Espagne.                                                                                                                       On cherche son ancienne capitale = O... , où se trouve un palais célèbre.                                                                      Serait-ce le bon Monsalvage ?                                                                                                                                                     Merci  (edited)\nFriday, June 12, 2026 at 12:29 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1514935039723442207"
+    },
+    {
+      "id": "1516005516281647124",
+      "date_utc": "2026-06-15T09:04:41.102Z",
+      "author_display_name": "Dame Anne 🗡",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Montsalvage, texte original et divergence sur le cheval et la dextre",
+      "content_text": "J’ai une petite question. Vous pensez que l’écu dont on nous parle est forcément celui à côté du cheval noir ? Parce qu’il y en a un aussi enlu 10 à côté du cheval blanc",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1516005516281647124"
+    },
+    {
+      "id": "1516016753640083516",
+      "date_utc": "2026-06-15T09:49:20.297Z",
+      "author_display_name": "Dame Anne 🗡",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Montsalvage, texte original et divergence sur le cheval et la dextre",
+      "content_text": "Je comprends tout à fait le raisonnement et c’est certain qu’il faut bien le compléter cet écu vide et effectivement le trésor se mérite y’a pas de doutes là dessus \nDe ce que je comprends \"à dextre\" c’est sur la droite, quand on regarde le cheval noir effectivement de notre perception c’est bien à droite mais par rapport à lui, il est sur sa gauche, tandis que pour le cheval blanc, il est sur sa droite sans aucun doute pour le coup \nSinon il y a aussi un écu dans le ciel, je me demande si ça ne sert pas aussi ? (edited)\nMonday, June 15, 2026 at 11:51 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1516016753640083516",
+      "reply_preview": "@Messire de Loire\nJustement, le truc c'est peut-être de compléter cet écu vide, pour trouver Montsalvage ! Étienne ne va pas non plus nous mâcher tout le travail ; un trésor, ça se mérite !"
+    },
+    {
+      "id": "1517186173301297324",
+      "date_utc": "2026-06-18T15:16:11.671Z",
+      "author_display_name": "Inspecteur Leo",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Montsalvage, texte original et divergence sur le cheval et la dextre",
+      "content_text": "Il convient donc de distinguer soigneusement la dextre héraldique, définie par rapport au porteur de l'écu, de la dextre anatomique d'un personnage ou d'un animal, définie par rapport au sujet représenté lui-même. Du coup, je repose la question : n'y a t'il pas un piege ?",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1517186173301297324",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1519958067352047677",
+      "date_utc": "2026-06-26T06:50:42.712Z",
+      "author_display_name": "Last_Knight",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "Montsalvage, texte original et divergence sur le cheval et la dextre",
+      "content_text": "Selon moi, il ne faut pas prendre Montsalvage seulement comme Montsalvat mythique : il faut le rabattre sur une ancienne capitale. Puis utiliser l'écu de cet endroit comme repère placé à dextre du cheval sur le frontispice.",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1519958067352047677",
+      "reply_preview": "@Rαʋҽɳ\n« Montsalvage, l’ancienne capitale : son écu se dresse à dextre du cheval. »\n,"
+    },
+    {
+      "id": "1527096614039064666",
+      "date_utc": "2026-07-15T23:36:44.870Z",
+      "author_display_name": "Rαʋҽɳ",
+      "source_type": "information_administration",
+      "selection_reason": "Absence de retours personnalisés sur les mauvaises solutions et annonce de fin de chasse.",
+      "content_text": "Il n'y a effectivement pas de retours personnalisés en cas de mauvaise localisation et/ou mauvaise solution. L'auteur contactera uniquement les bonnes solutions\nL'annonce de la fin de chasse sera rapidement faite à partir du moment où le coffre aura été sorti de terre\nEt tant que ce coffre n'est pas sorti de terre, tout peut encore se produire. Le Discord, les FAQs, l'indice et le coup de pouce devraient permettre de rattraper assez rapidement le gros du peloton \nTe dire que ce sera simple, je ne pourrais pas te le dire mais si tu as le temps nécessaire pour entrer dans un speedrun... pourquoi pas ! (edited)\nThursday, July 16, 2026 at 1:36 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1512204751100580043/1527096614039064666",
+      "reply_preview": "@Gwendolyne\nMoi je suis nouvelle et j'ai lu a quelque part que plusieurs avaient soumis des réponses mais n'avaient pas eu de retour, ma question est, y'aura t'il une annonce a tous rapidement lorsque la quête sera terminée ?... je me demande si cela vaut la peine de continuer"
+    }
+  ]
+}

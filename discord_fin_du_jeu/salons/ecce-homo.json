@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "exported_at_utc": "2026-11-10T11:24:17.300157+00:00",
+  "server": {
+    "id": "1296156473784664126",
+    "name": "Exkalibur"
+  },
+  "channel": {
+    "id": "1296166318466138212",
+    "name": "⌞ecce‧homo⌝",
+    "url": "https://discord.com/channels/1296156473784664126/1296166318466138212"
+  },
+  "scope": {
+    "topic": "E3, Tintagel, SATOR et réemplois possibles",
+    "method": "Collecte dans l’interface Discord du navigateur intégré, puis sélection des arguments, réponses de FAQ et objections. Les 32 messages du premier export sont conservés.",
+    "exhaustive": false,
+    "messages_collected_before_selection": 154,
+    "reviewed_oldest_date_utc": "2025-09-02T20:07:33.327Z",
+    "reviewed_newest_date_utc": "2026-09-17T07:57:12.609Z",
+    "retained_messages": 12,
+    "limitations": [
+      "Fenêtre partielle ; la continuité et l’exhaustivité de l’historique ne sont pas garanties.",
+      "Texte rendu dans l’interface, pas Markdown natif ; certains emojis en images sont absents du texte.",
+      "Les aperçus de réponses peuvent citer des messages non retenus.",
+      "Images et pièces jointes non téléchargées et non analysées ; seuls leurs liens HTTP éventuels sont conservés, sans les vignettes ni les icônes de l’interface. Ces liens peuvent expirer.",
+      "Les étiquettes sont une classification de l’export. Une hypothèse de joueur n’est pas une solution validée.",
+      "La présence d’une référence dans la transcription locale ne vérifie ni la fidélité de toute la citation ni les déductions du joueur."
+    ]
+  },
+  "messages": [
+    {
+      "id": "1412529403522453524",
+      "date_utc": "2025-09-02T20:07:33.327Z",
+      "author_display_name": "👑 Fée Lody 👑",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Conserve uniquement 1 exemplaire de chaque lettres manquantes du sator  (edited)\nTuesday, September 2, 2025 at 10:16 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1412529403522453524",
+      "reply_preview": "@Beubeu\nBas franchement  J'ai trouver les 4 initiale. Plus les lettre du sator. 17 lettre au total  Mais l'anagramme ne donne rien du tout. Quelqun peut m'aider ?"
+    },
+    {
+      "id": "1413068610540146790",
+      "date_utc": "2025-09-04T07:50:10.298Z",
+      "author_display_name": "Pascaline",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Ce qui me perturbe c est que dans les énigmes il y a des références a la religion le nom de l énigme fait référence au christ + Sophie et ses filles dans celle ci et dans les autres d autres indice mais pour résoudre l énigme cela ne sert pas ( j écris ce qui me semble important mais où je ne trouve pas de lien ) pensez-vous que c est pour plus tard ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1413068610540146790",
+      "author_inferred_from_preceding_message": true
+    },
+    {
+      "id": "1416062637216890930",
+      "date_utc": "2025-09-12T14:07:21.884Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Oui, oui ! \nSainte Sophie, ou Sophie de Rome, est une Romaine chrétienne, considérée comme martyre à la suite des supplices qu'endurèrent ses trois filles (Espérance, Foi et Charité) à Rome sous l'empereur Hadrien vers 137. Vu la récurrence des palindromes dans cette chasse, et vu que \"Omnia vincit Amor\" fait un parallèle entre Roma et Amor (\"Rome et Amour. Nomme-les\"), on peut donc dire qu'Espérance est fille de (Sophie de) Rome, et donc qu'effectivement \"L'espérance est toujours fille d'amour.\" (edited)\nFriday, September 12, 2025 at 4:12 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1416062637216890930"
+    },
+    {
+      "id": "1421922031166820362",
+      "date_utc": "2025-09-28T18:10:30.264Z",
+      "author_display_name": "Sahnna",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Quand tu complètes ton carré Sator, tu obtiens 4 nouvelles lettres. En les assemblant, avec les 4 premières que tu trouves avec les initiales des personnages mentionnés dans l'énigme et en les remettant dans l'ordre tu obtiens le nom de la place forte.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1421922031166820362",
+      "reply_preview": "@Annaelle\nBonjour, je n’arrive pas dutout à trouver comment utiliser le carré de sator vers quoi m’orienter ?"
+    },
+    {
+      "id": "1431314808812212386",
+      "date_utc": "2025-10-24T16:14:02.964Z",
+      "author_display_name": "HawkNest",
+      "source_type": "faq_relayee_et_discussion",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Merci tout en gardant en mémoire que : FAQ04-032 #ECCEHOMO\nQuestion: Les réponses dans les précédentes FAQs à propos du château de la lettrine de Ecce homo sur le parchemin des énigmes prêtent à confusion. Pourriez-vous, s'il vous plaît, nous préciser si le château de la lettrine de Ecce homo, pas celui de l'enluminure trois, celui de la Lettrine de Ecce homo, doit être identifié et si cette représentation est fidèle à la réalité?\nRéponse: En effet, la lettrine ne donne pas une information capitale sur ce que vous trouvez dans Ecce homo, contrairement à l'enluminure. Et non, vous n'avez pas besoin d'identifier le château de la Lettrine.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1431314808812212386",
+      "faq_references": [
+        "FAQ04-032"
+      ],
+      "faq_references_in_local_transcript": [
+        "FAQ04-032"
+      ],
+      "reply_preview": "@Claire\nBonjour. Énigme résolue. Afin de nourrir la réflexion collective Pour le château sur la lettrine j ai envie de penser au château de falaise car il est raconté son histoire. Le SATOR montre selon moi l effet miroir des 2 histoires."
+    },
+    {
+      "id": "1445790643518443590",
+      "date_utc": "2025-12-03T14:55:50.906Z",
+      "author_display_name": "Bernouillette",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "A propos des couples qui dansent, il me semble qu'Etienne a répondu dans la FAQ 4 à propos de la question \"est-ce que les 2 couples ont des légendes communes\" qu'il ne s'agissait pas de la même légende. Cela ne peut donc pas être Lancelot/Guenièvre et Tristan/Iseut. Est-ce que quelqu'un a une idée ou est-ce que j'interprète mal ?",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1445790643518443590"
+    },
+    {
+      "id": "1470499164533035070",
+      "date_utc": "2026-02-09T19:18:41.378Z",
+      "author_display_name": "Sieur Eric",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "En 2ème niveau je dirai qu'il est intéressant d'étudier le carré SATOR qui servira un peu plus tard, d'associer la biche aux anneaux pour encore plus tard et de tilter sur certaines tournures de phrases. (edited)\nMonday, February 9, 2026 at 8:24 PM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1470499164533035070"
+    },
+    {
+      "id": "1497164744077873254",
+      "date_utc": "2026-04-24T09:18:10.964Z",
+      "author_display_name": "Sieur Eric",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Pour le SATOR, lire l'article wikipedia jusqu'au bout.  J'y vois une autre utilisation possible pour l'enluminure de Consumatum est par exemple.\nMême si aujourd'hui ça ne m'a mené à rien",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1497164744077873254",
+      "reply_preview": "@Gg\ncomment ça?"
+    },
+    {
+      "id": "1497204327474008226",
+      "date_utc": "2026-04-24T11:55:28.381Z",
+      "author_display_name": "Sir Vinz, Pope de l'Alphabêtisme",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "ce qui me fait penser, les lettres A et O pour cette variante, Alpha et Omega, Omega c'est le dernier, ici localisé sur le trèfle... Lancelot....tout ça tout ça",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1497204327474008226",
+      "reply_preview": "@Sieur Eric\nPour le SATOR, lire l'article wikipedia jusqu'au bout.  J'y vois une autre utilisation possible pour l'enluminure de Consumatum est par exemple. Même si aujourd'hui ça ne m'a mené à rien "
+    },
+    {
+      "id": "1505498001127378944",
+      "date_utc": "2026-05-17T09:11:34.269Z",
+      "author_display_name": "Jujoutch",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Bonjour je suis nouveau je n'ai pas tout lu, mais est ce que le - Tristan Iseult Lancelot Guenière - et - Tintagel est validé ? -\nSi on prend les initiales TILG et les lettres manquantes du carré Sator ATEN - on a bien T I N T A G E L.\nMerci pour vos réponses.",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1505498001127378944"
+    },
+    {
+      "id": "1518169840622502009",
+      "date_utc": "2026-06-21T08:24:56.236Z",
+      "author_display_name": "Messire de Loire",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "Rien de bien foudroyant ! J'avais juste remarqué qu'il y avait six fois la lettre C dans l'ensemble des titres des énigmes (hors lettrine) : Principio, incognita, Ecce, cena, vincit. (edited)\nSunday, June 21, 2026 at 10:25 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1518169840622502009",
+      "reply_preview": "@Fabien\nLes 6C que les titres nous donnent? Je l'ai pas celle-là "
+    },
+    {
+      "id": "1550052995037790211",
+      "date_utc": "2026-09-17T07:57:12.609Z",
+      "author_display_name": "Magicien",
+      "source_type": "hypothese_ou_echange_joueurs",
+      "selection_reason": "E3, Tintagel, SATOR et réemplois possibles",
+      "content_text": "J’avais passé beaucoup de temps à chercher une seconde utilisation alors qu’il n’en est rien vu ma réponse en FAQ. Je trouvais étonnant de pouvoir obtenir la réponse d’une simple recherche sur internet alors qu’il existe un moyen complexe de l’obtenir.\n\nFinalement, selon moi Ecce Homo est l’énigme qui permet de comprendre qu’il y a au moins 2 façons de trouver une réponse à une énigme. La façon savante et un moyen plus crypto comme il a dit en FAQ. D’où la facilité de la réponse et le moyen complexe pour obtenir cette même réponse \n\nC’est simplement selon moi nous souffler la mécanique de la chasse (edited)\nThursday, September 17, 2026 at 9:58 AM",
+      "url": "https://discord.com/channels/1296156473784664126/1296166318466138212/1550052995037790211"
+    }
+  ]
+}
