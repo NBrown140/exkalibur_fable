@@ -99,7 +99,7 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 ## Questions ouvertes
 
 - **Le château de la gardienne est-il Eilean Donan ?** La bannière FAC ET SPERA le désigne ; Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %).
-- **Qui est la « gardienne de lumière » ?** Elle est « faite de lumière » (FAQ06-228) et son château a un lien avec le Graal (FAQ07-112) ; elle n'est pas identifiée.
+- **Qui est la « gardienne de lumière » ?** Elle est « faite de lumière » (FAQ06-228) et son château a un lien avec le Graal (FAQ07-112). La meilleure lecture est Élaine, prénom glosé « éclat du soleil, biche, faon » : Élaine de Corbénic, fille du roi Pellès, porte le Graal ; l'auteur reconnaît un lien « fictionnel » entre la gardienne et Montsalvage, autre château du Graal (FAQ08-L1001) ; *Eilean* est l'anagramme d'*Elaine*. Son château n'a pas été rencontré avant (FAQ04-095), mais l'auteur ne dit pas si elle l'a été (FAQ06-044) : la biche de l'enluminure 3, Élaine, serait cette première rencontre (rapport A83). Elle n'est pas établie.
 
 <div class="pb"></div>
 

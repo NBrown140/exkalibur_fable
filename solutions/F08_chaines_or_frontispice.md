@@ -25,7 +25,7 @@ Quatorze porteurs, tous sur la planche : le bandeau (cheval), les deux rinceaux 
 | Énigme | Porteurs (enluminure) | Apport |
 |---|---|---|
 | 1 | clé de saint Pierre, 2 (enl. 1) ; rinceaux des coins, 2 + 2 | des maillons de la chaîne de Navarre |
-| 3 | collier de la biche, 3 (enl. 3) | idem ; l'un des trois porteurs de trois maillons : la biche de Cérynie, troisième travail d'Hercule (25 %) |
+| 3 | collier de la biche, 3 (enl. 3) | idem ; l'un des trois porteurs de trois maillons : la biche de Cérynie, troisième travail d'Hercule (25 %), qui porte pourtant des bois d'or, absents de la biche peinte. La biche elle-même se lit Élaine, « biche » en gallois (énigme 3, 45-55 %) ; cette lecture n'explique pas le chiffre trois |
 | 4 | anneau du sacre au quillon, 2 + la bague ; poignée de la porte verte, 2 (enl. 4) | l'anneau « fait partie de l'enluminure 4 » (FAQ03-220) ; « deux chaînons dorés » sur la poignée, et la porte verte ouverte d'où sort le cheval sont « les seuls éléments » utiles là (FAQ02-306) |
 | 6 | Mercure, 2 ; Vierge, 2 en bronze (enl. 7) | des maillons de la chaîne ; rien de plus |
 | 9 | ceinture du géant, 3 (enl. 8) | porteur de trois : la ceinture d'Hippolyte, neuvième travail (25 %) ; rôle final non trouvé |

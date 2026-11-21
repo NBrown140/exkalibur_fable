@@ -32,13 +32,13 @@
 |---|---|---|
 | « Rome orpheline, fille d'Énée, toi le berceau du monde » | texte | une ville fondée, comme Rome, par un descendant d'Énée : chez Geoffroy de Monmouth, **Brutus**, arrière-petit-fils d'Énée, fonde sur la Tamise une « Nouvelle Troie », *Troia Nova* ou *Trinovantum* : Londres |
 | « Mon premier … mon dernier » : neuf définitions | texte | une charade dont on garde l'initiale de chaque réponse (Interprétation) |
-| « Trouve mon tout, dit LAC » | texte | le tout est le nom de la ville. LAC énonce la charade, « c'est le LAC qu'on fait parler » (FAQ02-055) ; il n'est pas le narrateur (FAQ04-183) et n'est pas crucial (FAQ07-207). Lecture retenue : **Lucius Artorius Castus**, officier romain présenté comme « l'Arthur historique » (60 %) ; autre lecture : Lancelot du Lac |
+| « Trouve mon tout, dit LAC » | texte | le tout est le nom de la ville. LAC énonce toute la charade, jusqu'aux « joyaux du trône » (FAQ02-127) ; le narrateur le fait parler, d'où des éléments qui lui sont postérieurs (FAQ02-030, 02-055). Il « agit un peu comme un prophète » (FAQ07-074) ; ce n'est pas le narrateur (FAQ02-015) ni son contemporain (FAQ04-183). LAC est **Lucius Artorius Castus**, l'officier romain dont le nom serait à l'origine de celui d'Arthur (Interprétation) |
 | « Au centre, dès Guillaume, la Tour-Krak boréale s'éleva » | texte | au centre de « mon tout » (FAQ02-087), la forteresse (le « krak », comme le krak des Chevaliers) que **Guillaume le Conquérant**, roi d'Angleterre en 1066, fait bâtir dès 1078 : la **Tour de Londres**, la White Tower |
 | « et les joyaux du trône » | texte | les joyaux de la Couronne, gardés à la Tour (FAQ02-165) |
 | la tour blanche à quatre tourelles, l'écu aux trois lions | enluminure | la White Tower, en Angleterre |
-| neuf hommes en armes devant la tour | enluminure | probablement les **Neuf Preux** (Hector, Alexandre, César, Josué, David, Judas Maccabée, Arthur, Charlemagne, Godefroy de Bouillon) ; ils n'ont pas à être identifiés un par un (FAQ03-091) et serviront « à un moment du jeu » (FAQ01-089) |
+| neuf hommes en armes devant la tour | enluminure | les **Neuf Preux** (Hector, Alexandre, César, Josué, David, Judas Maccabée, Arthur, Charlemagne, Godefroy de Bouillon), reconnus comme groupe, pas un par un (FAQ03-091), au « moment du jeu » de l'énigme 6 (FAQ01-089 ; Interprétation) ; l'un d'eux brandit un marteau d'armes, l'attribut de Judas Maccabée |
 | le taureau blanc | transversal : zodiaque | ♉, deuxième signe : le numéro de l'énigme, lien fort entre ce texte et cette image ; c'est aussi Zeus qui enlève Europe |
-| la lettrine **T** verte, au guerrier casqué | transversal : lettrines | le vert de Vénus, planète maîtresse du Taureau |
+| la lettrine **T** verte, au guerrier casqué | transversal : lettrines | le vert de Vénus, planète maîtresse du Taureau ; le guerrier est un soldat romain au casque à crête, la voix romaine qui parle dans le texte |
 | le livre bleu marqué II | transversal : livres chiffrés | l'un des livres I, II, III, VI tenus par les apôtres, lus comme des chapitres de Luc à l'énigme 8 (35 %) |
 | deux maillons d'or dans le rinceau du cadre, au-dessus de l'image | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
 | le lion à la boule verte et l'écu rouge | transversal : frontispice | avec le cheval noir à la chaîne d'or, les armes de Navarre (énigme 11) |
@@ -65,6 +65,10 @@
 
 **Le lieu.** « Au centre » de la ville, la « Tour-Krak » de Guillaume, qui garde les joyaux du trône : la Tour de Londres. L'enluminure la peint en tour blanche à quatre tourelles, sous l'écu d'Angleterre.
 
+**LAC.** Le nom d'Arthur viendrait du latin *Artorius*, celui de **Lucius Artorius Castus**, officier romain en Bretagne à la fin du IIe siècle, préfet de la VIe légion à York. C'est la première hypothèse sur les origines d'Arthur qu'expose la BnF (dossier *Le mythe arthurien*, BnF Essentiels). L.A.C. se lit à la fois en latin, en initiales et comme un nom propre, les trois lectures qu'admet l'auteur (FAQ01-096) ; la version anglaise du parchemin garde « LAC ». La lettrine montre un soldat romain, et l'apostrophe est celle d'un Romain : « Rome orpheline, fille d'Énée ». Antérieur à Richard Cœur de Lion, à Guillaume et aux joyaux, il annonce ce qui viendra après lui : d'où le prophète. C'est l'Arthur historique qui parle aux chevaliers de la dernière quête, le « garçon, descendant de Rome » de l'énigme 4, qui a « un lien particulier et historique avec Rome » (FAQ04-038).
+
+**Les neuf hommes en armes.** Ce sont les **Neuf Preux**, les neuf modèles de la chevalerie au temps du narrateur. L'énigme 6 les nomme : « Observe la partie, preux contre dieux ». Sur le plateau, le camp rouge compte neuf pièces, sept pions, le jeton « 5 » et le « 10 », qui donnent CLAIRVAUX ; le camp bleu en compte huit. Les neuf preux sont le camp rouge. Le marteau d'armes que brandit l'un des neuf est l'attribut de Judas Maccabée, dont le nom signifie « le marteau ». Quatre Preux, David, Alexandre, César et Charlemagne, sont aussi les rois du jeu de cartes français, dont les valets sont les têtes casquées des coins (fil F10). Le dernier chevalier de l'énigme 11 n'est pas parmi eux (FAQ07-062). Les visages et les armures, copiés de miniatures du XVe siècle, dont la Table ronde du *Lancelot du Lac* imprimé par Vérard en 1494, n'identifient personne (FAQ01-089).
+
 ## Solution
 
 <div class="solution" markdown="1">
@@ -85,9 +89,4 @@
 
 **Limites.** Le lieu ne dépend ni de l'identité de LAC ni du rôle des neuf hommes en armes.
 
-**Confiance : 92 %.**
-
-## Questions ouvertes
-
-- **Qui est LAC ?** La lecture retenue est Lucius Artorius Castus, « l'Arthur historique » (60 %) ; LAC n'est ni le narrateur (FAQ04-183) ni un élément crucial (FAQ07-207).
-- **Que représentent les neuf hommes en armes ?** Probablement les Neuf Preux ; ils « serviront à un moment du jeu » (FAQ01-089), mais aucun emploi n'est trouvé.
+**Confiance : 95 %** pour le lieu. Les neuf initiales donnent un nom attesté de Londres, et l'énigme 6 le confirme seule : partie de la « tour-Krak », sa droite passe à 0,4 km de Battle et atteint la Sainte-Chapelle à 0,14 % de la longueur des 4 C. LAC est Lucius Artorius Castus ; les neuf hommes en armes sont les Neuf Preux.
