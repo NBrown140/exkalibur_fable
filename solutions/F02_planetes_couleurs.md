@@ -62,7 +62,6 @@ Les treize lettrines, avec le signe et la planète de chaque texte, sont en figu
 - **Que représente le glyphe sous le loup ?** Établi : le loup est voulu (L797-801), « un loup » et non un autre animal (FAQ05-183) ; le glyphe se lit Scorpion, Mercure ou Vénus selon les lectures, et la ligne « mardi » du ciel est fragile (énigme 12).
 - **Que font l'étoile et l'arc-en-ciel ?** Établi : aucune table ne leur donne de planète ni de jour ; ils restent hors du compte des « majorité des signes » (L846-848).
 - **À quoi sert l'âne sous l'émeraude ?** Établi : l'émeraude donne Vénus et le vendredi ; l'âne n'est pas expliqué.
-- **À quoi sert la « lune bleue » de l'enluminure 3 ?** Établi : sa couleur est celle de Mercure, maître des Gémeaux, et de la lettrine 3 ; aucun autre rôle n'est trouvé (énigme 3).
 - **Quelle couleur partagent le jour de honte et le jour de gloire ?** Établi : une couleur « métallique » (FAQ07-022) ; l'argent des trente deniers est la meilleure lecture, sans document chez Bayard (énigme 9).
 - **Pourquoi la lettrine 12 est-elle un arc-en-ciel et non le bleu de Jupiter ?** Établi : c'est le seul écart du code ; l'arc-en-ciel réunit tous les émaux, comme l'arc-en-ciel du ciel de l'enluminure 9.
 - **Les quatre vagues et le disque pâle de la carte.** Établi : « une partie du ciel » (FAQ06-151), « essentielles pour vous orienter sur une des énigmes » (FAQ 8) ; aucun emploi trouvé.

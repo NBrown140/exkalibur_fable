@@ -17,7 +17,7 @@
 
 ![Enluminure 3](images/enluminures/enluminure_03_r2_gauche_biche_pont_grille.jpg)
 
-*Enluminure 3. Deux couples enlacés sur un pont de pierre entre deux rochers battus par la mer ; une lune bleue ; des ruines au bord de la falaise ; une biche couchée au collier d'or ; en bas à gauche, une grille de 5 × 5 cases où ne sont peintes que des S, des O, des R et des P ; à droite, la tête de dragon d'un quillon de l'épée peinte.*
+*Enluminure 3. Deux couples enlacés sur un pont de pierre entre deux rochers battus par la mer ; une sphère bleu argenté, sans cratères ; des ruines au bord de la falaise ; une biche couchée au collier d'or ; en bas à gauche, une grille de 5 × 5 cases où ne sont peintes que des S, des O, des R et des P ; à droite, la tête de dragon d'un quillon de l'épée peinte.*
 
 ## Éléments utilisables
 
@@ -36,8 +36,8 @@
 | la lettrine **E** argent bleuté, au château en ruine | transversal : lettrines | l'argent bleuté de Mercure, planète maîtresse des Gémeaux. Avec la lettrine 11 (une tour à long rempart), ce sont les deux seules lettrines qui montrent un château |
 | le titre *Ecce homo* (Jn 19,5) | transversal : titres | Pilate présente le Christ sur le Pavé de pierre. Avec *Consummatum est* (Jn 19,30, titre 11), ce sont les deux seuls titres tirés de Jean 19 : les rangs 3 et 11, que l'énigme 12 réunit |
 | les 25 lettres du carré complété | transversal : SATOR et PATERNOSTER | elles se réordonnent en **PATERNOSTER écrit deux fois en croix** autour du N central, avec quatre lettres de reste, A, A, O, O : l'Alpha et l'Oméga. Le chemin de pierres de l'enluminure 11 reprend cette croix (énigmes 11 et 12) ; « Tout commence et tout s'achève » (énigme 12) ; le même *Pater* sert à l'énigme 6 |
-| la biche couchée au collier de trois maillons d'or | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre (énigme 11). Elle est l'un des porteurs de trois maillons, dans les enluminures des textes 3, 9 et 11 : la biche de Cérynie, troisième travail d'Hercule (25 %) |
-| la lune bleue | transversal : astres et couleurs | une couleur « importante » (FAQ06-063) ; rôle non trouvé |
+| la biche couchée au collier de trois maillons d'or | transversal : chaînes d'or | une biche, que l'auteur dit impossible à remplacer par un cerf (FAQ05-026) ; ses maillons, eux, « auraient pu être placés ailleurs, sans que ça change quoi que ce soit » (FAQ08-L592). Ils font partie de la chaîne des armes de Navarre (énigme 11). La biche est l'un des porteurs de trois maillons, dans les enluminures des textes 3, 9 et 11 : la biche de Cérynie, troisième travail d'Hercule (25 %). Son lien avec le narrateur est sans réponse (FAQ06-122) |
+| la sphère bleu argenté, sans cratères | transversal : astres et couleurs | **Mercure**, planète maîtresse des Gémeaux, peinte de l'argent bleuté de la lettrine 3. « Le point clé dans ces astres est davantage la couleur que les cratères » (FAQ06-063) : Mercure, comme Mars, le disque rouge de l'enluminure 1, a des cratères et se reconnaît à sa couleur. L'azur de l'héraldique donnerait Jupiter, mais Jupiter est déjà peint, à bandes, sur l'enluminure 8 (fil F02). Les astres des enluminures aident à lire le ciel de l'enluminure 9 (FAQ08-L540-541, énigme 12) |
 | la conception d'Arthur | transversal : chronologie d'Arthur | le premier épisode de la vie du roi, que la chasse suit dans l'ordre : conçu à Tintagel (3), sacré (4), la Table ronde (5), mort à Camlann (9), Avalon (12) |
 
 ## Interprétation
@@ -84,6 +84,4 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 ## Questions ouvertes
 
-- **À quoi sert la biche au collier de trois maillons d'or ?** Ses maillons font partie de la chaîne de Navarre (énigme 11) ; la lecture « biche de Cérynie, troisième travail d'Hercule » (25 %) ne place rien.
-- **À quoi sert la lune bleue ?** L'auteur dit sa couleur « importante » (FAQ06-063) ; aucun rôle n'est trouvé.
-- **Quelle est l'« action à faire » avec la croix PATERNOSTER ?** Le carré complété se réordonne en la croix du chemin de pierres de l'enluminure 11, et l'auteur parle d'« une action à faire » (FAQ07-098) ; cette croix relie les rangs 3 et 11 (énigme 12), mais l'action n'est pas élucidée.
+- **Pourquoi une biche, et pas un cerf ?** L'auteur exclut le cerf (FAQ05-026), mais dit que les maillons auraient pu être placés ailleurs sans rien changer (FAQ08-L592) : ce n'est pas comme porteuse de chaîne que la biche est voulue. Les deux lectures notées passent pourtant par la chaîne : la chaîne de Navarre (énigme 11), et la biche de Cérynie, troisième travail d'Hercule (25 %), qui tient au groupe des porteurs de trois maillons et ne place rien. Le lien avec le narrateur est sans réponse (FAQ06-122).

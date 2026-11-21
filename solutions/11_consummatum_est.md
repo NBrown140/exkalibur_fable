@@ -131,6 +131,7 @@ Les deux solutions de repli, Winchester → Urquhart (si Montsalvage est Winches
 - **Qui est le « dernier chevalier » ?** C'est « un mythe » (FAQ07-222) ; Ogier le Danois, valet de pique emmené à Avalon par Morgane, est la lecture retenue, Lancelot et Perceval restent possibles ; son lieu, la maison natale de Bayard, confirme l'angle.
 - **L'Avalon de la chasse est-il bien la tour d'Avalon ?** La zone est à 60-65 % ; elle tient d'abord au narrateur. Les rivaux de Bayard (Jean Parisot de La Valette, Thomas More) n'ont aucun lien avec Avalon ; Avallon (Yonne), dont les armes sont peintes sur la carte, n'offre à l'énigme 12 ni clairière convenable, ni ruisseau visible, ni terrain public (rapport A41) ; Glastonbury Tor, l'Avalon de la légende, est à 1,25 km de la lame de l'énigme 1 mais n'a pas été confronté à l'énigme 12, et aucun narrateur identifié n'y mène.
 - **Pourquoi la même créature blanche à trois têtes est-elle peinte sur les enluminures 1 et 11 ?** C'est voulu (FAQ01-086, FAQ 8), sans explication de l'auteur ; la lecture retenue est un renvoi à la lame de l'énigme 1 (40 %).
+- **Quelle est l'« action à faire » avec le chemin de pierres ?** Le chemin aux quatre R est la croix PATERNOSTER du carré SATOR complété de l'énigme 3 ; l'auteur ne peut pas « dévoiler l'action à faire par rapport à l'enluminure onze » (FAQ07-098). Remplir les pierres de lettres, compter les vingt et une pierres, lire la croix comme un plan : rien ne produit un point (énigme 12, fil F03).
 
 <div class="pb"></div>
 
