@@ -23,29 +23,30 @@
 
 | Élément | Source | Ce qu'il donne |
 |---|---|---|
+| « suivre l'angle du dernier chevalier » | texte | un cap. L'angle se décrypte sur l'enluminure ; le lieu du dernier chevalier le confirme ensuite (FAQ 8) |
 | « jeter l'ancre, depuis Montsalvage » | texte | le point de départ. Montsalvage est le château du Graal dans le *Parzival* de Wolfram von Eschenbach (vers 1210) ; « le Palais et Montsalvage désignent le même lieu » (FAQ05-112) |
 | « en laissant le palais s'éloigner à l'horizon » | texte | le palais : **Saint-Palais** (Donapaleu, Pyrénées-Atlantiques), ancienne capitale de la Basse-Navarre |
-| « Montsalvage, l'ancienne capitale : son écu se dresse à dextre du cheval » | indice officiel (FAQ 8) | renvoie au frontispice de la planche, où l'écu rouge est à droite du cheval noir |
-| le cheval noir à la chaîne d'or, l'écu rouge vide, le lion qui tient une boule verte | transversal : frontispice | les armes de **Navarre** recomposées : de gueules aux chaînes d'or, une émeraude au centre. Ce sont les armes de Saint-Palais |
-| les 38 ou 39 maillons d'or dispersés sur la planche, dont deux à la griffe du dragon | transversal : chaînes d'or | la même chaîne de Navarre, « l'autre chose qui transparaît dans tout le parchemin » |
 | « Monte à bord de la barque, parcours la même distance » | texte | la distance de l'énigme 10, où le roi rejoint en barque le château de la gardienne : **Eilean Donan → Machrie Moor, 193,1 km** |
 | « 1F fois très parfaitement » | texte | **π**. Le symbole se lit en numération grecque, ιϜʹ = 16, et la 16e lettre grecque est π ; « très parfaitement » veut dire « très exactement » (FAQ07-231, 07-279), une opération « au centre du cercle » (FAQ07-031) |
-| la table « parfaitement ronde, à la décimale près », « ηὕρηκα » | transversal : énigme 5 | le nombre π d'Archimède, que cette énigme utilise comme multiplicateur |
-| « suivre l'angle du dernier chevalier » | texte | un cap. L'angle se décrypte sur l'enluminure ; le lieu du dernier chevalier le confirme ensuite (FAQ 8) |
-| la croix de pierres aux quatre R | enluminure | découpe l'image en quatre quadrants (FAQ07-127). C'est la croix PATERNOSTER du carré SATOR de l'énigme 3 : ses R sont aux positions 5 et 11 du mot, écrit de gauche à droite et de haut en bas ; l'auteur parle d'« une action à faire » (FAQ07-098) |
+| « prépare l'obole pour ton ultime traversée » | texte | l'obole paie Charon, le passeur des morts : l'ultime traversée est le passage vers l'au-delà, comme celui d'Arthur vers Avalon (FAQ07-099). Elle ne change pas la distance (FAQ05-127) |
+| « Montsalvage, l'ancienne capitale : son écu se dresse à dextre du cheval » | indice officiel (FAQ 8) | renvoie au frontispice de la planche, où l'écu rouge est à droite du cheval noir |
+| la croix de pierres aux quatre R | enluminure | découpe l'image en quatre quadrants (FAQ07-127). C'est la croix PATERNOSTER du [carré SATOR](https://fr.wikipedia.org/wiki/Carr%C3%A9_Sator) de l'énigme 3 : ses R sont aux positions 5 et 11 du mot, écrit de gauche à droite et de haut en bas ; l'auteur parle d'« une action à faire » (FAQ07-098) |
 | quatre pierres à enseignes : ♥ D au nord-ouest, ♣ C au nord-est, ♦ au sud-est, ♠ au sud-ouest | enluminure | la **zone** de l'angle : le quadrant nord-est, qui réunit ♣ C et le « ? » (FAQ07-086) |
 | quatre pierres chiffrées : 3 au nord-ouest, « ? » au nord-est, 1 au sud-est, 5 au sud-ouest | enluminure | le **rayon** : ce sont des numéros de cercles de Machrie Moor, posés comme sur le plan du site, « carte rudimentaire » (FAQ 8), « à corriger, à compléter, à agréger » (FAQ06-150) |
+| le dragon blanc à trois têtes | enluminure | Cerbère, gardien des morts, sur la rive de l'ultime traversée ; la même créature est peinte au bout de la lame sur l'enluminure 1 : un renvoi de cette énigme à la lame (40 %) |
+| les trois croix sur la colline | enluminure | le Golgotha, où le Christ dit *Consummatum est* ; c'est ce qui associe l'image au texte |
+| le château sur son rocher et le « 3 » à son pied | enluminure | ici, le cercle 3 de Machrie Moor ; l'enluminure 11 aide « en partie » à placer les troisième et onzième de l'énigme 12 (FAQ07-239) |
+| le cheval noir à la chaîne d'or, l'écu rouge vide, le lion qui tient une boule verte | transversal : frontispice | les armes de **Navarre** recomposées : de gueules aux chaînes d'or, une émeraude au centre. Ce sont les armes de Saint-Palais |
+| les 38 ou 39 maillons d'or dispersés sur la planche, dont deux à la griffe du dragon | transversal : chaînes d'or | la même chaîne de Navarre, « l'autre chose qui transparaît dans tout le parchemin » |
+| la table « parfaitement ronde, à la décimale près », « ηὕρηκα » | transversal : énigme 5 | le nombre π d'Archimède, que cette énigme utilise comme multiplicateur |
 | les pierres des six cercles de Machrie Moor, « compte-les » | transversal : énigme 10 | 11 (cercle 1), 8 (cercle 2), 9 (cercle 3), 4 (cercle 4), 23 (cercle 5), 10 (cercle 11) : un total de **65** |
 | le valet de trèfle, Lancelot, assis dans le quart nord-est de la Table de Winchester | transversal : têtes casquées, Table ronde | « ? » = 11 = valet de trèfle : le quadrant nord-est est celui du chevalier ; les quatre têtes casquées de la planche sont les quatre valets du jeu français |
 | le pommeau de l'épée réelle, octogonal, gravé N, E, S, O | transversal : l'épée | « N'oubliez pas l'épée » (FAQ05-101) : une arête de l'octogone tombe entre le nord-est et l'est, vers 64 à 67° |
 | le « lieu du dernier chevalier » | transversal : narrateur (énigme 9) | le **château Bayard**, maison natale du narrateur, « confirmateur de la méthode de décryptage de l'angle » (FAQ 8). Le dernier chevalier lui-même est « un mythe » (FAQ07-222), sans doute Ogier le Danois, valet de pique, emmené à Avalon par la fée Morgane |
-| « prépare l'obole pour ton ultime traversée » | texte | l'obole paie Charon, le passeur des morts : l'ultime traversée est le passage vers l'au-delà, comme celui d'Arthur vers Avalon (FAQ07-099). Elle ne change pas la distance (FAQ05-127) |
-| le dragon blanc à trois têtes | enluminure | Cerbère, gardien des morts, sur la rive de l'ultime traversée ; la même créature est peinte au bout de la lame sur l'enluminure 1 : un renvoi de cette énigme à la lame (40 %) |
-| les trois croix sur la colline | enluminure | le Golgotha, où le Christ dit *Consummatum est* ; c'est ce qui associe l'image au texte |
 | la cascade qui verse ses eaux | transversal : zodiaque | ♒ Verseau, onzième signe : le numéro de l'énigme (lien faible) |
 | la lettrine **C** noire, une tour-château à long rempart | transversal : lettrines | le noir de Saturne, planète maîtresse du Verseau ; avec la ruine d'*Ecce homo*, l'une des deux seules lettrines à château |
-| le titre *Consummatum est* (Jn 19,30) | transversal : titres | avec *Ecce homo* (Jn 19,5, énigme 3), l'un des deux titres tirés de Jean 19 : il lie les rangs 3 et 11 (énigme 12) |
-| le château sur son rocher et le « 3 » à son pied | enluminure | ici, le cercle 3 de Machrie Moor ; à l'énigme 12, le « 3 » posé au pied du château aide à placer le troisième (FAQ07-239) |
+| le titre *Consummatum est* (Jn 19,30) | transversal : titres | avec *Ecce homo* (Jn 19,5, énigme 3), l'un des deux titres tirés de Jean 19 |
+| l'ermite auréolé à la lance, au livre rouge | transversal : livres chiffrés | porteur : vieillard à barbe blanche en capuchon d'ermite, pieds nus, son auréole tracée en fin anneau clair autour du capuchon ; **Thomas**, apôtre, tué d'un coup de lance selon la tradition, ou **Matthias**, l'apôtre élu à la place de Judas (F09) ; chiffre lu : **II** répété quatre fois en sautoir autour d'un cercle, sur un livre rouge bordé d'or ; il peut aussi se lire XII ou VIII ; l'un des six livres chiffrés (énigme 8) |
 | la lame de l'énigme 1 | transversal : l'épée | passe à 0,2 km de Saint-Palais : un contrôle du départ |
 | la Grande-Chartreuse | transversal : les six C | sixième et dernier C, sur lequel la traversée « passe » (FAQ06-252, 07-178) ; Hugues d'Avalon y fut moine |
 

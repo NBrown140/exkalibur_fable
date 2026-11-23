@@ -39,12 +39,11 @@
 | la Vierge en bleu et Mercure | transversal : zodiaque | ♍, sixième signe, et Mercure, son maître : ils relient ce texte à l'enluminure 7 |
 | la lettrine **L** argent bleuté, à la vieille femme voilée tenant une épée | transversal : lettrines | la couleur de Mercure, planète maîtresse de la Vierge |
 | le titre *Libera nos a malo* (Mt 6,13) | transversal : titres | la dernière demande du *Pater* : le titre, la partie et l'*Amen* disent la même prière |
-| le *Pater noster* | transversal : PATERNOSTER | la même prière que la croix PATERNOSTER cachée dans le carré SATOR (énigme 3) et le chemin de pierres de l'enluminure 11 |
-| deux maillons d'or dans la main de Mercure, deux dans celle de la Vierge | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
-| la distance des 4 C | transversal : 341 km | reparcourue à l'énigme 9 ; « utile à plusieurs reprises » (FAQ07-160) : c'est aussi la longueur des quillons de l'énigme 4 et le déplacement de la garde vers l'énigme 7 |
-| la série des C | transversal : les six C | le cinquième, Chartres, vient à l'énigme 9 ; le sixième, la Grande-Chartreuse, est sur l'ultime traversée (énigme 11) |
-| la Sainte-Chapelle et l'île de la Cité | transversal : énigme 8 | la rose de l'Apocalypse de la Sainte-Chapelle est la « fleur de Patmos », l'île de la Cité l'« île sainte » |
-| Cluny et Cîteaux | transversal : saint Hugues | le dernier voyage de saint Hugues d'Avalon en France, en 1199-1200, passe selon certaines biographies par Cluny et Cîteaux : une étape de sa vie parcourue à rebours |
+| le *Pater noster* | transversal : PATERNOSTER | la même prière que la croix PATERNOSTER cachée dans le [carré SATOR](https://fr.wikipedia.org/wiki/Carr%C3%A9_Sator) (énigme 3) et le chemin de pierres de l'enluminure 11 |
+| deux maillons d'or dans la main de Mercure, deux dans celle de la Vierge | transversal : chaînes d'or | des maillons de la chaîne d'or dispersée sur la planche ; l'auteur dit que leur nombre compte et qu'il faut les compter et les associer (FAQ06-176, 06-205) |
+| l'ange vert ailé et auréolé, le livre jaune posé à ses pieds | transversal : livres | porteur : **un ange, pas un apôtre** ; l'homme ailé est le symbole de l'évangéliste **Matthieu**, apôtre, que l'ange représenterait (lecture faible, F09) ; chiffre lu : aucun, le livre porte une croix rouge pommetée ; l'auteur le dit « utile, mais pas dans un passage aléatoire » (FAQ06-091) |
+| la distance des 4 C | transversal : 341 km | reparcourue à l'énigme 9 ; « utile à plusieurs reprises » (FAQ07-160) : c'est aussi la longueur des quillons de l'énigme 4 |
+| la série des C | transversal : les six C | le texte de l'énigme 9 prolonge la série jusqu'à un « avant-dernier C » ; le sixième et dernier C est un point de passage (FAQ06-252) |
 
 ## Interprétation
 

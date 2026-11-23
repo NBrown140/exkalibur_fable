@@ -29,7 +29,7 @@
 | « Prononce enfin le nom de Dieu. Garde ses trois premières lettres. (___) » | texte | le nom dans une autre langue (FAQ05-085), un dieu « familier dans le contexte de la chasse » (FAQ07-237) : *Iehova*, forme latine de l'époque, **IEH** |
 | « Sur l'île au sud, elles entouraient le roi, parmi ses fiers aïeux » | texte | l'île d'**Arran**, au sud d'Eilean Donan ; ses pierres dressées entourent le « siège de Fingal », roi légendaire, parmi des cairns funéraires |
 | « Compte-les » | texte | un premier résultat, intermédiaire, qui « va vous servir plus tard » (FAQ07-064, 07-151) |
-| « et mesure la distance qui les sépare de la gardienne » | texte | un second résultat, distinct du premier (FAQ07-147) : « la même distance » de l'énigme 11 |
+| « et mesure la distance qui les sépare de la gardienne » | texte | un second résultat, distinct du premier (FAQ07-147) |
 | la nappe bleue, ses médaillons, quatre sabliers et quatre étoiles | enluminure | la copie du **vitrail du Zodiaque de Chartres** (énigme 9) ; les huit médaillons remplacés donnent **SCOTLAND**, « réponse intermédiaire » de la nappe (FAQ07-213) |
 | la bannière FAC ET SPERA, la main au cimeterre sortant d'une couronne | enluminure | la devise et le cimier du clan **Matheson**, fondateur d'**Eilean Donan** |
 | la barque, vue par la fenêtre | enluminure | le roi rejoint le château en barque : « vous avez sur l'une des enluminures une barque » (FAQ07-083) |
@@ -37,11 +37,11 @@
 | la cornemuse en peau de chèvre | transversal : zodiaque | ♑ Capricorne : un lien faible ; l'association de ce texte à cette image tient par la nappe et la barque |
 | la lettrine **O** noire, à la femme couronnée sous un ciel étoilé | transversal : lettrines | le noir de Saturne, planète maîtresse du Capricorne |
 | le titre *Omnia vincit amor* (Virgile, *Bucoliques* X, 69) | transversal : titres | le seul titre païen ; il porte l'AMOR que ROMA renverse |
-| le livre de saint André, marqué III | transversal : livres chiffrés | l'un des six livres chiffrés de la planche (énigme 8) |
-| le maillon d'or ouvert sous la barque | transversal : chaînes d'or | un maillon de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
+| le livre de saint André, marqué III | transversal : livres chiffrés | porteur : le barbu à la croix en X, **André**, apôtre, crucifié sur une croix en sautoir, patron de l'Écosse, où mène cette énigme (F09) ; chiffre lu : **III**, en or, sur le dos du livre ; l'un des six livres chiffrés de la planche (énigme 8) |
+| le maillon d'or ouvert sous la barque | transversal : chaînes d'or | un maillon de la chaîne d'or dispersée sur la planche ; l'auteur dit que le nombre des maillons compte et qu'il faut les compter et les associer (FAQ06-176, 06-205) |
 | ROMA et AMOR | transversal : inversions | l'inversion revient dans tout le parchemin : l'Alpha et l'Oméga de la croix PATERNOSTER, la vie de saint Hugues parcourue à rebours ; le narrateur « a écrit des palindromes » (FAQ 8) |
 | l'épreuve du « nom de Dieu » d'*Indiana Jones et la Dernière Croisade* (1989) | transversal : références geek | Indy marche sur les dalles I-E-H-O-V-A, car « *in the Latin alphabet, Jehovah begins with an I* » : la forme *Iehova* retenue ici. Sans doute le « clin d'œil » de l'énigme (FAQ06-105) ; l'énigme 12 reprend la « coupe du charpentier » du même film (FAQ08-L445-447) |
-| les six cercles de Machrie Moor, numérotés 1 à 5 et 11 | transversal : enluminure 11 | les chiffres 1, 3, 5 et « ? » des pierres de l'enluminure 11 sont ces numéros : l'enluminure est une « carte rudimentaire » du site (FAQ 8), et le compte des pierres donne l'angle de l'énigme 11 |
+| les six cercles de Machrie Moor, numérotés 1 à 5 et 11 | transversal : enluminure 11 | l'enluminure 11, que l'auteur accepte comme « carte rudimentaire » (FAQ08-L1002-1003), porte des pierres numérotées 1, 3, 5 et « ? » |
 
 ## Interprétation
 
@@ -99,7 +99,7 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 ## Questions ouvertes
 
 - **Le château de la gardienne est-il Eilean Donan ?** La bannière FAC ET SPERA le désigne ; Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %).
-- **Qui est la « gardienne de lumière » ?** Elle est « faite de lumière » (FAQ06-228) et son château a un lien avec le Graal (FAQ07-112). La meilleure lecture est Élaine, prénom glosé « éclat du soleil, biche, faon » : Élaine de Corbénic, fille du roi Pellès, porte le Graal ; l'auteur reconnaît un lien « fictionnel » entre la gardienne et Montsalvage, autre château du Graal (FAQ08-L1001) ; *Eilean* est l'anagramme d'*Elaine*. Son château n'a pas été rencontré avant (FAQ04-095), mais l'auteur ne dit pas si elle l'a été (FAQ06-044) : la biche de l'enluminure 3, Élaine, serait cette première rencontre (rapport A83). Elle n'est pas établie.
+- **Qui est la « gardienne de lumière » ?** Elle est « faite de lumière » (FAQ06-228) et son château a un lien avec le Graal (FAQ07-112). La meilleure lecture est Élaine, prénom glosé « éclat du soleil, biche, faon » : Élaine de Corbénic, fille du roi Pellès, porte le Graal ; l'auteur reconnaît un lien « fictionnel » entre la gardienne et Montsalvage, autre château du Graal (FAQ08-L1001) ; *Eilean* est l'anagramme d'*Elaine*. Son château n'a pas été rencontré avant (FAQ04-095), mais l'auteur ne dit pas si elle l'a été (FAQ06-044) : la biche de l'enluminure 3, qui est Élaine (énigme 3), serait cette première rencontre. Elle n'est pas établie.
 
 <div class="pb"></div>
 

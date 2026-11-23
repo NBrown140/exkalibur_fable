@@ -1,0 +1,3 @@
+Lis dossier/BRIEF.md et suis-le à la lettre. Ton identifiant est A84a ; écris ton rapport dans rapports/A84a.md.
+
+Ta méthode d'entrée, imposée : l'image d'abord. Commence par regarder dossier/images/enluminure_03_r2_gauche.jpg et la planche entière, et décris précisément la biche (pose, couleur, collier, regard, ce qui l'entoure) et chaque élément de l'enluminure. Lis ensuite le texte 3 dans dossier/textes_parchemin.md, puis tout le parchemin. Formule tes lectures de la biche à partir de là, puis confronte-les à toutes les réponses utiles de l'auteur dans dossier/faq_auteur.txt.

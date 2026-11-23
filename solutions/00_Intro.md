@@ -152,7 +152,7 @@ L'auteur recommande de dresser un « tableau macro » des éléments qui travers
 | [9. Les livres chiffrés et les personnages auréolés](F09_livres_chiffres.md) | un personnage au livre par enluminure ; les livres I, II, III, VI | 8, 9 |
 | [10. Les têtes casquées](F10_tetes_casquees.md) | les quatre valets : Lancelot, Hector, Ogier, La Hire | 11 |
 | [11. La carte de l'Europe médiévale](F11_carte.md) | pictogrammes, blasons, rose des vents, vagues, disque pâle, ange | 1, 12 |
-| [12. La colonne EXKALIBUR et les bâtiments des marges](F12_colonne_exkalibur_batiments.md) | les neuf lettres ornées ; l'écurie et la ruine appariées | 4, 8, 12 |
+| [12. La colonne EXKALIBUR et les bâtiments des marges](F12_colonne_exkalibur_batiments.md) | les neuf lettres ornées ; l'écurie de Windsor et la ruine | 4, 8, 12 |
 | [13. Le narrateur et ses jours](F13_narrateur.md) | Bayard ; les jours de honte et de gloire ; le nombre trente ; la date du parchemin | 9, 11, 12 |
 | [14. Le préambule « Amis aventuriers »](F14_preambule.md) | l'énigme 12 racontée de l'autre côté | 12 |
 | [15. Les deux chronologies](F15_deux_chronologies.md) | Arthur dans l'ordre, saint Hugues à rebours ; la droite du roi | 2 à 12 |

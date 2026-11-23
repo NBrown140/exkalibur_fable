@@ -1,0 +1,3 @@
+Lis dossier/BRIEF.md et suis-le à la lettre. Ton identifiant est A84b ; écris ton rapport dans rapports/A84b.md.
+
+Ta méthode d'entrée, imposée : les FAQ d'abord. Commence par relever dans dossier/faq_auteur.txt toutes les réponses de l'auteur sur la biche, sur l'enluminure 3, sur les animaux de la planche, sur les personnages auréolés, sur les chaînons et maillons d'or, et sur le narrateur. Fais-en une table de contraintes (oui, non, refus). Regarde ensuite l'image et lis le parchemin, puis bâtis et note tes lectures de la biche contre cette table.

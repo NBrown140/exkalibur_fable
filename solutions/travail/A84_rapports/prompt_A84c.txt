@@ -1,0 +1,3 @@
+Lis dossier/BRIEF.md et suis-le à la lettre. Ton identifiant est A84c ; écris ton rapport dans rapports/A84c.md.
+
+Ta méthode d'entrée, imposée : le recensement. Après avoir regardé l'image et lu le texte 3, énumère au moins 25 lectures possibles de la biche, de toutes natures : saints et hagiographie, Bible et liturgie, littérature arthurienne et médiévale, poésie de la Renaissance, mythologie, héraldique et emblèmes, noms et étymologies, éléments internes à la chasse (autres textes, enluminures, résultats). Élimine-les ensuite par les réponses de l'auteur dans dossier/faq_auteur.txt et par l'image, et classe les survivantes.

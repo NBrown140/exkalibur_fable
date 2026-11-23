@@ -39,11 +39,10 @@
 | neuf hommes en armes devant la tour | enluminure | les **Neuf Preux** (Hector, Alexandre, César, Josué, David, Judas Maccabée, Arthur, Charlemagne, Godefroy de Bouillon), reconnus comme groupe, pas un par un (FAQ03-091), au « moment du jeu » de l'énigme 6 (FAQ01-089 ; Interprétation) ; l'un d'eux brandit un marteau d'armes, l'attribut de Judas Maccabée |
 | le taureau blanc | transversal : zodiaque | ♉, deuxième signe : le numéro de l'énigme, lien fort entre ce texte et cette image ; c'est aussi Zeus qui enlève Europe |
 | la lettrine **T** verte, au guerrier casqué | transversal : lettrines | le vert de Vénus, planète maîtresse du Taureau ; le guerrier est un soldat romain au casque à crête, la voix romaine qui parle dans le texte |
-| le livre bleu marqué II | transversal : livres chiffrés | l'un des livres I, II, III, VI tenus par les apôtres, lus comme des chapitres de Luc à l'énigme 8 (35 %) |
-| deux maillons d'or dans le rinceau du cadre, au-dessus de l'image | transversal : chaînes d'or | une partie de la chaîne des armes de Navarre, qui désigne Saint-Palais (énigme 11) |
-| le lion à la boule verte et l'écu rouge | transversal : frontispice | avec le cheval noir à la chaîne d'or, les armes de Navarre (énigme 11) |
-| la tête casquée du médaillon | transversal : têtes casquées | l'un des quatre valets du jeu de cartes français (Lancelot, Hector, Ogier, La Hire), qui servent à l'énigme 11 |
-| Londres, où meurt saint Hugues | transversal : saint Hugues à rebours | **Hugues d'Avalon** meurt à Londres le 16 novembre 1200, à l'Old Temple, résidence des évêques de Lincoln : la première étape de sa vie parcourue à rebours, de sa mort à sa naissance à Avalon (fil « Les deux chronologies », `F15_deux_chronologies.md`) |
+| le livre bleu marqué II | transversal : livres chiffrés | porteur : le barbu encapuchonné au long bâton, **Jacques**, apôtre, le Majeur (bâton de pèlerin) ou le Mineur (bâton de foulon) (F09) ; chiffre lu : **II**, en or, net ; il ne donne rien à cette énigme |
+| deux maillons d'or dans le rinceau du cadre, au-dessus de l'image | transversal : chaînes d'or | des maillons de la chaîne d'or dispersée sur la planche ; l'auteur dit que leur nombre compte et qu'il faut les compter et les associer (FAQ06-176, 06-205) |
+| le lion à la boule verte et l'écu rouge | transversal : frontispice | des éléments du frontispice de la planche ; ils ne donnent rien à cette énigme |
+| la tête casquée du médaillon | transversal : têtes casquées | l'une des quatre têtes casquées du cadre ; inutile de chercher qui elles sont d'après leur visage, mais « à un moment du jeu » on comprendra leur importance (FAQ01-230) |
 
 ## Interprétation
 

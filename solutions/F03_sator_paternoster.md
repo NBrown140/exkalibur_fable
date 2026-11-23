@@ -4,7 +4,7 @@
 
 ## Ce que c'est
 
-Le carré SATOR est un carré magique latin de cinq mots, SATOR AREPO TENET OPERA ROTAS, qui se lit de la même façon de gauche à droite, de droite à gauche, de haut en bas et de bas en haut ; il est attesté à Pompéi avant 79. Ses vingt-cinq lettres (S×2, A×4, T×4, O×4, R×4, E×4, P×2, N×1) se réordonnent en PATERNOSTER écrit deux fois en croix, les deux mots partageant le N central, avec quatre lettres de reste, A, A, O, O : l'Alpha et l'Oméga, « le premier et le dernier ». C'est la lecture chrétienne classique du carré. Le *Pater noster* est la prière que l'énigme 6 nomme deux fois (le titre *Libera nos a malo*, Mt 6,13, et « Commencera le Père, et finiront les cieux ») et dont le plateau de l'enluminure 7 porte le premier verset.
+Le [carré SATOR](https://fr.wikipedia.org/wiki/Carr%C3%A9_Sator) est un carré magique latin de cinq mots, SATOR AREPO TENET OPERA ROTAS, qui se lit de la même façon de gauche à droite, de droite à gauche, de haut en bas et de bas en haut ; il est attesté à Pompéi avant 79. Ses vingt-cinq lettres (S×2, A×4, T×4, O×4, R×4, E×4, P×2, N×1) se réordonnent en PATERNOSTER écrit deux fois en croix, les deux mots partageant le N central, avec quatre lettres de reste, A, A, O, O : l'Alpha et l'Oméga, « le premier et le dernier ». C'est la lecture chrétienne classique du carré ([Wikipédia, « Carré Sator »](https://fr.wikipedia.org/wiki/Carr%C3%A9_Sator)). Le *Pater noster* est la prière que l'énigme 6 nomme deux fois (le titre *Libera nos a malo*, Mt 6,13, et « Commencera le Père, et finiront les cieux ») et dont le plateau de l'enluminure 7 porte le premier verset.
 
 ```
 Carré SATOR                 La croix PATERNOSTER            Reste

@@ -24,20 +24,19 @@
 | Élément | Source | Ce qu'il donne |
 |---|---|---|
 | « Ils étaient 24 », « une table en bois parfaitement ronde » | texte | la **Table ronde de Winchester** : un plateau de chêne de 5,5 m de diamètre, fabriqué vers 1290 et repeint en 1516 ou en 1522 (la date est discutée), avec Arthur en majesté et les noms de **24 chevaliers** autour de lui |
-| 6.4 - 2.9 - 1.2 - 5.4 - 23.7 - 14.9 - 1.1 - 24.6 - 9.7 | texte | neuf paires « chevalier.lettre » à lire sur la Table de Winchester |
 | « à la décimale près » et ηὕρηκα (*eurêka*) | texte | le nombre **π** : le cri d'Archimède, qui a calculé ses premières décimales ; la table est ronde « à la décimale près » |
-| 9 - 1 - 7x9 - 1&2 - 3 - C | texte | six groupes à lire dans les décimales de π ; le C final est donné en clair, comme vérification (FAQ06-121) |
 | « les pierres dressées » | texte | des mégalithes : le premier code en nomme un |
 | « de l'Armorique à la Bretagne » | texte | au Moyen Âge, l'Armorique est la Bretagne continentale et la Bretagne la Grande-Bretagne : un tracé qui part du continent et finit outre-Manche |
 | « sur ces pierres, je bâtirai mon royaume » | texte | le **royaume** se bâtit sur les deux sites, et il est plus vaste qu'eux (FAQ06-219) ; les chiffres servent dans cette énigme (FAQ03-104) |
-| le cercle de pierres et le mage | enluminure | **Stonehenge**, que Merlin fait venir d'Irlande chez Geoffroy de Monmouth |
+| 6.4 - 2.9 - 1.2 - 5.4 - 23.7 - 14.9 - 1.1 - 24.6 - 9.7 | texte | neuf paires « chevalier.lettre » à lire sur la Table de Winchester |
+| 9 - 1 - 7x9 - 1&2 - 3 - C | texte | six groupes à lire dans les décimales de π ; le C final est donné en clair, comme vérification (FAQ06-121) |
 | l'écu de gueules aux châteaux d'or et aux lions du cavalier | enluminure | les armes de **Winchester**, la ville de la Table ronde |
+| le cercle de pierres et le mage | enluminure | **Stonehenge**, que Merlin fait venir d'Irlande chez Geoffroy de Monmouth |
 | le grand soleil à visage | transversal : zodiaque | le Soleil « gouverne » le Lion, ♌, cinquième signe : il relie ce texte à l'enluminure 10 |
 | la lettrine **L** d'or aux menhirs | transversal : lettrines | l'or du Soleil, planète maîtresse du Lion ; les menhirs annoncent les pierres dressées |
-| le livre bleu VI de saint Barthélemy | transversal : livres chiffrés | un des livres chiffrés de la planche, lus comme des chapitres à l'énigme 8 |
+| le livre bleu VI du barbu au couteau | transversal : livres chiffrés | porteur : **Barthélemy**, apôtre, écorché vif, dont le couteau est l'attribut (F09) ; chiffre lu : **VI**, en or, net ; il ne donne rien à cette énigme |
 | le titre *Lux in tenebris* (Jn 1,5) | transversal : titres | un des six titres tirés de l'Évangile de Jean |
-| la même Table ronde | transversal : Winchester | la Table « de *Consummatum est* » (FAQ05-108) : Lancelot y siège dans le quart nord-est, qui confirme la zone de l'angle de l'énigme 11 ; la date de sa peinture ouvre la fenêtre de rédaction du parchemin (énigme 9) |
-| π | transversal : nombres | « 1F fois très parfaitement » : le multiplicateur de l'ultime traversée (énigme 11) |
+| la même Table ronde | transversal : Winchester | la même Table revient à l'énigme 11, et l'auteur dit qu'elle y aidera (FAQ05-108) |
 
 ## Interprétation
 

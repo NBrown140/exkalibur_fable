@@ -140,21 +140,21 @@ def figure_chaines():
 # 2. Les six livres chiffrés
 def figure_livres():
     panneaux = [
+        (recadrer(PHOTOS / 'enluminure_01_r1_gauche_soleil_rouge_adam_eve.jpg', (60, 850, 270, 1050), 900),
+         'I ? — enluminure 1 (texte 1)', 'Pierre, à la clé ; autre sens'),
         (recadrer(NR / 'enluminure_02_r1_droite_neuf_chevaliers_tour.jpg', (2000, 930, 2280, 1180), 900),
          'II — enluminure 2 (texte 2)', 'le barbu au bâton : Jacques'),
+        (recadrer(PHOTOS / 'enluminure_04_r2_droite_serpent_couronne_saint.jpg', (1700, 680, 1910, 900), 900),
+         'I — enluminure 4 (texte 4)', 'Pierre (ou Philippe), croix renversée'),
         (recadrer(NR / 'enluminure_05_r3_gauche_table_blasons_musicien.jpg', (430, 330, 650, 560), 900),
          'III — enluminure 5 (texte 10)', 'André, à la croix en X'),
         (recadrer(NR / 'enluminure_10_r5_droite_cheval_blanc_soleil_menhirs.jpg', (1990, 530, 2310, 820), 900),
          'VI — enluminure 10 (texte 5)', 'Barthélemy, au couteau'),
-        (recadrer(A24 / 'e8_judas_HD_guuigs.jpg', (20, 290, 300, 570), 900),
-         'X ? — enluminure 8 (texte 9)', 'le barbu sans auréole, en jaune : Judas'),
         (recadrer(PHOTOS / 'enluminure_11_zoom_00_vue_complete.jpg', (480, 920, 780, 1220), 900),
          'II × 4 — enluminure 11 (texte 11)', 'l\'ermite à la lance : Thomas'),
-        (recadrer(NR / 'enluminure_12_r6_droite_tour_yeux_tombe_saint.jpg', (2120, 920, 2370, 1180), 900),
-         'I — enluminure 12 (texte 8)', 'Simon, à la scie'),
     ]
     grille(panneaux, 3, 520, nom='livres_chiffres.jpg',
-           note='Les livres des enluminures 1, 4, 6 et 7 ne portent aucun chiffre lisible.')
+           note='Les livres des enluminures 6, 7, 8 et 12 ne portent aucun chiffre ; le I de l\'enluminure 1 est probable.')
 
 
 # ---------------------------------------------------------------------------

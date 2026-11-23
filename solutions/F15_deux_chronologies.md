@@ -42,7 +42,7 @@ Pour l'énigme 12, ce que la seconde chronologie donne tient en deux faits. « L
 |---|---|
 | Arthur dans l'ordre (E1, 3, 4, 5, 9, 11, 12) | **Vérifié.** « Cet ordre respecte en effet une chronologie » (FAQ02-256) |
 | Hugues à rebours (E2, 4, 6, 8, 11, 12) | **Retenu.** Le deuxième chemin vers la tour d'Avalon, indépendant du calcul 666 et de l'énigme 11 ; « Hugues + Lincoln » est une concaténation trouvée après coup ; Cluny et Cîteaux « selon certaines biographies » ; l'entorse 1186/1200 |
-| Westminster (E4) et le sacre de Hugues (E8) | **Retenu.** Le pont entre les deux énigmes ; les deux bâtiments des marges appariés par l'auteur, l'écurie de l'enluminure 4 et la ruine de l'enluminure 12 (FAQ07-139), le palais épiscopal de Lincoln ou le donjon d'Avalon |
+| Westminster (E4) et le sacre de Hugues (E8) | **Retenu.** Le pont entre les deux énigmes ; la ruine de l'enluminure 12, dite utile (FAQ07-139), le palais épiscopal de Lincoln ou le donjon d'Avalon. L'écurie de l'enluminure 4, citée dans la même réponse, est celle de Windsor et sert le sacre du roi, pas Hugues |
 | La droite Tintagel → Avalon (E3, E11) prolongée de dix stades (E12) | **Seconde voie, 15 %.** À 12 m de K7 depuis la porte Rachestia ; 2 à 3 % de hasard ; contre : les dix stades y séparent le départ d'un point de remplacement, et Tintagel comme la tour se voient sur Google Maps |
 | « Tout commence et tout s'achève » (E12), *In principio* (E1), A et O (E3, E11) | **Lecture retenue.** Avalon, où les deux chronologies se croisent ; Bayard y est né et voulait y être enterré |
 | Le cygne de Hugues, les cygnes de l'enluminure 9 et « J'entends le chant retentir » (E12) | Lecture : le chant du cygne, que le narrateur est seul à entendre (FAQ03-184), 40 % ; l'*Exsultet* de la Vigile pascale reste possible |
@@ -52,6 +52,6 @@ Pour l'énigme 12, ce que la seconde chronologie donne tient en deux faits. « L
 
 - **Pourquoi l'entorse ?** Le sacre de 1186 (énigme 4) précède le voyage de 1199-1200 (énigme 6) ; l'ordre inversé ne tient que par grandes étapes.
 - **Cluny et Cîteaux sont-ils bien sur le dernier voyage ?** Fontevraud et la Grande-Chartreuse sont sûrs ; Cluny et Cîteaux viennent de certaines biographies seulement ; Chartres n'est pas attesté.
-- **La ruine de l'enluminure 12 est-elle le palais épiscopal de Lincoln ou le donjon d'Avalon ?** L'auteur l'apparie à l'écurie de l'enluminure 4 (FAQ07-139) ; l'identité n'est pas tranchée.
+- **La ruine de l'enluminure 12 est-elle le palais épiscopal de Lincoln ou le donjon d'Avalon ?** L'auteur la dit utile, dans la même réponse que l'écurie de Windsor de l'enluminure 4 (FAQ07-139) ; l'identité n'est pas tranchée.
 - **La fin du parcours suit-elle Hugues à rebours ?** La direction du lever des 16-17 novembre est réfutée ; la fin près du donjon natal désigne les abords de l'étang du Vivier, où aucune jonction n'est en clairière forestière et où l'étang n'a pas de ruisseau cartographié.
 - **Y a-t-il d'autres chronologies ?** L'auteur en annonce « plusieurs » ; les énigmes 2, 4, 6 et 7 suivent aussi Guillaume le Conquérant (la Tour de Londres, Westminster, Hastings, la déroute de Conan), et cette suite n'a pas été lue comme une chronologie.

@@ -24,21 +24,20 @@
 | Élément | Source | Ce qu'il donne |
 |---|---|---|
 | « Il combattit vaillamment jusqu'à ce que l'adversaire lui porte un coup mortel » | texte | la mort du roi : Arthur à Camlann, trahi par Mordred ; en double lecture, la Passion (FAQ06-036) |
-| « Souvenez-vous toujours […] de vous tourner vers le ciel » | texte | l'annonce du ciel qui guide à la fin : l'astre glorieux et le ciel de l'enluminure 9 (énigme 12) |
+| « Souvenez-vous toujours […] de vous tourner vers le ciel » | texte | un conseil du narrateur, sans lieu ni direction dans cette énigme |
 | « Je jurai de garder l'objet tant convoité, et me retirai » | texte | le texte passe à la première personne : un narrateur, gardien du Graal, à identifier |
 | « Un millénaire a passé » | texte | mille ans après Camlann (vers 540) : le parchemin s'écrit au XVIe siècle ; « 900 ans, vous commencez à vous éloigner » (FAQ07-060) |
 | « le prix de la trahison, et sa couleur » | texte | les trente deniers de Judas : le prix « a une valeur numérique » et « une couleur métallique » (FAQ07-022), l'argent |
 | « je transformerai ce jour de honte en jour de gloire » | texte | le jour de honte, le Vendredi saint, que le narrateur n'a pas vécu (FAQ06-095) ; le jour de gloire, une date précise de sa vie, de la même couleur (FAQ05-129) |
 | « la croisée des chemins, entre la garde et le royaume » | texte | l'intersection de la nouvelle garde (énigme 7) et du royaume Carnac → Stonehenge (énigme 5) : la forêt de **Camors** (Morbihan) |
-| « la même distance des 4 C, vers l'Est, jusqu'à l'avant-dernier C » | texte | 341,1 km (énigme 6), vers l'est, jusqu'à un cinquième lieu en C ; le sixième et dernier sera sur l'ultime traversée (énigme 11) |
+| « la même distance des 4 C, vers l'Est, jusqu'à l'avant-dernier C » | texte | 341,1 km (énigme 6), vers l'est, jusqu'à un cinquième lieu en C ; le sixième et dernier C est un point de passage (FAQ06-252), qui aidera à l'énigme 11 (FAQ07-178) |
 | l'homme en jaune, sans auréole, la gourde et les pains | enluminure | **Judas**, que l'art médiéval habille de jaune (FAQ05-147) : la trahison |
 | l'archer et la planète Jupiter | transversal : zodiaque | ♐ Sagittaire et Jupiter, sa planète maîtresse : un lien fort entre ce texte et cette image |
 | la lettrine **N** en labyrinthe, bleu-violet | transversal : lettrines | le bleu-violet de Jupiter, maître du Sagittaire ; le labyrinthe « vous approche d'un endroit, mais pas du narrateur » (FAQ05-050) : celui de la cathédrale de Chartres |
-| le titre *Noli me tangere* (Jn 20,17) | transversal : titres | le matin de Pâques ; Jn 20,1 dit « le premier jour de la semaine, le matin » : le dimanche, une lecture du « jour dernier » de l'énigme 12 (25 %) |
+| le titre *Noli me tangere* (Jn 20,17) | transversal : titres | le matin de Pâques ; Jn 20,1 dit « le premier jour de la semaine, le matin » |
 | la ceinture à trois maillons d'or du géant | transversal : chaînes d'or | l'un des trois porteurs de trois maillons, dans les enluminures des textes 3, 9 et 11 ; la ceinture d'Hippolyte est le neuvième travail d'Hercule (25 %) ; rôle final non trouvé |
-| le livre bleu au sautoir de Judas | transversal : livres chiffrés | un X possible, parmi les six livres chiffrés de la planche (voir énigme 8) |
-| le narrateur et ses deux jours | transversal : narrateur | sa maison natale confirme l'angle de l'énigme 11 ; son jour de gloire borne la date du parchemin (énigme 12) |
-| Chartres et son vitrail du Zodiaque | transversal : vitrail | la nappe de l'énigme 10 copie ce vitrail |
+| le livre bleu au sautoir de Judas | transversal : livres | porteur : **Judas Iscariote**, apôtre, le traître, seul porteur de livre sans auréole, volontairement (FAQ06-191) : le seul des Douze qui ne soit pas saint ; chiffre lu : aucun ; la couverture porte un sautoir, un trait horizontal et, au croisement, un cercle que l'auteur dit « décoratif » (FAQ03-189) |
+| Chartres et son vitrail du Zodiaque | transversal : vitrail | la nappe de l'enluminure 5 (texte 10) copie ce vitrail : un fait de la planche |
 
 ## Interprétation
 

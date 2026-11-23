@@ -35,7 +35,8 @@
 | la tente, la tête de cerf, le lit vert | enluminure | le camp de Guillaume en Bretagne, motif de la tapisserie ; le lieu de l'action est à identifier (FAQ03-068) ; le couvre-lit est un clin d'œil au Puy du Fou (FAQ03-159) |
 | la balance aux deux juments | transversal : zodiaque | ♎, septième signe : elle relie ce texte à l'enluminure 6 ; les juments sont voulues (FAQ07-191) : en latin *equa*, la jument, et *aequa*, l'égale, comme l'équinoxe (*aequa nox*) ; sans emploi établi |
 | la lettrine **S** verte à la rose rouge | transversal : lettrines | le vert de Vénus, planète maîtresse de la Balance ; la rose : *sub rosa*, « en secret » |
-| le *Roman de la Rose* de Marteau | transversal : le livre | le même livre ouvre l'énigme 12 (vers 1524, chapitre XI) ; ses chapitres III et XI y sont lus comme les « troisième et onzième », le XIII, cité ici, comme le treizième qui « ne mènerait pas au bon endroit » |
+| le barbu au médaillon du Christ, au livre noir | transversal : livres | porteur : **Jude Thaddée**, apôtre, qui tient le Mandylion, l'image du Christ envoyée au roi d'Édesse (F09) ; chiffre lu : aucun ; le livre noir porte un petit cercle central entouré de traits rayonnants ; il ne donne rien à cette énigme |
+| le *Roman de la Rose* de Marteau | transversal : le livre | le même livre ouvre l'énigme 12 (vers 1524, chapitre XI) |
 | les quillons déployés sur le chemin royal | transversal : énigme 4 | la direction de la nouvelle garde : sur la carte, elle est parallèle au chemin royal Tintagel → Westminster, déplacé de 341 km, la distance des 4 C (énigme 6) |
 | la garde de l'énigme 1 et Dol | transversal : le piège | la droite Sainte-Chapelle → Dol est presque parallèle à la première garde (85,1° contre 84,6°) : la fausse piste que l'énigme 4 permet d'éviter |
 
