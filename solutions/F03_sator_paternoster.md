@@ -57,6 +57,7 @@ Trois fois sur la planche et une fois dans le texte 12.
 | Le carré SATOR (E3) et le chemin de pierres (E11) | **Vérifié.** Le chemin aux quatre R est la croix PATERNOSTER du carré, R aux positions 5 et 11 ; l'auteur parle d'« une action à faire » (FAQ07-098). |
 | Les lettres de reste, A et O, et « Tout commence et tout s'achève » (E12) | Lecture retenue ; elle rejoint *In principio* et *Ad vitam aeternam*, et les deux chronologies qui se croisent à Avalon. |
 | Le *Pater* du plateau (E6) et la croix PATERNOSTER (E3, E11) | **Vérifié** pour la prière : la même, nommée par le titre 6 et par « Commencera le Père, et finiront les cieux » ; le plateau donne CLAIRVAUX. Aucun rôle commun au-delà n'est établi. |
+| Les deux camps du plateau (E6) | **Vérifié.** Les rouges se lisent avec le *Pater* (CLAIRVAUX) ; les bleus ne se lisent pas avec lui (P T E R T I E), mais avec l'alphabet, que désignent les trois Preux dessinés (Alexandre, Joyeuse de Charlemagne, David : A, C, D aux cases 1, 3, 4) ; bleus + jeton T + X = N.-D. CITEAUX. |
 | Les inversions : ROMA et AMOR (E10), A et O, le préambule, les deux chronologies | Lecture : l'inversion est un motif de la chasse ; aucune règle n'en sort. |
 | Le chemin de pierres comme « carte rudimentaire » (E12) | « Oui » (L1002-1003), mais le chemin « ne représente pas un lieu réel » (L983-985) ; le schéma posé nord en haut est réfuté sur Google Maps (énigme 12). |
 
@@ -64,4 +65,3 @@ Trois fois sur la planche et une fois dans le texte 12.
 
 - **Quelle est l'« action à faire » avec la croix (FAQ07-098) ?** Établi : le lien entre le carré et le chemin de pierres est vérifié, les rangs 3 et 11 en sortent ; remplir les pierres de lettres, compter les vingt et une pierres, lire la croix comme un plan : rien ne produit un point (énigme 12).
 - **Les vingt-cinq lettres de « Dieu sut se montrer favorable » forment-elles un second carré ?** Établi : la phrase a vingt-cinq lettres comme le carré ; posées en 5 × 5, colonnes et diagonales sont muettes (rapport A8).
-- **À quoi servent les pions bleus, les cases vides et le jeton bleu « T » du plateau ?** Établi : avec le *Pater*, ils ne forment aucun lieu (P T E R T I E ; N O S E Q E S I N S), et aucune autre lettre sur le jeton bleu n'en donne (rapports A53, A62) ; remplacer le T par une autre lettre : « impossible » (FAQ03-354).

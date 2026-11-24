@@ -20,7 +20,7 @@ Le texte 6 donne les quatre premiers par trois voies : le discours de Merlin rep
 |---|---|---|---|
 | 6 | **1. Clermont**, le concile de 1095 | la mitre MXCV, les clés, le discours de Merlin | 90 % |
 | 6 | **2. Cluny**, l'abbaye | les trois clochers, dans le même ordre et avec les mêmes silhouettes | 95 % |
-| 6 | **3. Cîteaux**, l'abbaye | l'abbaye-mère de Clairvaux ; sur 345 lieux en C, le seul notable qui ferme la chaîne à moins de 1 % | 85 % |
+| 6 | **3. Cîteaux**, l'abbaye | le plateau : l'alphabet sous les pions bleus, posé d'après les trois Preux dessinés, avec le jeton T et le 10, donne N.-D. CITEAUX ; l'abbaye-mère de Clairvaux ; sur 345 lieux en C, le seul notable qui ferme la chaîne à moins de 1 % | 95 % |
 | 6 | **4. Clairvaux**, l'abbaye | le plateau : *PATER NOSTER QUI ES IN CAELIS* sous les pions rouges, le 5 et le 10, anagramme exacte | 98 % |
 | 6 | la chaîne | Clermont → Cluny 141,4 km, → Cîteaux 84,0 km, → Clairvaux 115,7 km : **341,1 km**, dans l'ordre du sud au nord et de la chronologie ; reportée de la Tour de Londres par Battle, elle mène à la Sainte-Chapelle (341,6 km) | 95 % ; Sainte-Chapelle 90 % |
 | 9 | **5. Chartres**, la cathédrale, « l'avant-dernier C » | 340,3 km (−0,2 %) au cap 76,7° depuis la croisée de la garde et du royaume, en forêt de Camors ; la lettrine en labyrinthe, la nappe de l'énigme 10. Chambord, à −0,6 % et au cap 92,4°, n'a aucun de ces appuis | 75 % (Chambord 10 %) |

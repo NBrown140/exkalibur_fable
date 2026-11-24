@@ -17,7 +17,7 @@
 
 ![Enluminure 7](images/enluminures/enluminure_07_r4_gauche_moulin_harold_1066.jpg)
 
-*Enluminure 7. À gauche, un prélat à la mitre marquée MXCV ; au centre, un plateau de jeu à trois carrés, sept pions rouges, sept pions bleus et un « 10 » au centre, avec derrière lui trois clochers et un toit marqué אמן ; à droite, un ange vert, le jeton rouge « 5 » et le jeton bleu « T », un livre jaune à croix rouge, Mercure, l'arbre de « HAROLD REX INTERFECTVS EST » et la Vierge, dont les quatre cloches sont reliées par un pointillé au ruban MLXVI.*
+*Enluminure 7. À gauche, un prélat à la mitre marquée MXCV ; au centre, un plateau de jeu à trois carrés, sept pions rouges, sept pions bleus, dont trois dessinés (Alexandre au nœud gordien, l'épée Joyeuse, David et Goliath), et un « 10 » au centre, avec derrière lui trois clochers et un toit marqué אמן ; à droite, un ange vert, le jeton rouge « 5 » et le jeton bleu « T », un livre jaune à croix rouge, Mercure, l'arbre de « HAROLD REX INTERFECTVS EST » et la Vierge, dont les quatre cloches sont reliées par un pointillé au ruban MLXVI.*
 
 ## Éléments utilisables
 
@@ -25,14 +25,18 @@
 |---|---|---|
 | « nous autres, pauvres chevaliers » | texte | les « pauvres chevaliers du Christ », les **Templiers**, à qui saint Bernard de **Clairvaux** donna leur règle |
 | l'enchanteur : « le Sépulcre court un grand danger », « porter la guerre très loin de vos terres » | texte | Merlin prédit les croisades : c'est l'appel du pape **Urbain II** au concile de **Clermont**, en 1095 |
-| « Observe la partie, preux contre dieux » | texte | la partie peinte sur l'enluminure : un jeu du moulin, pions rouges contre pions bleus |
-| « Commencera le Père, et finiront les cieux » | texte | la prière qui commence par le Père et finit par les cieux : *PATER NOSTER QUI ES IN CAELIS*, 24 lettres |
+| « Observe la partie, preux contre dieux » | texte | la partie peinte sur l'enluminure : un plateau de jeu, deux camps. Les **preux** sont les bleus, qui portent trois des Neuf Preux ; les **dieux** sont les rouges, sept sphères : les sept planètes, qui portent chacune un nom de dieu |
+| « Commencera le Père, et finiront les cieux » | texte | la prière qui commence par le Père et finit par les cieux : *PATER NOSTER QUI ES IN CAELIS*, 24 lettres ; elle borne le texte des rouges, de *Pater* à *caelis* |
 | « Tu as les 4 C, relie-les une à une » | texte | quatre lieux dont le nom commence par C, reliés dans l'ordre, sans aller-retour (FAQ03-279, 03-101) ; la longueur de la chaîne est « la même distance » |
 | « Depuis la tour-Krak, en passant par le champ de bataille, parcours la même distance » | texte | la **Tour de Londres** (énigme 2), puis le champ de bataille d'Hastings, où s'élève la ville de **Battle** |
 | « te recueillir dans ce lieu très Sainte » | texte | le « e » de « Sainte » est voulu (FAQ03-288, 03-070) : la **Sainte-Chapelle**, bâtie par Saint Louis pour la couronne d'épines et les reliques de la Passion |
+| le pape aux souliers rouges et l'ange aux souliers bleus, assis face au plateau ; le jeton bleu « T » posé devant l'ange | enluminure | les deux joueurs : le pape joue les rouges, l'ange les bleus |
+| Mercure, vêtu de rouge, debout près du jeton rouge « 5 » | enluminure | un dieu du camp rouge, et une planète : l'exemple visible des « dieux » |
 | le prélat à la mitre MXCV, les clés à la ceinture | enluminure | 1095 et les clés de Pierre : le pape **Urbain II**, ancien prieur de Cluny, qui consacre l'autel de Cluny le 25 octobre 1095 et prêche la croisade à Clermont le 27 novembre |
 | les trois clochers derrière le plateau | enluminure | **Cluny** : la Tour des Fromages, le clocher de Notre-Dame et celui de l'Horloge, dans le même ordre et avec les mêmes silhouettes |
-| le plateau : trois carrés, sept pions rouges, sept bleus, le « 10 » central, le jeton rouge « 5 » | enluminure | avec le *Pater*, l'anagramme **CLAIRVAUX** |
+| le plateau : trois carrés, sept pions rouges, le « 10 » central, le jeton rouge « 5 » | enluminure | avec le *Pater*, l'anagramme **CLAIRVAUX** |
+| les trois pions bleus dessinés : Alexandre tranchant le nœud gordien (case 1), Joyeuse, l'épée de Charlemagne (case 3), David et la tête de Goliath (case 4) | enluminure | trois des **Neuf Preux**, et trois rois du jeu de cartes ; leurs initiales A, C, D sont les lettres des cases 1, 3 et 4 : on pose l'**alphabet** sur le plateau |
+| les quatre pions bleus sans dessin, le jeton bleu « T », le « 10 » central | enluminure | avec l'alphabet, E, I, N, U, à trouver (FAQ03-265) ; avec les trois Preux, le T et le X, l'anagramme **N.-D. CITEAUX** ; le T ne pouvait pas être une autre lettre (FAQ03-354) |
 | le mot hébreu אמן (« Amen ») sur le toit | enluminure | la fin de la même prière |
 | l'arbre « HAROLD REX INTERFECTVS EST » et le ruban MLXVI | enluminure | la mort d'Harold à **Hastings**, en 1066 : le champ de bataille |
 | les quatre cloches de la Vierge reliées par un pointillé | enluminure | « relie-les une à une » : quatre points à joindre |
@@ -41,7 +45,7 @@
 | le titre *Libera nos a malo* (Mt 6,13) | transversal : titres | la dernière demande du *Pater* : le titre, la partie et l'*Amen* disent la même prière |
 | le *Pater noster* | transversal : PATERNOSTER | la même prière que la croix PATERNOSTER cachée dans le [carré SATOR](https://fr.wikipedia.org/wiki/Carr%C3%A9_Sator) (énigme 3) et le chemin de pierres de l'enluminure 11 |
 | deux maillons d'or dans la main de Mercure, deux dans celle de la Vierge | transversal : chaînes d'or | des maillons de la chaîne d'or dispersée sur la planche ; l'auteur dit que leur nombre compte et qu'il faut les compter et les associer (FAQ06-176, 06-205) |
-| l'ange vert ailé et auréolé, le livre jaune posé à ses pieds | transversal : livres | porteur : **un ange, pas un apôtre** ; l'homme ailé est le symbole de l'évangéliste **Matthieu**, apôtre, que l'ange représenterait (lecture faible, F09) ; chiffre lu : aucun, le livre porte une croix rouge pommetée ; l'auteur le dit « utile, mais pas dans un passage aléatoire » (FAQ06-091) |
+| le prélat aux deux clés dans la marge, l'ange vert dans la scène, le livre d'or au sol | transversal : livres chiffrés | ici, **personne ne tient de livre**. En marge, à la place des porteurs des autres enluminures, se tient le **prélat aux deux clés**, l'attribut de **Pierre** et du pape son successeur ; il n'a pas de livre. L'**ange vert** ailé et auréolé est dans la scène, et le livre est posé au sol à ses pieds ; l'homme ailé est le symbole de l'évangéliste **Matthieu** (lecture faible, F09). On ne sait pas lequel des deux il faut lire comme le porteur. Le livre est **d'or** : « utile, mais pas dans un passage aléatoire » (FAQ06-091). Chiffre : sur sa croix rouge pommetée, chaque bras finit par une barre et peut se lire **I**, mais la lecture est contestable |
 | la distance des 4 C | transversal : 341 km | reparcourue à l'énigme 9 ; « utile à plusieurs reprises » (FAQ07-160) : c'est aussi la longueur des quillons de l'énigme 4 |
 | la série des C | transversal : les six C | le texte de l'énigme 9 prolonge la série jusqu'à un « avant-dernier C » ; le sixième et dernier C est un point de passage (FAQ06-252) |
 
@@ -58,7 +62,11 @@ Le thème est la croisade et la réforme monastique, autour de 1095-1115. Chaque
 
 ![Le plateau de l'enluminure 7](images/e6_plateau_clairvaux.jpg)
 
-- **Cîteaux, l'abbaye-mère de Clairvaux.** L'anagramme désigne « le lieu, et pas que » (FAQ04-189) : saint Bernard, venu de Cîteaux pour fonder Clairvaux. C'est aussi le seul lieu notable en C qui ferme la chaîne à la bonne longueur : sur 345 abbayes, prieurés, chartreuses, cathédrales et villes en C, seuls Cîteaux (−0,16 %) et Chevigny-Saint-Sauveur, une banlieue de Dijon, tombent à moins de 1 %.
+- **Cîteaux, par les pions bleus.** Les trois pions bleus dessinés montrent trois des Neuf Preux : Alexandre tranchant le nœud gordien (case 1), Joyeuse, l'épée de Charlemagne, reconnaissable à sa poignée en losanges (case 3), et David avec la tête de Goliath (case 4). Leurs initiales, A, C et D, sont la 1<sup>re</sup>, la 3<sup>e</sup> et la 4<sup>e</sup> lettre de l'alphabet : c'est l'alphabet qu'il faut poser sur le plateau, de A à X, dans le même ordre de lecture que le *Pater*. Les quatre bleus sans dessin couvrent alors E, I, N et U : c'est « à quoi » chacun correspond (FAQ03-265). Avec le jeton bleu « T » et le X du « 10 » central, A C D E I N T U X est l'anagramme exacte de **N.-D. CITEAUX**, l'abbaye Notre-Dame de Cîteaux, sans lettre de reste. Le schéma est celui des rouges : sept pions, le jeton du camp et le X central, neuf lettres ; et le jeton T ne pouvait pas porter une autre lettre (FAQ03-354). Cîteaux est aussi l'abbaye-mère de Clairvaux : l'anagramme rouge désigne « pas forcément que le lieu » (FAQ04-189), mais saint Bernard, venu de Cîteaux pour fonder Clairvaux. C'est enfin le seul lieu notable en C qui ferme la chaîne à la bonne longueur : sur 345 abbayes, prieurés, chartreuses, cathédrales et villes en C, seuls Cîteaux (−0,16 %) et Chevigny-Saint-Sauveur, une banlieue de Dijon, tombent à moins de 1 %.
+
+![Les pions bleus de l'enluminure 7](images/e6_plateau_citeaux.jpg)
+
+**Les deux camps.** La partie se joue entre les deux personnages assis face au plateau, et leurs souliers donnent leur camp : le pape, à gauche, a des souliers rouges ; l'ange, à droite, des souliers bleus, et le jeton bleu « T » est posé devant lui sur son tabouret. « Commencera le Père, et finiront les cieux » borne la prière qui donne le texte des rouges : elle commence à *Pater* et s'arrête à *caelis*, vingt-quatre lettres pour vingt-quatre cases. « Preux contre dieux » nomme les deux camps. Les preux sont les bleus : des tuiles carrées, dont trois portent un Preux reconnaissable à son attribut, et qui se lisent avec l'alphabet. Les dieux sont les rouges : des sphères, sept sur le plateau, autant que les sept astres du ciel médiéval, qui portent chacun un nom de dieu (Mercure, Vénus, Mars, Jupiter, Saturne, le Soleil et la Lune). Le pluriel et la minuscule désignent ces dieux païens, et non le Dieu de la prière. Mercure, l'un d'eux, se tient à côté du plateau, vêtu de rouge, près du jeton rouge « 5 », comme maître de la Vierge, le signe de ce texte ; et le texte des rouges finit par *caelis*, les cieux, où chaque planète a le sien. Les dix cases vides ne servent à aucun des deux camps : ce sont les lettres laissées de côté, que l'auteur admet (FAQ04-189).
 
 **L'ordre.** Sans aller-retour, la chaîne suit à la fois le sud vers le nord et la chronologie : Clermont (1095), Cluny (l'autel consacré en 1095), Cîteaux (fondée en 1098), Clairvaux (fondée en 1115).
 
@@ -76,7 +84,7 @@ Le thème est la croisade et la réforme monastique, autour de 1095-1115. Chaque
 |---|---|---|
 | 1. Clermont, le concile de 1095 | le prélat MXCV, le discours de Merlin | 45.7787 N, 3.0866 E |
 | 2. Cluny, l'abbaye | les trois clochers | 46.4343 N, 4.6589 E |
-| 3. Cîteaux, l'abbaye | l'abbaye-mère de Clairvaux ; la longueur de la chaîne | 47.1285 N, 5.0939 E |
+| 3. Cîteaux, l'abbaye | les pions bleus : N.-D. CITEAUX ; l'abbaye-mère de Clairvaux ; la longueur de la chaîne | 47.1285 N, 5.0939 E |
 | 4. Clairvaux, l'abbaye | le plateau : CLAIRVAUX | 48.1483 N, 4.7885 E |
 | Tour de Londres | « la tour-Krak » (énigme 2) | 51.5081 N, 0.0759 O |
 | Battle, le champ de bataille d'Hastings | Harold, 1066 | 50.9145 N, 0.4873 E |
@@ -93,14 +101,9 @@ Le thème est la croisade et la réforme monastique, autour de 1095-1115. Chaque
 
 *Carte sommaire. Les 4 C reliés un à un, puis la même distance depuis la Tour de Londres, par Battle, jusqu'à la Sainte-Chapelle ; en gris, la Tour de Londres héritée de l'énigme 2.*
 
-**Limites.** Cîteaux a été choisi en partie parce qu'il ferme la chaîne à la bonne longueur : l'accord de 0,14 % ne confirme vraiment que les trois autres C.
+**Limites.** La lecture des bleus repose sur les trois dessins : Alexandre et David sont nets ; l'épée est reconnue à sa poignée comme Joyeuse, et une autre épée en C (celle de César) donnerait la même lettre. Le « N.-D. » de Notre-Dame est une abréviation du nom de l'abbaye. Les deux lectures du plateau sont partagées par des joueurs du Discord officiel. Les « dieux » lus comme les planètes sont une lecture : les joueurs placent aussi les dieux dans le camp rouge, mais l'auteur ne l'a pas confirmé, et le jeton « 5 » fait huit sphères rouges.
 
-**Confiance : 4 C 95 % (Clairvaux 98 %, Cluny 95 %, Clermont 90 %, Cîteaux 85 %) ; Sainte-Chapelle 90 %.**
-
-## Questions ouvertes
-
-- **À quoi servent le jeton bleu « T », les pions bleus et les cases vides ?** Ils ne forment aucun lieu (P T E R T I E avec le T ; N O S E Q E S I N S pour les cases vides ; rapports A57, A62) ; le rôle du T n'est pas expliqué.
-- **À quoi sert le livre jaune à croix rouge posé au sol ?** Aucun emploi n'est établi.
+**Confiance : 4 C 95 % (Clairvaux 95 %, Cîteaux 95 %, Cluny 95 %, Clermont 95 %) ; Sainte-Chapelle 95 %.**
 
 <div class="pb"></div>
 
@@ -110,6 +113,6 @@ Le thème est la croisade et la réforme monastique, autour de 1095-1115. Chaque
 
 **La direction Tour de Londres → Battle.** Prolongée de 341,1 km au-delà de la Tour de Londres dans la direction de Battle, elle arrive à 1,9 km de la Sainte-Chapelle.
 
-**Le plateau.** Lettres sous les pions rouges : A R U C A L I ; jeton rouge « 5 » = V ; « 10 » central = X. Lettres sous les pions bleus : P T E R T I E ; avec le jeton T, aucun lieu. Cases vides : N O S E Q E S I N S, un Q sans U, aucun lieu. Rapports A53, A57 et A62.
+**Le plateau.** Lettres sous les pions rouges : A R U C A L I ; jeton rouge « 5 » = V ; « 10 » central = X. Avec le *Pater*, les bleus couvrent P T E R T I E et les cases vides N O S E Q E S I N S : aucun lieu (rapports A53, A57, A62). Avec l'alphabet, les bleus couvrent A C D E I N U ; jeton bleu « T » ; « 10 » central = X : N.-D. CITEAUX ; les rouges couvrent alors B K M S T V W, sans rôle. Images : `travail/scripts/e6_plateau_lectures.py`. Sur le Discord officiel, la lecture des bleus par l'alphabet et les Preux mène à Cîteaux (messages de mai et juin 2025).
 
 **Les clochers de Cluny.** Le clocher de l'Eau-Bénite, octogonal à flèche de pierre, n'est pas représenté. Les autres C n'ont pas de clochers comparables : flèches néogothiques jumelles en pierre noire à Clermont, église moderne sans clocher à Cîteaux, bâtiments du XVIIIe siècle à Clairvaux. Photos de la comparaison (Wikimedia Commons) : « Abbaye de Cluny, le clocher de l'Eau Bénite et la tour de l'Horloge - A9484.jpg » (Chevalier Georges, CC BY-SA 4.0) ; « Cluny - Tour des fromages 6.jpg » (Christophe.Finot, CC BY-SA 3.0) ; « Eglise notre dame cluny.JPG » (domaine public).
