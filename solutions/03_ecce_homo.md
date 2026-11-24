@@ -86,4 +86,4 @@ Carré peint (12 lettres)     Carré complété (+ 13 lettres)
 
 ## Questions ouvertes
 
-- **Que donne ensuite la biche, Élaine ?** Restent ouverts : le rôle de ses trois maillons une fois « associés » aux autres (FAQ06-176) ; son lien avec le narrateur, sur lequel l'auteur ne répond pas (FAQ06-122) ; sa reprise comme gardienne de lumière de l'énigme 10, dont le château d'Eilean Donan porte l'anagramme du prénom.
+- **Que donne ensuite la biche, Élaine ?** Restent ouverts : le rôle de ses trois maillons une fois « associés » aux autres (FAQ06-176) ; son lien avec le narrateur, sur lequel l'auteur ne répond pas (FAQ06-122) ; sa reprise comme gardienne de lumière de l'énigme 10, dont le château d'Eilean Donan porte l'anagramme du prénom (fil 17).

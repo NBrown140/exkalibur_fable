@@ -50,7 +50,7 @@
 | la garde et la lame de l'épée | transversal : l'épée | la dernière pose de la garde, l'ultime traversée, arrive de l'ouest-sud-ouest et finit à la porte ouest : elle place le **troisième** |
 | le carré SATOR (enluminure 3) et la croix de pierres aux quatre R (enluminure 11) | transversal : SATOR | le carré se réordonne en PATERNOSTER écrit deux fois en croix, A et O de reste ; les R sont aux positions 5 et 11 du mot : les rangs 3 et 11 sont voulus |
 | le rocher « 3 » au pied du château, sur l'enluminure 11 | transversal : enluminure 11 | le troisième près du départ, au pied de la motte ; l'enluminure 11 aide à placer « une partie » des troisième et onzième (FAQ07-239) |
-| le *Roman de la Rose* de Marteau | transversal : livre | l'énigme 7 cite le chapitre XIII, l'énigme 12 le chapitre XI ; le chapitre III est la porte du mur du verger, le chapitre XI la fontaine sous le pin |
+| le *Roman de la Rose* de Marteau | transversal : le *Roman de la Rose* | l'énigme 7 cite le chapitre XIII, l'énigme 12 le chapitre XI ; le chapitre III est la porte du mur du verger, le chapitre XI la fontaine sous le pin |
 | les titres *Ecce homo* (3) et *Consummatum est* (11) ; les lettrines 3 et 11 | transversal : titres, lettrines | les deux seuls titres tirés de Jean 19 ; les deux seules lettrines à château |
 | le préambule « Amis aventuriers » | transversal : préambule | l'énigme 12 racontée de l'autre côté : « Quand tout t'apparaîtra », « je te céderai le siège » (la souche, 45 %), « croquer la pomme au bord de l'eau » |
 | le pommeau de l'épée réelle, gravé N, E, S, O ; la rose des vents de la carte, à chiffres romains, sous le doigt d'une femme | transversal : épée, carte | « ma boussole » et son « aide » (FAQ07-110) : la table qui traduit le jour dernier en direction (I nord, III est, V sud, VII ouest) |
@@ -364,7 +364,7 @@ Angle de l'énigme 11 reporté de la tour, directions tirées de l'épée, cadra
 
 | Élément | Confiance |
 |---|---|
-| Zone de la tour d'Avalon | **60-65 %** |
+| Zone de la tour d'Avalon | **90 %** |
 | L'énigme 12 se résout par les résultats des énigmes 1 à 11 et les transversales, non par le terrain | 90 % |
 | L'ordre des opérations | sûr |
 | Le premier paragraphe est topographique | sûr (FAQ06-069) |

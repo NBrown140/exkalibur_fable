@@ -15,7 +15,7 @@ Le matériel tient en trois pièces : **douze énigmes calligraphiées**, une pl
 Le dossier tient en vingt-neuf fichiers, chacun en Markdown et en PDF tiré du même texte :
 
 - **`00_Intro`**, ce fichier : le défi, son matériel en images entières, la clé du zodiaque, et le tableau des fils qui traversent les douze énigmes ;
-- **`F01_…` à `F16_…`** : un fil transversal par fichier, toujours dans le même ordre : ce que c'est, où on le voit, ce qu'il donne énigme par énigme, les liens qu'il établit entre les énigmes, les questions ouvertes ;
+- **`F01_…` à `F17_…`** : un fil transversal par fichier, toujours dans le même ordre : ce que c'est, où on le voit, ce qu'il donne énigme par énigme, les liens qu'il établit entre les énigmes, les questions ouvertes ;
 - **`01_…` à `12_…`** : une énigme par fichier, toujours dans le même ordre : la photo du texte et sa transcription, l'enluminure, les éléments utilisables (texte, enluminure, fils transversaux), l'interprétation, la solution avec sa carte sommaire, ses limites et sa confiance, puis, si l'énigme n'est pas entièrement résolue, les questions ouvertes ; au besoin, une annexe de mesures et de contrôles.
 
 Les réponses de l'auteur sont notées `FAQ07-019` (FAQ n° 7, question 19) ou `L971` (ligne de la transcription de la FAQ 8). Toutes les distances sont mesurées à vol d'oiseau sur une sphère de 6 371 km de rayon, comme le font Google Maps et MyMaps.
@@ -136,7 +136,7 @@ Ce zodiaque sert une deuxième fois, à la toute fin : « le jour dernier » de 
 
 ## Les fils transversaux
 
-L'auteur recommande de dresser un « tableau macro » des éléments qui traversent tout le parchemin (FAQ06-160). Rien d'utile ne se perd : un élément déclaré utile et absent des onze premières solutions doit servir dans la douzième, ou être une fausse piste assumée. Le zodiaque, première de ces clés, a sa section ci-dessus. Les seize autres fils ont chacun leur fichier (`F01_…` à `F16_…`), toujours dans le même ordre : ce que c'est, où on le voit, ce qu'il donne, les liens qu'il établit entre les énigmes, les questions ouvertes.
+L'auteur recommande de dresser un « tableau macro » des éléments qui traversent tout le parchemin (FAQ06-160). Rien d'utile ne se perd : un élément déclaré utile et absent des onze premières solutions doit servir dans la douzième, ou être une fausse piste assumée. Le zodiaque, première de ces clés, a sa section ci-dessus. Les dix-sept autres fils ont chacun leur fichier (`F01_…` à `F17_…`), toujours dans le même ordre : ce que c'est, où on le voit, ce qu'il donne, les liens qu'il établit entre les énigmes, les questions ouvertes.
 
 | Fil | En bref | Énigmes |
 |---|---|---|
@@ -155,5 +155,6 @@ L'auteur recommande de dresser un « tableau macro » des éléments qui travers
 | [12. La colonne EXKALIBUR et les bâtiments des marges](F12_colonne_exkalibur_batiments.md) | les neuf lettres ornées ; l'écurie de Windsor et la ruine | 4, 8, 12 |
 | [13. Le narrateur et ses jours](F13_narrateur.md) | Bayard ; les jours de honte et de gloire ; le nombre trente ; la date du parchemin | 9, 11, 12 |
 | [14. Le préambule « Amis aventuriers »](F14_preambule.md) | l'énigme 12 racontée de l'autre côté | 12 |
-| [15. Les deux chronologies](F15_deux_chronologies.md) | Arthur dans l'ordre, saint Hugues à rebours ; la droite du roi | 2 à 12 |
+| [15. Les vies parallèles](F15_deux_chronologies.md) | Arthur dans l'ordre, saint Hugues à rebours, le Christ et Bayard en miroir ; la rencontre à Avalon ; la droite du roi | 1 à 12 |
 | [16. Les liens écartés](F16_liens_ecartes.md) | les rapprochements testés sans résultat | 1, 5, 6, 9, 12 |
+| [17. La gardienne de lumière](F17_gardienne_de_lumiere.md) | la gardienne du roi et celle du narrateur ; Élaine, la biche et Hélène | 3, 9, 10, 11 |

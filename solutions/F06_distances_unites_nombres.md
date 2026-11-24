@@ -37,7 +37,7 @@ Chaque distance ou nombre ressert au moins une fois, et c'est ce qui permet de v
 | **65 pierres** | énigme 10 : « Compte-les », un résultat intermédiaire qui « va vous servir plus tard » (FAQ07-064, 07-151) : 11 + 8 + 9 + 4 + 23 + 10 sur les six cercles de Machrie Moor | énigme 11 : le cap de 65°, les chiffres 1, 3, 5 et « ? » de l'enluminure 11 étant les numéros des cercles, « à corriger, à compléter, à agréger » (FAQ06-150) | compte 60 % ; angle 55 % |
 | **604,9 km**, la longueur de la garde | énigme 1 | énigme 11 : l'ultime traversée, 606,7 km (0,3 %) ; la garde revient sur la lame (fil « L'épée », `F05_epee.md`) | lecture |
 | **24** | énigme 5 : les 24 chevaliers de la Table de Winchester | énigme 6 : les 24 cases du plateau | aucun lien |
-| **18 × 37 = 666**, puis 666² | énigme 8 : les pétales de la rose de la Sainte-Chapelle et l'an de la mort de Tibère | la même énigme : 443 556 pieds romains | calcul → Payns 40 % |
+| **18 × 37 = 666**, puis 666² | énigme 8 : les pétales de la rose de la Sainte-Chapelle et l'an de la mort de Tibère | la même énigme : 443 556 pieds romains | 666 : 90 % ; Payns 85 % |
 
 ## Les liens entre énigmes
 
@@ -55,6 +55,6 @@ Chaque distance ou nombre ressert au moins une fois, et c'est ce qui permet de v
 
 - **Quelle est la valeur de la lieue de l'énigme 1 ?** Elle est à déterminer par le joueur (FAQ01-002) ; seule la lieue de Paris a été vérifiée (35,7 km pour 35,5), et Montségur tient aussi par la périphrase cathare, indépendante du calcul.
 - **Les quillons gardent-ils leur taille d'une pose à l'autre ?** L'auteur ne répond pas ; les deux confirmations trouvées supposent deux conventions opposées, au sol et à l'écran, et ne s'additionnent pas.
-- **Quelle est la valeur exacte de « la même distance » des 4 C ?** 341,1 km sur la sphère, 341,4 km sur l'ellipsoïde ; Cîteaux a été choisi en partie parce qu'il ferme la chaîne à la bonne longueur (85 %).
+- **Quelle est la valeur exacte de « la même distance » des 4 C ?** 341,1 km sur la sphère, 341,4 km sur l'ellipsoïde ; Cîteaux, donné par les pions bleus du plateau (N.-D. CITEAUX), ferme aussi la chaîne à la bonne longueur (95 %).
 - **Le « compte-les » de l'énigme 10 vaut-il 65 ?** Le cercle 2 avait « sept ou huit » dalles : 64 ou 65 ; une somme naturelle sur neuf tombe sur 65.
 - **Quel est le pas de l'énigme 12 ?** Un seul pas pour les dix, dix et huit pas (FAQ06-034), 0,75 m dans la solution ; avec le pas romain de 1,48 m, le vecteur de la grande roche au coffre passe de 7,5 m au nord et 13,5 m à l'est à 14,8 m et 26,6 m.
