@@ -23,13 +23,13 @@
 
 | Élément | Source | Ce qu'il donne |
 |---|---|---|
-| « Le roi allait rejoindre en barque le château de la gardienne de lumière » | texte | un château qu'on ne rejoignait qu'en bateau (FAQ07-083) ; la gardienne est « faite de lumière » (FAQ06-228), et ce château a un lien avec le Graal (FAQ07-112) |
+| « Le roi allait rejoindre en barque le château de la gardienne de lumière » | texte | un château qu'on ne rejoignait qu'en bateau (FAQ07-083) ; la gardienne est « faite de lumière » (FAQ06-228), et ce château a un lien avec le Graal (FAQ07-112) ; qui elle est, Élaine, et ce qu'elle relie sur la planche (F17) |
 | « l'une autour de l'Amour, l'autre autour de Rome », « Rome et Amour. Nomme-les » | texte | **ROMA** et **AMOR**, palindromes l'un de l'autre ; lus d'un trait, avec demi-tour sur le A : **ROMAMOR**, sept lettres |
 | « Respecte la règle à la lettre, et prononce le nom de la Terre du 10ème père. (_) » | texte | la **Règle du Temple**, adoptée au concile de Troyes en 1129 pour Hugues de Payns (énigme 8) ; dans le texte français, la liste « Les nons des peres qui furent au concile » donne en dixième l'évêque de Chaalons : **Châlons**, une lettre, **C** |
 | « Prononce enfin le nom de Dieu. Garde ses trois premières lettres. (___) » | texte | le nom dans une autre langue (FAQ05-085), un dieu « familier dans le contexte de la chasse » (FAQ07-237) : *Iehova*, forme latine de l'époque, **IEH** |
-| « Sur l'île au sud, elles entouraient le roi, parmi ses fiers aïeux » | texte | l'île d'**Arran**, au sud d'Eilean Donan ; ses pierres dressées entourent le « siège de Fingal », roi légendaire, parmi des cairns funéraires |
-| « Compte-les » | texte | un premier résultat, intermédiaire, qui « va vous servir plus tard » (FAQ07-064, 07-151) |
-| « et mesure la distance qui les sépare de la gardienne » | texte | un second résultat, distinct du premier (FAQ07-147) |
+| « Sur l'île au sud, elles entouraient le roi, parmi ses fiers aïeux » | texte | l'île d'**Arran**, plein sud d'Eilean Donan, et toujours une île (FAQ04-079) ; le roi est **Arthur**, le même qui rejoint la gardienne en barque et qui a tournoyé autour de Rome (FAQ04-113) ; « elles » sont des objets non vivants, d'une seule catégorie (FAQ07-053) : les pierres dressées des six cercles de **Machrie Moor**, qui l'entourent comme la Table ronde ; les « aïeux » sont les cairns funéraires de la lande, que l'on croise à l'heure de la mort (FAQ07-076) |
+| « Compte-les » | texte | un premier résultat, intermédiaire, qui « va vous servir plus tard » (FAQ07-064, 07-151) ; on compte « elles » seules, sans les aïeux (FAQ08-L705), des éléments « identifiables et visibles depuis Google Maps » (FAQ05-056), dont les notices en ligne donnent le nombre (FAQ05-021) : 11 + 8 + 9 + 4 + 23 + 10 = **65** pierres d'origine ; le compte « vous aide à trouver la bonne distance » (FAQ03-079), car il désigne ce qu'on mesure |
+| « et mesure la distance qui les sépare de la gardienne » | texte | un second résultat, distinct du premier (FAQ07-147), et une distance spatiale (FAQ04-152) ; on la prend à vol d'oiseau, des cercles jusqu'au château de la gardienne, où elle se trouve (FAQ04-025, 04-141) : Eilean Donan → Machrie Moor = **193,1 km**, au cap 176° ; c'est la « même distance » que celle de l'énigme 11 (FAQ03-224) |
 | la nappe bleue, ses médaillons, quatre sabliers et quatre étoiles | enluminure | la copie du **vitrail du Zodiaque de Chartres** (énigme 9) ; les huit médaillons remplacés donnent **SCOTLAND**, « réponse intermédiaire » de la nappe (FAQ07-213) |
 | la bannière FAC ET SPERA, la main au cimeterre sortant d'une couronne | enluminure | la devise et le cimier du clan **Matheson**, fondateur d'**Eilean Donan** |
 | la barque, vue par la fenêtre | enluminure | le roi rejoint le château en barque : « vous avez sur l'une des enluminures une barque » (FAQ07-083) |
@@ -58,17 +58,17 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 2. **La bannière donne le château.** FAC ET SPERA (« agis et espère ») est la devise du clan Matheson, fondateur d'**Eilean Donan**, sur un îlot du Loch Duich, accessible seulement en bateau jusqu'au pont du XXe siècle : « le château de la gardienne de lumière ».
 3. **Les lettres donnent les cercles.** **ROMAMOR** (« Rome et Amour, nomme-les ») + **C** (Châlons, « la Terre du 10e père » dans la Règle du Temple en français) + **IEH** (les trois premières lettres d'*Iehova*) : ces onze lettres, « pas dans l'ordre mais rien ne manque » (FAQ06-173), forment l'anagramme exacte de **MACHRIE MOOR**, la seule de ce type parmi 93 554 noms de lieux britanniques et irlandais. Machrie Moor est un ensemble de six cercles de pierres néolithiques sur l'île d'Arran, plein sud d'Eilean Donan (cap 176°).
 4. **La distance.** Les cercles de Machrie Moor « entourent le roi » sur « l'île au sud ». Eilean Donan → Machrie Moor : **193,1 km**, la « même distance » de l'énigme 11 ; multipliée par π, elle tombe sur le château Bayard à 0,02 % près.
-5. **Le compte.** L'auteur annonce deux résultats différents : compter, puis mesurer (FAQ07-147). Le compte est « un résultat intermédiaire » qui « va vous servir plus tard » (FAQ07-064, 07-151), « autrement » que la distance (FAQ 8). Ce sont les pierres des six cercles, données par les notices en ligne (« vous trouverez toutes les informations dans vos recherches en ligne », FAQ05-021) :
+5. **Le compte.** L'auteur annonce deux résultats différents : « vous allez compter ce qu'il y a à proximité du roi et vous allez ensuite mesurer la distance » (FAQ07-147). Le roi est Arthur, le même dans tout le texte (FAQ04-113) : celui qui a tournoyé autour de Rome, contre laquelle il part en guerre chez Geoffroy de Monmouth, et qui rejoint la gardienne en barque. « Elles » sont les pierres des cercles qui l'entourent, comme ses chevaliers autour de la Table ronde ; le cercle 5, *Suidhe Coire Fhionn*, « le siège du chaudron de Fingal », donne au lieu un siège royal. La lande en compte six. James Bryce a relevé les cinq premiers en 1861 et les a numérotés de 1 à 5 ; il a donné les numéros 6 à 9 à des cairns et à des menhirs, et le 10 à un cercle isolé à 1 km à l'ouest, hors du groupe ; le cercle 11 a été découvert en 1978 sous la tourbe. On compte les pierres d'origine de chaque cercle, debout, tombées ou enfouies, telles que les donnent les notices en ligne (« vous trouverez toutes les informations dans vos recherches en ligne », FAQ05-021). Le compte est « un résultat intermédiaire » qui « va vous servir plus tard » (FAQ07-064, 07-151), « autrement » que la distance (FAQ 8).
 
-| Cercle | Pierres | Ce que disent les notices | Sur l'enluminure 11 |
+| Cercle | Pierres d'origine | Ce que disent les notices | Debout aujourd'hui |
 |---|---|---|---|
-| 1 | 11 | six blocs de granite et cinq dalles de grès | pierre « 1 » |
-| 2 | 8 | « sept ou huit » dalles de grès | absent : à compléter |
-| 3 | 9 | neuf pierres à l'origine | pierre « 3 » |
-| 4 | 4 | quatre blocs de granite | absent : à compléter |
-| 5 | 23 | le siège de Fingal, deux anneaux de 8 et 15 pierres | pierre « 5 » |
-| 11 | 10 | dix pierres basses | pierre « ? » |
-| **total** | **65** | | l'angle de l'énigme 11 |
+| 1 | 11 | six blocs de granite et cinq dalles de grès, en alternance | 7 : quatre blocs sont tombés |
+| 2 | 8 | « sept ou huit » grandes dalles de grès | 3 intactes, et des souches |
+| 3 | 9 | neuf pierres à l'origine | 1, et des souches dans la tourbe |
+| 4 | 4 | quatre blocs de granite | 4 |
+| 5 | 23 | le siège de Fingal, deux anneaux de 8 et 15 blocs | 23 |
+| 11 | 10 | dix pierres basses, mises au jour par la fouille de 1978-1979 | 10, basses |
+| **total** | **65** | | 48 |
 
 ## Solution
 
@@ -92,14 +92,9 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 
 *Carte sommaire. D'Eilean Donan, le château de la gardienne, à l'île au sud : Machrie Moor, à 193,1 km ; en encart, les six cercles et leurs pierres, 65 au total. En gris, ce que l'énigme transmet à l'énigme 11.*
 
-**Limites.** Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %). ROMAMOR a été trouvé en partant de la réponse ; mais la décomposition est unique et redonne le C, obtenu indépendamment par la Règle. Le texte latin de la Règle insère l'évêque de Chartres en quatrième position, ce qui fait de Meaux le dixième père : avec M, rien ne fonctionne (environ 20 %). *Iehova* ne figure dans aucune énigme : sa source est probablement *Indiana Jones et la Dernière Croisade* (environ 70 %) ; *Highlander*, tourné à Eilean Donan, reste un clin d'œil possible, sans rôle dans la résolution. La distance discrimine peu : elle confirme le couple Eilean Donan / centre-ouest d'Arran, c'est l'anagramme qui désigne Machrie Moor. Pour le compte, le cercle 2 avait « sept ou huit » dalles : parmi les manières naturelles de compter, une sur neuf environ tombe sur 65.
+**Limites.** Le compte de 65 dépend de la manière de compter : le texte ne dit pas s'il faut prendre les pierres d'origine ou les seules pierres debout (48), et le cercle 2 avait « sept ou huit » dalles. C'est l'énigme 11, qui a besoin de 65, qui fixe la règle.
 
-**Confiance : 80 % ; usage du « compte-les » 60 %.**
-
-## Questions ouvertes
-
-- **Le château de la gardienne est-il Eilean Donan ?** La bannière FAC ET SPERA le désigne ; Castle Stalker, autre château écossais sur un îlot, reste possible (environ 20 %).
-- **Qui est la « gardienne de lumière » ?** Elle est « faite de lumière » (FAQ06-228) et son château a un lien avec le Graal (FAQ07-112). La meilleure lecture est Élaine, prénom glosé « éclat du soleil, biche, faon » : Élaine de Corbénic, fille du roi Pellès, porte le Graal ; l'auteur reconnaît un lien « fictionnel » entre la gardienne et Montsalvage, autre château du Graal (FAQ08-L1001) ; *Eilean* est l'anagramme d'*Elaine*. Son château n'a pas été rencontré avant (FAQ04-095), mais l'auteur ne dit pas si elle l'a été (FAQ06-044) : la biche de l'enluminure 3, qui est Élaine (énigme 3), serait cette première rencontre. Elle n'est pas établie. Le fil 17 rassemble la biche, la gardienne du roi et celle du narrateur.
+**Confiance : 90 % ; usage du « compte-les » 60 %.**
 
 <div class="pb"></div>
 
