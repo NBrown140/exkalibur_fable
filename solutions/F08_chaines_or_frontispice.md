@@ -16,9 +16,9 @@ Quatorze porteurs, tous sur la planche : le bandeau (cheval), les deux rinceaux 
 
 *Les quatorze porteurs d'anneaux d'or, dans l'ordre de la planche, avec le nombre de maillons de chacun : 38 au total, 39 avec le cercle central de la couronne. Les cercles cyan marquent les anneaux porteurs (anneau des rinceaux, anneau gris de la clé, bague du sacre), non comptés.*
 
-![Le frontispice : cheval noir, écu rouge, lion](images/frontispice_navarre.jpg)
+![Le frontispice et les armes de Saint-Palais](images/e11_frontispice_armes_saint_palais.jpg)
 
-*Le frontispice : le cheval noir à la chaîne d'or de cinq maillons, l'écu rouge vide, le lion à la boule verte.*
+*À gauche, le frontispice : le cheval noir à la chaîne d'or de cinq maillons, l'écu rouge vide, le lion à la boule verte. À droite, les armes de Saint-Palais, celles de Navarre : de gueules aux chaînes d'or posées en orle, en croix et en sautoir, une émeraude en cœur. Ce dessin compte 57 pièces de chaîne (9 anneaux, 16 maillons, 32 barrettes) ; le blasonnement n'en fixe aucun nombre (blason : Heralder, Wikimedia Commons, CC BY-SA 3.0).*
 
 ## Ce qu'il donne
 

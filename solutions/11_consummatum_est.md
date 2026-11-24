@@ -17,7 +17,7 @@
 
 ![Enluminure 11](images/enluminures/enluminure_11_r6_gauche_dragon_blanc_pierres_mage.jpg)
 
-*Enluminure 11. À gauche, l'ermite auréolé à la lance et au livre rouge ; au fond, le château sur son rocher et le chiffre « 3 » ; le dragon blanc à trois têtes crache le feu, deux anneaux d'or à la griffe ; sur la colline, les trois croix ; au premier plan, le chemin de pierres en croix aux quatre R, les pierres à enseignes de cartes et les pierres chiffrées.*
+*Enluminure 11. À gauche, l'ermite auréolé à la lance et au livre rouge ; au fond, le château sur son rocher et le chiffre « 3 » ; le dragon blanc à trois têtes crache le feu, trois anneaux d'or à la griffe ; sur la colline, les trois croix ; au premier plan, le chemin de pierres en croix aux quatre R, les pierres à enseignes de cartes et les pierres chiffrées.*
 
 ## Éléments utilisables
 
@@ -33,20 +33,21 @@
 | la croix de pierres aux quatre R | enluminure | découpe l'image en quatre quadrants (FAQ07-127). C'est la croix PATERNOSTER du [carré SATOR](https://fr.wikipedia.org/wiki/Carr%C3%A9_Sator) de l'énigme 3 : ses R sont aux positions 5 et 11 du mot, écrit de gauche à droite et de haut en bas ; l'auteur parle d'« une action à faire » (FAQ07-098) |
 | quatre pierres à enseignes : ♥ D au nord-ouest, ♣ C au nord-est, ♦ au sud-est, ♠ au sud-ouest | enluminure | la **zone** de l'angle : le quadrant nord-est, qui réunit ♣ C et le « ? » (FAQ07-086) |
 | quatre pierres chiffrées : 3 au nord-ouest, « ? » au nord-est, 1 au sud-est, 5 au sud-ouest | enluminure | le **rayon** : ce sont des numéros de cercles de Machrie Moor, posés comme sur le plan du site, « carte rudimentaire » (FAQ 8), « à corriger, à compléter, à agréger » (FAQ06-150) |
-| le dragon blanc à trois têtes | enluminure | Cerbère, gardien des morts, sur la rive de l'ultime traversée ; la même créature est peinte au bout de la lame sur l'enluminure 1 : un renvoi de cette énigme à la lame (40 %) |
+| le dragon blanc à trois têtes | enluminure | le second des « deux monstres » de l'épopée (énigme 8) : avec la bête du Loch Ness au bout de la lame (enluminure 1), ce sont les deux seules créatures blanches à trois têtes de la planche, « de même nature » (FAQ04-037) et voulues par le cahier des charges (FAQ01-086, FAQ 8) ; il garde la rive de l'ultime traversée, « un ennemi de taille » (FAQ05-130) ; il ne donne ni angle ni distance |
 | les trois croix sur la colline | enluminure | le Golgotha, où le Christ dit *Consummatum est* ; c'est ce qui associe l'image au texte |
-| le château sur son rocher et le « 3 » à son pied | enluminure | ici, le cercle 3 de Machrie Moor ; l'enluminure 11 aide « en partie » à placer les troisième et onzième de l'énigme 12 (FAQ07-239) |
+| le château sur son rocher et le « 3 » à son pied | enluminure | le « 3 » est le cercle 3 de Machrie Moor ; l'enluminure 11 aide « en partie » à placer les troisième et onzième de l'énigme 12 (FAQ07-239). Le château n'est pas identifié, et l'identifier n'avance pas « vers le Graal » (FAQ08-L90-91) : qu'il soit une tour de château n'a « pas réellement d'importance » (FAQ04-148), et l'auteur ne dit ni s'il faut le reconnaître (FAQ03-248) ni s'il a déjà été trouvé (FAQ06-085) |
+| « S. Chiapuso XXV », en long dans la marge droite | enluminure | la signature de l'enlumineuse, Sonia Chiapuso, et l'année 2025 (rapport A46) ; à la question « le narrateur a-t-il signé une enluminure ? », l'auteur répond seulement qu'il est « l'auteur global de toutes les énigmes » (FAQ08-L981-982) ; sans rôle |
+| les eaux qui coulent sous les trois croix | transversal : zodiaque | ♒ Verseau : un lien faible ; l'association de ce texte à cette image tient par les trois croix du Golgotha |
+| la lettrine **C** noire, une tour-château à long rempart | transversal : lettrines | le noir de Saturne, planète maîtresse du Verseau ; avec la ruine d'*Ecce homo*, l'une des deux seules lettrines à château |
+| le titre *Consummatum est* (Jn 19,30) | transversal : titres | avec *Ecce homo* (Jn 19,5, énigme 3), l'un des deux titres tirés de Jean 19 |
 | le cheval noir à la chaîne d'or, l'écu rouge vide, le lion qui tient une boule verte | transversal : frontispice | les armes de **Navarre** recomposées : de gueules aux chaînes d'or, une émeraude au centre. Ce sont les armes de Saint-Palais |
-| les 38 ou 39 maillons d'or dispersés sur la planche, dont deux à la griffe du dragon | transversal : chaînes d'or | la même chaîne de Navarre, « l'autre chose qui transparaît dans tout le parchemin » |
+| les maillons d'or semés sur la planche, 38 ou 39 sur quatorze porteurs | transversal : chaînes d'or | la chaîne du blason de Navarre, répétée partout : l'« autre chose, qui transparaît dans tout le parchemin », par laquelle on trouve Montsalvage (FAQ06-125) ; troisième appui de Saint-Palais, après le nom et le frontispice. Leur nombre, « important » (FAQ06-205), ne sert pas ici |
 | la table « parfaitement ronde, à la décimale près », « ηὕρηκα » | transversal : énigme 5 | le nombre π d'Archimède, que cette énigme utilise comme multiplicateur |
 | les pierres des six cercles de Machrie Moor, « compte-les » | transversal : énigme 10 | 11 (cercle 1), 8 (cercle 2), 9 (cercle 3), 4 (cercle 4), 23 (cercle 5), 10 (cercle 11) : un total de **65** |
 | le valet de trèfle, Lancelot, assis dans le quart nord-est de la Table de Winchester | transversal : têtes casquées, Table ronde | « ? » = 11 = valet de trèfle : le quadrant nord-est est celui du chevalier ; les quatre têtes casquées de la planche sont les quatre valets du jeu français |
 | le pommeau de l'épée réelle, octogonal, gravé N, E, S, O | transversal : l'épée | « N'oubliez pas l'épée » (FAQ05-101) : une arête de l'octogone tombe entre le nord-est et l'est, vers 64 à 67° |
 | le « lieu du dernier chevalier » | transversal : narrateur (énigme 9) | le **château Bayard**, maison natale du narrateur, « confirmateur de la méthode de décryptage de l'angle » (FAQ 8). Le dernier chevalier lui-même est « un mythe » (FAQ07-222), sans doute Ogier le Danois, valet de pique, emmené à Avalon par la fée Morgane |
-| la cascade qui verse ses eaux | transversal : zodiaque | ♒ Verseau, onzième signe : le numéro de l'énigme (lien faible) |
-| la lettrine **C** noire, une tour-château à long rempart | transversal : lettrines | le noir de Saturne, planète maîtresse du Verseau ; avec la ruine d'*Ecce homo*, l'une des deux seules lettrines à château |
-| le titre *Consummatum est* (Jn 19,30) | transversal : titres | avec *Ecce homo* (Jn 19,5, énigme 3), l'un des deux titres tirés de Jean 19 |
-| l'ermite auréolé à la lance, au livre rouge | transversal : livres chiffrés | porteur : vieillard à barbe blanche en capuchon d'ermite, pieds nus, son auréole tracée en fin anneau clair autour du capuchon ; **Thomas**, apôtre, tué d'un coup de lance selon la tradition, ou **Matthias**, l'apôtre élu à la place de Judas (F09) ; chiffre lu : **II** répété quatre fois en sautoir autour d'un cercle, sur un livre rouge bordé d'or ; il peut aussi se lire XII ou VIII ; l'un des six livres chiffrés (énigme 8) |
+| l'ermite auréolé à la lance, au livre rouge | transversal : livres chiffrés | porteur : vieillard à barbe blanche en capuchon d'ermite, pieds nus, son auréole tracée en fin anneau clair autour du capuchon ; **Thomas**, apôtre, tué d'un coup de lance selon la tradition, ou **Matthias**, l'apôtre élu à la place de Judas (F09) ; chiffre lu : **II** répété quatre fois en sautoir autour d'un cercle, sur un livre rouge bordé d'or ; l'un des six livres chiffrés (énigme 8) |
 | la lame de l'énigme 1 | transversal : l'épée | passe à 0,2 km de Saint-Palais : un contrôle du départ |
 | la Grande-Chartreuse | transversal : les six C | sixième et dernier C, sur lequel la traversée « passe » (FAQ06-252, 07-178) ; Hugues d'Avalon y fut moine |
 
@@ -54,9 +55,17 @@
 
 L'énigme donne trois choses à assembler, un départ, une distance et un angle, puis un lieu qui confirme le tout.
 
-**Le départ : Montsalvage est Saint-Palais.** « Le palais » qu'on laisse « s'éloigner à l'horizon » est Saint-Palais. L'indice officiel renvoie au frontispice, le bandeau doré de la planche : un cheval noir à la chaîne d'or, un écu rouge vide et un lion qui tient une boule verte recomposent les armes de Navarre, celles de Saint-Palais. Les maillons d'or dispersés sur la planche sont la même chaîne, et la lame de l'énigme 1 passe à 0,2 km de la ville.
+**Le départ : Montsalvage est Saint-Palais.** Trois indices y mènent.
 
-![Le frontispice : cheval noir, écu rouge, lion](images/frontispice_navarre.jpg)
+- *Le nom.* « Le palais » qu'on laisse « s'éloigner à l'horizon » est Saint-Palais, ancienne capitale de la Basse-Navarre.
+- *Le frontispice.* L'indice officiel, « son écu se dresse à dextre du cheval », renvoie au bandeau doré de la planche : un cheval noir à la chaîne d'or, un écu rouge vide et un lion qui tient une boule verte recomposent les armes de Navarre, de gueules aux chaînes d'or, une émeraude en cœur. Ce sont les armes de Saint-Palais.
+- *Les maillons d'or.* Trente-huit maillons d'or sont semés sur quatorze porteurs de la planche (F08) : c'est la chaîne du blason, répétée partout. L'auteur dit qu'on trouve Montsalvage par « autre chose, qui transparaît dans tout le parchemin » (FAQ06-125), et qu'on peut le trouver sans le texte traduit des énigmes (FAQ08-L568-572). Le nombre de maillons ne compte pas ici : le blason n'en fixe aucun, et ses dessins en ont une cinquantaine.
+
+La lame de l'énigme 1 passe en outre à 0,2 km de la ville.
+
+![Le frontispice et les armes de Saint-Palais](images/e11_frontispice_armes_saint_palais.jpg)
+
+*À gauche, le frontispice de la planche : le cheval noir à la chaîne d'or, l'écu rouge vide, le lion qui tient une boule verte. À droite, les armes de Saint-Palais, celles de Navarre : de gueules aux chaînes d'or, une émeraude en cœur (blason : Heralder, Wikimedia Commons, CC BY-SA 3.0).*
 
 **La distance : 193,1 km × π = 606,7 km.** « La même distance » est celle de l'énigme 10, Eilean Donan → Machrie Moor. « 1F fois très parfaitement » se lit ιϜʹ = 16, la seizième lettre grecque, π, qui rappelle la table « parfaitement ronde, à la décimale près » de l'énigme 5.
 
@@ -64,8 +73,12 @@ L'énigme donne trois choses à assembler, un départ, une distance et un angle,
 
 **L'angle : 65°, lu sur l'enluminure.** L'enluminure contient plusieurs cryptos distincts (FAQ07-190, 07-035) ; les enseignes et les chiffres sont « deux cryptos différentes » (FAQ 8). L'auteur décrit le mécanisme : une aide pour « confirmer que vous êtes dans la bonne zone de l'angle », puis « repréciser au sein de cette zone quel est le bon rayon » (FAQ07-086).
 
-- *La zone.* La croix de pierres découpe l'image en quatre quadrants, chacun avec une enseigne et un chiffre. Le quadrant nord-est, 0° à 90°, réunit ♣ C et le « ? ». Le « ? » vaut 11, et le 11 de trèfle est le valet, ou chevalier, de trèfle : Lancelot, qui siège dans le quart nord-est de la Table de Winchester. Le pommeau de l'épée réelle porte la rose N, E, S, O, et son octogone place une arête entre le nord-est et l'est, vers 64 à 67°.
-- *Le rayon.* Les chiffres 1, 3, 5 et « ? » sont les numéros de quatre cercles de Machrie Moor, disposés comme sur le plan du site. On les corrige en remplaçant chaque numéro par le nombre de pierres du cercle (11, 9, 23, 10) ; on complète avec les deux cercles centraux absents du dessin (8 et 4) ; on agrège : 11 + 8 + 9 + 4 + 23 + 10 = **65°**. L'auteur dit que les quatre chiffres « ne se suffisent pas à eux-mêmes » et laisse « compter par vous-même » (FAQ06-100, 07-294).
+- *La zone.* La croix de pierres découpe l'image en quatre quadrants, chacun avec une enseigne et un chiffre. Le quadrant nord-est, 0° à 90°, réunit ♣ C et le « ? ». Le « ? » est un nombre (FAQ05-163), et les trois autres chiffres « aiguillent » vers lui (FAQ06-100) : 1, 3 et 5 sont les numéros de trois cercles de Machrie Moor, peints à la place qu'ils ont sur le plan du site, le 3 au nord-ouest, le 5 au sud-ouest, le 1 au sud-est. En s'« orientant » (FAQ05-091), la place du « ? », juste au-dessus du 1, est celle du cercle 11, à 30 m au nord du cercle 1. Le « ? » vaut donc 11, et le 11 de trèfle est le valet, ou chevalier, de trèfle : Lancelot, qui siège dans le quart nord-est de la Table de Winchester. Le pommeau de l'épée réelle porte la rose N, E, S, O, et son octogone place une arête entre le nord-est et l'est, vers 64 à 67°.
+- *Le rayon.* Les quatre numéros de cercles, 1, 3, 5 et 11, se corrigent en remplaçant chaque numéro par le nombre de pierres du cercle (11, 9, 23, 10) ; on complète avec les deux cercles centraux absents du dessin (8 et 4) ; on agrège : 11 + 8 + 9 + 4 + 23 + 10 = **65°**. L'auteur dit que les quatre chiffres « ne se suffisent pas à eux-mêmes » et laisse « compter par vous-même » (FAQ06-100, 07-294).
+
+![Les pierres chiffrées de l'enluminure 11 et le plan de Machrie Moor](images/e11_plan_machrie_moor.png)
+
+*À gauche, les quatre pierres chiffrées de l'enluminure 11. À droite, les six cercles de Machrie Moor à leur place réelle, nord en haut (positions Canmore). Le 3, le 5 et le 1 sont peints là où sont les cercles 3, 5 et 1 ; le « ? », au-dessus du 1, est à la place du cercle 11. Les cercles 2 et 4, entre les autres, ne sont pas peints : on les ajoute au compte.*
 
 ![Enluminure 11 : les quatre quadrants, la zone et le rayon de l'angle](images/a65_enluminure11_quadrants.png)
 
@@ -73,7 +86,7 @@ L'énigme donne trois choses à assembler, un départ, une distance et un angle,
 
 **En chemin, le dernier C.** La traversée passe à 0,3 km de la **Grande-Chartreuse**, sixième et dernier C, « toujours un C aujourd'hui » (FAQ07-058), où Hugues d'Avalon fut moine.
 
-**La croix de pierres sert plus loin.** Ses quatre R sont la croix PATERNOSTER du carré SATOR de l'énigme 3. Ce fil ne sert pas à l'angle ; il lie les rangs 3 et 11 pour l'énigme 12.
+**La croix de pierres.** Ses quatre R sont la croix PATERNOSTER du carré SATOR de l'énigme 3 : sur chaque bras, ils sont aux positions 5 et 11 du mot. L'auteur ne nie pas ce lien et parle d'une « action à faire » qu'il ne peut dévoiler (FAQ07-098). Ce chemin ne représente pas un lieu réel de la quête (FAQ08-L983-985) : c'est une figure, pas un plan de terrain. La croix découpe l'image en quadrants ; elle ne donne pas l'angle, et l'action reste inconnue.
 
 Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométrie (le narrateur, saint Hugues) : voir « Pourquoi la tour d'Avalon », après la solution.
 
@@ -93,7 +106,7 @@ Pourquoi l'arrivée à la tour d'Avalon tient au-delà de cette seule géométri
 - **Distance** : 193,1 km × π = 606,7 km ; le point à 606,7 km au cap 65° tombe à 0,14 km du château Bayard.
 - **Cap** : 65° depuis le nord = 11 + 8 + 9 + 4 + 23 + 10 pierres de Machrie Moor, dans le quadrant nord-est de l'enluminure 11.
 
-**Ce que l'énigme transmet.** La **tour d'Avalon**, « chemin de rempart » et point de départ de l'énigme 12 (FAQ05-195). La longueur de la traversée (606,7 km) est, à 0,3 % près, celle de la garde de l'énigme 1 (604,9 km) : la troisième garde « revient » sur l'épée restée en place, une lecture de « Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être » (énigme 12) ; elle arrive de l'ouest-sud-ouest, et le roi laisse son épée « aux portes d'Avalon ». La croix PATERNOSTER et le « 3 » au pied du château servent à l'énigme 12.
+**Ce que l'énigme transmet.** La **tour d'Avalon**, « chemin de rempart » et point de départ de l'énigme 12 (FAQ05-195). La longueur de la traversée (606,7 km) est, à 0,3 % près, celle de la garde de l'énigme 1 (604,9 km) : la troisième garde « revient » sur l'épée restée en place, une lecture de « Tombée par trois fois, elle était revenue là où elle n'avait jamais cessé d'être » (énigme 12) ; elle arrive de l'ouest-sud-ouest, et le roi laisse son épée « aux portes d'Avalon ». L'enluminure 11 aide « en partie » à placer les troisième et onzième de l'énigme 12 (FAQ07-239).
 
 </div>
 
@@ -130,7 +143,6 @@ Les deux solutions de repli, Winchester → Urquhart (si Montsalvage est Winches
 
 - **Montsalvage est-il Saint-Palais ?** Le frontispice et les chaînes d'or recomposent les armes de Navarre (50 %) ; prise à la lettre, « à dextre » désigne mieux l'écu de Winchester, d'où aucun multiplicateur ne mène à un rempart crédible.
 - **Qui est le « dernier chevalier » ?** C'est « un mythe » (FAQ07-222) ; Ogier le Danois, valet de pique emmené à Avalon par Morgane, est la lecture retenue, Lancelot et Perceval restent possibles ; son lieu, la maison natale de Bayard, confirme l'angle.
-- **Pourquoi la même créature blanche à trois têtes est-elle peinte sur les enluminures 1 et 11 ?** C'est voulu (FAQ01-086, FAQ 8), sans explication de l'auteur ; la lecture retenue est un renvoi à la lame de l'énigme 1 (40 %).
 - **Quelle est l'« action à faire » avec le chemin de pierres ?** Le chemin aux quatre R est la croix PATERNOSTER du carré SATOR complété de l'énigme 3 ; l'auteur ne peut pas « dévoiler l'action à faire par rapport à l'enluminure onze » (FAQ07-098). Remplir les pierres de lettres, compter les vingt et une pierres, lire la croix comme un plan : rien ne produit un point (énigme 12, fil F03).
 
 <div class="pb"></div>
@@ -155,7 +167,7 @@ Les deux solutions de repli, Winchester → Urquhart (si Montsalvage est Winches
 
 **Le dernier chevalier.** Ogier le Danois, valet de pique, emmené à Avalon par Morgane, est la lecture la plus probable du « mythe » (FAQ07-222). Lancelot, valet de trèfle, conduit par son siège de la Table de Winchester (27,4 à 41,0°) vers Avallon, dans l'Yonne (38,1°, à 0,96 % de la distance), dont les armes sont peintes sur la carte du jeu ; mais le terrain d'Avallon ne convient pas à l'énigme 12 (rapport A41, 5 %) et aucune orientation de la Table ne mène à l'Isère (rapport A42). Maximilien Ier, *der letzte Ritter*, est écarté (moins de 3 %) : ni l'Autriche ni aucun de ses lieux ne sont dans les six pays. La FAQ 8 laisse entendre que le narrateur et le dernier chevalier pourraient être deux personnes ; cela ne change pas l'énigme 11, où le château Bayard n'est qu'un confirmateur.
 
-**Le dragon blanc à trois têtes.** Les deux seules créatures blanches à trois têtes de la planche sont au bout de la lame, sur l'enluminure 1, et sur la rive de l'enluminure 11. Les deux traits sont voulus : au Loch Ness, la bête est « représentée de façon différente » sur l'enluminure et sur la carte « pour des raisons qui font partie du cahier des charges » (FAQ01-086) ; la couleur blanche et les trois têtes du dragon de l'enluminure 11 étaient « précisées dans le cahier des charges » (FAQ 8). L'auteur refuse de relier les deux (FAQ 8, FAQ06-143) et le dit seulement « un ennemi de taille » (FAQ05-130). Lectures : un renvoi de l'énigme 11 à la lame de l'énigme 1, d'où part la traversée (40 %) ; le dragon blanc saxon de la prophétie de Merlin et Cerbère pour la traversée des morts (20 %) ; un retour en Écosse, contraire à π et à « aux portes d'Avalon » (15 %) ; une simple signature de l'enlumineuse (25 %). Le dragon ne donne ni angle ni distance.
+**Le dragon blanc à trois têtes.** Les deux seules créatures blanches à trois têtes de la planche sont au bout de la lame, sur l'enluminure 1, et sur la rive de l'enluminure 11. Les deux traits sont voulus : au Loch Ness, la bête est « représentée de façon différente » sur l'enluminure et sur la carte « pour des raisons qui font partie du cahier des charges » (FAQ01-086) ; la couleur blanche et les trois têtes du dragon de l'enluminure 11 étaient « précisées dans le cahier des charges » (FAQ 8). L'auteur refuse de relier les deux (FAQ 8, FAQ06-143) et le dit seulement « un ennemi de taille » (FAQ05-130). La lecture retenue est celle de l'énigme 8 : ce sont les « deux monstres » de l'épopée, « de même nature » (FAQ04-037), « vrais monstres » (FAQ03-280) et « localisables » (FAQ07-203), l'un qui ouvre la quête au Loch Ness, l'autre qui garde la rive de l'ultime traversée. Elle bute sur le « serpent de mer » de l'auteur (FAQ01-086) : la bête du Loch Ness serait un serpent, pas un dragon. Autres lectures : un renvoi de l'énigme 11 à la lame de l'énigme 1, d'où part la traversée ; Cerbère, gardien des morts, pour la traversée payée de l'obole ; le dragon blanc saxon de la prophétie de Merlin ; une simple signature de l'enlumineuse. Le dragon ne donne ni angle ni distance.
 
 ![Les deux créatures blanches à trois têtes : enluminure 1 (gauche) et enluminure 11 (droite)](images/dragons_enl1_enl11.jpg)
 

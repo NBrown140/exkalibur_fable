@@ -30,7 +30,7 @@ La rose est droite, le I en haut sous le doigt de la femme ; seize aires (quatre
 |---|---|
 | La rose à chiffres romains (carte) et le pommeau N, E, S, O (épée réelle) → les huit pas (énigme 12) | **Lecture retenue, 50 % / 30 %** pour l'aide ; est 55 %, nord 25 % |
 | Les pictogrammes et les lieux des énigmes 1 et 5 | **Vérifié** : des confirmateurs, pas des solutions |
-| Le serpent de mer (carte), la bête au bout de la lame (enluminure 1) et le dragon blanc à trois têtes (enluminure 11) | « Une seule » bête sur la carte et l'enluminure 1 (FAQ01-086, vérifié) ; le dragon de l'enluminure 11 comme renvoi à la lame : lecture, 40 % (énigme 11) |
+| Le serpent de mer (carte), la bête au bout de la lame (enluminure 1) et le dragon blanc à trois têtes (enluminure 11) | « Une seule » bête sur la carte et l'enluminure 1 (FAQ01-086, vérifié) ; la bête de la lame et le dragon de l'enluminure 11 comme les « deux monstres » de l'épopée : lecture (énigme 8), qui bute sur le « serpent de mer » |
 | Les quatre vagues et la direction de l'ultime traversée (énigme 11) | **Écarté** par l'auteur (FAQ07-043) et par la mesure (rapport A30) |
 | Les quatre vagues et un astérisme (la tête du Dragon) | Lecture, ≈ 20 % ; sans emploi |
 | La rose ou le pommeau et l'angle de 65° (67,5° ENE) | **Écarté**, ≈ 10 % : convention écran, aucun chevalier (rapport A22) |
