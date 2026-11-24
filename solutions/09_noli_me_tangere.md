@@ -85,14 +85,9 @@ Le texte est écrit à la première personne : il faut identifier ce « je », p
 
 *Carte sommaire. En gris, la garde de l'énigme 7 et le royaume de l'énigme 5 ; leur croisée en forêt de Camors ; la même distance que les 4 C, vers l'est, jusqu'à Chartres (Chambord en contre-exemple) ; en encart, le château Bayard, maison natale du narrateur, à 1,1 km de la tour d'Avalon.*
 
-**Limites.** Le lien arthurien tient à l'épithète de Bayard, que d'autres lui ont donnée : aucun texte ne dit qu'un roman l'a lui-même « fortement inspiré » (FAQ04-116). La fenêtre de date dépend de la peinture de la Table de Winchester, datée de 1516 par Martin Biddle et de 1522 par d'autres. Bayard est identifié sans utiliser sa naissance près d'Avalon, sinon le raccourci tournerait en rond ; l'énigme 8 mène ensuite à la même tour par un autre chemin, Hugues d'Avalon, sans rien savoir du narrateur, et c'est cette rencontre qui fonde la confiance. Le vitrail du Zodiaque de Chartres est assez célèbre pour avoir été choisi indépendamment de l'énigme 9. La lettrine montre un tambour en relief de cinq ou six anneaux, pas le pavement plat à onze circuits de Chartres.
+**Limites.** Le lien arthurien tient à l'épithète de Bayard, que d'autres lui ont donnée ; l'auteur le dit lui-même « peu connu » (FAQ08-L538). La date du 25 mars 1524 repose sur une concordance du calendrier, le Vendredi saint tombant le jour de l'Annonciation, et non sur un texte.
 
 **Confiance : Bayard 90 % ; Chartres 90 % (Chambord en secondaire) ; Camors 90 % ; parchemin écrit le 25 mars 1524, 60 %.**
-
-## Questions ouvertes
-
-- **Qui est la « gardienne de lumière » que le combat d'une vie a coûtée au narrateur (FAQ05-104) ?** Deux lectures, gardées côte à côte. **Hélène Alleman**, sa mère, morte en 1504 pendant qu'il combat en Italie (Expilly, d'après Rochas), qui porte le prénom d'Élaine, la gardienne du roi de l'énigme 10 : elle a la lumière, mais aucun texte ne dit que la guerre la lui a coûtée. **La dame de Fluxas**, son premier amour, perdue parce que le duc de Savoie le donne à Charles VIII (*Loyal Serviteur*, chap. XIII) : elle a la cause, mais aucune lumière. Voir le fil 17.
-- **Comment le jour de gloire porte-t-il l'argent ?** La couleur est l'argent des trente deniers (FAQ07-022), la même pour les deux jours (FAQ05-129). Aucun chemin indépendant ne colore le 30 avril 1524 en argent : la Lune n'est qu'un croissant, le jour est un samedi, le Soleil est en Taureau, la liturgie est au blanc pascal. La meilleure lecture est qu'il la porte par le nombre, le « trente » du prix ; le jaune de Judas, et de Bourbon, le second traître présent à la mort de Bayard, reste secondaire.
 
 <div class="pb"></div>
 
