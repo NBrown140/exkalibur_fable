@@ -142,7 +142,7 @@ L'auteur recommande de dresser un « tableau macro » des éléments qui travers
 |---|---|---|
 | Le zodiaque | chaque enluminure porte le signe de son texte (section précédente) ; « le jour dernier » | toutes ; 12 |
 | [1. Les titres latins](F01_titres_latins.md) | six titres tirés de Jean, six d'autres sources ; les titres 3 et 11, seuls tirés de Jean 19 | toutes ; 12 |
-| [2. Les planètes et les couleurs](F02_planetes_couleurs.md) | l'héraldique du héraut Sicile et la couleur des lettrines ; les astres peints ; le ciel de l'enluminure 9 | 8, 9, 12 |
+| [2. Le zodiaque, les planètes et les couleurs](F02_zodiaque_planetes_couleurs.md) | le signe caché dans chaque enluminure ; l'héraldique du héraut Sicile et la couleur des lettrines ; les astres peints ; le ciel de l'enluminure 9 | toutes ; 8, 9, 12 |
 | [3. Le carré SATOR et la croix PATERNOSTER](F03_sator_paternoster.md) | TINTAGEL, le plateau CLAIRVAUX, la croix aux quatre R ; l'Alpha et l'Oméga | 3, 6, 11, 12 |
 | [4. Le *Roman de la Rose* de Marteau](F04_roman_de_la_rose.md) | le chapitre XIII cité dans l'énigme 7, le chapitre XI dans l'énigme 12 ; les troisième et onzième | 7, 12 |
 | [5. L'épée](F05_epee.md) | tracée, peinte et réelle ; les poses de la garde ; le pommeau ; la fissure | 1, 4, 7, 11, 12 |
