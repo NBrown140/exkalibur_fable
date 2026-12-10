@@ -1,0 +1,5 @@
+Ces images viennent d'une planche d'enluminures moderne, peinte dans le style français des années 1500-1520 pour un jeu d'énigmes sur la chevalerie ; chaque détail peut avoir été voulu par l'auteur du jeu. Lis les images avec l'outil Read. N'écris aucun fichier. Réponds en français, en 300 mots au plus.
+Images : c1.jpg (détail agrandi) et c2.jpg (l'enluminure entière), dans le dossier courant.
+1) Décris trait par trait le motif tracé sur le plat du livre jaune posé au sol.
+2) À quoi ce motif ressemble-t-il dans le reste de l'enluminure c2 ? Dis ce qui correspond et ce qui ne correspond pas.
+3) Quel livre cela peut-il être ? Donne trois candidats classés, avec tes raisons.

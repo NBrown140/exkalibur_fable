@@ -52,15 +52,15 @@ Deux autres femmes restent en arrière-plan. L'épouse que lui propose Anne de B
 5. **Ce que la chasse accomplit.** Selon la tradition, Bayard n'est pas enterré à Grignon mais aux Minimes, près de Grenoble. Le coffre, caché aux portes d'Avalon, le ramène près d'elle : une façon de changer le jour de honte en jour de gloire.
 6. **Une résonance.** Sainte Hélène, mère de Constantin, retrouve la Croix avec l'aide d'un Judas converti, Judas Cyriaque : l'instrument du jour de honte devient la relique de la gloire. Marignan, l'un des jours de gloire de Bayard, tombe le jour de l'Exaltation de la Sainte-Croix.
 
-L'hypothèse rend compte de six réponses de l'auteur :
+L'hypothèse rend compte de cinq réponses de l'auteur :
 - elle est « faite de lumière » (FAQ06-228) ;
 - le combat d'une vie la lui a « coûtée » (FAQ05-104) ;
-- il y a deux gardiennes, « celle du narrateur, pas celle du roi » (FAQ08-L175), l'une réelle, Hélène, l'autre légendaire, Élaine (FAQ08-L634) ;
+- il y a deux gardiennes : celle du roi, légendaire (FAQ05-157, FAQ08-L634), et celle du narrateur (FAQ05-104), qu'un joueur lui oppose sans que l'auteur réponde (FAQ08-L175-176) ; l'une serait Élaine, l'autre Hélène ;
 - elle a un lien « fictionnel » avec Montsalvage (FAQ08-L1001) ;
-- elle a peut-être été rencontrée avant l'énigme 10 (FAQ06-044) : c'est la biche ;
 - la toucher « ne sera pas utile » (FAQ08-L246) : c'est un nom et une tombe, pas un objet.
 
 Ce qui coince :
+- l'auteur dit qu'on n'a pas rencontré la gardienne de lumière avant l'énigme 10 : « Vous ne l'avez pas rencontrée avant » (FAQ07-274, après un refus en FAQ06-044) ; la biche de l'énigme 3 ne peut donc pas être une première rencontre de la gardienne ;
 - l'Élaine de Tintagel, fille de Gorlois, et celle de Corbénic, fille de Pellès, sont deux femmes : l'hypothèse ne tient que par le prénom ;
 - aucun texte ne dit que la guerre a coûté sa mère à Bayard ; on sait seulement qu'il était en Italie quand elle est morte (Expilly, d'après Rochas) ;
 - sa sépulture aux Minimes et celle de ses parents à Grignon sont à vérifier.
@@ -71,7 +71,7 @@ La dame de Fluxas reste l'autre lecture, celle de l'amour perdu à cause du serv
 
 | Lien | Verdict |
 |---|---|
-| La biche (E3) et la gardienne du roi (E10) : Élaine | **Lecture.** Le même prénom, par le rébus du faon et par l'anagramme d'Eilean ; l'auteur ne dit pas si la gardienne a été rencontrée avant l'énigme 10 (FAQ06-044) ; la biche serait cette première rencontre |
+| La biche (E3) et la gardienne du roi (E10) : Élaine | **Lecture.** Le même prénom, par le rébus du faon et par l'anagramme d'Eilean ; l'auteur dit que la gardienne n'a pas été rencontrée avant l'énigme 10 (FAQ07-274) : la biche n'en est pas une première rencontre, et le lien ne tient que par le prénom |
 | La gardienne du roi (E10) et Montsalvage (E11) | **Vérifié** pour l'existence du lien (FAQ08-L1001), **lecture** pour sa nature : le château du Graal, Corbénic chez les Français, Montsalvage chez Wolfram |
 | La gardienne du roi (E10) et le Graal | **Vérifié** : le château a un lien avec le Graal, « utile pour vous de comprendre les étapes de la quête » (FAQ07-112) ; Élaine de Corbénic porte le Graal |
 | La gardienne du roi (E10) et celle du narrateur (E9) | **Lecture**, si la gardienne du narrateur est Hélène : Élaine et Hélène sont le même prénom, et le narrateur aurait perdu sa propre « Élaine » comme le roi rejoint la sienne |

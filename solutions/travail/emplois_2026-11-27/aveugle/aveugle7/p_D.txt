@@ -1,0 +1,5 @@
+Ces images viennent d'une planche d'enluminures moderne, peinte dans le style français des années 1500-1520 pour un jeu d'énigmes sur la chevalerie ; chaque détail peut avoir été voulu par l'auteur du jeu. Lis les images avec l'outil Read. N'écris aucun fichier. Réponds en français, en 300 mots au plus.
+Images : d1.jpg et d2.jpg, dans le dossier courant. Ce sont deux moitiés du bandeau qui couronne toute la planche : de gauche à droite, un cheval, un écu, un lion.
+1) Décris le cheval, l'écu et le lion, avec ce que chacun porte ou tient.
+2) Si ce cheval a un nom, historique ou de fiction, lequel ? Donne trois candidats classés, avec pour chacun ce qui l'appuie et ce qui le contredit dans l'image.
+3) Même question pour le lion.

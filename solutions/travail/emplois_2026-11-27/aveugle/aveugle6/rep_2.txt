@@ -1,0 +1,9 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+**Meilleure réponse : les jours de la semaine, du mardi au lundi, avec une planète par jour.** Les couleurs héraldiques des planètes expliquent la plupart des signes.
+1. Le loup est l'animal de Mars : il désigne **Mars**, donc le **mardi**. Le petit signe dessous serait une forme du symbole de Mars.
+2. L'étoile blanche désigne **Mercure**, qui se voit comme une étoile pâle : c'est le **mercredi**. 3. L'arc-en-ciel désigne **Jupiter**, comme la lettrine des Poissons : c'est le **jeudi**.
+4. L'émeraude va avec le vert, couleur de **Vénus** : c'est le **vendredi**. 5. Le diamant correspond au noir (sable) dans le blason par les pierres, et l'ancre est noire : c'est **Saturne**, le **samedi**.
+6. L'arbre aux fruits d'or désigne le **Soleil**, donc le **dimanche**. On le « traverse » pour aller du samedi au croissant de **lune**, le **lundi**. Si le code est chiffré, cela donnerait 2-3-4-5-6-(7)-1.
+
+**Seconde réponse possible :** les mêmes planètes représentent les sept métaux de l'alchimie, dans l'ordre fer, mercure, étain, cuivre, plomb, puis or (l'arbre), puis argent (la lune).
+Dans cette lecture, le loup serait aussi l'antimoine des alchimistes, qui « dévore » les métaux.

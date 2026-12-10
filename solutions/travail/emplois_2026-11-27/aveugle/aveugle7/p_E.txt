@@ -1,0 +1,4 @@
+Ces images viennent d'une planche d'enluminures moderne, peinte dans le style français des années 1500-1520 pour un jeu d'énigmes sur la chevalerie ; chaque détail peut avoir été voulu par l'auteur du jeu. Lis les images avec l'outil Read. N'écris aucun fichier. Réponds en français, en 300 mots au plus.
+Image : e1.jpg, dans le dossier courant. Ce sont les quatre médaillons peints aux quatre coins de la planche, dans cet ordre : en haut à gauche, en haut à droite, en bas à gauche, en bas à droite.
+1) Décris chaque tête : coiffure ou casque, couleurs, barbe, orientation (face, trois quarts, profil ; tournée vers la gauche ou la droite), fond.
+2) L'auteur du jeu dit que ces quatre personnages sont à identifier, mais pas par leur visage. Quel groupe de quatre personnages nommés peuvent-ils former ? Donne trois candidats classés, avec tes raisons, et dis pour le premier quelle tête serait qui.

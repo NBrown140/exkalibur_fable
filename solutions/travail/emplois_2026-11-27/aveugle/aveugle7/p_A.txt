@@ -1,0 +1,5 @@
+Ces images viennent d'une planche d'enluminures moderne, peinte dans le style français des années 1500-1520 pour un jeu d'énigmes sur la chevalerie ; chaque détail peut avoir été voulu par l'auteur du jeu. Lis les images avec l'outil Read. N'écris aucun fichier. Réponds en français, en 300 mots au plus.
+Images : a1.jpg (détail) et a2.jpg (l'enluminure entière), dans le dossier courant.
+Sur les autres enluminures de la planche, les personnages debout dans la marge portent tous une auréole ; celui-ci n'en porte pas.
+1) Décris le personnage debout dans la marge gauche : ce qu'il porte, ce qu'il tient, ce qu'il montre, et ce qui est peint au-dessus de lui dans la même bande étroite.
+2) Qui est-ce ? Donne trois candidats classés ; pour chacun, les attributs peints qui l'appuient et ceux qui le contredisent.

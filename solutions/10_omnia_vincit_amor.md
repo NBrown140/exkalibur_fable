@@ -92,7 +92,7 @@ Le texte demande trois noms (Rome et Amour, la Terre du dixième père, Dieu) et
 
 *Carte sommaire. D'Eilean Donan, le château de la gardienne, à l'île au sud : Machrie Moor, à 193,1 km ; en encart, les six cercles et leurs pierres, 65 au total. En gris, ce que l'énigme transmet à l'énigme 11.*
 
-**Limites.** Le compte de 65 dépend de la manière de compter : le texte ne dit pas s'il faut prendre les pierres d'origine ou les seules pierres debout (48), et le cercle 2 avait « sept ou huit » dalles. C'est l'énigme 11, qui a besoin de 65, qui fixe la règle.
+**Limites.** Le compte de 65 dépend de la manière de compter : le texte ne dit pas s'il faut prendre les pierres d'origine ou les seules pierres debout (48), et le cercle 2 avait « sept ou huit » dalles. C'est l'énigme 11, qui a besoin de 65, qui fixe la règle. Le compte ne devient un angle que par l'enluminure 11 : l'auteur dit que cet angle ne peut pas « être trouvé et confirmé dans une énigme précédente » (FAQ06-088).
 
 **Confiance : 90 % ; usage du « compte-les » 60 %.**
 

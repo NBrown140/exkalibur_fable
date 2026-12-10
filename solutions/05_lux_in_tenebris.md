@@ -4,7 +4,7 @@
 <img src="images/lettrines/lettrine_05.jpg" alt="Lettrine 5">
 <div>
 <p><b>Signe :</b> ♌ Lion, 5<sup>e</sup> signe du zodiaque · enluminure 10</p>
-<p><b>Lettrine :</b> <b>L</b> d'or <span class="pastille" style="background:#c9a227"></span>, couleur de le Soleil, planète maîtresse du Lion</p>
+<p><b>Lettrine :</b> <b>L</b> d'or <span class="pastille" style="background:#c9a227"></span>, couleur du Soleil, planète maîtresse du Lion</p>
 </div>
 </div>
 

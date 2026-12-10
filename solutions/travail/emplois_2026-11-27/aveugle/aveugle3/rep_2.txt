@@ -1,0 +1,9 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+**Meilleure réponse**
+1) Les absents sont **Thomas** et **Jacques le Mineur**. Selon la tradition, Thomas a fourni l'article « descendit ad inferos » (l'entrée du Styx) et Jacques l'article « ascendit ad caelos » (les grilles de Saint-Pierre). Judas, lui, est le traître, remplacé par Matthias.
+2) Le livre est le **Symbole des Apôtres (le Credo)**. Selon la légende, chaque apôtre en a écrit un article, et les chiffres romains sur les livres sont les numéros de ces articles. L'« appel » suit l'ordre Pierre I, André II, Jacques le Majeur III…
+3) Il faut ranger dans l'ordre les chiffres liés à l'un des absents, puis les lire comme une référence dans l'Évangile de **Jean**, le « fils » (« Voici ton fils »). On pourrait tomber sur Jean 5 : à la piscine de Bethesda, le *premier* qui entre dans l'eau agitée est guéri. C'est une hypothèse, je ne l'ai pas vérifiée.
+4) Le n° 1 est **saint Pierre** : premier article du Credo et premier pape (suivi de Lin, Anaclet et Clément). Il est mort en **64**, dans la persécution de Néron. La « fleur de Patmos » est sans doute l'**herbe de la Saint-Jean** (millepertuis), qui a 5 pétales. Le calcul donnerait (5 × 64)², à convertir en mesure de pèlerin.
+
+**Seconde réponse possible**
+Les absents seraient **Judas et Thomas** (Thomas manquait quand le Christ est apparu), et le livre serait l'**Évangile de Matthieu**, chapitre 10, qui donne la liste des douze. Le n° 1 resterait Pierre, mais mort en **67**, ou bien Jésus, mort en 33.

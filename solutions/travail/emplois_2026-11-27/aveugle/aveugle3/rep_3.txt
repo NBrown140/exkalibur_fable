@@ -1,0 +1,8 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+**Meilleure réponse :**
+1) Les deux absents sont **Thomas et Matthias**. Thomas est le bâtisseur, patron des architectes, ce qui colle avec la « plus haute tour ». Matthias est le douzième appelé, à la place du traître Judas. Ce sont sans doute les deux images sans porteur de livre.
+2) Le livre est le **Symbole des Apôtres (le Credo)**. Selon la tradition, chaque apôtre en a dicté un article : I Pierre, II André, III Jacques le Majeur, IV Jean, V Thomas, VI Jacques le Mineur… XII Matthias. L'« appel » suit ce numérotage.
+3) On prend le numéro de l'absent (XII → les chiffres 1 et 2, rangés dans l'ordre). On va à l'article qui parle du Fils, sans doute à travers Jean, « fils de Zébédée », associé à l'eau du baptême. Ce « premier » mène à la « fleur de Patmos », c'est-à-dire l'herbe de la Saint-Jean (le millepertuis), qui a **5 pétales**.
+4) Le numéro 1 est **saint Pierre**, mort en **64** sous Néron. Calcul : (5 × 64)² = 102 400 pas de pèlerin, vers Jérusalem. Je n'ai pas fait le calcul de la direction ni vérifié où ces 102 400 pas mènent.
+
+**Seconde réponse possible :** les absents sont Judas (le traître) et Thomas (absent à l'apparition, Jean 20,24). Le livre est l'Évangile de Jean. Le numéro 1 est Jacques le Majeur, premier apôtre martyr, mort en **44** (Actes 12) : c'est une date sans controverse, ce qui irait avec l'indice. On aurait alors (5 × 44)².

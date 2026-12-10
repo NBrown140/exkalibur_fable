@@ -8,7 +8,7 @@ Aux quatre coins du cadre doré de la planche, quatre têtes d'hommes casqués, 
 
 ## Où on le voit
 
-Les coins de la planche : en haut, au-dessus des enluminures 1 et 2, sous chaque tête un rinceau d'or porte deux maillons ; en bas, sous les enluminures 11 et 12. Haut gauche : casque conique gris à bossette, chevelure et barbe rousses, camail de mailles, de trois quarts vers la droite. Haut droit : chapel noir à bord relevé et volutes claires, barbe noire, de profil vers la gauche. Bas gauche : bourguignotte grise à visière relevée et crête, barbe brune, regard levé vers la droite. Bas droit : salade bleu acier à crête en volute, visière basse, visage presque caché, seul sur fond rouge, de profil vers l'extérieur. Trois têtes regardent vers le centre de la planche, la quatrième regarde dehors (rapport A34). Quatre casques de quatre types et d'époques différentes.
+Les coins de la planche : en haut, au-dessus des enluminures 1 et 2, sous chaque tête un rinceau d'or porte deux maillons ; en bas, sous les enluminures 11 et 12. Haut gauche : casque conique gris à bossette, chevelure et barbe rousses, camail de mailles, de trois quarts vers la droite. Haut droit : chapel noir à bord relevé et volutes claires, barbe noire, de profil vers la gauche. Bas gauche : bourguignotte bleu clair à visière relevée et crête, barbe brune, de trois quarts vers la droite. Bas droit : salade bleu acier à crête en volute, visière basse, visage presque caché, seul sur fond rouge, de profil vers l'extérieur. Trois têtes regardent vers le centre de la planche, la quatrième regarde dehors (rapport A34). Quatre casques de quatre types et d'époques différentes.
 
 ![Les quatre têtes casquées des coins de la planche](images/fils/tetes_casquees.jpg)
 

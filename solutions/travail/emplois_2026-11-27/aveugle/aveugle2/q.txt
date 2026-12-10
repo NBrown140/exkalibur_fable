@@ -1,0 +1,17 @@
+Voici une énigme visuelle tirée d'un jeu. Dans le ciel d'une peinture de style médiéval, six dessins sont alignés. De gauche à droite :
+1. une tête de loup, avec juste en dessous un petit signe graphique (un angle aigu ouvert vers le haut, puis une boucle ovale posée sur une hampe barrée) ;
+2. une étoile blanche à cinq branches ;
+3. un arc-en-ciel ;
+4. une pierre verte taillée en anneau ovale, avec juste en dessous une tête d'âne ;
+5. une pierre taillée incolore à facettes, avec juste en dessous une ancre noire ;
+6. un croissant de lune pâle, peu visible, à droite du tronc d'un arbre.
+Entre le dessin 5 et le dessin 6 se dresse un arbre au feuillage vert sombre chargé de fruits dorés.
+Ce que l'auteur du jeu a dit de ce code :
+- c'est un code universel, les mêmes dessins valent dans toutes les langues ; ce n'est pas un rébus phonétique ;
+- quand deux signes vont par deux (un dessin et ce qui est juste dessous ou dessus), ils désignent ensemble une seule chose ;
+- l'ancre est l'avant-dernière étape ; pour aller de l'ancre au dernier dessin, « il faut traverser l'arbre » ;
+- un seul élément permet de comprendre la majorité des signes ;
+- des astres peints ailleurs dans le jeu aident à comprendre ces dessins ;
+- le loup ne pouvait pas être remplacé par un autre animal ;
+- les dessins ne racontent pas une histoire et ne désignent pas des personnages.
+Question : quel est ce code ? Dis ce que désigne chacun des six dessins et ce que désigne l'arbre. Donne d'abord ta meilleure réponse en cinq lignes au plus, puis une seconde réponse possible en deux lignes.

@@ -59,7 +59,7 @@ Trois fois sur la planche et une fois dans le texte 12.
 | Le *Pater* du plateau (E6) et la croix PATERNOSTER (E3, E11) | **Vérifié** pour la prière : la même, nommée par le titre 6 et par « Commencera le Père, et finiront les cieux » ; le plateau donne CLAIRVAUX. Aucun rôle commun au-delà n'est établi. |
 | Les deux camps du plateau (E6) | **Vérifié.** Les rouges se lisent avec le *Pater* (CLAIRVAUX) ; les bleus ne se lisent pas avec lui (P T E R T I E), mais avec l'alphabet, que désignent les trois Preux dessinés (Alexandre, Joyeuse de Charlemagne, David : A, C, D aux cases 1, 3, 4) ; bleus + jeton T + X = N.-D. CITEAUX. |
 | Les inversions : ROMA et AMOR (E10), A et O, le préambule, les deux chronologies | Lecture : l'inversion est un motif de la chasse ; aucune règle n'en sort. |
-| Le chemin de pierres comme « carte rudimentaire » (E12) | « Oui » (L1002-1003), mais le chemin « ne représente pas un lieu réel » (L983-985) ; le schéma posé nord en haut est réfuté sur Google Maps (énigme 12). |
+| L'enluminure 11 comme « carte rudimentaire » (E12) | « Oui » pour l'enluminure entière (L1002-1003) ; le chemin de marche, lui, ne représente pas un lieu réel de la quête : « non » (L983-985) ; le schéma posé nord en haut est réfuté sur Google Maps (énigme 12). |
 
 ## Questions ouvertes
 

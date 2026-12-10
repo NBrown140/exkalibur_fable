@@ -1,0 +1,9 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+**Meilleure réponse : les sept jours de la semaine, du mardi au lundi, chacun désigné par sa planète.**
+1. Loup et son signe = **Mars**, mardi (le loup est l'animal de Mars ; le signe en dessous est une variante du glyphe de la planète). 2. Étoile blanche = **Mercure**, mercredi (une « étoile » argentée). 3. Arc-en-ciel = **Jupiter**, jeudi (comme la lettrine arc-en-ciel des Poissons).
+4. Pierre verte et âne = **Vénus**, vendredi (le vert ; dans l'héraldique des pierres, le vert se dit émeraude). 5. Pierre incolore et ancre noire = **Saturne**, samedi (le noir se dit diamant ; l'ancre est noire).
+Arbre aux fruits d'or = **Soleil**, dimanche : c'est l'arbre qu'il faut « traverser » pour aller de samedi à lundi. 6. Croissant pâle = **Lune**, lundi.
+L'élément unique est la couleur de chaque planète. La semaine planétaire est la même dans toutes les langues.
+
+**Seconde réponse :** les sept métaux de l'alchimie, dans le même ordre : fer, vif-argent, étain, cuivre, plomb, or (l'arbre) et argent (la lune).
+Dans ce cas, le loup gris serait l'antimoine, le « loup des métaux », qui purifie l'or.

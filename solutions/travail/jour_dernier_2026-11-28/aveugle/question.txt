@@ -1,0 +1,5 @@
+Lis le fichier materiel.md du dossier courant avec l'outil Read. N'écris aucun fichier et ne cherche rien ailleurs.
+
+Question : dans quelle direction le narrateur fait-il ses huit derniers pas (« ma boussole suivait le jour dernier ») ?
+
+Donne une réponse principale et deux réponses secondaires, classées. Pour chacune, dis en une ligne chaque : (1) quel jour est « le jour dernier » ; (2) quel est alors le « premier jour » dont parle l'auteur, et où il se trouve dans le jeu ; (3) ce qui change ce jour en direction, et où cela se trouve dans le matériel ; (4) la direction, en degrés si tu peux ; (5) les réponses de l'auteur qu'elle respecte mal, s'il y en a. Termine par une ligne « RÉPONSE PRINCIPALE : <direction> ». Réponds en français, en 400 mots au plus.

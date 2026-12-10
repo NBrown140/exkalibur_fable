@@ -1,0 +1,5 @@
+Ces images viennent d'une planche d'enluminures moderne, peinte dans le style français des années 1500-1520 pour un jeu d'énigmes sur la chevalerie ; chaque détail peut avoir été voulu par l'auteur du jeu. Lis les images avec l'outil Read. N'écris aucun fichier. Réponds en français, en 300 mots au plus.
+Images : b1.jpg (détail agrandi) et b2.jpg (l'enluminure entière), dans le dossier courant.
+1) Décris l'édifice peint dans la marge droite, derrière le vieillard : plan, matériaux, ouvertures, sommet, ce qui lui est accolé, son état.
+2) Quel genre d'édifice est-ce ? Donne trois possibilités classées.
+3) Quels traits de ce dessin permettraient de reconnaître un édifice réel, si c'en est un ?
