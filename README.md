@@ -10,8 +10,6 @@ Dossier de travail sur **Exkalibur**, la chasse au trésor du Puy du Fou et d'Un
 |:---:|:---:|
 | <img src="Photos/00_parchemin_enluminures_vue_ensemble.jpg" width="380" alt="Planche des douze enluminures"> | <img src="Photos/00_parchemin_textes_vue_ensemble.jpg" width="380" alt="Parchemin des douze textes"> |
 
-<p align="center"><img src="Photos/00_carte_generale_excalibur.jpg" width="780" alt="Carte de l'Europe médiévale"><br><em>La carte du jeu</em></p>
-
 ## La solution en deux pages
 
 Résumé complet : **[solutions/00_Resume_2_pages.pdf](solutions/00_Resume_2_pages.pdf)** (ce que donne chaque énigme, à quoi sert la garde de l'épée, et pourquoi la tour d'Avalon).
